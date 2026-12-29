@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: Cách thiết lập cột cho mã vạch Databar Expanded Stacked và cách tạo hình
   ảnh mã vạch, thiết lập hàng, và lưu tệp mã vạch bằng C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

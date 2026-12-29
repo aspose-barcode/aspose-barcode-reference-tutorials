@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: Barcode Generator を使用して C# でバーコード画像を保存する方法を学び、プラネタリーコードと RM4SCC 郵便バーコード、そして一般的なオプションについて解説します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

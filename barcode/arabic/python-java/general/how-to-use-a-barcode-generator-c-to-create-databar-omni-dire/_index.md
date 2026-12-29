@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: يظهر درس توليد الباركود بلغة C# كيفية إنشاء ملفات PNG للباركود، وإنشاء
   باركود DataBar، وتعديل ارتفاع الباركود في بضع خطوات فقط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Apprenez à créer un code‑barres rm4scc en C# et à générer un code‑barres
   postal avec une hauteur personnalisée. Inclut du code étape par étape pour les codes‑barres
   Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

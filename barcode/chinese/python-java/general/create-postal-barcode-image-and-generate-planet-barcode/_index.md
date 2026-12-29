@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-20
 description: 快速在 C# 中创建邮政条形码图像。了解如何生成 Planet 条码和 RM4SCC 条码，并可自定义条形样式。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

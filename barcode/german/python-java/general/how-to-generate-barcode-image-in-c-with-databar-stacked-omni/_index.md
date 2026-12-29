@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Erfahren Sie, wie Sie ein Barcode‑Bild in C# im DataBar Stacked Omni‑Directional‑Format
   erzeugen. Die Schritt‑für‑Schritt‑Anleitung behandelt Einstellungen des Seitenverhältnisses
   und den PNG‑Export.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

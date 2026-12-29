@@ -4,7 +4,7 @@ date: 2026-10-21
 description: สร้างภาพบาร์โค้ด Databar Expanded Stacked ใน C# ด้วย BarcodeGenerator.
   ทำตามคู่มือขั้นตอนต่อขั้นตอนนี้เพื่อสร้างภาพบาร์โค้ด ปรับแถวและคอลัมน์ตามต้องการ
   และส่งออกไฟล์ PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

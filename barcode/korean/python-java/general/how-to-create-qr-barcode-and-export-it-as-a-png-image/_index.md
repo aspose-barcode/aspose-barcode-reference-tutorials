@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C#에서 QR 바코드를 생성하고 PNG 이미지로 저장합니다. QR 생성, 마이크로 QR 생성, 그리고 Aspose.BarCode를
   사용한 QR 이미지 생성 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

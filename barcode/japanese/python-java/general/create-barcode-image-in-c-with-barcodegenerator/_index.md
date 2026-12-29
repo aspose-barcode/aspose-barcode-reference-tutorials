@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: C# で BarCodeGenerator を使用してバーコード画像を作成します。DataBar の生成方法、バーコード画像のサイズ調整、複数のバーコードを効率的に作成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

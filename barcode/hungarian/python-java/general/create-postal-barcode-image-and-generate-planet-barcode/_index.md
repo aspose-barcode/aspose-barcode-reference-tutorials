@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Készítsen postai vonalkód képet C#-ban gyorsan. Tanulja meg, hogyan generáljon
   planet vonalkódot és RM4SCC vonalkódokat testreszabható vonalstílusokkal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

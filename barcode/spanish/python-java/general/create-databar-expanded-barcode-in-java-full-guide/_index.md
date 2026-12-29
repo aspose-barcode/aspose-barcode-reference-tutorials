@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Crear código de barras Databar expandido en Java con Aspose.BarCode.
   Aprende a generar Databar, establecer filas y exportar la imagen del código de barras
   como PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

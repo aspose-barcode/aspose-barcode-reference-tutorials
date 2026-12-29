@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Быстро создайте изображение штрихкода на C# с помощью примера генератора
   штрихкодов, показывающего, как задать размеры и сохранить PNG‑файлы.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

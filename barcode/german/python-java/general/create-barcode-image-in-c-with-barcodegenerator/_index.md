@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Erstellen Sie ein Barcode‑Bild in C# mit BarCodeGenerator. Erfahren Sie,
   wie Sie DataBar generieren, die Größe des Barcode‑Bildes steuern und mehrere Barcodes
   effizient erstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

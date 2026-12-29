@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Learn how to set barcode height with a barcode generator C# and generate
   Planet barcode images. Complete step‑by‑step guide with full code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

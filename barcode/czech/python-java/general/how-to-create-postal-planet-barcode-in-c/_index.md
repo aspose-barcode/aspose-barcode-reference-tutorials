@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Vytvořte poštovní planetový čárový kód v C# pomocí Aspose.BarCode. Naučte
   se, jak generovat planetový čárový kód, nastavit X‑rozměr a uložit vyplněné nebo
   prázdné pruhy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Tạo mã vạch Databar chồng nhanh chóng bằng C#. Tìm hiểu cách đặt kích
   thước X, điều chỉnh tỷ lệ khung hình và lưu ảnh PNG trong hướng dẫn đầy đủ này.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

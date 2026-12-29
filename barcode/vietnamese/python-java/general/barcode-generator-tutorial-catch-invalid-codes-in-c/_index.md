@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hướng dẫn tạo mã vạch, trình bày cách tạo hình ảnh mã vạch, kiểm tra
   đầu vào và bắt các ngoại lệ mã vạch không hợp lệ trong C# với Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

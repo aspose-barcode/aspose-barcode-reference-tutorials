@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Узнайте, как генерировать штрих‑код в Python, задавать столбцы, задавать
   строки и сохранять изображение с помощью генератора штрих‑кодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

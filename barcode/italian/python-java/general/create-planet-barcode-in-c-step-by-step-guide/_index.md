@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Crea un codice a barre planet in C# rapidamente—scopri come generare
   un codice a barre planet con impostazioni di altezza personalizzate usando Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

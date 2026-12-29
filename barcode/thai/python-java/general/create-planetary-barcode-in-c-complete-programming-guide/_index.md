@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: สร้างบาร์โค้ดดาวเคราะห์อย่างรวดเร็วด้วย C# เรียนรู้วิธีสร้างบาร์โค้ดดาวเคราะห์
   ตั้งค่าความสูงของบาร์โค้ดแบบกำหนดเอง และส่งออกภาพบาร์โค้ด.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

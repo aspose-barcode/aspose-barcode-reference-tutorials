@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Scopri come creare immagini di codici a barre postali in C# con Aspose.BarCode
   – genera codici a barre Planet e RM4SCC, controlla le barre riempite e salva i file
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

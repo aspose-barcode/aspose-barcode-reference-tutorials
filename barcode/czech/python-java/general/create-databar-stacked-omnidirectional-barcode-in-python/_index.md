@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Vytvořte Databar Stacked Omnidirectional čárový kód v Pythonu. Postupujte
   podle tohoto krok‑za‑krokem průvodce a nastavte poměr stran, XDimension a exportujte
   PNG pomocí generátoru čárových kódů v Pythonu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Create barcode python quickly with a step‑by‑step barcode generator example.
   Learn how to generate Databar Expanded Stacked using the python barcode library.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

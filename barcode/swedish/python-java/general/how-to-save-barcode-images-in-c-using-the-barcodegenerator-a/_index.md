@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Lär dig hur du sparar streckkodsbilder i C# med ett exempel på streckkodsgenerator,
   justerar bildförhållandet och snabbt skapar DataBar‑streckkod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

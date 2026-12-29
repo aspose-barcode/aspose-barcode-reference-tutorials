@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Utwórz obraz kodu pocztowego w C# przy użyciu Aspose.BarCode. Dowiedz
   się, jak generować kody Planet i RM4SCC, dostosowywać wypełnione paski oraz zapisywać
   pliki PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: hướng dẫn tạo mã vạch C# cho thấy cách tạo file PNG mã vạch và tạo mã
   DataBar với số hàng và cột có thể tùy chỉnh
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

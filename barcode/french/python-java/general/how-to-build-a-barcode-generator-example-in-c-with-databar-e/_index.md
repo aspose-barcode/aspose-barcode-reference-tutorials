@@ -4,7 +4,7 @@ date: 2026-09-19
 description: Exemple de générateur de code‑barres en C# montrant comment générer un
   code‑barres en C# à l’aide d’Aspose.BarCode pour les dispositions en colonnes et
   en lignes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

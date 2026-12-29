@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Obrázek čárového kódu PNG v C# – naučte se generovat poštovní čárové
   kódy, vytvořit Planet čárový kód a změnit výšku čárového kódu pomocí jednoduchého
   generátoru.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

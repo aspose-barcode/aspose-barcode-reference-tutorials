@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Jak ustawić szerokość kodu kreskowego GS1 DataBar Omni‑Directional i
   jak zmienić wysokość przy użyciu C#. Postępuj zgodnie z przewodnikiem krok po kroku
   z pełnym kodem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

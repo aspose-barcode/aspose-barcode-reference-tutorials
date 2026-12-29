@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Aspose.Barcode를 사용하여 C#에서 데이터바 스택형 바코드를 빠르게 생성하고, 열과 행을 설정하며 이미지를 저장하는
   방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

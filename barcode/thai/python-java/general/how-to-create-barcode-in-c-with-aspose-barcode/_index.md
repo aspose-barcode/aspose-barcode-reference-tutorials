@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: เรียนรู้วิธีสร้างบาร์โค้ดใน C# ด้วย Aspose.BarCode คู่มือแบบขั้นตอนนี้รวมตัวอย่างการสร้างบาร์โค้ดและแสดงวิธีปรับความสูงของบาร์.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

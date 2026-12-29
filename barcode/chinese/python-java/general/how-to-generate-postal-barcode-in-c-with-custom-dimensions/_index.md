@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 学习如何在 C# 中生成邮政条码，并使用条码生成器 C# 库控制条码高度、X 维度和图像格式。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

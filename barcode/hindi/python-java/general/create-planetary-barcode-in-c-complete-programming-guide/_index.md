@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: C# के साथ जल्दी से ग्रह बारकोड बनाएं। सीखें कि ग्रह बारकोड कैसे जनरेट
   करें, कस्टम बारकोड ऊँचाई सेट करें, और बारकोड छवि निर्यात करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

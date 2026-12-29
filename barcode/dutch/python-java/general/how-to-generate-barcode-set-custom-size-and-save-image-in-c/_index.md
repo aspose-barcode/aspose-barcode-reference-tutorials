@@ -4,7 +4,7 @@ date: 2026-09-13
 description: Leer hoe je een barcode genereert in C#, de barcodegrootte aanpast en
   de barcode‑afbeelding opslaat als PNG met Aspose.BarCode. Volledige stap‑voor‑stap
   handleiding.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C#-os vonalkód-generátor példa, amely megmutatja, hogyan generálj planet
   vonalkódot és hozz létre vonalkód képet C#-ban. Kövesd ezt a lépésről‑lépésre útmutatót.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

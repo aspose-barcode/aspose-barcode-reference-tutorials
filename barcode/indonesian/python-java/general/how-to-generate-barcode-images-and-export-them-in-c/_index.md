@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Pelajari cara menghasilkan gambar barcode di C# dan cara mengekspor file
   barcode sebagai PNG menggunakan Aspose.BarCode untuk hasil yang cepat dan dapat
   diandalkan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

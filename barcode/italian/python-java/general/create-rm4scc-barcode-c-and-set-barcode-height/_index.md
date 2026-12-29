@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Crea un codice a barre RM4SCC in C# con codice passo passo e scopri come
   impostare l'altezza del codice a barre per una dimensione precisa.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Узнайте, как задать столбцы штрих‑кода в C# с помощью BarcodeGenerator
   и также установить строки штрих‑кода для штрих‑кодов DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

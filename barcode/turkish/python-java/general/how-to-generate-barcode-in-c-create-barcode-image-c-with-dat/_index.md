@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Aspose.BarCode kullanarak C#'ta barkod nasıl oluşturulur. Barkod görüntüsü
   oluşturmayı adım adım öğrenin, 2‑D bileşeni devre dışı bırakın ve PNG dosyalarını
   kaydedin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

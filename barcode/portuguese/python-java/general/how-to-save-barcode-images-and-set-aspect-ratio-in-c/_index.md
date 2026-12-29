@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Aprenda como salvar imagens de códigos de barras em C# e como definir
   a proporção de aspecto para códigos de barras DataBar Stacked Omnidirectional com
   um exemplo completo e executável.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

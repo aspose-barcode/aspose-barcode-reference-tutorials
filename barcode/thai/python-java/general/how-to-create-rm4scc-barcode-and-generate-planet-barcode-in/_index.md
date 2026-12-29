@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: เรียนรู้วิธีสร้างบาร์โค้ด RM4SCC และสร้างบาร์โค้ด Planet ด้วยความสูงอัตโนมัติหรือความสูงคงที่โดยใช้
   Aspose.BarCode สำหรับ .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Készíts gyorsan DataBar stacked vonalkódot C#-ban. Tanuld meg beállítani
   az X-dimenziót, módosítani az oldalarányt, és PNG-fájlokat exportálni a DataBar
   Stacked Omnidirectional generátorral.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

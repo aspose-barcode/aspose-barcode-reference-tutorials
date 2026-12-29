@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Buat kode batang planet di C# dengan bar terisi dan kosong – panduan
   langkah demi langkah menggunakan Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

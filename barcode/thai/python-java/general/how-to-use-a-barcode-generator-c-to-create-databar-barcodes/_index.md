@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: บทเรียนการสร้างบาร์โค้ดด้วย C# ที่แสดงวิธีการสร้างไฟล์ PNG ของบาร์โค้ดและสร้างบาร์โค้ด
   DataBar พร้อมแถวและคอลัมน์ที่ปรับแต่งได้
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

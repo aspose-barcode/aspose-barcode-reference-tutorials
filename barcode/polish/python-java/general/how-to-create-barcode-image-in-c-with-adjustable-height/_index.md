@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Dowiedz się, jak tworzyć obraz kodu kreskowego w C# oraz dostosowywać
   jego wysokość, szerokość i format, aby szybko generować pliki PNG z kodami kreskowymi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

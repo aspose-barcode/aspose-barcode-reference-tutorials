@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Comment définir un code‑barres en C# à l'aide d'un générateur de code‑barres.
   Ajustez la largeur du module du code‑barres, générez des images de code‑barres et
   apprenez comment enregistrer les fichiers de code‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

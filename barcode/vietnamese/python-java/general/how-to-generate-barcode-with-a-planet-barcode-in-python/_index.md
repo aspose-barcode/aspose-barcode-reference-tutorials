@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Tìm hiểu cách tạo mã vạch trong Python bằng ký hiệu Planet. Hướng dẫn
   từng bước này cũng chỉ cách tạo mã vạch Planet với các thanh trống.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

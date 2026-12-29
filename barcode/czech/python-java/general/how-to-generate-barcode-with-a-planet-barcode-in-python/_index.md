@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Naučte se, jak generovat čárový kód v Pythonu pomocí symbologie Planet.
   Tento krok‑za‑krokem průvodce také ukazuje, jak vytvořit planetární čárový kód s
   prázdnými pruhy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

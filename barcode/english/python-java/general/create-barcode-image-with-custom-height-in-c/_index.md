@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Create barcode image in C# and learn how to adjust height using the BarcodeGenerator
   API. Step‑by‑step guide for custom barcode height and changing bar height.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

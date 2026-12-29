@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: C#로 행성 바코드를 빠르게 만들기. 행성 바코드를 생성하고, 사용자 지정 바코드 높이를 설정하며, 바코드 이미지를 내보내는
   방법을 배우세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

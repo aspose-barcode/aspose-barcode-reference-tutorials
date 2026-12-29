@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Create postal barcode image in C# quickly. Learn how to generate planet
   barcode and RM4SCC barcodes with customizable bar styles.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

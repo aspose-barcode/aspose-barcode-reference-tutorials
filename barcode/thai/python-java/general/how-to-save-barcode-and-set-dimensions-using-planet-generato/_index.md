@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: เรียนรู้วิธีบันทึกบาร์โค้ดและวิธีตั้งค่าขนาดเมื่อสร้างบาร์โค้ด Planet
   ด้วยตัวสร้าง Python อย่างง่าย
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

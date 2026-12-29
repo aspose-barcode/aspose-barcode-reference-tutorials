@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: สร้างภาพบาร์โค้ดใน C# ด้วย BarCodeGenerator เรียนรู้วิธีสร้าง DataBar
   ควบคุมขนาดภาพบาร์โค้ด และสร้างบาร์โค้ดหลายรายการอย่างมีประสิทธิภาพ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

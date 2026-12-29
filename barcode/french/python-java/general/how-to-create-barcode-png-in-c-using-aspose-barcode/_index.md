@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Créer un PNG de code‑barres en C# rapidement – un guide étape par étape
   qui montre comment générer un code‑barres Planet, personnaliser sa taille et enregistrer
   l’image.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

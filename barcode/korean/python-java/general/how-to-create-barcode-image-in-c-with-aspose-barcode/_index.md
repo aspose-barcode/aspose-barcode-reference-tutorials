@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C#에서 바코드 이미지를 만드는 방법을 배우세요—바코드를 생성하고, 열과 행을 설정하며, Aspose.BarCode를 사용해
   PNG 파일로 저장합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

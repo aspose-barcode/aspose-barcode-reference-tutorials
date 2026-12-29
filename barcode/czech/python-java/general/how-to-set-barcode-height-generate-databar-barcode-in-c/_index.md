@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Jak nastavit výšku čárového kódu a vygenerovat DataBar čárový kód v C#
   pomocí Aspose.BarCode. Sledujte krok‑za‑krokem průvodce s kompletním kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

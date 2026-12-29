@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: 使用 C# 快速创建行星条形码。了解如何生成行星条形码、设置自定义条形码高度以及导出条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

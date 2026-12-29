@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Image de code‑barres PNG en C# – apprenez à générer des codes‑barres
   postaux, créer un code‑barres Planet et modifier la hauteur du code‑barres avec
   un générateur simple.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

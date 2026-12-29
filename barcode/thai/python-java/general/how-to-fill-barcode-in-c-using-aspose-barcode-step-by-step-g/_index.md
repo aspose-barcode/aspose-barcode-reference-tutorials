@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: วิธีสร้างบาร์โค้ดใน C# ด้วย Aspose.BarCode. เรียนรู้การสร้างบาร์โค้ด
   Planet สำหรับไปรษณีย์, สร้างรูปแบบบาร์โค้ดเปล่า, และปรับแต่ง X‑dimension.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

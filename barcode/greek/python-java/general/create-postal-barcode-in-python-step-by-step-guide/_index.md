@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Δημιουργήστε γρήγορα ταχυδρομικό barcode με Python. Μάθετε πώς να δημιουργήσετε
   μια εικόνα barcode από μια συμβολοσειρά χρησιμοποιώντας τη συμβολική γραφή RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

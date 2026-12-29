@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Jak zmienić rozmiar kodu kreskowego w C# przy użyciu Aspose.BarCode.
   Dowiedz się, jak generować kod kreskowy w C#, dostosowywać rozmiar i efektywnie
   eksportować obraz kodu kreskowego.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

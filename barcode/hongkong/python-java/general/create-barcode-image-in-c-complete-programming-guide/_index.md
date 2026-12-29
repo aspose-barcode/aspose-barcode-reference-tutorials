@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: 使用本分步指南在 C# 中建立條碼圖像。學習如何產生條碼、調整條碼高度（像素）以及高效地建立多個條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

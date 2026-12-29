@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Узнайте, как сохранять PNG с помощью примера генератора штрихкодов. Настройте
   соотношение сторон, создайте DataBar и экспортируйте изображение штрихкода шаг за
   шагом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

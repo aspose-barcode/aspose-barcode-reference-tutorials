@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Basit bir Python jeneratörü ile bir Planet barkodu oluştururken barkodu
   nasıl kaydedeceğinizi ve boyutları nasıl ayarlayacağınızı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

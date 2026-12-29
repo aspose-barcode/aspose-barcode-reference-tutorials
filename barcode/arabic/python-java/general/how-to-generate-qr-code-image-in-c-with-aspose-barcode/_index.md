@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: تعرّف على كيفية إنشاء صورة رمز QR وتصديرها كملف PNG باستخدام C#. يوضح
   هذا الدليل أيضًا كيفية تكوين إعدادات الباركود QR.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: تعلم كيفية إنشاء صور الباركود البريدي في C# باستخدام Aspose.BarCode –
   إنشاء باركودات Planet وRM4SCC، التحكم في الأعمدة المملوءة، وحفظ ملفات PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

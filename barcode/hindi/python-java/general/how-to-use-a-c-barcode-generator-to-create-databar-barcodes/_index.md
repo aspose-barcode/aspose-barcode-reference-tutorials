@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: C# बारकोड जेनरेटर में कॉलम और पंक्तियों को सेट करके DataBar बारकोड बनाना
   सीखें। पूर्ण कोड के साथ चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Μάθετε πώς να ορίζετε το πλάτος, πώς να δημιουργείτε κενές γραμμές και
   πώς να γεμίζετε τις γραμμές όταν δημιουργείτε κωδικό Planet χρησιμοποιώντας το Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

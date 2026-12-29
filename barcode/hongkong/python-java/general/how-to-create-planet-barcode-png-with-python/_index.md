@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-15
 description: 使用 Python 在幾分鐘內建立行星條碼 PNG。本指南說明如何產生行星條碼、設定尺寸，並儲存為 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Tạo hình ảnh mã vạch bằng Python với Aspose.BarCode trong vài dòng –
   học cách tạo mã vạch nhanh chóng bằng Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

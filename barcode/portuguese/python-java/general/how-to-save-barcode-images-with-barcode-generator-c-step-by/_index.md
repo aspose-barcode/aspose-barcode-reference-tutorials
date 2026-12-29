@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Aprenda a salvar imagens de códigos de barras em C# usando o Barcode
   Generator, abrangendo códigos de barras planetários e postais RM4SCC e opções comuns.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

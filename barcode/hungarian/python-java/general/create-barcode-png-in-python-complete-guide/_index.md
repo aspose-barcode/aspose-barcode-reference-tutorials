@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Készítsen gyorsan vonalkód PNG-t Pythonban. Tanulja meg, hogyan generáljon
   databar-t, állítsa be a vonalkód magasságát, és módosítsa a vonalkód beállításait
   mintaadatok használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

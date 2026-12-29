@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Apprenez comment ajuster la hauteur des barres du code‑à‑barres dans
   un générateur de code‑à‑barres DataBar Omni‑Directionnel. Le code étape par étape
   montre comment définir les hauteurs à 30 px et 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Návod na generátor čárových kódů v C# ukazuje, jak vygenerovat obrázek
   čárového kódu pomocí Aspose.BarCode, nastavit sloupce a řádky a uložit PNG soubory
   pro DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Konfigurasikan tata letak kode batang Databar di Python dengan cepat.
   Pelajari cara mengatur kolom, baris, dan menyimpan gambar dengan perpustakaan generator
   kode batang.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

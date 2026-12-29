@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: حفظ صورة QR في C# عن طريق ضبط وضع QR، تخصيص الباركود، وإنشاء رمز QR موسع
   بنص UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Python을 사용하여 바코드를 빠르게 생성하는 방법. 데이터를 기반으로 바코드를 만들고 단일 라이브러리로 바코드 이미지를
   내보내는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Crie imagem de código de barras em C# usando BarCodeGenerator. Aprenda
   a gerar DataBar, controlar o tamanho da imagem do código de barras e criar múltiplos
   códigos de barras de forma eficiente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: 快速在 C# 中建立堆疊資料條碼。學習設定 XDimension、調整長寬比，並使用條碼產生器匯出 PNG 圖片。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

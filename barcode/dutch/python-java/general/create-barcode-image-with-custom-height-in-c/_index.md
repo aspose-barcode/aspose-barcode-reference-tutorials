@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Maak een barcode‑afbeelding in C# en leer hoe je de hoogte kunt aanpassen
   met de BarcodeGenerator‑API. Stapsgewijze handleiding voor aangepaste barcode‑hoogte
   en het wijzigen van de balkhoogte.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Szybko twórz pliki PNG kodów kreskowych w Pythonie. Dowiedz się, jak
   generować databar, regulować wysokość kodu kreskowego i zmieniać ustawienia kodu
   kreskowego przy użyciu przykładowych danych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: C# のバーコードジェネレーターでバーコードサイズを変更し、寸法を調整し、DataBar Expanded Stacked バーコードに複数行を生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

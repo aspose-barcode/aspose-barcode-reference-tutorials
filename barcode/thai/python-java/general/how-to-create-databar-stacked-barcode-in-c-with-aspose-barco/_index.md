@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: สร้างบาร์โค้ด databar แบบ stacked ใน C# อย่างรวดเร็วด้วย Aspose.Barcode
   – เรียนรู้การตั้งค่าคอลัมน์ แถว และบันทึกภาพ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

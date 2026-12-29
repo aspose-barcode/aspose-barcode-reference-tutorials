@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Узнайте, как задавать столбцы и строки в генераторе штрихкодов на C#
   для создания штрихкодов DataBar. Пошаговое руководство с полным кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Tìm hiểu cách thay đổi kích thước hình ảnh mã vạch với ví dụ trình tạo
   mã vạch C#, điều chỉnh chiều cao thanh từ 30 px lên 60 px chỉ trong vài dòng mã.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

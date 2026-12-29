@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Buat gambar barcode planet dengan cepat menggunakan C#. Pelajari cara
   menghasilkan barcode pos dan cara menyimpan gambar barcode sebagai PNG menggunakan
   Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

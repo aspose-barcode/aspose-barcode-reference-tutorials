@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Skapa streckkod‑PNG i C# och lär dig hur du ställer in bildförhållandet
   15 för staplade DataBar‑omnidirektionella streckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

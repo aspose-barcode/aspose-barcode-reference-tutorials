@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Impara a creare codici a barre con testo e a generare codici a barre
   planet in Python—guida passo‑passo per output PNG ad alta risoluzione.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

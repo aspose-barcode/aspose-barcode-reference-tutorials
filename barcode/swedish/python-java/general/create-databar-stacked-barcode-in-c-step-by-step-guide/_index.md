@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: Skapa staplad databar-kod i C# snabbt. Lär dig att ställa in X-dimensionen,
   justera bildförhållandet och exportera PNG-filer med DataBar Stacked Omnidirectional‑generatorn.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

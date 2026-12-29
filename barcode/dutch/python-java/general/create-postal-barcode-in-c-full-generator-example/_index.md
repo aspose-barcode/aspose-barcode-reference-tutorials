@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Maak snel een postbarcode in C#. Dit voorbeeld van een barcodegenerator
   laat zien hoe je een barcode in PNG-formaat kunt exporteren voor Planet- en RM4SCC-barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

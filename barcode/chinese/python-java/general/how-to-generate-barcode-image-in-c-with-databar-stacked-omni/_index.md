@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: 学习如何在 C# 中使用 DataBar Stacked Omni‑Directional 格式生成条形码图像。分步指南涵盖宽高比设置和
   PNG 导出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

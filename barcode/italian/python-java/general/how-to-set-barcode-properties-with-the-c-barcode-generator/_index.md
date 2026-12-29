@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Come impostare il codice a barre in C# usando un generatore di codici
   a barre. Regola la larghezza del modulo del codice a barre, genera immagini del
   codice a barre e impara a salvare i file del codice a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

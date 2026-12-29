@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Buat barcode planet PNG menggunakan Python dalam hitungan menit. Panduan
   ini menunjukkan cara menghasilkan barcode planet, mengatur dimensi, dan menyimpan
   sebagai PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Leer hoe je een barcode‑PNG‑bestand genereert in C# en de hoogte ervan
   aanpast, met uitleg over het genereren van barcode‑afbeeldingen en het eenvoudig
   wijzigen van de barcodehoogte.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

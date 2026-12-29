@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C# में DataBar Stacked Omni‑Directional जेनरेटर का उपयोग करके बारकोड
   आकार कैसे बदलें। PNG आउटपुट के लिए X‑डायमेंशन और आस्पेक्ट रेशियो सेट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

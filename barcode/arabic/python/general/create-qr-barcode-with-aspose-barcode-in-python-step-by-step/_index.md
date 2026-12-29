@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: إنشاء رمز QR في بايثون باستخدام Aspose.BarCode. تعلم كيفية بناء نص شفرة
   موسع، وضبط المظهر، وحفظ الصورة—كل ذلك في دليل واحد.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

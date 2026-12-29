@@ -4,7 +4,7 @@ date: 2026-09-19
 description: пример генератора штрихкодов, показывающий, как изменить высоту, создать
   DataBar Omni‑Directional и настроить размеры штрихкода для вывода изображения в
   C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

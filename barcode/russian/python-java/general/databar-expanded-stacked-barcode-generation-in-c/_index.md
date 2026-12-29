@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Узнайте, как создать штрих‑код Databar Expanded Stacked и сгенерировать
   его изображение в C#. Это пошаговое руководство показывает, как задать количество
   строк и столбцов с помощью BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

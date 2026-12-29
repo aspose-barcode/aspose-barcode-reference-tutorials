@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Aspose.BarCode kullanarak C#'ta barkod oluşturmayı öğrenin. Bu adım adım
   kılavuz, bir barkod oluşturucu örneği içerir ve çubuk yüksekliğini nasıl ayarlayacağınızı
   gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

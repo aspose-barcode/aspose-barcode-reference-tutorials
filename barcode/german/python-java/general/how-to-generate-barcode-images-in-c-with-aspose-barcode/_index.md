@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Wie man in C# schnell Barcodes generiert. Lernen Sie, leere Barcodes
   zu erstellen und die Balkenbreite für klare Post‑Barcodes anzupassen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

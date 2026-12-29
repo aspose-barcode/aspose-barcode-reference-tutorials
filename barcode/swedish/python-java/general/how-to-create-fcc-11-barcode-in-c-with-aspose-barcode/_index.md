@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Skapa FCC 11‑streckkod i C# med Aspose.BarCode. Lär dig steg‑för‑steg‑kod,
   konfigurera dimensioner och generera PNG‑bilder för Australia Post.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: C# のバーコードジェネレーターでバーコード画像を作成し、数分でカスタムアスペクト比の複数のバーコードを生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

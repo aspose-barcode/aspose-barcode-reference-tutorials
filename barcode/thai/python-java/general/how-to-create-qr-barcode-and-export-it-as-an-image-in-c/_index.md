@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: เรียนรู้วิธีสร้าง QR barcode, สร้างภาพ QR code และเปิดใช้งานการเข้ารหัส
   ECI ใน C# คู่มือแบบขั้นตอนเต็มพร้อมซอร์สโค้ดทั้งหมด
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

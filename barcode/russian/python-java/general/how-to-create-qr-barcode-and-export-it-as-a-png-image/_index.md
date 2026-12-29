@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Создайте QR‑штрихкод в C# и сохраните его в виде PNG‑изображения. Узнайте,
   как генерировать QR, генерировать микро‑QR и создавать QR‑изображение с помощью
   Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

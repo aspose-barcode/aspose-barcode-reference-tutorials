@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Aspose.BarCode를 사용하여 C#에서 FCC 11 바코드를 생성합니다. 단계별 코드를 배우고, 치수를 설정하며, Australia Post용
   PNG 이미지를 생성합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

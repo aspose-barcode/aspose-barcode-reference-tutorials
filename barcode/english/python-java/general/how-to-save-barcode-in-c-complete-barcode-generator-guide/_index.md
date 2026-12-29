@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: How to save barcode in C# with a step‑by‑step barcode generator example.
   Learn to generate Planet barcodes, set dimensions, and export PNG images.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

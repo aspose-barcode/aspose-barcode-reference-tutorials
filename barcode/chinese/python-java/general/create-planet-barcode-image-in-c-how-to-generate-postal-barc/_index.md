@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: 使用 C# 快速创建行星条形码图像。了解如何生成邮政条形码以及如何使用 Aspose.BarCode 将条形码图像保存为 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

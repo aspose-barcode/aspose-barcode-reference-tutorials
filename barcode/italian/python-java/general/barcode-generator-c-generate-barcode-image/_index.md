@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Il tutorial del generatore di codici a barre C# mostra come generare
   un'immagine di codice a barre con Aspose.BarCode, impostare colonne e righe e salvare
   file PNG per DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

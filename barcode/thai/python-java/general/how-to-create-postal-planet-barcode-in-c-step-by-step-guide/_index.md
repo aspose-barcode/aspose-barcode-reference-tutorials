@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: เรียนรู้วิธีสร้างภาพบาร์โค้ด Postal Planet ด้วย C# พร้อมบาร์ที่เต็มและว่าง
   ตามตัวอย่างเต็มรูปแบบนี้โดยใช้ BarcodeGenerator และการตั้งค่า X‑dimension.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

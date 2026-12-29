@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Buat gambar barcode omnidireksional menggunakan Aspose.BarCode. Pelajari
   cara menghasilkan barcode dengan Aspose, mengatur rasio aspek, dan menyimpan file
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

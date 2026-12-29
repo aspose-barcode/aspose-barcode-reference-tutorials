@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Gezegen barkod görüntüsünü hızlıca oluşturun. C# ile gezegen barkodu
   oluşturmayı ve dolu ya da boş çubukları özelleştirmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

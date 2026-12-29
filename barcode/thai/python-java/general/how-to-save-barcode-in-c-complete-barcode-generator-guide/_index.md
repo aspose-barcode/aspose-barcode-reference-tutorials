@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: วิธีบันทึกบาร์โค้ดใน C# ด้วยตัวอย่างเครื่องสร้างบาร์โค้ดแบบขั้นตอนต่อขั้นตอน
   เรียนรู้การสร้างบาร์โค้ด Planet ตั้งค่าขนาด และส่งออกเป็นภาพ PNG
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

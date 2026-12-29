@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Εκπαιδευτικό C# για το databar stacked omnidirectional barcode. Μάθετε
   πώς να δημιουργήσετε databar, να ορίσετε την αναλογία διαστάσεων και να χρησιμοποιήσετε
   έναν γεννήτρια κωδικών γραμμής C# για τέλεια αποτελέσματα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

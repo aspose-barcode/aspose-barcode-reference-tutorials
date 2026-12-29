@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Lär dig hur du skapar en omnidirektionell Databar‑streckkod i C# med
   Aspose.BarCode. Justera X‑dimension, ställ in bildförhållandet och spara PNG‑bilder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

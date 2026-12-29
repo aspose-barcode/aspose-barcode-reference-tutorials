@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Generera poststreckkod med en C#‑streckkodsgenerator. Lär dig hur du
   skapar Planet‑streckkod och sparar streckkodsbilden med bara några rader kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

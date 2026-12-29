@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Tạo hình ảnh mã vạch trong C# bằng BarCodeGenerator. Tìm hiểu cách tạo
   DataBar, kiểm soát kích thước hình ảnh mã vạch và tạo nhiều mã vạch một cách hiệu
   quả.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

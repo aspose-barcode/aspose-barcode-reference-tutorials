@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Szybko utwórz kod kreskowy typu stacked databars w C#. Dowiedz się, jak
   ustawić XDimension, dostosować proporcje i eksportować obrazy PNG przy użyciu generatora
   kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

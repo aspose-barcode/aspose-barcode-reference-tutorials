@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: تعلم كيفية إنشاء رمز شريطي Databar Expanded Stacked وتوليد صورة الرمز
   الشريطي في C#. يوضح هذا الدليل خطوة بخطوة كيفية ضبط الصفوف والأعمدة باستخدام BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Konfigurera Databar-streckkodslayout i Python snabbt. Lär dig att ställa
   in kolumner, rader och spara bilder med streckkodsgeneratorbiblioteket.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

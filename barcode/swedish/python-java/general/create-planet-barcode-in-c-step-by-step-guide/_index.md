@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Skapa planetstreckkod i C# snabbt – lär dig hur du genererar planetstreckkod
   med anpassade höjdin­ställningar med Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

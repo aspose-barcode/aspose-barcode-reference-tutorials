@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Tạo nhanh hình ảnh mã vạch bằng C# sử dụng ví dụ trình tạo mã vạch C#
   cho thấy cách đặt kích thước và lưu tệp PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-24
 description: C#'ta barkod yüksekliğini hızlıca nasıl değiştirirsiniz. Barkod oluşturucu
   C# kullanımını öğrenin, barkod görüntüsünü PNG olarak kaydedin ve barkod yüksekliğini
   adım adım ayarlayın.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

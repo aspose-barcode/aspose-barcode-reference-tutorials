@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: ตัวอย่างเครื่องสร้างบาร์โค้ดที่แสดงวิธีสร้างบาร์โค้ดแบบ Planet และวิธีตั้งความสูงของบาร์โค้ดโดยใช้
   Python. ทำตามคำแนะนำทีละขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

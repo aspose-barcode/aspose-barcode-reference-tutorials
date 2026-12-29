@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Tìm hiểu cách tạo mã vạch bưu chính trong C# bằng trình tạo mã vạch,
   tùy chỉnh kích thước và lưu kết quả dưới dạng ảnh PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

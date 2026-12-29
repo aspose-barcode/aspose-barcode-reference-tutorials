@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Crie PNG de código de barras em C# e aprenda como definir a proporção
   de aspecto 15 para códigos de barras DataBar empilhados omnidirecionais.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

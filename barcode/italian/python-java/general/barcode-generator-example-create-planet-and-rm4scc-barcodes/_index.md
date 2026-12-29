@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Esempio di generatore di codici a barre che mostra come creare un codice
   a barre Planet e come impostare l'altezza del codice a barre usando Python. Segui
   la guida passo‑passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

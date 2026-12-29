@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-14
 description: 如何在 C# 中使用 Aspose.BarCode 填寫條碼。學習生成郵政 Planet 條碼、建立空白條碼變體，並自訂 X 尺寸。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

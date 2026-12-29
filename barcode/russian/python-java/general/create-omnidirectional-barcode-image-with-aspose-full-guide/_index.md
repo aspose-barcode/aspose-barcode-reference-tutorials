@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Создайте всенаправленное изображение штрихкода с помощью Aspose.BarCode.
   Узнайте, как генерировать штрихкод с Aspose, регулировать соотношение сторон и сохранять
   файлы PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

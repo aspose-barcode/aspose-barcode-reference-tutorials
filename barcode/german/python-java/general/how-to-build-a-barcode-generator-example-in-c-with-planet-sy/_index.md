@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Barcode‑Generator‑Beispiel in C#, das zeigt, wie man einen Planet‑Barcode
   erzeugt und ein Barcode‑Bild erstellt. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

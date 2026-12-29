@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: Python에서 바코드를 생성하고, 열과 행을 설정하며, 바코드 생성기를 사용해 이미지를 저장하는 방법을 배우세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

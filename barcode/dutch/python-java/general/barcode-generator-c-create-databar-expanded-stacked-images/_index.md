@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Barcode Generator C#-tutorial die laat zien hoe je een barcode‑afbeelding
   genereert, kolommen en rijen instelt en een Databar‑barcode maakt in slechts een
   paar regels code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

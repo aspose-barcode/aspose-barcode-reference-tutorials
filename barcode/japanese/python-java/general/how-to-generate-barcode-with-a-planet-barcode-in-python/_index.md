@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: Planetシンボロジーを使用してPythonでバーコードを生成する方法を学びましょう。このステップバイステップガイドでは、空白のバーを持つPlanetバーコードの作成方法も示しています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

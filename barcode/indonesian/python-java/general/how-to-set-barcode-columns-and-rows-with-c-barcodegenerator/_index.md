@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Pelajari cara mengatur kolom barcode di C# menggunakan BarcodeGenerator
   dan juga mengatur baris barcode untuk barcode DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

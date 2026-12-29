@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Erfahren Sie, wie Sie in Python Barcodes mit der Planet‑Symbologie erzeugen.
   Diese Schritt‑für‑Schritt‑Anleitung zeigt außerdem, wie man einen Planet‑Barcode
   mit leeren Balken erstellt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

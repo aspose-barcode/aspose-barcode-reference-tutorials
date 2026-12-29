@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: เรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์ใน Python ด้วยรูปแบบ RM4SCC บทเรียนนี้ครอบคลุมมิติ
   X ความสูงของบาร์และการบันทึกรูปภาพเป็น PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Lär dig hur du genererar Code 128‑streckkod och sparar streckkodsbilden
   med Aspose.BarCode i Python – steg‑för‑steg‑guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

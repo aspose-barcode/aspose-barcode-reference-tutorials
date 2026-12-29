@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Leer hoe je een rm4scc‑barcode maakt in C# en hoe je een postbarcode
   met aangepaste hoogte genereert. Inclusief stap‑voor‑stap code voor Planet‑barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

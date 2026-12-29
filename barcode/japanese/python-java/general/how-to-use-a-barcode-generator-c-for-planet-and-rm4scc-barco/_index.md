@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: C# のバーコードジェネレーターでバーコードの高さを設定し、Planet バーコード画像を生成する方法を学びましょう。完全なコード付きのステップバイステップガイドです。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

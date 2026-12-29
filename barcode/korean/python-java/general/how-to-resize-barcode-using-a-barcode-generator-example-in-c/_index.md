@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: C# 바코드 생성기 예제로 바코드 이미지 크기를 조정하는 방법을 배우고, 몇 줄의 코드만으로 바 높이를 30 px에서 60 px로
   바꿔 보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

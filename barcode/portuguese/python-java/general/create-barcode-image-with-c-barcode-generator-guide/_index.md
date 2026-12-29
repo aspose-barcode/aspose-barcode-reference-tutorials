@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Crie imagens de códigos de barras com um gerador de códigos de barras
   em C# e aprenda a gerar múltiplos códigos de barras com proporções personalizadas
   em minutos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Leer hoe je informatie van een barcodebibliotheek weergeeft, inclusief
   productnaam, versie, assembly‑versie en releasedatum. Snelle gids voor Python‑ontwikkelaars.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

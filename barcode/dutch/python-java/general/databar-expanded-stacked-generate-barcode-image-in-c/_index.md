@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar uitgebreide gestapelde barcodegeneratie in C#. Leer hoe je een
   barcode‑afbeelding genereert, kolommen en rijen instelt voor DataBar‑lay‑outs.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

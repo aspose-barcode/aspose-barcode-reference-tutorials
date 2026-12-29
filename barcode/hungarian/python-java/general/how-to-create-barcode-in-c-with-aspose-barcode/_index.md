@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Tanulja meg, hogyan hozhat létre vonalkódot C#‑ban az Aspose.BarCode
   használatával. Ez a lépésről‑lépésre útmutató tartalmaz egy vonalkód‑generátor példát,
   és bemutatja, hogyan állítható be a vonal magassága.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

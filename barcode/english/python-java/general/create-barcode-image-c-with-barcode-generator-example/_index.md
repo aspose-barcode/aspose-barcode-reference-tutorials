@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Create barcode image C# quickly using a barcode generator example C#
   that shows how to set dimensions and save PNG files.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

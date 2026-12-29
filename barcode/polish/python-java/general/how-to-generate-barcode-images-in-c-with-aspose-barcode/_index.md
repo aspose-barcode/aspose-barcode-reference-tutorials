@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Jak szybko generować kod kreskowy w C#. Dowiedz się, jak stworzyć pusty
   kod kreskowy i dostosować szerokość pasków, aby uzyskać czytelne kody pocztowe.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

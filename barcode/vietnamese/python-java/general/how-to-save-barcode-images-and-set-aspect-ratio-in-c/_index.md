@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Tìm hiểu cách lưu hình ảnh mã vạch trong C# và cách thiết lập tỷ lệ khía
   cạnh cho mã vạch DataBar Stacked Omnidirectional với một ví dụ đầy đủ, có thể chạy
   được.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

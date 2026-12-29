@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Crea rapidamente un'immagine di codice a barre planetario. Scopri come
   generare il codice a barre planetario con C# e personalizzare le barre piene o vuote.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

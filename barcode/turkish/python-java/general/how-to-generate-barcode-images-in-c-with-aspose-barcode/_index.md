@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: C#'ta barkodu hızlıca nasıl oluşturabilirsiniz. Boş barkod oluşturmayı
   ve net posta barkodları için çubuk genişliğini özelleştirmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

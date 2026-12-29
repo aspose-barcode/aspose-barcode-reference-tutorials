@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Jak rychle generovat čárový kód v C#. Naučte se vytvořit prázdný čárový
   kód a přizpůsobit šířku čáry pro čitelné poštovní čárové kódy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

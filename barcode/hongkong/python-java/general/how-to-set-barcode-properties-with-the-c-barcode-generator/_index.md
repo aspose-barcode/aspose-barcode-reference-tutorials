@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-10
 description: 如何在 C# 中使用條碼產生器設定條碼。調整條碼模組寬度、產生條碼圖像，並學習如何儲存條碼檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

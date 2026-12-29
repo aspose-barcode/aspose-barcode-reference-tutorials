@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: 在 C# 中快速创建 RM4SCC 条码；了解如何设置条码高度，并生成具有自定义尺寸的 Planet 条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

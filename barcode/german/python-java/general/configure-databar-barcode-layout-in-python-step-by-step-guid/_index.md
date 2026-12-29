@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Konfigurieren Sie das Databar-Barcode-Layout in Python schnell. Lernen
   Sie, Spalten und Zeilen festzulegen und Bilder mit der Barcode‑Generator‑Bibliothek
   zu speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

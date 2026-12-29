@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Создайте омни‑направленный Databar с помощью Python и узнайте, как создать
   изображение штрих‑кода в Python, используя Aspose.BarCode. Следуйте пошаговому руководству
   для получения полного решения.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

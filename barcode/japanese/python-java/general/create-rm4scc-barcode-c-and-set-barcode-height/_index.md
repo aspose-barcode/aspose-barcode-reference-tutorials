@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-25
 description: ステップバイステップのコードでC#でRM4SCCバーコードを作成し、正確なサイズ調整のためにバーコードの高さを設定する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

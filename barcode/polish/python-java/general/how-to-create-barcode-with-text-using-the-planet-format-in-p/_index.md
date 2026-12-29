@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Dowiedz się, jak tworzyć kod kreskowy z tekstem i generować kod kreskowy
   planety w Pythonie — przewodnik krok po kroku do uzyskania obrazu PNG w wysokiej
   rozdzielczości.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

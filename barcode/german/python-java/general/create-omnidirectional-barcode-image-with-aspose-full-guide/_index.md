@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Erstellen Sie ein omnidirektionales Barcode‑Bild mit Aspose.BarCode.
   Erfahren Sie, wie Sie mit Aspose einen Barcode generieren, das Seitenverhältnis
   anpassen und PNG‑Dateien speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

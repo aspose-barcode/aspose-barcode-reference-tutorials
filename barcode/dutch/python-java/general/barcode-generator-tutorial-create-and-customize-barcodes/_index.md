@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Barcode-generator tutorial die laat zien hoe je de weergave van barcodes
   kunt aanpassen en barcode‑afbeeldingen kunt exporteren. Leer hoe je een barcode
   uit tekst kunt genereren met Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

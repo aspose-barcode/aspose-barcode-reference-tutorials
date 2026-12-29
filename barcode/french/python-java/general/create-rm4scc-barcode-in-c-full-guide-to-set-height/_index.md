@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Créez rapidement un code‑barres RM4SCC en C# ; apprenez à définir la
   hauteur du code‑barres et générez également un code‑barres Planet avec des dimensions
   personnalisées.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

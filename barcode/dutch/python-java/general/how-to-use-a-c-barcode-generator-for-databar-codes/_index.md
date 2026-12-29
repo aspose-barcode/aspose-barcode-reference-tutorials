@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: c# barcodegenerator tutorial laat zien hoe je barcode‑afbeeldingen met
   aangepaste beeldverhoudingen kunt genereren met behulp van de Aspose.BarCode‑bibliotheek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

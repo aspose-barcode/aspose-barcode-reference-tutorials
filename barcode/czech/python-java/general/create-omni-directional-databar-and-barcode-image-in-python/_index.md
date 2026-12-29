@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Vytvořte omni‑directionální databar pomocí Pythonu a naučte se, jak vytvořit
   obrázek čárového kódu v Pythonu pomocí Aspose.BarCode. Postupujte podle krok‑za‑krokem
   průvodce pro kompletní řešení.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

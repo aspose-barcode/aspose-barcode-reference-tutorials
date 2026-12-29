@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: C#でMailmarkバーコードのサイズを設定し、PNG画像として保存する方法を学びましょう。完全なコード、解説、ヒントが含まれています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

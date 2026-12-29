@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Buat gambar barcode pos di C# dengan cepat—pelajari cara menghasilkan
   barcode pos, membuat barcode planet, dan cara mengatur tinggi barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

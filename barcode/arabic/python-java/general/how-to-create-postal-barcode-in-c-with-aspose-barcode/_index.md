@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: إنشاء باركود بريدي في C# بسرعة، وتعلم كيفية حفظ صور الباركود وإنشاء باركود
   Planet باستخدام مكتبة Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Buat barcode databar 4‑kolom di C# dengan cepat menggunakan Aspose.BarCode.
   Pelajari cara mengatur kolom, baris, dan menyimpan gambar PNG dalam panduan singkat
   ini.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

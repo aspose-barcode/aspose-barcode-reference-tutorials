@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Dowiedz się, jak tworzyć obraz kodu kreskowego, zmieniać rozmiar kodu
   kreskowego i generować kod pocztowy przy użyciu Aspose.Barcode. Zawiera ustawienia
   szerokości modułu kodu kreskowego.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

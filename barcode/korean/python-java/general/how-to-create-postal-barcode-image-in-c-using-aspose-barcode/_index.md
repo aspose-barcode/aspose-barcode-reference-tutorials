@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Aspose.BarCode를 사용하여 C#에서 우편 바코드 이미지를 생성합니다. Planet 및 RM4SCC 바코드를 생성하고,
   채워진 바를 사용자 정의하며, PNG 파일로 저장하는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Aspose.BarCode का उपयोग करके सर्वदिशात्मक बारकोड छवि बनाएं। Aspose के
   साथ बारकोड कैसे उत्पन्न करें, अनुपात कैसे समायोजित करें, और PNG फ़ाइलें कैसे सहेजें,
   यह जानें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

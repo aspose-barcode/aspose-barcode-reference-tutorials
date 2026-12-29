@@ -4,7 +4,7 @@ date: 2026-08-03
 description: C#-ban írt vonalkód-generátor példa, amely bemutatja, hogyan állítsuk
   be a szélességet, hogyan változtassuk meg a magasságot, és hogyan generáljunk vonalkód
   képet. Kövesse a lépésről‑lépésre útmutatót.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

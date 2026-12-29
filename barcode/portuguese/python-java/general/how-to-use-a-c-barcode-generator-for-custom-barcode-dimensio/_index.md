@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Aprenda como um gerador de códigos de barras em C# pode alterar o tamanho
   do código de barras, ajustar as dimensões e gerar várias linhas em um código de
   barras DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

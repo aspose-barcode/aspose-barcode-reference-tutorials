@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: คู่มือภาพบาร์โค้ด PNG สำหรับนักพัฒนา C# เรียนรู้วิธีตั้งค่าขนาดพิกเซล
   สร้างบาร์โค้ด Planet และสร้างภาพบาร์โค้ดไปรษณีย์อย่างรวดเร็ว.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

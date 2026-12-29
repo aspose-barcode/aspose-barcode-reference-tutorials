@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Learn how to create postal planet barcode images in C# with filled and
   empty bars. Follow this complete example using BarcodeGenerator and X‑dimension
   settings.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: สร้างภาพบาร์โค้ดไปรษณีย์ใน C# อย่างรวดเร็ว เรียนรู้วิธีสร้างบาร์โค้ด
   Planet และ RM4SCC พร้อมสไตล์บาร์ที่ปรับแต่งได้
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

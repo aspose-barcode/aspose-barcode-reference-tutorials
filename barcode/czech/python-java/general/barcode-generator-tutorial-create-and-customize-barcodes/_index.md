@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Návod na generátor čárových kódů, který ukazuje, jak přizpůsobit vzhled
   čárového kódu a exportovat obrázky čárových kódů. Naučte se generovat čárový kód
   z textu s Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

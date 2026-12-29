@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Узнайте, как генерировать изображение QR‑кода и экспортировать его в
   PNG в C#. Это руководство также показывает, как настроить параметры QR‑штрихкода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

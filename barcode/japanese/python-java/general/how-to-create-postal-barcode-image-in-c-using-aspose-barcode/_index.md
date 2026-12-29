@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Aspose.BarCode を使用して C# で郵便バーコード画像を作成します。Planet と RM4SCC バーコードの生成方法を学び、バーの塗りつぶしをカスタマイズし、PNG
   ファイルとして保存します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

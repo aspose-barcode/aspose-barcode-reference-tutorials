@@ -4,7 +4,7 @@ date: 2026-09-13
 description: Erstellen Sie ein Barcode‑Bild mit Aspose.Barcode in C#. Erfahren Sie,
   wie Sie Barcode‑PNGs generieren, benutzerdefinierte Barcode‑Abmessungen festlegen
   und Barcode‑Dateien effizient speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-16
 description: 在 C# 中建立郵政條碼，並學習如何設定寬度與調整條碼高度，以實現完美掃描。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

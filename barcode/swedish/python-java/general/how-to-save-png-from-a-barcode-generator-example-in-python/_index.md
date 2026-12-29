@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Lär dig hur du sparar PNG med ett exempel på en streckkodsgenerator.
   Justera bildförhållandet, generera DataBar och exportera streckkodsbilden steg för
   steg.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

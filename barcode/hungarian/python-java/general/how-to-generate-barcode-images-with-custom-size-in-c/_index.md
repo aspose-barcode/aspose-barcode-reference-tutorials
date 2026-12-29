@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hogyan generáljunk gyorsan vonalkódot, és tanuljuk meg, hogyan változtassuk
   meg a vonalkód méretét PNG formátumú kép exportálásakor az Aspose.BarCode használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

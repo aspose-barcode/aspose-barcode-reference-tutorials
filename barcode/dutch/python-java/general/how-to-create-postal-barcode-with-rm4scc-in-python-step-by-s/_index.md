@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Leer hoe je een postbarcode maakt in Python met het RM4SCC‑formaat. Deze
   tutorial behandelt de X‑dimensie, de balkhoogte en het opslaan van de afbeelding
   als PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

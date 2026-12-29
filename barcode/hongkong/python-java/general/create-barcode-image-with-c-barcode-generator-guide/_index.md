@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: 使用 C# 條碼產生器建立條碼圖像，並在數分鐘內學會以自訂長寬比產生多個條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Vytvořte obrázek čárového kódu v C# pomocí knihovny Barcode Generator.
   Postupujte podle tohoto návodu a krok za krokem se naučte generovat DataBar stacked
   omnidirectional kódy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

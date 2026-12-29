@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Учебник по генерации штрихкодов, показывающий, как создавать PNG‑изображения
   штрихкода, менять размер штрихкода и создавать штрихкод Planet в Python с пошаговым
   кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

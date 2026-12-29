@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Учебник по генератору штрихкодов на C#, показывающий, как создать изображение
   штрихкода, задать столбцы, задать строки и создать Databar‑штрихкод всего за несколько
   строк кода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

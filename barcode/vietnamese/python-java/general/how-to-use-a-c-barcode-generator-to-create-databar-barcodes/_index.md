@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Tìm hiểu cách đặt cột và hàng trong trình tạo mã vạch C# để tạo mã vạch
   DataBar. Hướng dẫn từng bước kèm mã nguồn đầy đủ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Szybko utwórz kod kreskowy Databar Stacked w C# przy użyciu Aspose.Barcode
   – dowiedz się, jak ustawić kolumny, wiersze i zapisać obrazy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

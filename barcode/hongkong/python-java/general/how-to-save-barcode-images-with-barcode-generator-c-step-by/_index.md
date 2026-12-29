@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 學習如何在 C# 中使用條碼產生器儲存條碼圖像，涵蓋行星碼與 RM4SCC 郵政條碼以及常用選項。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

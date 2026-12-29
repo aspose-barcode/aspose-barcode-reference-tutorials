@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: 快速学习如何在 C# 中创建 Planet 条码。本指南涵盖实心和空心 Planet 条码、X 维度设置以及图像导出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

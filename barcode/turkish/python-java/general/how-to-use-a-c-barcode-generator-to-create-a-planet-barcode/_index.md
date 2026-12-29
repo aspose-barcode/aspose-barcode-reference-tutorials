@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C# barkod oluşturucu ile Planet barkodu nasıl oluşturacağınızı öğrenin.
   Adım adım rehber, boş çubuklar, X boyutu ve PNG dışa aktarma konularını kapsar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

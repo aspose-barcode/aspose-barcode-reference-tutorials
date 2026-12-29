@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: C# में भरे और खाली बारों के साथ पोस्टल प्लैनेट बारकोड छवियां बनाना सीखें।
   BarcodeGenerator और X‑डायमेंशन सेटिंग्स का उपयोग करके इस पूर्ण उदाहरण का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

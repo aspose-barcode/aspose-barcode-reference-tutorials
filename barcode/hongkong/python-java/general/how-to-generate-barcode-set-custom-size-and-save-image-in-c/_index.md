@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-13
 description: 學習如何在 C# 中產生條碼、客製化條碼尺寸，並使用 Aspose.BarCode 將條碼圖像儲存為 PNG。完整的逐步指南。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

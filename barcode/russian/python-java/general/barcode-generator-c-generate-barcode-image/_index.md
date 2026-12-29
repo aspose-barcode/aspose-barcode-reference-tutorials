@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Учебник по генерации штрихкодов на C# показывает, как создать изображение
   штрихкода с помощью Aspose.BarCode, задать столбцы и строки и сохранить PNG‑файлы
   для DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

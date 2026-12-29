@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Erstellen Sie schnell Barcodes in C# mit Aspose.BarCode. Lernen Sie,
   DataBar‑Barcodes zu erzeugen, die Barcode‑Größe anzupassen und das Barcode‑Bild
   in nur wenigen Schritten zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

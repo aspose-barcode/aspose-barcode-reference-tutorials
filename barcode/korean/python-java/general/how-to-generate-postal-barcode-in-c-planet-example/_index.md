@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: C#에서 Planet 형식을 사용하여 우편 바코드를 생성합니다. 이 Planet 바코드 예제는 바코드 너비를 설정하고 채워진
   바와 비어 있는 바를 모두 저장하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

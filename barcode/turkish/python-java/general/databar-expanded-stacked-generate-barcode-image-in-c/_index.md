@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar, C#'ta genişletilmiş yığılmış barkod oluşturmayı sağlar. Barkod
   görüntüsü oluşturmayı, DataBar düzenleri için sütun ve satırları ayarlamayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

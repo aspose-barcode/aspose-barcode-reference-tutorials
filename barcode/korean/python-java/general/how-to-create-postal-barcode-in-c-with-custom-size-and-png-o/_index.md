@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 바코드 생성기를 사용하여 C#에서 우편 바코드를 만드는 방법을 배우고, 크기를 맞춤 설정한 뒤 결과를 PNG 이미지로 저장하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

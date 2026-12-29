@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: C#에서 채워진 바와 빈 바를 사용해 우편 플래닛 바코드 이미지를 만드는 방법을 배워보세요. BarcodeGenerator와
   X‑디멘션 설정을 활용한 전체 예제를 따라해 보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

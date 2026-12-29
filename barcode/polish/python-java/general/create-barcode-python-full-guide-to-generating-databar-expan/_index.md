@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Szybko twórz kody kreskowe w Pythonie dzięki przykładowi generatora kodów
   kreskowych krok po kroku. Dowiedz się, jak generować Databar Expanded Stacked przy
   użyciu biblioteki python barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

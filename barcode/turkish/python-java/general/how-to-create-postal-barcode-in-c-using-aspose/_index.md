@@ -4,7 +4,7 @@ date: 2026-08-22
 description: C#'ta posta barkodu hızlı bir şekilde oluşturun. Barkod oluşturucu C#
   kurulumunu, barkod boyutunu nasıl ayarlayacağınızı ve Aspose ile barkod görüntüsü
   nasıl oluşturulacağını öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

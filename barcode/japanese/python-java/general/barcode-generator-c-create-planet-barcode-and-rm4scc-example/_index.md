@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Aspose.BarCode を使用して Planet バーコードを作成し、X 次元を設定して PNG 画像として保存する方法を示す C#
   バーコードジェネレータチュートリアル。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

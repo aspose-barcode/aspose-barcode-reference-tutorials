@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Apprenez à créer un code‑barres Databar omnidirectionnel en C# avec Aspose.BarCode.
   Ajustez la dimension X, définissez le rapport d’aspect et enregistrez les images
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

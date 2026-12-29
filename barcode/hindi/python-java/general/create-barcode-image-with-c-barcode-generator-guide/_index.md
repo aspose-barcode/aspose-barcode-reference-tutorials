@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: C# बारकोड जेनरेटर के साथ बारकोड इमेज बनाएं और कुछ ही मिनटों में कस्टम
   आस्पेक्ट रेशियो के साथ कई बारकोड जेनरेट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

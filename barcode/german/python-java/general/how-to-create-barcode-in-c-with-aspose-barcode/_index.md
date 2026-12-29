@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Erfahren Sie, wie Sie in C# mit Aspose.BarCode Barcodes erstellen. Diese
   Schritt‑für‑Schritt‑Anleitung enthält ein Beispiel für einen Barcode‑Generator und
   zeigt, wie Sie die Balkenhöhe anpassen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

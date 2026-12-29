@@ -4,7 +4,7 @@ date: 2026-09-16
 description: Tanulja meg, hogyan állíthat be vonalkód oszlopokat C#‑ban a BarcodeGenerator
   segítségével, és hogyan állíthat be vonalkód sorokat a DataBar Expanded Stacked
   vonalkódokhoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

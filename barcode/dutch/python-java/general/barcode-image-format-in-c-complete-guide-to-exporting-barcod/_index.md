@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Barcode‑afbeeldingsformaat tutorial voor C#‑ontwikkelaars – leer hoe
   je een barcode exporteert met aangepaste barcode‑afmetingen en de pixelhoogte van
   de barcode regelt in slechts een paar stappen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

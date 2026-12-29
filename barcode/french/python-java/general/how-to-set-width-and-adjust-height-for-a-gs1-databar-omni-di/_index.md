@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Comment définir la largeur d’un code‑barres GS1 DataBar omni‑directionnel
   et comment modifier la hauteur en C#. Suivez un guide étape par étape avec le code
   complet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

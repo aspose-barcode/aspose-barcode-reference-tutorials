@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Il tutorial del generatore di codici a barre C# mostra come generare
   immagini di codici a barre con proporzioni personalizzate utilizzando la libreria
   Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Koda icke‑ASCII‑tecken i en QR‑kod och spara QR‑kodbilden med en enkel
   Python‑byggare. Följ en steg‑för‑steg‑guide med ExtCodetextBuilder och BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

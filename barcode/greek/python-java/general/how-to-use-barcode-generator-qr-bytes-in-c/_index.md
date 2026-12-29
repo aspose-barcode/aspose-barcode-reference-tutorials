@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Το tutorial του barcode generator QR bytes δείχνει πώς να κωδικοποιήσετε
   ακατέργαστα δεδομένα byte και να προσαρμόσετε το μέγεθος του QR code χρησιμοποιώντας
   το Aspose.BarCode σε C#. Μάθετε βήμα‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

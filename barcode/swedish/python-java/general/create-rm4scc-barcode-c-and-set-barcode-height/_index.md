@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Skapa RM4SCC‑streckkod i C# med steg‑för‑steg‑kod och lär dig hur du
   ställer in streckkodens höjd för exakt dimensionering.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

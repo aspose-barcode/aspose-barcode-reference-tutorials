@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: DataBar Omnidirectional バーコードの作成方法、X ディメンションの設定、ピクセル単位でのバー高さの調整を示す C#
   バーコードジェネレータチュートリアル。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

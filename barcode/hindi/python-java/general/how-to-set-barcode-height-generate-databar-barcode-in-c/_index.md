@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Aspose.BarCode का उपयोग करके C# में बारकोड की ऊँचाई कैसे सेट करें और
   DataBar बारकोड जेनरेट करें। पूर्ण कोड के साथ चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

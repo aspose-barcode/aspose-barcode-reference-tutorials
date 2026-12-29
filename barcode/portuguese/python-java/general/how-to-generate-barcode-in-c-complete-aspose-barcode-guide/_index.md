@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Como gerar códigos de barras rapidamente usando Aspose.BarCode para C#.
   Aprenda a criar códigos de barras com Aspose, ajustar proporções e salvar PNGs em
   minutos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

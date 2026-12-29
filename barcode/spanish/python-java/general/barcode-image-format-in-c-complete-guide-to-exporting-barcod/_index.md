@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Tutorial de formato de imagen de código de barras para desarrolladores
   C# – aprende cómo exportar códigos de barras con dimensiones personalizadas y controlar
   la altura de píxel del código de barras en solo unos pocos pasos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

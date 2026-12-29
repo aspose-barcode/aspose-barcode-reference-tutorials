@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Aspose.BarCode を使用して Java で拡張データバーコードを作成します。データバーの生成方法、行の設定方法、そしてバーコード画像を
   PNG としてエクスポートする方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

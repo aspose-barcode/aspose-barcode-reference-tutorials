@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: बारकोड जेनरेटर का उपयोग करके C# में बारकोड इमेज बनाएं, बारकोड पिक्सेल
   आकार को नियंत्रित करें और कस्टम बारकोड आयामों के लिए बारकोड की ऊँचाई समायोजित करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

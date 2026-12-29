@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Maak snel een barcode‑afbeelding in C#. Leer het gebruik van de barcode‑generator
   in C#, hoe je de pixelgrootte instelt en hoe je de beeldverhouding voor DataBar
   wijzigt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Maak een QR‑barcode in C# en sla deze op als een PNG‑afbeelding. Leer
   hoe je een QR genereert, een micro‑QR genereert en een QR‑afbeelding maakt met Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

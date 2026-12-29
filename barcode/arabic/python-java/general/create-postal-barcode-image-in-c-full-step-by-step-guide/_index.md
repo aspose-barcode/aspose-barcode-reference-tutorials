@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: إنشاء صورة باركود بريدي في C# بسرعة — تعلم كيفية إنشاء باركود بريدي،
   وإنشاء باركود كوكب، وكيفية ضبط ارتفاع الباركود.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

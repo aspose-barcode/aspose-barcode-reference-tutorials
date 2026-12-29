@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Naučte se generování čárových kódů pomocí Aspose s podrobným návodem
   krok za krokem, jak přizpůsobit velikost čárového kódu, nastavit šířku modulu a
   upravit rozměry čárového kódu pro dokonalé výsledky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

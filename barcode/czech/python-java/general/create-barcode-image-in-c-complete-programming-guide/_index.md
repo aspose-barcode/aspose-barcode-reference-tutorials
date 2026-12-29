@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Vytvořte obrázek čárového kódu v C# podle tohoto krok za krokem návodu.
   Naučte se, jak generovat čárový kód, nastavit výšku čárového kódu v pixelech a efektivně
   vytvářet více čárových kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

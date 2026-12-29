@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Codifica caratteri non ASCII in un codice QR e salva l'immagine del codice
   QR con un semplice costruttore Python. Segui una guida passo‑passo usando ExtCodetextBuilder
   e BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

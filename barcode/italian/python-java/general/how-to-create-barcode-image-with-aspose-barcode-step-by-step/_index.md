@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Scopri come creare un'immagine di codice a barre, modificare le dimensioni
   del codice a barre e generare un codice a barre postale utilizzando Aspose.Barcode.
   Include le impostazioni della larghezza del modulo del codice a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

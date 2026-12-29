@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C#에서 바코드 이미지를 저장하는 방법과 DataBar Stacked Omnidirectional 바코드의 종횡비를 설정하는
   방법을 완전하고 실행 가능한 예제로 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

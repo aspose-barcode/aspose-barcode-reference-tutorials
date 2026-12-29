@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Pelajari cara menghasilkan gambar kode QR dan mengekspornya sebagai PNG
   di C#. Panduan ini juga menunjukkan cara mengonfigurasi pengaturan barcode QR.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

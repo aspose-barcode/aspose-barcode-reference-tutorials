@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: أنشئ باركود بايثون بسرعة مع مثال خطوة بخطوة لمولد الباركود. تعلم كيفية
   إنشاء Databar Expanded Stacked باستخدام مكتبة الباركود في بايثون.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

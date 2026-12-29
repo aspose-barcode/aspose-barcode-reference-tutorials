@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: c# बारकोड जेनरेटर ट्यूटोरियल दिखाता है कि कैसे Aspose.BarCode लाइब्रेरी
   का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ बारकोड इमेजेज जनरेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

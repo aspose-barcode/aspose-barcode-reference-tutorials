@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Exemple de générateur de code‑barres en C# montrant comment définir les
   colonnes, comment définir les lignes et exporter rapidement l’image du code‑barres.
   Suivez ce guide étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

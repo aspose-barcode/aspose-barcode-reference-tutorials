@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Vytvořte všesměrový obrázek čárového kódu pomocí Aspose.BarCode. Naučte
   se, jak generovat čárový kód s Aspose, upravit poměr stran a uložit soubory PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

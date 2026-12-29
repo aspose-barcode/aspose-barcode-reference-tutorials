@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: إنشاء صورة باركود بريدي في بايثون باستخدام Aspose.BarCode. تعلم كيفية
   توليد باركود بصيغة PNG، وتحديد الأبعاد، وإدراج البيانات بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

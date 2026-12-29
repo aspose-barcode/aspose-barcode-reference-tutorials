@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: C#でバーコードPNGを素早く作成する – Planetバーコードの生成方法、サイズのカスタマイズ、画像の保存をステップバイステップで解説
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

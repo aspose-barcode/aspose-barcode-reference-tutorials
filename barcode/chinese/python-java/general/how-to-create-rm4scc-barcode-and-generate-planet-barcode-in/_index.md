@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: 了解如何使用 Aspose.BarCode for .NET 创建 RM4SCC 条码并生成具有自动或固定高度的 Planet 条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

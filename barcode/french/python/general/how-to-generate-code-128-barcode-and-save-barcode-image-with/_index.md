@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Apprenez à générer un code‑barres Code 128 et à enregistrer l’image du
   code‑barres en utilisant Aspose.BarCode en Python – guide étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

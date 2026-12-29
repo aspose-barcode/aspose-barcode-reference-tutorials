@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: إنشاء صور باركود بريدية باستخدام C# وتعلم كيفية تغيير ارتفاع الباركود
   من خلال مثال مختصر لمولد الباركود في دليل C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Erfahren Sie, wie Sie ein Barcode‑Bild in C# erstellen – einen Barcode
   generieren, Spalten festlegen, Zeilen festlegen und PNG‑Dateien mit Aspose.BarCode
   speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

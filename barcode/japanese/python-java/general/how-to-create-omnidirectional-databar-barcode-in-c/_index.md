@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Aspose.BarCode を使用して C# で全方向型 Databar バーコードの作成方法を学びましょう。X 次元を調整し、アスペクト比を設定して
   PNG 画像として保存します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

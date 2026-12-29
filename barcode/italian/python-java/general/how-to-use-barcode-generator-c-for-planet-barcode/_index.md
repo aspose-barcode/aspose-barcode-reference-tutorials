@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: La guida al generatore di codici a barre C# mostra come generare un codice
   a barre Planet e esportare l'immagine del codice a barre come PNG in poche righe.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

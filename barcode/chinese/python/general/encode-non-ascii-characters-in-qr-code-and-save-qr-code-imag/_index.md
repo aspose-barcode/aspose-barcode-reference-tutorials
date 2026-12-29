@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: 使用简单的 Python 构建器对 QR 码进行非 ASCII 字符编码并保存 QR 码图像。按照使用 ExtCodetextBuilder
   和 BarcodeGenerator 的分步指南操作。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

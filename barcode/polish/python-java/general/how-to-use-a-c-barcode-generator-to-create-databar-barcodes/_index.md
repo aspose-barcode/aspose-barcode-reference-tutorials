@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Dowiedz się, jak ustawiać kolumny i wiersze w generatorze kodów kreskowych
   C#, aby tworzyć kody DataBar. Przewodnik krok po kroku z kompletnym kodem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

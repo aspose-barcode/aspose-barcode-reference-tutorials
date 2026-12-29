@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Yüksekliği değiştirmeyi, DataBar Omni‑Directional oluşturmayı ve C# görüntü
   çıktısı için barkod boyutlarını ayarlamayı gösteren barkod oluşturucu örneği.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

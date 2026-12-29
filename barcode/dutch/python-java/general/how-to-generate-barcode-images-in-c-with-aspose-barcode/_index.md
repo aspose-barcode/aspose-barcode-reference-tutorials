@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Hoe genereer je snel een barcode in C#. Leer een lege barcode te maken
   en de balkbreedte aan te passen voor duidelijke postbarcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

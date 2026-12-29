@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Exemplo de gerador de código de barras que demonstra como criar o código
   de barras Planet e como definir a altura do código de barras usando Python. Siga
   o guia passo a passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

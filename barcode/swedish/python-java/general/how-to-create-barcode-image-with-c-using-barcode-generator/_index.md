@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Skapa streckkodbild i C# snabbt. Lär dig hur du använder barcode‑generatorn
   i C#, hur du ställer in pixelförstorlek och hur du ändrar bildförhållandet för DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

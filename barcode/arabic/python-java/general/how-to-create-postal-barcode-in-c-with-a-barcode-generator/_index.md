@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: تعلم كيفية إنشاء باركود بريدي في C# باستخدام BarcodeGenerator، وضبط ارتفاع
   الخط، وحفظ صور الباركود بكفاءة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

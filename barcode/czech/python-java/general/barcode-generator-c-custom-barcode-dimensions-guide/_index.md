@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Návod na generátor čárových kódů v C# ukazující, jak nastavit vlastní
   rozměry čárového kódu, upravit výšku pixelů čárového kódu a rychle změnit výšku
   obrázku čárového kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

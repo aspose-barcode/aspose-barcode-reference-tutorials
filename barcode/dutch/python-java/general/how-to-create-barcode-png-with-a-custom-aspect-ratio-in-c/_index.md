@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Maak een barcode‑PNG in C# en leer hoe je de beeldverhouding 15 instelt
   voor gestapelde DataBar‑omnidirectionele barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

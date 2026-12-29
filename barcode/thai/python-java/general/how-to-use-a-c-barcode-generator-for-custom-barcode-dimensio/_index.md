@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: เรียนรู้วิธีที่เครื่องสร้างบาร์โค้ด C# สามารถเปลี่ยนขนาดบาร์โค้ด ปรับมิติ
   และสร้างหลายแถวในบาร์โค้ด DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

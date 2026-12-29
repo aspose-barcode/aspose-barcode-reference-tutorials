@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: สร้างบาร์โค้ดไปรษณีย์อย่างรวดเร็วด้วย Python. เรียนรู้วิธีสร้างภาพบาร์โค้ดจากสตริงโดยใช้สัญลักษณ์
   RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

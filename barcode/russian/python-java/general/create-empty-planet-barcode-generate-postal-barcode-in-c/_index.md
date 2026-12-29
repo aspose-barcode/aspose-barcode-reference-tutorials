@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Создайте пустой штрих‑код Planet с помощью C# и узнайте, как генерировать
   почтовый штрих‑код с использованием Aspose.BarCode. Включён пошаговый код и советы.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

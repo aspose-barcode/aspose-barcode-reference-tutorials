@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: تعلم إنشاء الباركود باستخدام Aspose من خلال دليل خطوة بخطوة لتخصيص حجم
   الباركود، وضبط عرض الوحدة، وتعديل أبعاد الباركود للحصول على نتائج مثالية.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

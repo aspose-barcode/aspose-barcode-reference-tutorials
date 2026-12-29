@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Erfahren Sie, wie Sie ein Barcode‑Bild in C# erstellen und entdecken
   Sie, wie Sie das Seitenverhältnis für DataBar‑gestapelte omnidirektionale Barcodes
   anpassen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

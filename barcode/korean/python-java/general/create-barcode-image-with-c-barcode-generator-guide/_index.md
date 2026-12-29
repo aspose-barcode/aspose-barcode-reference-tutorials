@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: C# 바코드 생성기를 사용하여 바코드 이미지를 만들고, 맞춤 비율로 여러 바코드를 몇 분 안에 생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

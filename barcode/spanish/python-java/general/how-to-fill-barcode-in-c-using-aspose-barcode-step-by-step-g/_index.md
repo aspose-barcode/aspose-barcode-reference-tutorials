@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Cómo rellenar códigos de barras en C# con Aspose.BarCode. Aprende a generar
   códigos de barras postales Planet, crear variantes de códigos de barras vacíos y
   personalizar la dimensión X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

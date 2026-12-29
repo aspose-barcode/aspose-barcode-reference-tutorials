@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Adım adım kodla C#'ta RM4SCC barkod oluşturun ve barkod yüksekliğini
   hassas boyutlandırma için nasıl ayarlayacağınızı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Crea rapidamente un'immagine di codice a barre in C#. Impara l'uso del
   generatore di codici a barre in C#, come impostare la dimensione dei pixel e come
   modificare il rapporto d'aspetto per DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

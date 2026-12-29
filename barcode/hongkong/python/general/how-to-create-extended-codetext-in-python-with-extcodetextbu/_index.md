@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: 學習如何在 Python 中使用 ExtCodetextBuilder 建立擴充代碼文字。內容包括純文字與 ECI 編碼資料、逐步程式碼示範以及最佳實踐技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

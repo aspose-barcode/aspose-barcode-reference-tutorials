@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Python में उत्पाद का नाम प्रदर्शित करें, रिलीज़ तिथि प्रिंट करते हुए
   और बारकोड लाइब्रेरी से संस्करण विवरण प्राप्त करते हुए।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

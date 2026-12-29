@@ -4,7 +4,7 @@ date: 2026-09-19
 description: exemple de générateur de codes‑barres montrant comment changer la hauteur,
   créer un DataBar omnidirectionnel et ajuster les dimensions du code‑barres pour
   la sortie d’image en C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

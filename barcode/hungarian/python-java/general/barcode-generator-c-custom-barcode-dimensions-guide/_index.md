@@ -4,7 +4,7 @@ date: 2026-07-21
 description: C# vonalkód-generátor oktatóanyag, amely megmutatja, hogyan állítható
   be egyedi vonalkódméret, hogyan szabályozható a vonalkód pixelmagassága, és hogyan
   változtatható meg gyorsan a vonalkép magassága.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

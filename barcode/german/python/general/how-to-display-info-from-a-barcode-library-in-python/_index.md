@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Erfahren Sie, wie Sie Informationen aus einer Barcode‑Bibliothek anzeigen,
   einschließlich Produktname, Version, Assembly‑Version und Veröffentlichungsdatum.
   Schnellleitfaden für Python‑Entwickler.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

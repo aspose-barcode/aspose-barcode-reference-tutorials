@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: C#에서 RM4SCC 바코드를 빠르게 생성하고, 바코드 높이 설정 방법을 배우며, 맞춤형 크기로 Planet 바코드도 생성합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Wie man die Barcode‑Größe in C# mit dem DataBar Stacked Omni‑Directional‑Generator
   ändert. Erfahren Sie, wie Sie die X‑Dimension und das Seitenverhältnis für die PNG‑Ausgabe
   festlegen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

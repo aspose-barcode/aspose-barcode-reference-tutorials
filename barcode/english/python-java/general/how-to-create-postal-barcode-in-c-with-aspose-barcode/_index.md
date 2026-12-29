@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Create postal barcode in C# quickly, learn how to save barcode images
   and generate a Planet barcode using Aspose.Barcode library.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

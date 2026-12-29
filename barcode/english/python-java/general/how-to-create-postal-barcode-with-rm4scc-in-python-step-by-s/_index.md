@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Learn how to create postal barcode in Python using the RM4SCC format.
   This tutorial covers X dimension, bar height, and saving the image as PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

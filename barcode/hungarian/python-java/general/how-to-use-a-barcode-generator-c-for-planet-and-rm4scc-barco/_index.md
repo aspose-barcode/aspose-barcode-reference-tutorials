@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Tanulja meg, hogyan állíthatja be a vonalkód magasságát egy C#‑os vonalkódgenerátorral,
   és hogyan generálhat Planet vonalkód képeket. Teljes lépésről‑lépésre útmutató teljes
   kóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

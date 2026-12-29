@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: बारकोड जेनरेटर C# गाइड दिखाता है कि कैसे एक प्लैनेट बारकोड बनाएं और कुछ
   ही लाइनों में बारकोड छवि को PNG के रूप में निर्यात करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

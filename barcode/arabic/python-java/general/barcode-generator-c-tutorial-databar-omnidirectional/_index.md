@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: دليل توليد الباركود بلغة C# يوضح كيفية إنشاء باركود DataBar Omnidirectional،
   وتعيين البُعد X، وضبط ارتفاع الخطوط بالبكسل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

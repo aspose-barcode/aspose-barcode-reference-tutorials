@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: تعلم كيفية إنشاء باركود بريدي في C# والتحكم في ارتفاع الخط، البعد X،
   وتنسيق الصورة باستخدام مكتبة مولد الباركود C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

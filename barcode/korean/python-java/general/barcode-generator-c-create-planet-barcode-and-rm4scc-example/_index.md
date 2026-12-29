@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Aspose.BarCode를 사용하여 Planet 바코드를 생성하고 X‑디멘션을 설정한 뒤 PNG 이미지로 저장하는 C# 바코드
   생성기 튜토리얼.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

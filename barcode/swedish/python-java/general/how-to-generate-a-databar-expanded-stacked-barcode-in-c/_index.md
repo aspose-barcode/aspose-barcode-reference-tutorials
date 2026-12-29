@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Generera en databar expanded stacked streckkodsbild i C# med BarcodeGenerator.
   Följ den här steg‑för‑steg‑guiden för att skapa streckkods­bilder, anpassa rader
   och kolumner samt exportera PNG‑filer.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

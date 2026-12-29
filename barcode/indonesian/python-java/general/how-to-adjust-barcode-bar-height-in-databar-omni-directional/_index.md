@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Pelajari cara menyesuaikan tinggi bar kode dalam generator DataBar Omni‑Directional.
   Kode langkah demi langkah menunjukkan pengaturan tinggi menjadi 30 px dan 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

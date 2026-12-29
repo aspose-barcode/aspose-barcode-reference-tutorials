@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: C# में बारकोड इमेज बनाना सीखें और DataBar स्टैक्ड ओम्नि‑डायरेक्शनल बारकोड्स
   के लिए एस्पेक्ट रेशियो कैसे समायोजित करें, यह जानें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

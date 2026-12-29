@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Learn how a C# barcode generator can change barcode size, adjust dimensions,
   and generate multiple rows in a DataBar Expanded Stacked barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

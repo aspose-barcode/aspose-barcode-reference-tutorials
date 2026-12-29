@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Εμφανίστε το όνομα του προϊόντος και μάθετε πώς να λαμβάνετε την έκδοση,
   να εκτυπώνετε τον αριθμό έκδοσης και να εμφανίζετε την ημερομηνία κυκλοφορίας με
   τη βιβλιοθήκη barcode της Python σε λίγα λεπτά.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

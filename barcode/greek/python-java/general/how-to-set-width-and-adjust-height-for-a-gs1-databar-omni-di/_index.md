@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Πώς να ορίσετε το πλάτος ενός barcode GS1 DataBar Omni‑Directional και
   πώς να αλλάξετε το ύψος χρησιμοποιώντας C#. Ακολουθήστε έναν οδηγό βήμα‑προς‑βήμα
   με πλήρη κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-21
 description: 使用 C# 快速创建 DataBar 堆叠条码。在本完整教程中学习设置 X 维度、调整宽高比以及保存 PNG 图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

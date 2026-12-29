@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Utwórz obraz kodu kreskowego w C# przy użyciu BarCodeGenerator. Dowiedz
   się, jak generować DataBar, kontrolować rozmiar obrazu kodu kreskowego oraz efektywnie
   tworzyć wiele kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

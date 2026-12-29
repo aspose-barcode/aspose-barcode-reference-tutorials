@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: บทเรียนรูปแบบภาพบาร์โค้ดสำหรับนักพัฒนา C# – เรียนรู้วิธีส่งออกบาร์โค้ดด้วยขนาดบาร์โค้ดที่กำหนดเองและควบคุมความสูงพิกเซลของบาร์โค้ดในไม่กี่ขั้นตอน
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

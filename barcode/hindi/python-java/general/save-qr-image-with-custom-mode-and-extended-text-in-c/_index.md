@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C# में QR मोड सेट करके, बारकोड को कस्टमाइज़ करके, और UTF‑8 टेक्स्ट के
   साथ एक विस्तारित QR कोड बनाकर QR इमेज सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

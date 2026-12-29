@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Học cách tạo mã vạch trong Python, đặt cột, đặt hàng và lưu hình ảnh
   bằng trình tạo mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

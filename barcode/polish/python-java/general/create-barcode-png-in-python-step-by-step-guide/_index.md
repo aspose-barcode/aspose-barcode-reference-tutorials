@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Szybko utwórz plik PNG z kodem kreskowym dzięki temu przewodnikowi. Dowiedz
   się, jak generować obraz kodu kreskowego przy użyciu Aspose.BarCode i wygenerować
   kod kreskowy planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

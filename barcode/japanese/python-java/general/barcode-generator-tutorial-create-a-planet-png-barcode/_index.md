@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: PythonでバーコードPNGを生成し、バーコードサイズを変更し、Planetバーコードを作成する手順付きコードを紹介するバーコードジェネレータチュートリアル。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

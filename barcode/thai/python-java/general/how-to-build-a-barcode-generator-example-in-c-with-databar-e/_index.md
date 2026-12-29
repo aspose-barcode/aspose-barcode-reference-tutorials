@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: ตัวอย่างการสร้างบาร์โค้ดด้วย C# แสดงวิธีการสร้างบาร์โค้ดด้วย C# โดยใช้
   Aspose.BarCode สำหรับการจัดวางเป็นคอลัมน์และแถว
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

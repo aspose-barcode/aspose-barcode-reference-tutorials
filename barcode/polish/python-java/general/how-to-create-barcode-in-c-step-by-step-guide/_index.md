@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Jak stworzyć kod kreskowy w C# przy użyciu generatora kodów kreskowych.
   Dowiedz się, jak generować kod kreskowy w C#, ustawiać niestandardową wysokość kodu
   kreskowego i łatwo zmieniać jego wysokość.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

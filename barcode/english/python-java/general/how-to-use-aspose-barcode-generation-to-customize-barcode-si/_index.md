@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: Learn Aspose barcode generation with step‑by‑step guide to customize
   barcode size, set module width, and adjust barcode dimensions for perfect results.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

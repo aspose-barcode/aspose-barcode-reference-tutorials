@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Lär dig hur du justerar stapelhöjden i en DataBar Omni‑Directional streckkodsgenerator.
   Steg‑för‑steg‑kod visar hur du ställer in höjderna till 30 px och 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

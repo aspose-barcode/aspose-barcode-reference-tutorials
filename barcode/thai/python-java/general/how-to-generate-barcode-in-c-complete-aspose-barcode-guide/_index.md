@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: วิธีสร้างบาร์โค้ดอย่างรวดเร็วโดยใช้ Aspose.BarCode สำหรับ C#. เรียนรู้การสร้างบาร์โค้ดด้วย
   Aspose ปรับอัตราส่วนภาพ และบันทึกเป็น PNG ภายในไม่กี่นาที.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-03
 description: बारकोड जेनरेटर C# ट्यूटोरियल दिखाता है कि Aspose.BarCode के साथ बारकोड
   इमेज कैसे जनरेट करें, कॉलम और पंक्तियों को सेट करें, और DataBar Expanded Stacked
   के लिए PNG फ़ाइलें सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

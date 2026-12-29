@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Jak szybko generować kod kreskowy przy użyciu Pythona. Dowiedz się, jak
   tworzyć kod kreskowy z danych i eksportować obraz kodu kreskowego za pomocą jednej
   biblioteki.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

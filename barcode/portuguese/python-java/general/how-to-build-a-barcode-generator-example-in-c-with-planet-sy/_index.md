@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Exemplo de gerador de código de barras em C# que mostra como gerar código
   de barras Planet e criar imagem de código de barras em C#. Siga este guia passo
   a passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-13
 description: 使用 Aspose.Barcode 在 C# 中创建条形码图像。学习生成条形码 PNG、设置自定义条形码尺寸，并高效保存条形码文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

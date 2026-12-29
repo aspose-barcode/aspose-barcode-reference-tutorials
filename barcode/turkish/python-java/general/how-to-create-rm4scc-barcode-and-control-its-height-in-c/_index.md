@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: C#'ta rm4scc barkodu nasıl oluşturacağınızı ve özel yükseklikle posta
   barkodu nasıl üreteceğinizi öğrenin. Planet barkodları için adım adım kod içerir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

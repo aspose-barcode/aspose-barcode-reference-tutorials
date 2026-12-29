@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Tạo mã vạch C# nhanh chóng với Aspose.BarCode. Học cách tạo mã vạch DataBar,
   tùy chỉnh kích thước mã vạch và xuất hình ảnh mã vạch chỉ trong vài bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

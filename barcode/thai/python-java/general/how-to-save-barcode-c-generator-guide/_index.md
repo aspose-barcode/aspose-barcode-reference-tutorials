@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: วิธีบันทึกภาพบาร์โค้ดใน C# ด้วยคลาส BarcodeGenerator – เรียนรู้การสร้าง
   DataBar และส่งออกภาพบาร์โค้ดอย่างรวดเร็ว
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

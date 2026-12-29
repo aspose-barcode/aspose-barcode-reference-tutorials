@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Návod na generátor QR čárových kódů s bajty ukazuje, jak kódovat surová
   bajtová data a přizpůsobit velikost QR kódu pomocí Aspose.BarCode v C#. Naučte se
   krok za krokem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

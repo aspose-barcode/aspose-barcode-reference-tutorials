@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode‑generatorhandledning som visar hur du anpassar streckkodens utseende
   och exporterar streckkodsbilder. Lär dig att generera streckkod från text med Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

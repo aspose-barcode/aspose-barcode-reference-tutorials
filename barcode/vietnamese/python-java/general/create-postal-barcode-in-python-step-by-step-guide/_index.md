@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Tạo mã vạch bưu chính nhanh chóng bằng Python. Tìm hiểu cách tạo hình
   ảnh mã vạch từ một chuỗi bằng ký hiệu RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

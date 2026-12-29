@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: عرض اسم المنتج في بايثون أثناء طباعة تاريخ الإصدار واسترجاع تفاصيل الإصدار
   من مكتبة الباركود.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

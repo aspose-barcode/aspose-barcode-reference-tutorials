@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Διαμορφώστε τη διάταξη του barcode Databar σε Python γρήγορα. Μάθετε
   πώς να ορίζετε στήλες, σειρές και να αποθηκεύετε εικόνες με τη βιβλιοθήκη δημιουργίας
   barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

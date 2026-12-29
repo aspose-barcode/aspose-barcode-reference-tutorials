@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Tìm hiểu cách tạo hình ảnh mã vạch trong C# và khám phá cách điều chỉnh
   tỷ lệ khung hình cho các mã vạch DataBar xếp chồng đa hướng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

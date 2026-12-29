@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hur man ändrar streckkodsstorlek i C# med DataBar Stacked Omni‑Directional‑generatorn.
   Lär dig att ställa in X‑dimension och bildförhållande för PNG‑utdata.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

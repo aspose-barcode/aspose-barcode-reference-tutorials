@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Aprenda como definir colunas e linhas em um gerador de códigos de barras
   C# para criar códigos de barras DataBar. Guia passo a passo com código completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

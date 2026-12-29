@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Barcodegenerator C#-tutorial die laat zien hoe je aangepaste barcode‑afmetingen
   instelt, de pixelhoogte van de barcode aanpast en de hoogte van de barcode‑afbeelding
   snel wijzigt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

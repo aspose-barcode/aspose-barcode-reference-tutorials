@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Lär dig hur du skapar streckkodsbilder i C# och upptäck hur du justerar
   bildförhållandet för DataBar staplade omnidirektionella streckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

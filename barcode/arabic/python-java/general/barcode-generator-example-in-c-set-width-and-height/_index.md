@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: مثال على مولد الباركود بلغة C# يوضح كيفية ضبط العرض، وكيفية تغيير الارتفاع،
   وكيفية إنشاء صورة الباركود. اتبع التعليمات خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

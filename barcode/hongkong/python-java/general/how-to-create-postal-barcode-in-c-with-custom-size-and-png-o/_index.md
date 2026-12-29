@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 學習如何在 C# 中使用條碼產生器建立郵政條碼、調整尺寸，並將結果儲存為 PNG 圖片。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

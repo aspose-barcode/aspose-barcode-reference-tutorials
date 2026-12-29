@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Készíts postai vonalkódot gyorsan Python segítségével. Tanuld meg, hogyan
   generálj vonalkód képet egy karakterláncból az RM4SCC szimbólumkészlettel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

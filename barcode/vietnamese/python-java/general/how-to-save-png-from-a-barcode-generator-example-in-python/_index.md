@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Học cách lưu PNG bằng ví dụ trình tạo mã vạch. Điều chỉnh tỷ lệ khung
   hình, tạo DataBar và xuất ảnh mã vạch từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

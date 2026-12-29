@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Vonalkód-generátor oktatóanyag, amely bemutatja, hogyan testre szabhatja
   a vonalkód megjelenését és exportálhatja a vonalkód képeket. Tanulja meg, hogyan
   generáljon vonalkódot szövegből az Aspose segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-14
 description: 学习如何在 C# 中使用条码生成器示例保存条码图像，调整宽高比，并快速创建 DataBar 条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

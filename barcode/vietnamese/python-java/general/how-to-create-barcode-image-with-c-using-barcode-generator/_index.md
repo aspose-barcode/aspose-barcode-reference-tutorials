@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Tạo hình ảnh mã vạch trong C# nhanh chóng. Tìm hiểu cách sử dụng trình
   tạo mã vạch C#, cách đặt kích thước pixel và cách thay đổi tỷ lệ khung hình cho
   DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Lär dig hur du skapar poststreckkod i C# med en streckkodsgenerator,
   anpassar dess storlek och sparar resultatet som en PNG‑bild.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

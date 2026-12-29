@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: วิธีสร้างภาพบาร์โค้ดโดยใช้ Aspose.BarCode ใน C# เรียนรู้การสร้าง DataBar
   Expanded ที่สอดคล้องกับ GS1, การสลับการเข้ารหัส, และการจัดการข้อผิดพลาด.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

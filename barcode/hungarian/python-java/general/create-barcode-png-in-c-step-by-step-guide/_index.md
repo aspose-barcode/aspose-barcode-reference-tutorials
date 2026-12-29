@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Készítsen vonalkód PNG-t C#-ban, és tanulja meg, hogyan változtathatja
   meg a DataBar képek képarányát. Kövesse ezt a teljes példát kóddal és tippekkel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

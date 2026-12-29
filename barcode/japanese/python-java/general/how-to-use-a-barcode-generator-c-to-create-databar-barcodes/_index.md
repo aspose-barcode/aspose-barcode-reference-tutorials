@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: バーコードジェネレーター C# チュートリアル：バーコードの PNG ファイルを生成する方法と、行と列をカスタマイズできる DataBar
   バーコードの作成方法を示します
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

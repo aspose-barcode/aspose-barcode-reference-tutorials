@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-23
 description: Aspose.BarCode を使用して C# で郵便用プラネットバーコードを作成します。プラネットバーコードの生成方法、X ディメンションの設定、塗りつぶしバーまたは空白バーの保存方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Como definir código de barras em C# usando um Gerador de Código de Barras.
   Ajuste a largura do módulo do código de barras, gere imagens de códigos de barras
   e aprenda a salvar arquivos de códigos de barras.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

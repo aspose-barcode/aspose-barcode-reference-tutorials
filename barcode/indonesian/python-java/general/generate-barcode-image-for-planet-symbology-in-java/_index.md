@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Hasilkan gambar barcode untuk simbol Planet menggunakan Java. Pelajari
   cara membuat barcode planet dengan dimensi barcode khusus dan bar kosong.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

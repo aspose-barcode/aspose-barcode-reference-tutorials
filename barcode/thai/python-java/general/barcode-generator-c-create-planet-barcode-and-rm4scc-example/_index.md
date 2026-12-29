@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: บทเรียนการสร้างบาร์โค้ดด้วย C# แสดงวิธีสร้างบาร์โค้ดแบบ Planet ด้วย Aspose.BarCode
   ตั้งค่า X‑dimension และบันทึกเป็นไฟล์ PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

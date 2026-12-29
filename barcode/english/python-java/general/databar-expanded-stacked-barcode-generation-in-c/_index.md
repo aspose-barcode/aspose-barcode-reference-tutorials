@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Learn how to create a Databar Expanded Stacked barcode and generate barcode
   image in C#. This step‑by‑step guide shows how to set rows and columns using BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

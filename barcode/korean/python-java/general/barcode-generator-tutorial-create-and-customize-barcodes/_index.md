@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: 바코드 생성기 튜토리얼로, 바코드 모양을 사용자 정의하고 바코드 이미지를 내보내는 방법을 보여줍니다. Aspose를 사용하여
   텍스트에서 바코드를 생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

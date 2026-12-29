@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Buat gambar barcode planet dengan cepat. Pelajari cara menghasilkan barcode
   planet dengan C# dan sesuaikan batang yang terisi atau kosong.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

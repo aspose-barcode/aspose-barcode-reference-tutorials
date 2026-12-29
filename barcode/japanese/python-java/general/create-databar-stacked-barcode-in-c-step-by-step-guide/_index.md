@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: C#でデータバー スタック型バーコードをすばやく作成します。X寸法の設定、アスペクト比の調整、DataBar Stacked Omnidirectional
   ジェネレータを使用した PNG ファイルのエクスポート方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

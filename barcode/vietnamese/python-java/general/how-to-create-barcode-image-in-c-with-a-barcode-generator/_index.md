@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Tạo hình ảnh mã vạch trong C# bằng trình tạo mã vạch, kiểm soát kích
   thước pixel của mã vạch và điều chỉnh chiều cao mã vạch để có kích thước tùy chỉnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

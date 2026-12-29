@@ -4,7 +4,7 @@ date: 2026-09-16
 description: C#'ta BarcodeGenerator kullanarak barkod sütunlarını nasıl ayarlayacağınızı
   ve DataBar Expanded Stacked barkodları için barkod satırlarını nasıl ayarlayacağınızı
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

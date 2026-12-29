@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Naučte se, jak v C# generovat poštovní čárový kód pomocí Aspere.BarCode.
   Tento krok‑za‑krokem průvodce ukazuje, jak generovat čárový kód pro formáty Planet
   a RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

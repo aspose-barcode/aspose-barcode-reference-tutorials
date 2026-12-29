@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: 몇 줄만으로 Aspose.BarCode를 사용해 Python에서 바코드 이미지를 생성하세요 – Python으로 바코드를 빠르게
   생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

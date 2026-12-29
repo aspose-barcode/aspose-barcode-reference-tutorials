@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Tutorial sul formato immagine del codice a barre per sviluppatori C#
   – impara a esportare il codice a barre con dimensioni personalizzate e a controllare
   l’altezza in pixel del codice a barre in pochi semplici passaggi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

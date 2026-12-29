@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Samouczek generatora kodów kreskowych w C# pokazujący, jak ustawić niestandardowe
   wymiary kodu, dostosować wysokość pikseli kodu oraz szybko zmienić wysokość obrazu
   kodu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

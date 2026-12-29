@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Utwórz pusty kod kreskowy planety w C# i dowiedz się, jak generować kod
   pocztowy przy użyciu Aspose.BarCode. Zawiera kod krok po kroku oraz wskazówki.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

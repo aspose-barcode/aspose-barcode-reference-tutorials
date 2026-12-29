@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: สร้างบาร์โค้ดดาวเคราะห์เป็น PNG ด้วย Python ในไม่กี่นาที คู่มือนี้แสดงวิธีสร้างบาร์โค้ดดาวเคราะห์
   ตั้งค่าขนาด และบันทึกเป็น PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

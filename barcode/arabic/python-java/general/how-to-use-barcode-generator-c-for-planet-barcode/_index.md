@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: دليل مولد الباركود C# يوضح كيفية إنشاء باركود Planet وتصدير صورة الباركود
   بصيغة PNG في بضع أسطر فقط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

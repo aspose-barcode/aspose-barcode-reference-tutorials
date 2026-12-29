@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Impara a creare un'immagine di codice a barre in C# e scopri come regolare
   il rapporto d'aspetto per i codici a barre DataBar impilati omnidirezionali.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Erfahren Sie, wie Sie Barcode‑Bilder in C# erzeugen und Barcode‑Dateien
   als PNG mit Aspose.BarCode exportieren, um schnelle, zuverlässige Ergebnisse zu
   erzielen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Tutorial de gerador de código de barras que mostra como criar e gerar
   um código de barras Planet com barras vazias usando Python. Siga as instruções passo
   a passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

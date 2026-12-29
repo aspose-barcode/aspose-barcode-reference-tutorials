@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Tạo mã QR trong Python bằng Aspose.BarCode. Tìm hiểu cách xây dựng codetext
   mở rộng, điều chỉnh giao diện và lưu hình ảnh—tất cả trong một hướng dẫn.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

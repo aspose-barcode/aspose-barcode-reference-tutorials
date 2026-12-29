@@ -4,7 +4,7 @@ date: 2026-07-27
 description: databar expanded staplad streckkodsguide – lär dig hur du genererar streckkod,
   ställer in dimensioner, skapar databar‑streckkod och konfigurerar streckkodens storlek
   i några steg.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

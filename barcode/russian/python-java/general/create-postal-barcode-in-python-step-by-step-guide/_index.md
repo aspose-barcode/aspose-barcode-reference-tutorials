@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Быстро создавайте почтовый штрих‑код с помощью Python. Узнайте, как генерировать
   изображение штрих‑кода из строки, используя символогию RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

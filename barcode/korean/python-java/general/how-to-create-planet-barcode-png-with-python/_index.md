@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Python을 사용해 몇 분 안에 행성 바코드 PNG를 만들기. 이 가이드는 행성 바코드를 생성하고, 크기를 설정하며, PNG로
   저장하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Apprenez à générer des codes‑barres en Python, à définir les colonnes,
   à définir les lignes et à enregistrer l’image à l’aide d’un générateur de codes‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

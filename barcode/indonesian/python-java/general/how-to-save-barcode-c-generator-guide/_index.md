@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Cara menyimpan gambar barcode di C# menggunakan kelas BarcodeGenerator
   – pelajari cara menghasilkan DataBar dan mengekspor gambar barcode dengan cepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

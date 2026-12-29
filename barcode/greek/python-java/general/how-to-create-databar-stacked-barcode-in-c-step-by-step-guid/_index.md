@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Δημιουργήστε γρήγορα γραμμωτό κώδικα Databar stacked χρησιμοποιώντας
   C#. Μάθετε πώς να ορίζετε τη διάσταση X, να ρυθμίζετε την αναλογία διαστάσεων και
   να αποθηκεύετε εικόνες PNG σε αυτό το πλήρες σεμινάριο.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

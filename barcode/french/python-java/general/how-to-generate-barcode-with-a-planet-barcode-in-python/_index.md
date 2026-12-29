@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Apprenez à générer des codes‑barres en Python en utilisant la symbologie
   Planet. Ce guide étape par étape montre également comment créer un code‑barres Planet
   avec des barres vides.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

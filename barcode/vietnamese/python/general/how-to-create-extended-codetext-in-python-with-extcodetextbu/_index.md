@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Học cách tạo extended codetext trong Python bằng ExtCodetextBuilder.
   Bao gồm dữ liệu thuần và dữ liệu được mã hoá ECI, mã từng bước và các mẹo thực hành
   tốt nhất.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

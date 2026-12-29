@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-18
 description: 使用 Java 为 Planet 符号生成条形码图像。学习如何使用自定义条形码尺寸和空白条创建 Planet 条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

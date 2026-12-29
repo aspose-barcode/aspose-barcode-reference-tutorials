@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Παράδειγμα γεννήτριας barcode που δείχνει πώς να δημιουργήσετε barcode
   με ακριβές μέγεθος pixel. Μάθετε πώς να ορίσετε το πλάτος μονάδας, το ύψος της γραμμής
   και να δημιουργήσετε κωδικούς Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-12
 description: BarCodeGenerator kullanarak C#'de barkod resmi oluşturun. DataBar nasıl
   oluşturulur, barkod resim boyutu nasıl kontrol edilir ve birden fazla barkod verimli
   bir şekilde nasıl üretilir öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

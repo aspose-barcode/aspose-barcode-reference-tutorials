@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Узнайте, как настроить высоту штрихов в генераторе штрих‑кодов DataBar
   Omni‑Directional. Пошаговый код показывает установку высот 30 px и 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

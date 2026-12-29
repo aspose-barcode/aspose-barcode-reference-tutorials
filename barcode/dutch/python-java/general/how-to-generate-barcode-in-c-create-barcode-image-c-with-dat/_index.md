@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Hoe een barcode te genereren in C# met Aspose.BarCode. Leer stap voor
   stap een barcode‑afbeelding in C# te maken, de 2‑D‑component uit te schakelen en
   PNG‑bestanden op te slaan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

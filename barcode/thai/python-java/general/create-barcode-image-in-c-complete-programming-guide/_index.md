@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: สร้างภาพบาร์โค้ดใน C# ด้วยคู่มือขั้นตอนนี้ เรียนรู้วิธีสร้างบาร์โค้ด
   ปรับความสูงของบาร์โค้ดเป็นพิกเซล และสร้างบาร์โค้ดหลายรายการอย่างมีประสิทธิภาพ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

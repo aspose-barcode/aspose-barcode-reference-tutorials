@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Skapa streckkodbild i C# med Barcode Generator‑biblioteket. Följ den
   här guiden för att lära dig hur du genererar DataBar staplade omnidirektionella
   koder steg för steg.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

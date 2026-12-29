@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Python으로 바코드 PNG를 빠르게 생성하세요. 샘플 데이터를 사용해 데이터바를 생성하고, 바코드 높이를 조정하며, 바코드
   설정을 변경하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

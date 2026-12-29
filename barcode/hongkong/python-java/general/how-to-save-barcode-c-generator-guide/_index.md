@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 如何在 C# 中使用 BarcodeGenerator 類別儲存條碼影像 — 快速學會產生 DataBar 並匯出條碼影像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

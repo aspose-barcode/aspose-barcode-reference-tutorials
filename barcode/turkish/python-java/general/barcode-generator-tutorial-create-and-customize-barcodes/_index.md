@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barkod oluşturucu öğreticisi, barkod görünümünü özelleştirmeyi ve barkod
   görüntülerini dışa aktarmayı gösterir. Aspose ile metinden barkod oluşturmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

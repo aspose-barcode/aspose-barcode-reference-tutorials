@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Create barcode image in C# quickly. Learn barcode generator c# usage,
   how to set pixel size, and how to change aspect ratio for DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

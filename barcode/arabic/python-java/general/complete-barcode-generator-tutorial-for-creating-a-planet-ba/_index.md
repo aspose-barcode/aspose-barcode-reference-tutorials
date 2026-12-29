@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: دورة تعليمية لتوليد الباركود تُظهر كيفية إنشاء وتوليد باركود Planet بأشرطة
   فارغة باستخدام بايثون. اتبع التعليمات خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

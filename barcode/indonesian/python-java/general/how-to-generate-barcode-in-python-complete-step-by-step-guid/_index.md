@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Cara menghasilkan barcode dengan cepat menggunakan Python. Pelajari cara
   membuat barcode dari data dan mengekspor gambar barcode dengan satu pustaka.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: สร้างภาพบาร์โค้ดใน C# อย่างรวดเร็ว เรียนรู้การใช้งานตัวสร้างบาร์โค้ด
   C# วิธีตั้งค่าขนาดพิกเซล และวิธีเปลี่ยนอัตราส่วนภาพสำหรับ DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

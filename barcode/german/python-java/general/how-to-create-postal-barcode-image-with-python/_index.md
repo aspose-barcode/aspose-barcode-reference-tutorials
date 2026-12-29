@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Erstellen Sie ein Post‑Barcode‑Bild in Python mit Aspose.BarCode. Erfahren
   Sie, wie Sie ein Barcode‑PNG generieren, die Abmessungen festlegen und Daten schnell
   einbetten.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

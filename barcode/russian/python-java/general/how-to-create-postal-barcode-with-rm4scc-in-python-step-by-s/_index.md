@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Узнайте, как создать почтовый штрих‑код в Python с использованием формата
   RM4SCC. В этом руководстве рассматриваются X‑размер, высота штриха и сохранение
   изображения в формате PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

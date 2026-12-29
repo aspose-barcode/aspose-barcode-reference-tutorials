@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: C# 開發者條碼影像格式教學 – 只需幾個步驟，即可學會匯出自訂條碼尺寸並控制條碼像素高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

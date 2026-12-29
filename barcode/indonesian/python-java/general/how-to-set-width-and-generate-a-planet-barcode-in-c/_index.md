@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Pelajari cara mengatur lebar, cara membuat bar kosong, dan cara mengisi
   bar saat Anda menghasilkan kode batang Planet menggunakan Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: C# ile boş bir gezegen barkodu oluşturun ve Aspose.BarCode kullanarak
   posta barkodu oluşturmayı öğrenin. Adım adım kod ve ipuçları dahil.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

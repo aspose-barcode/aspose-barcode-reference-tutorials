@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Tìm hiểu cách tạo hình ảnh mã vạch trong C# bằng định dạng DataBar Stacked
   Omni‑Directional. Hướng dẫn từng bước bao gồm cài đặt tỷ lệ khung hình và xuất PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

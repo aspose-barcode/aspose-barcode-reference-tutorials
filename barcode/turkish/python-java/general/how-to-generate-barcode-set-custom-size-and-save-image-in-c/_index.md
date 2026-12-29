@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: C#'ta barkod oluşturmayı, barkod boyutunu özelleştirmeyi ve Aspose.BarCode
   kullanarak barkod görüntüsünü PNG olarak kaydetmeyi öğrenin. Tam adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

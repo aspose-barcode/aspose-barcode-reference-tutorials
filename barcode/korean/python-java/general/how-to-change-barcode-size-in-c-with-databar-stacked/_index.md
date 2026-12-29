@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C#에서 DataBar Stacked Omni‑Directional 생성기를 사용하여 바코드 크기를 변경하는 방법. PNG
   출력에 대한 X‑차원 및 종횡비 설정 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

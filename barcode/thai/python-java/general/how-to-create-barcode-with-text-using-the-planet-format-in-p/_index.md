@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: เรียนรู้วิธีสร้างบาร์โค้ดพร้อมข้อความและสร้างบาร์โค้ดแบบ Planet ใน Python—คู่มือขั้นตอนต่อขั้นตอนสำหรับการสร้างไฟล์
   PNG ความละเอียดสูง
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Μάθετε πώς να δημιουργήσετε έναν κωδικό Databar Expanded Stacked και
   να δημιουργήσετε εικόνα κωδικού σε C#. Αυτός ο οδηγός βήμα‑βήμα δείχνει πώς να ορίσετε
   γραμμές και στήλες χρησιμοποιώντας το BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

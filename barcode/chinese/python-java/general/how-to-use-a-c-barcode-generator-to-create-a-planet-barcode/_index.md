@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: 学习如何使用 C# 条码生成器生成 Planet 条码。分步指南涵盖空白条、X 维度和 PNG 导出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

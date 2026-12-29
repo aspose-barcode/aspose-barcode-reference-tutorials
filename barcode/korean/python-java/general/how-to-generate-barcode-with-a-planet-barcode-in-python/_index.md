@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Planet 심볼을 사용하여 Python에서 바코드를 생성하는 방법을 배워보세요. 이 단계별 가이드는 빈 바가 있는 플래닛
   바코드를 만드는 방법도 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

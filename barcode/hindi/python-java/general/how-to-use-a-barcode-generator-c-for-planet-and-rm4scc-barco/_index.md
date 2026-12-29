@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: बारकोड जेनरेटर C# के साथ बारकोड की ऊँचाई सेट करना सीखें और प्लैनेट बारकोड
   छवियाँ बनाएं। पूर्ण कोड के साथ चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Come impostare le colonne per un codice a barre Databar Expanded Stacked
   e imparare a generare immagini di codici a barre, impostare le righe e salvare il
   file del codice a barre in C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

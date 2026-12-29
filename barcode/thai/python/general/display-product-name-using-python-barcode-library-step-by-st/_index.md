@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: แสดงชื่อผลิตภัณฑ์และเรียนรู้วิธีดึงเวอร์ชัน, พิมพ์หมายเลขเวอร์ชัน, และแสดงวันที่ออกจำหน่ายด้วยไลบรารี
   barcode ของ Python ในไม่กี่นาที.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

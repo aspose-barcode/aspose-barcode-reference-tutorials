@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Как установить параметры штрихкода в C# и генерировать изображения штрихкода.
   Узнайте пошагово, как создать штрихкод Databar и сохранить файлы PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

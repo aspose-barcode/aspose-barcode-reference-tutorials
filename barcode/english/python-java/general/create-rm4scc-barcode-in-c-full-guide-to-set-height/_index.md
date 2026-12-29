@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Create RM4SCC barcode in C# quickly; learn how to set barcode height
   and also generate Planet barcode with custom dimensions.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

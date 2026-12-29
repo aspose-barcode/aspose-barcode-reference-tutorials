@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: تعرّف على كيفية تمكين مولّد الباركود بلغة C# من تغيير حجم الباركود، وضبط
   الأبعاد، وإنشاء عدة صفوف في باركود DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

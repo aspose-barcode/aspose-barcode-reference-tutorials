@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Create postal barcode in C# quickly. This barcode generator example shows
   how to export barcode PNG format for Planet and RM4SCC barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

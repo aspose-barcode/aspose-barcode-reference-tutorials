@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: مثال مولد الباركود يوضح كيفية إنشاء باركود بحجم بكسل دقيق. تعلم ضبط عرض
   الوحدة، ارتفاع الشريط وإنشاء باركودات بلانيت.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

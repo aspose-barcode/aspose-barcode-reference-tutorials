@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Erstelle schnell ein Barcode‑Bild in C#. Lerne die Verwendung des Barcode‑Generators
   in C# kennen, wie man die Pixelgröße einstellt und das Seitenverhältnis für DataBar
   ändert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

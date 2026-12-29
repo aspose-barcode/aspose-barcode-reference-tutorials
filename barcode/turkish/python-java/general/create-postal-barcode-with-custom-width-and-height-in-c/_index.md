@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: C#'ta posta barkodu oluşturun ve mükemmel tarama için genişliği ayarlamayı
   ve barkod yüksekliğini değiştirmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

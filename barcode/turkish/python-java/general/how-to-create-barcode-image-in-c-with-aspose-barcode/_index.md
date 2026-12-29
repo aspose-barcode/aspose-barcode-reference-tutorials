@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C#'ta barkod resmi oluşturmayı öğrenin—barkod oluşturun, sütunları ayarlayın,
   satırları ayarlayın ve Aspose.BarCode kullanarak PNG dosyalarını kaydedin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

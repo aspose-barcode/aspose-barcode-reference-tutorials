@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar ขยายการสร้างบาร์โค้ดแบบซ้อนใน C#. เรียนรู้วิธีสร้างภาพบาร์โค้ด
   ตั้งค่าคอลัมน์และแถวสำหรับเค้าโครง DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

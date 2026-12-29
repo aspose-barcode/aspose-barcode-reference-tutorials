@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Barcode generator C# rehberi, sadece birkaç satırda bir Planet barkodu
   oluşturmayı ve barkod görüntüsünü PNG olarak dışa aktarmayı gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Μάθετε πώς να δημιουργήσετε ταχυδρομικό barcode σε C# χρησιμοποιώντας
   το BarcodeGenerator, να ορίσετε το ύψος των γραμμών και να αποθηκεύετε τις εικόνες
   του barcode αποδοτικά.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Erstelle schnell ein Post‑Barcode‑Bild in C# – lerne, wie man einen Post‑Barcode
   generiert, einen Planet‑Barcode erzeugt und die Barcode‑Höhe einstellt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

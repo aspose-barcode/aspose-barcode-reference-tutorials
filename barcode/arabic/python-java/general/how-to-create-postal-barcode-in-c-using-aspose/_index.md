@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: إنشاء شيفرة بريدية في C# بسرعة. تعلم إعداد مولد الشيفرات في C#، كيفية
   ضبط حجم الشيفرة، وكيفية إنشاء صورة الشيفرة باستخدام Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

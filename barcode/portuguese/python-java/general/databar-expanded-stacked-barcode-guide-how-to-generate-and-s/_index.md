@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Guia de código de barras empilhado expandido Databar – aprenda como gerar
   código de barras, definir dimensões, criar código de barras Databar e configurar
   o tamanho do código de barras em poucos passos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

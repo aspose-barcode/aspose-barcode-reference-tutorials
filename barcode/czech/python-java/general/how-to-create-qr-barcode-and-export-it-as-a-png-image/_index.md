@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Vytvořte QR čárový kód v C# a uložte jej jako PNG obrázek. Naučte se,
   jak generovat QR, generovat micro QR a vytvořit QR obrázek pomocí Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

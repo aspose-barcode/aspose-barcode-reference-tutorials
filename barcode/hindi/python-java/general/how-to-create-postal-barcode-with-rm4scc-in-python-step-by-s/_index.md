@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Python में RM4SCC फ़ॉर्मेट का उपयोग करके पोस्टल बारकोड बनाना सीखें। इस
   ट्यूटोरियल में X डाइमेंशन, बार की ऊँचाई और इमेज को PNG के रूप में सहेजना शामिल है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

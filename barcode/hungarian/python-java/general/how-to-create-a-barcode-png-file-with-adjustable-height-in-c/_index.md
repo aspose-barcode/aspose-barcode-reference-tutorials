@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Tanulja meg, hogyan generáljon vonalkód PNG fájlt C#-ban, és állítsa
   be a magasságát, bemutatva, hogyan hozhat létre vonalkód képeket, és hogyan változtathatja
   meg a vonalkód magasságát egyszerűen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

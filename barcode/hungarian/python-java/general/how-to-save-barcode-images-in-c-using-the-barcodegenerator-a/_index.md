@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Tanulja meg, hogyan menthet vonalkód képeket C#‑ban egy vonalkódgenerátor
   példával, állítsa be a képarányt, és gyorsan hozzon létre DataBar vonalkódot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

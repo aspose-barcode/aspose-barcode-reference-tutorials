@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: 使用 C# 的条形码生成器示例，展示如何使用 Aspose.BarCode 生成列和行布局的条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

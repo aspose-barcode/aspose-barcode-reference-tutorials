@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Skapa QR‑streckkod i C# och spara den som en PNG‑bild. Lär dig hur du
   genererar QR, genererar mikro‑QR och skapar QR‑bild med Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

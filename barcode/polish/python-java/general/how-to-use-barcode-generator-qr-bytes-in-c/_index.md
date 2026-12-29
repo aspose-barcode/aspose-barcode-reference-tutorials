@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Poradnik generatora kodów QR bajtowych pokazuje, jak zakodować surowe
   dane bajtowe i dostosować rozmiar kodu QR przy użyciu Aspose.BarCode w C#. Naucz
   się krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

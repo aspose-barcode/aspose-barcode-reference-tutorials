@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: C# डेवलपर्स के लिए बारकोड इमेज PNG गाइड। पिक्सेल साइज सेट करना, प्लैनेट
   बारकोड बनाना और तेज़ी से पोस्टल बारकोड इमेजेज जेनरेट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

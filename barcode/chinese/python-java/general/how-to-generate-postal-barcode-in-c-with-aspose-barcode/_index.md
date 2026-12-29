@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-19
 description: 学习如何使用 Aspere.BarCode 在 C# 中生成邮政条码。本分步指南展示了如何生成 Planet 和 RM4SCC 格式的条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

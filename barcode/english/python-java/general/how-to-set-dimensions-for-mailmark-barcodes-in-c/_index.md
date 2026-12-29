@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Learn how to set dimensions for Mailmark barcodes in C# and save them
   as PNG images. Includes full code, explanations, and tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

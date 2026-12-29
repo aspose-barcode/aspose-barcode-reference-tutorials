@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Szybko utwórz kod kreskowy Databar Stacked przy użyciu C#. Dowiedz się,
   jak ustawić wymiar X, dostosować proporcje i zapisać obrazy PNG w tym kompletnym
   samouczku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Tạo mã vạch PNG nhanh chóng với hướng dẫn này. Tìm hiểu cách tạo hình
   ảnh mã vạch bằng Aspose.BarCode và tạo mã vạch Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

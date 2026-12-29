@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Le tutoriel du générateur de codes‑barres C# montre comment générer des
   codes‑barres DataBar Expanded Stacked, personnaliser la taille du code‑barres et
   configurer les lignes et les colonnes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

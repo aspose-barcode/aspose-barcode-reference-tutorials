@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: إنشاء صورة الباركود في C# باستخدام مكتبة Barcode Generator. اتبع هذا
   الدليل لتعلم كيفية إنشاء رموز DataBar المكدسة متعددة الاتجاهات خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

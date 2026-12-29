@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Cách tạo mã vạch nhanh chóng và học cách thay đổi kích thước mã vạch
   khi xuất hình ảnh mã vạch dưới dạng PNG bằng Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

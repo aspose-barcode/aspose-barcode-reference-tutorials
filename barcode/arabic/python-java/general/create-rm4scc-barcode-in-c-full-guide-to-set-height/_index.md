@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: إنشاء رمز شريطي RM4SCC في C# بسرعة؛ تعلم كيفية ضبط ارتفاع الرمز الشريطي
   وإنشاء رمز Planet بأبعاد مخصصة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

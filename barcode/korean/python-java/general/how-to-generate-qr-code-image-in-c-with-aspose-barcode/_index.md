@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: C#에서 QR 코드 이미지를 생성하고 PNG로 내보내는 방법을 배웁니다. 이 가이드는 QR 바코드 설정을 구성하는 방법도 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

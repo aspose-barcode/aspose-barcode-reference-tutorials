@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Samouczek generatora kodów kreskowych, który pokazuje, jak dostosować
   wygląd kodu kreskowego i eksportować obrazy kodów kreskowych. Dowiedz się, jak generować
   kod kreskowy z tekstu przy użyciu Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

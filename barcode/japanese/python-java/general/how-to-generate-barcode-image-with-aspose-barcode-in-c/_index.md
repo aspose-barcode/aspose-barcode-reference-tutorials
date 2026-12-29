@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: C#でAspose.BarCodeを使用してバーコード画像を生成する方法。GS1準拠のDataBar Expandedの作成、エンコーディングの切り替え、エラー処理を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

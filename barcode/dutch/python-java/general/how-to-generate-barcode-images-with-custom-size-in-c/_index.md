@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hoe barcode snel te genereren en te leren hoe u de barcodegrootte kunt
   aanpassen bij het exporteren van de barcode‑afbeelding als PNG met Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

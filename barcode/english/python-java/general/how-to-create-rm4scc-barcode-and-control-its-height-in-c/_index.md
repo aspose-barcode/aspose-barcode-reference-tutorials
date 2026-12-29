@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Learn how to create rm4scc barcode in C# and how to generate postal barcode
   with custom height. Includes step‑by‑step code for Planet barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

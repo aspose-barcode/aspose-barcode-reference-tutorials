@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: C#에서 Databar 확장 스택형 바코드 생성을 수행합니다. 바코드 이미지를 생성하고 DataBar 레이아웃의 열과 행을
   설정하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

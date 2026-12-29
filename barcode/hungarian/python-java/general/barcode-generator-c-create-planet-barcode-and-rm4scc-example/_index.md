@@ -4,7 +4,7 @@ date: 2026-08-03
 description: C#-os vonalkódgenerátor oktatóanyag, amely bemutatja, hogyan hozhatunk
   létre Planet vonalkódot az Aspose.BarCode segítségével, beállíthatjuk az X-dimenziót,
   és menthetjük PNG képként.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

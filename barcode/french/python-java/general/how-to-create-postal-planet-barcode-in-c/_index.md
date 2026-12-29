@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Créer un code‑barres postal Planet en C# avec Aspose.BarCode. Apprenez
   à générer un code‑barres Planet, à définir la dimension X et à enregistrer les barres
   remplies ou vides.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

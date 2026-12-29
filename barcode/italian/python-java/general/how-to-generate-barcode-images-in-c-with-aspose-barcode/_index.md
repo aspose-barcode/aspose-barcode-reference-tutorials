@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Come generare rapidamente un codice a barre in C#. Impara a creare un
   codice a barre vuoto e a personalizzare la larghezza delle barre per codici a barre
   postali chiari.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

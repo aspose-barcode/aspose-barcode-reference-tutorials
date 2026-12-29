@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar расширил генерацию штабелируемых штрих‑кодов в C#. Узнайте, как
   создать изображение штрих‑кода, задать столбцы и строки для макетов DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

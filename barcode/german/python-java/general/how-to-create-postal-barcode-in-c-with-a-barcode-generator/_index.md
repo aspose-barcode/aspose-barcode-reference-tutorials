@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Erfahren Sie, wie Sie in C# mit dem BarcodeGenerator einen Post‑Barcode
   erstellen, die Balkenhöhe festlegen und Barcode‑Bilder effizient speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

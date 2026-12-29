@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Buat barcode omnidireksional dalam C# dengan cepat menggunakan Aspose.BarCode
   – pelajari cara menghasilkan barcode C# dengan tinggi bar yang dapat disesuaikan
   dan dimensi X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

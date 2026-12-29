@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Barcode‑Generator‑Beispiel, das zeigt, wie man Barcodes mit präziser
   Pixelgröße erzeugt. Lernen Sie, die Modulbreite, die Balkenhöhe einzustellen und
   Planet‑Barcodes zu erstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

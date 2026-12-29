@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: إنشاء باركود بريدي في C# بسرعة. يوضح مثال مولد الباركود هذا كيفية تصدير
   الباركود بصيغة PNG لباركودات Planet و RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Készíts postai vonalkód képeket C#-ban, és tanuld meg, hogyan változtathatod
   meg a vonalkód magasságát egy tömör vonalkód-generátor példával C#-os oktatóanyagban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

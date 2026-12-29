@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Erfahren Sie, wie Sie die Balkenhöhe des Barcodes in einem DataBar Omni‑Directional‑Barcode‑Generator
   anpassen. Schritt‑für‑Schritt‑Code zeigt das Einstellen der Höhen auf 30 px und
   60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: วิธีเปลี่ยนขนาดบาร์โค้ดใน C# ด้วยตัวสร้าง DataBar Stacked Omni‑Directional.
   เรียนรู้การตั้งค่า X‑dimension และอัตราส่วนภาพสำหรับการส่งออกเป็น PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

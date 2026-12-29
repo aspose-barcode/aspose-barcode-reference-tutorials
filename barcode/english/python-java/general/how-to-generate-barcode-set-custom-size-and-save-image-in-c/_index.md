@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Learn how to generate barcode in C#, customize barcode size, and save
   barcode image as PNG using Aspose.BarCode. Complete step‑by‑step guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

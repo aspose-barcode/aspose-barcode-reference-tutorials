@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Leer hoe je de barcodehoogte instelt met een barcodegenerator in C# en
   Planet‑barcode‑afbeeldingen genereert. Complete stapsgewijze handleiding met volledige
   code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

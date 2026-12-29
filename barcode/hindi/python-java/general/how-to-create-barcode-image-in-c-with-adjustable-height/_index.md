@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: C# में बारकोड इमेज बनाना सीखें और उसकी ऊँचाई, चौड़ाई और फ़ॉर्मेट को समायोजित
   करके बारकोड PNG फ़ाइलें जल्दी बनाएं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

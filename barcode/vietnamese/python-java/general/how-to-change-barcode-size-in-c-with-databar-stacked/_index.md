@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Cách thay đổi kích thước mã vạch trong C# bằng trình tạo DataBar Stacked
   Omni‑Directional. Tìm hiểu cách đặt kích thước X và tỷ lệ khung hình cho đầu ra
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

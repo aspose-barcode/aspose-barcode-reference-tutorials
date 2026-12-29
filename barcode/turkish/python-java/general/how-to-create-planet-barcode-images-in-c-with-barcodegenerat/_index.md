@@ -4,7 +4,7 @@ date: 2026-09-26
 description: C#'ta gezegen barkodu nasıl hızlı bir şekilde oluşturacağınızı öğrenin.
   Bu kılavuz, dolu ve boş Gezegen barkodlarını, X‑boyut ayarlarını ve görüntü dışa
   aktarmayı kapsar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

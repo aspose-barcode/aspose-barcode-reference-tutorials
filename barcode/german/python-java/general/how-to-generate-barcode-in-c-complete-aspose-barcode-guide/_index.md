@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Wie man schnell Barcodes mit Aspose.BarCode für C# erzeugt. Lernen Sie,
   Barcodes mit Aspose zu erstellen, Seitenverhältnisse anzupassen und PNGs in Minuten
   zu speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

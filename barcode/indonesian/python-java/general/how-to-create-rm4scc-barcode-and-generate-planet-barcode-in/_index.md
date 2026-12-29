@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Pelajari cara membuat barcode RM4SCC dan menghasilkan barcode planet
   dengan tinggi otomatis atau tetap menggunakan Aspose.BarCode untuk .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

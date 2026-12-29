@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 快速在 C# 中创建邮政条码。学习条码生成器 C# 的设置、如何设置条码尺寸，以及如何使用 Aspose 生成条码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

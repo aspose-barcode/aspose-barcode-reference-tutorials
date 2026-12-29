@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: 學習如何顯示條碼函式庫的資訊，包括產品名稱、版本、組件版本及發佈日期。為 Python 開發者提供的快速指南。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Créer un code-barres planétaire PNG en quelques minutes. Ce guide montre
   comment générer un code-barres planétaire, définir les dimensions et l’enregistrer
   au format PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

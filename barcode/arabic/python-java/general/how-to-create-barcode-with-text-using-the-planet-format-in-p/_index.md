@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: تعلم كيفية إنشاء الباركود مع النص وتوليد باركود كوكب في بايثون—دليل خطوة
   بخطوة للحصول على صورة PNG عالية الدقة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

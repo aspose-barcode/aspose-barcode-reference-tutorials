@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Python을 사용하여 빈 바가 있는 Planet 바코드를 만들고 생성하는 방법을 보여주는 바코드 생성기 튜토리얼. 단계별
   안내를 따르세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

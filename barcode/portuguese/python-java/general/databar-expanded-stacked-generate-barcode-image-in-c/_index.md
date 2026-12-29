@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar expandiu a geração de códigos de barras empilhados em C#. Aprenda
   a gerar a imagem do código de barras, definir colunas e linhas para layouts DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

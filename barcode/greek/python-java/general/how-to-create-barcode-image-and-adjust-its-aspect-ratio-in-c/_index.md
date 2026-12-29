@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Μάθετε πώς να δημιουργήσετε εικόνα barcode σε C# και ανακαλύψτε πώς να
   ρυθμίσετε την αναλογία διαστάσεων για τα DataBar stacked omni‑directional barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

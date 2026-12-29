@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Crie códigos de barras de barras de dados empilhadas em C# rapidamente.
   Aprenda a definir XDimension, ajustar a proporção da imagem e exportar imagens PNG
   com um gerador de códigos de barras.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

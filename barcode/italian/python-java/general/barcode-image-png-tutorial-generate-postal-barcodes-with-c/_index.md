@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Guida alle immagini barcode PNG per sviluppatori C#. Scopri come impostare
   la dimensione dei pixel, creare il barcode Planet e generare rapidamente immagini
   di barcode postali.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

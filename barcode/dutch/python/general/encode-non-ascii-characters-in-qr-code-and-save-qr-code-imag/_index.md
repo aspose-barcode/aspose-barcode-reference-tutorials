@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Encode niet‑ASCII‑tekens in een QR‑code en sla de QR‑code‑afbeelding
   op met een eenvoudige Python‑builder. Volg een stapsgewijze handleiding met ExtCodetextBuilder
   en BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

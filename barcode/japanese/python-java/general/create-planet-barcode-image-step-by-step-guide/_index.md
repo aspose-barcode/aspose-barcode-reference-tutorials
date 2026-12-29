@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: 惑星バーコード画像をすばやく作成。C#で惑星バーコードを生成し、塗りつぶしバーと空白バーをカスタマイズする方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

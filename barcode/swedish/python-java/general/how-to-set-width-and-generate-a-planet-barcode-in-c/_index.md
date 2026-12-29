@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Lär dig hur du ställer in bredd, hur du skapar tomma staplar och hur
   du fyller staplar när du genererar Planet‑streckkod med Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

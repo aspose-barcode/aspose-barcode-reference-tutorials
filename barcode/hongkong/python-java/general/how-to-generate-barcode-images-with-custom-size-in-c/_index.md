@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 如何快速產生條碼，並學習在使用 Aspose.BarCode 匯出 PNG 格式條碼圖像時調整條碼大小。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

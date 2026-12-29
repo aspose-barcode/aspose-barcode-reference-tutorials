@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Jak ustawić kod kreskowy w C# przy użyciu generatora kodów kreskowych.
   Dostosuj szerokość modułu kodu kreskowego, generuj obrazy kodów kreskowych i dowiedz
   się, jak zapisywać pliki kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

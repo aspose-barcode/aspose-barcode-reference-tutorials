@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 在 C# 中快速创建 Planet 条形码——了解如何使用 Aspose.Barcode 通过自定义高度设置生成 Planet 条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

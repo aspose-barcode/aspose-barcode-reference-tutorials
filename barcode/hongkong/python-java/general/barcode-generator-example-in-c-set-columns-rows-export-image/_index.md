@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: C# 條碼產生器範例，示範如何設定欄位、設定列，並快速匯出條碼影像。請依照此步驟指南操作。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

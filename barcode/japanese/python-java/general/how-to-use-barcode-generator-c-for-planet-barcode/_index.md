@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: バーコードジェネレーター C# ガイドでは、数行のコードでプラネットバーコードを生成し、バーコード画像を PNG としてエクスポートする方法を示しています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

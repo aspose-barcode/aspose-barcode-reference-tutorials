@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-16
 description: C#で郵便バーコードを作成し、完璧にスキャンできるよう幅を設定し、バーコードの高さを変更する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

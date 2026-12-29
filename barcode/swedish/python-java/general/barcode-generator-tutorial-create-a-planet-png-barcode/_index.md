@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Streckkodsgeneratorhandledning som visar hur man genererar streckkod‑PNG,
   ändrar streckkodsstorlek och skapar en Planet‑streckkod i Python med steg‑för‑steg‑kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

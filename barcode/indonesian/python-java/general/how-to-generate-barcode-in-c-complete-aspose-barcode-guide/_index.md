@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Cara menghasilkan barcode dengan cepat menggunakan Aspose.BarCode untuk
   C#. Pelajari cara membuat barcode dengan Aspose, sesuaikan rasio aspek, dan simpan
   PNG dalam hitungan menit.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

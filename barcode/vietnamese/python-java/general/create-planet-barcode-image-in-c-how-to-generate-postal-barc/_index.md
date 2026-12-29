@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Tạo nhanh hình ảnh mã vạch Planet bằng C#. Tìm hiểu cách tạo mã vạch
   bưu chính và cách lưu hình ảnh mã vạch dưới dạng PNG bằng Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

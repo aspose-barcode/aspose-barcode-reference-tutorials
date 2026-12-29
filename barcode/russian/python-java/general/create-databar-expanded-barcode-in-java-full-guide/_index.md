@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Создайте расширенный штрих‑код Databar в Java с помощью Aspose.BarCode.
   Узнайте, как генерировать Databar, задавать строки и экспортировать изображение
   штрих‑кода в формате PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 學習如何在 C# 中建立條碼圖像——生成條碼、設定列、設定行，並使用 Aspose.BarCode 儲存 PNG 檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

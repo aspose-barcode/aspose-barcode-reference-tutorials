@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: 使用 Planet 格式在 C# 中生成邮政条形码。此 Planet 条形码示例展示了如何设置条形码宽度以及保存实条和空条。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

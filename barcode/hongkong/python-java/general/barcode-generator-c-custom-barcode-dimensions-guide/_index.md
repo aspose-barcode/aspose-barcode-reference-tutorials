@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 條碼產生器 C# 教學，示範如何設定自訂條碼尺寸、調整條碼像素高度，以及快速更改條碼圖像高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

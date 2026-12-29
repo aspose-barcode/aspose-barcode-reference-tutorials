@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Crie código de barras planetário em C# com barras preenchidas e vazias
   – guia passo a passo usando Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

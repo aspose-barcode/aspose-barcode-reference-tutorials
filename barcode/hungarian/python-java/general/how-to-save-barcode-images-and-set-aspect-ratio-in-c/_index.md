@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Tanulja meg, hogyan menthet vonalkód képeket C#‑ban, és hogyan állíthatja
   be a képarányt a DataBar Stacked Omnidirectional vonalkódoknál egy komplett, futtatható
   példával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

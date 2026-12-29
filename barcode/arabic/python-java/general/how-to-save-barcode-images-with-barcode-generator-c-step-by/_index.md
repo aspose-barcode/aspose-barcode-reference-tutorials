@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: تعلم كيفية حفظ صور الباركود في C# باستخدام مولّد الباركود، مع تغطية باركودات
   البريد الكوكبية وRM4SCC والخيارات الشائعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

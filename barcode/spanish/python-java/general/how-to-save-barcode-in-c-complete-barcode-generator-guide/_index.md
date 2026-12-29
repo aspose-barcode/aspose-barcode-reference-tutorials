@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Cómo guardar códigos de barras en C# con un ejemplo paso a paso de generador
   de códigos de barras. Aprende a generar códigos de barras Planet, establecer dimensiones
   y exportar imágenes PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

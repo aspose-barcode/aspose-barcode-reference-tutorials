@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: Aspose.BarCode を使用した C# のバーコードジェネレータチュートリアル：バーコード画像の生成方法、入力の検証、および無効なバーコード例外の捕捉方法を示す。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

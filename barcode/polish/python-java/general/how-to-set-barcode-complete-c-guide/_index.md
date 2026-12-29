@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Jak ustawić parametry kodu kreskowego w C# i generować obrazy kodów kreskowych.
   Dowiedz się krok po kroku, jak stworzyć kod Databar i zapisać pliki PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

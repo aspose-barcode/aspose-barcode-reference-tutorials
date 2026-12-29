@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Generuj kod kreskowy pocztowy w C# używając formatu Planet. Ten przykład
   kodu kreskowego Planet pokazuje, jak ustawić szerokość kodu kreskowego i zapisać
   zarówno wypełnione, jak i puste paski.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

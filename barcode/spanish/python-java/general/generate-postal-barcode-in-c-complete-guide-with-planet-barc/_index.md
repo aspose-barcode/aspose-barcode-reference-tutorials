@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Genera códigos de barras postales usando un generador de códigos de barras
   en C#. Aprende a crear códigos de barras Planet y a guardar la imagen del código
   de barras en solo unas pocas líneas de código.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

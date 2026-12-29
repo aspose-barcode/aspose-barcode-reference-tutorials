@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Rychle vytvořte databar stacked čárový kód v C#. Naučte se nastavit rozměr
   X, upravit poměr stran a exportovat PNG soubory pomocí generátoru DataBar Stacked
   Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

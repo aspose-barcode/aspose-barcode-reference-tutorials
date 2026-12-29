@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: C#'ta bir barkod oluşturucu örneğiyle barkod görüntülerini nasıl kaydedeceğinizi
   öğrenin, en‑boy oranını ayarlayın ve DataBar barkodunu hızlıca oluşturun.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

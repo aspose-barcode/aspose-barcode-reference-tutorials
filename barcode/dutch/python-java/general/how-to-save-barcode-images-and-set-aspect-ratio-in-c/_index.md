@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Leer hoe je barcode‑afbeeldingen opslaat in C# en hoe je de aspectverhouding
   instelt voor DataBar Stacked Omnidirectional‑barcodes met een volledig, uitvoerbaar
   voorbeeld.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

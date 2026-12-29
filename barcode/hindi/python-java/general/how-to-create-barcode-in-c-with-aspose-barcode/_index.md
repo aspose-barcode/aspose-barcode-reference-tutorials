@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Aspose.BarCode का उपयोग करके C# में बारकोड बनाना सीखें। यह चरण‑दर‑चरण
   गाइड एक बारकोड जेनरेटर उदाहरण शामिल करता है और बार की ऊँचाई को कैसे समायोजित किया
   जाए, यह दिखाता है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

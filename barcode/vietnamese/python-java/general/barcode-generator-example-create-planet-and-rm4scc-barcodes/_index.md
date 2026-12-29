@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Ví dụ trình tạo mã vạch cho thấy cách tạo mã vạch Planet và cách đặt
   chiều cao mã vạch bằng Python. Thực hiện theo hướng dẫn từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

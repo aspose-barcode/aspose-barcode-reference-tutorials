@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Genera il codice a barre postale usando un generatore di codici a barre
   C#. Scopri come creare il codice a barre Planet e salvare l'immagine del codice
   a barre in poche righe di codice.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

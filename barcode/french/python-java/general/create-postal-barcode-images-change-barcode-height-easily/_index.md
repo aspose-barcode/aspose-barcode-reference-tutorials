@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Créez des images de code‑barres postaux et apprenez comment modifier
   la hauteur du code‑barres en C#. Guide étape par étape avec le code complet et des
   astuces.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

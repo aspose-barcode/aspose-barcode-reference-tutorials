@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: डेटाबार विस्तारित स्टैक्ड बारकोड गाइड – कुछ चरणों में बारकोड बनाना, आयाम
   सेट करना, डेटाबार बारकोड तैयार करना और बारकोड आकार कॉन्फ़िगर करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

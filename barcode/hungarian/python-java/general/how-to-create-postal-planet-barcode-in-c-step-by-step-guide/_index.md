@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Tanulja meg, hogyan hozhat létre postai planet vonalkód képeket C#‑ban
   kitöltött és üres sávokkal. Kövesse ezt a teljes példát a BarcodeGenerator és az
   X‑dimenzió beállítások használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

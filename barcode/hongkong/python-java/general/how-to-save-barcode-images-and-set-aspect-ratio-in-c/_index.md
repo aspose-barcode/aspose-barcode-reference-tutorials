@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 學習如何在 C# 中儲存條碼圖像，並了解如何為 DataBar Stacked Omnidirectional 條碼設定長寬比，附帶完整可執行的範例。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

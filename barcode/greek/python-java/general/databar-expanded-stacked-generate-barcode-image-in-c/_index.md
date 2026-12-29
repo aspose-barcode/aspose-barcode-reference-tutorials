@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Το Databar επεκτείνει τη δημιουργία στοίβαξης barcode σε C#. Μάθετε πώς
   να δημιουργήσετε εικόνα barcode, να ορίσετε στήλες και γραμμές για τις διατάξεις
   DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

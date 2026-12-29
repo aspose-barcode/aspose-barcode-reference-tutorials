@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Samouczek generatora kodów kreskowych pokazujący, jak wygenerować obraz
   kodu kreskowego, zwalidować dane wejściowe i obsłużyć wyjątki nieprawidłowego kodu
   kreskowego w C# z Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

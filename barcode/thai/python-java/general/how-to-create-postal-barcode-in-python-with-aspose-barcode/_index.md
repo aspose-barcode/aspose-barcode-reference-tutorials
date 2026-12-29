@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: เรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์ใน Python ด้วย Aspose.BarCode ตัวอย่างเครื่องสร้างบาร์โค้ดนี้แสดงวิธีสร้างบาร์โค้ดและวิธีบันทึกบาร์โค้ดเป็น
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

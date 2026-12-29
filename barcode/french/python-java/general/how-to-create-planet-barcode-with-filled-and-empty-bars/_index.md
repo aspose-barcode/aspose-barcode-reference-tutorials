@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Créer un code‑barres Planet en C# avec des barres pleines et vides –
   guide pas à pas utilisant Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

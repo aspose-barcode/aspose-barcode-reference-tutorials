@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Erfahren Sie, wie Sie Barcode‑Bilder mit einem C#‑Barcode‑Generator‑Beispiel
   skalieren und die Balkenhöhe von 30 px auf 60 px in nur wenigen Codezeilen anpassen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

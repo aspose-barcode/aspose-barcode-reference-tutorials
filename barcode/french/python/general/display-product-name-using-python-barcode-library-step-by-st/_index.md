@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Affichez le nom du produit et apprenez comment obtenir la version, afficher
   le numéro de version et montrer la date de sortie avec la bibliothèque barcode de
   Python en quelques minutes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

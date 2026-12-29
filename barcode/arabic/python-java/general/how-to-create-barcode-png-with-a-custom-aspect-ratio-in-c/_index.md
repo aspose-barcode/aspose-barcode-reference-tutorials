@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: إنشاء باركود PNG باستخدام C# وتعلم كيفية ضبط نسبة الأبعاد إلى 15 للباركودات
   المتراصة DataBar متعددة الاتجاهات.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Készítsen RM4SCC vonalkódot C#-ban lépésről‑lépésre kóddal, és tanulja
   meg, hogyan állítsa be a vonalkód magasságát a pontos méretezéshez.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

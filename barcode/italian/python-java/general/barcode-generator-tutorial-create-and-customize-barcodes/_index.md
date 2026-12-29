@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutorial del generatore di codici a barre che mostra come personalizzare
   l'aspetto del codice a barre ed esportare le immagini del codice a barre. Impara
   a generare codici a barre dal testo con Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

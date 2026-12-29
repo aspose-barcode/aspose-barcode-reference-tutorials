@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Hướng dẫn định dạng ảnh mã vạch cho các nhà phát triển C# – học cách
   xuất mã vạch với kích thước tùy chỉnh và kiểm soát chiều cao pixel của mã vạch chỉ
   trong vài bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

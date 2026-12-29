@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: สร้างบาร์โค้ดด้วย C# อย่างรวดเร็วด้วย Aspose.BarCode. เรียนรู้การสร้างบาร์โค้ด
   DataBar, ปรับขนาดบาร์โค้ด, และส่งออกภาพบาร์โค้ดในไม่กี่ขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

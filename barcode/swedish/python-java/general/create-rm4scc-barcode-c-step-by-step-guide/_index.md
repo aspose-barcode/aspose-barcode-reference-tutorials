@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Skapa RM4SCC‑streckkod i C# med ett fullständigt kodexempel och lär dig
   hur du genererar Planet‑streckkod med samma bibliotek. Inkluderar automatiska och
   fasta höjdalternativ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

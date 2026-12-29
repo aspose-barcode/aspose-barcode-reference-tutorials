@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: เรียนรู้วิธีสร้างบาร์โค้ด Planet ด้วยเครื่องสร้างบาร์โค้ด C# คู่มือแบบทีละขั้นตอนครอบคลุมบาร์ว่าง,
   มิติ X, และการส่งออกเป็น PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

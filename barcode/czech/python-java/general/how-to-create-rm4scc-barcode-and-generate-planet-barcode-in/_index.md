@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Naučte se, jak vytvořit čárový kód RM4SCC a generovat planetový čárový
   kód s automatickou nebo pevnou výškou pomocí Aspose.BarCode pro .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

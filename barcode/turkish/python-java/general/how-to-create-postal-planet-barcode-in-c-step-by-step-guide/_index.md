@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Dolu ve boş çubuklarla C#'ta posta gezegeni barkod görüntüleri oluşturmayı
   öğrenin. BarcodeGenerator ve X‑boyut ayarlarını kullanarak bu eksiksiz örneği izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

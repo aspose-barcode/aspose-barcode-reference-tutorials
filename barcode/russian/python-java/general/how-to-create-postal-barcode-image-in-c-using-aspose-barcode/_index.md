@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Создайте изображение почтового штрихкода на C# с помощью Aspose.BarCode.
   Узнайте, как генерировать штрихкоды Planet и RM4SCC, настраивать заполненные полосы
   и сохранять файлы PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Hozzon létre üres bolygó vonalkódot C#‑val, és tanulja meg, hogyan generáljon
   postai vonalkódot az Aspose.BarCode segítségével. Lépésről‑lépésre kód és tippek
   is szerepelnek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

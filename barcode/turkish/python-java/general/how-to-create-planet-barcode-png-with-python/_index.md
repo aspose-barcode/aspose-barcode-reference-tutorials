@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Python kullanarak birkaç dakikada gezegen barkodu PNG'si oluşturun. Bu
   kılavuz, gezegen barkodunu nasıl oluşturacağınızı, boyutları nasıl ayarlayacağınızı
   ve PNG olarak nasıl kaydedeceğinizi gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

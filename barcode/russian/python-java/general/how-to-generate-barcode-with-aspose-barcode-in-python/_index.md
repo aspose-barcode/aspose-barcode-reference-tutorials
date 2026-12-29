@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Как генерировать штрих‑код с помощью Aspose.BarCode в Python — узнайте,
   как задать размеры, изменить заливку и сохранить PNG‑изображения за считанные минуты.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

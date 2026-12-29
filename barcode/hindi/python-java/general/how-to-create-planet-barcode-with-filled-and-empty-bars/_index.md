@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Aspose.Barcode का उपयोग करके C# में भरे और खाली बार दोनों के साथ प्लैनेट
   बारकोड बनाएं – चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

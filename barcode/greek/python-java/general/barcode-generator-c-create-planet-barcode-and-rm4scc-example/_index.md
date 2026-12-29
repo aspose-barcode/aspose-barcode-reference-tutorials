@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Μάθημα δημιουργίας barcode σε C# που δείχνει πώς να δημιουργήσετε κωδικό
   Planet με το Aspose.BarCode, να ορίσετε τη διάσταση X και να αποθηκεύσετε ως εικόνες
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

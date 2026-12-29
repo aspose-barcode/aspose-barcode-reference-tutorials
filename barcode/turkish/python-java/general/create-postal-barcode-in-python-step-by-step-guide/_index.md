@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Python ile posta barkodunu hızlıca oluşturun. RM4SCC sembolojisini kullanarak
   bir dizeden barkod görüntüsü nasıl oluşturulacağını öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

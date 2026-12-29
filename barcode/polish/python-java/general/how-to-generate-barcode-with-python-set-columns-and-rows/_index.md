@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Dowiedz się, jak generować kod kreskowy w Pythonie, ustawiać kolumny,
   ustawiać wiersze i zapisywać obraz przy użyciu generatora kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

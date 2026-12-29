@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Bu adım adım rehberle C#'ta barkod resmi oluşturun. Barkod üretmeyi,
   barkod yüksekliğini piksel olarak ayarlamayı ve birden fazla barkodu verimli bir
   şekilde oluşturmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

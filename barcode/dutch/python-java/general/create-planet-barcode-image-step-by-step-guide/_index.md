@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Maak snel een planeetbarcode-afbeelding. Leer hoe je een planeetbarcode
   genereert met C# en pas gevulde of lege balken aan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

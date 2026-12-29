@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C#를 사용해 우편 바코드를 생성하고, 바 높이, X 차원, 이미지 형식을 바코드 생성기 C# 라이브러리로 제어하는 방법을
   배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

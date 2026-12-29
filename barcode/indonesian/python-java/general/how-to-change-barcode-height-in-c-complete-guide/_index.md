@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Cara mengubah tinggi barcode di C# dengan cepat. Pelajari penggunaan
   generator barcode C#, simpan gambar barcode PNG, dan sesuaikan tinggi bar secara
   langkah demi langkah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

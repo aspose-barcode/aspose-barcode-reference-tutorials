@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: C#でバーコード画像を保存する方法と、DataBar Stacked Omnidirectionalバーコードのアスペクト比を設定する方法を、完全な実行可能サンプルとともに学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

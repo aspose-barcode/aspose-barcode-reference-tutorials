@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: บทเรียนการสร้างบาร์โค้ด QR ไบต์สอนวิธีเข้ารหัสข้อมูลไบต์ดิบและปรับขนาด
   QR โค้ดโดยใช้ Aspose.BarCode ใน C# เรียนรู้แบบทีละขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

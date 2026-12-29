@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Scopri come generare il codice a barre postale in C# usando Aspere.BarCode.
   Questa guida passo passo mostra come generare il codice a barre per i formati Planet
   e RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

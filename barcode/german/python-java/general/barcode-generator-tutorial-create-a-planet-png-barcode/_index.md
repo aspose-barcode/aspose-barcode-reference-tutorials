@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Barcode‑Generator‑Tutorial, das zeigt, wie man Barcode‑PNGs erzeugt,
   die Barcode‑Größe ändert und einen Planet‑Barcode in Python mit Schritt‑für‑Schritt‑Code
   erstellt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

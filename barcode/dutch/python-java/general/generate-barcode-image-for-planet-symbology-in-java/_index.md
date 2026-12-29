@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Genereer barcode‑afbeelding voor Planet‑symbologie met Java. Leer hoe
   je een planet‑barcode maakt met aangepaste barcode‑afmetingen en lege staven.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

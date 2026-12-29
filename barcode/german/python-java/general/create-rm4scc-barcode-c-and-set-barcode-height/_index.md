@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Erstellen Sie einen RM4SCC‑Barcode in C# mit Schritt‑für‑Schritt‑Code
   und lernen Sie, wie Sie die Barcode‑Höhe für präzise Größenanpassung einstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

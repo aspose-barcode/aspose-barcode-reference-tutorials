@@ -4,7 +4,7 @@ date: 2026-09-13
 description: Naučte se, jak v C# generovat čárový kód, přizpůsobit jeho velikost a
   uložit obrázek čárového kódu jako PNG pomocí Aspose.BarCode. Kompletní krok‑za‑krokem
   průvodce.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

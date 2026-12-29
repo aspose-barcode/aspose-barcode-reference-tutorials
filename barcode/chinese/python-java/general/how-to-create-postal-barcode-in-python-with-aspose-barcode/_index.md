@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: 学习如何使用 Aspose.BarCode 在 Python 中创建邮政条形码。此条形码生成器示例展示了如何生成条形码以及如何将条形码保存为
   PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

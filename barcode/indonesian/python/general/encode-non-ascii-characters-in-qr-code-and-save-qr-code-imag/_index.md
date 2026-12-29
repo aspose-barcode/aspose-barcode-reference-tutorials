@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Enkode karakter non‑ASCII dalam kode QR dan simpan gambar kode QR dengan
   pembuat Python sederhana. Ikuti panduan langkah demi langkah menggunakan ExtCodetextBuilder
   dan BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

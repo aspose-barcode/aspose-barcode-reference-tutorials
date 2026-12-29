@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Tìm hiểu cách tạo hình ảnh mã vạch trong C# và điều chỉnh chiều cao,
   chiều rộng và định dạng để nhanh chóng tạo các tệp PNG mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: C# में तेज़ी से पोस्टल बारकोड इमेज बनाएं। सीखें कि पोस्टल बारकोड कैसे
   जेनरेट करें, बारकोड के आयाम सेट करें, और प्लैनेट बारकोड जेनरेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

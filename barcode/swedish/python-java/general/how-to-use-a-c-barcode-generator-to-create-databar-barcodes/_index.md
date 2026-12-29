@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Lär dig hur du ställer in kolumner och rader i en C#‑streckkodsgenerator
   för att skapa DataBar‑streckkoder. Steg‑för‑steg‑guide med komplett kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

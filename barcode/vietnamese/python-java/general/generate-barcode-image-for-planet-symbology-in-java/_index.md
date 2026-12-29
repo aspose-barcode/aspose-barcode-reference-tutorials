@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Tạo hình ảnh mã vạch cho biểu tượng Planet bằng Java. Tìm hiểu cách tạo
   mã vạch Planet với kích thước tùy chỉnh và các thanh trống.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

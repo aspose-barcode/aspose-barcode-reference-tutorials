@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Barcode‑generatorvoorbeeld in C# dat laat zien hoe je kolommen instelt,
   hoe je rijen instelt en hoe je de barcode‑afbeelding snel exporteert. Volg deze
   stapsgewijze handleiding.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

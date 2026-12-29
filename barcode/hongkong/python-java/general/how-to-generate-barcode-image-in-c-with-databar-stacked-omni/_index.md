@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: 學習如何在 C# 中使用 DataBar 堆疊全方向格式產生條碼圖像。逐步指南涵蓋長寬比設定與 PNG 匯出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

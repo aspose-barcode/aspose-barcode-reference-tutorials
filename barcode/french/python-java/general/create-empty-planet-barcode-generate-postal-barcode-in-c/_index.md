@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Créez un code‑barres planète vide avec C# et apprenez à générer un code‑barres
   postal à l’aide d’Aspose.BarCode. Code pas à pas et astuces inclus.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

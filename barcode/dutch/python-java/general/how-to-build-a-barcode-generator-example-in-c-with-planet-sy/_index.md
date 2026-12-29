@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Barcodegenerator‑voorbeeld in C# dat laat zien hoe je een planet barcode
   genereert en een barcode‑afbeelding maakt in C#. Volg deze stapsgewijze handleiding.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

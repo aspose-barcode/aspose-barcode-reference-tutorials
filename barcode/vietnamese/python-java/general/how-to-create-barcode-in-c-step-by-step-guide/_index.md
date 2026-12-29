@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Cách tạo mã vạch trong C# với hướng dẫn trình tạo mã vạch. Học cách tạo
   mã vạch bằng C#, thiết lập chiều cao mã vạch tùy chỉnh và thay đổi chiều cao mã
   vạch một cách dễ dàng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Μάθετε πώς να αποθηκεύετε εικόνες barcode σε C# χρησιμοποιώντας το Barcode
   Generator, καλύπτοντας τα planetary και RM4SCC ταχυδρομικά barcodes καθώς και τις
   κοινές επιλογές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Skapa poststreckkodsbild i C# snabbt. Lär dig hur du genererar planet‑streckkod
   och RM4SCC‑streckkoder med anpassningsbara streckstilar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

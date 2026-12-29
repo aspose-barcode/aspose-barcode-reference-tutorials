@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: كيفية تعيين الأعمدة لباركود Databar Expanded Stacked وتعلم كيفية إنشاء
   صور الباركود، وتعيين الصفوف، وحفظ ملف الباركود في C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

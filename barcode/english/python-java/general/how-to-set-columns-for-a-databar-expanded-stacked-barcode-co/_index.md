@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: How to set columns for a Databar Expanded Stacked barcode and learn how
   to generate barcode images, set rows, and save the barcode file in C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

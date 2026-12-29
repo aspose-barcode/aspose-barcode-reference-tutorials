@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: create omni-directional barcode in C# quickly with Aspose.BarCode – learn
   how to generate barcode C# with adjustable bar height and X‑dimension.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

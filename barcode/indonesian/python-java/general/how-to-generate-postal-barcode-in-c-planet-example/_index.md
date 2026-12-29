@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Hasilkan kode batang pos dalam C# menggunakan format Planet. Contoh kode
   batang Planet ini menunjukkan cara mengatur lebar kode batang dan menyimpan batang
   yang terisi maupun yang kosong.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

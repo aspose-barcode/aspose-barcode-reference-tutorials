@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: قم بتكوين تخطيط الباركود Databar في بايثون بسرعة. تعلّم كيفية تعيين الأعمدة
   والصفوف وحفظ الصور باستخدام مكتبة مولّد الباركود.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

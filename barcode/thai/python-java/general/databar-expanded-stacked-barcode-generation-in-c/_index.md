@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: เรียนรู้วิธีสร้างบาร์โค้ด Databar Expanded Stacked และสร้างภาพบาร์โค้ดด้วย
   C# คู่มือแบบขั้นตอนนี้แสดงวิธีตั้งค่าแถวและคอลัมน์โดยใช้ BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

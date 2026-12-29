@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-06
 description: 使用 Aspose.BarCode 在 C# 中產生條碼影像。學習如何產生 Databar、調整自訂條碼尺寸，以及以簡單程式碼變更條碼高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

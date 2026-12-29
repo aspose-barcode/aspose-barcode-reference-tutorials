@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Hogyan állítsuk be a vonalkód magasságát és generáljunk DataBar vonalkódot
   C#-ban az Aspose.BarCode használatával. Kövesse a lépésről‑lépésre útmutatót a teljes
   kóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: 使用 Aspose.BarCode 建立全方向條碼圖像。了解如何使用 Aspose 產生條碼、調整長寬比，並儲存為 PNG 檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

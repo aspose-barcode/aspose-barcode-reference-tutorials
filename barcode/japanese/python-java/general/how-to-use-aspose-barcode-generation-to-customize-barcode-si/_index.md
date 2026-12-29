@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: ステップバイステップのガイドで、Aspose のバーコード生成を学び、バーコードサイズのカスタマイズ、モジュール幅の設定、バーコード寸法の調整を行い、完璧な結果を得ましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

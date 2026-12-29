@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Leer hoe u kolommen en rijen instelt in een C#‑barcodegenerator om DataBar‑barcodes
   te maken. Stapsgewijze handleiding met volledige code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Узнайте, как сохранять изображения штрихкодов в C# с помощью Barcode
   Generator, включая планетарные и почтовые штрихкоды RM4SCC и общие параметры.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

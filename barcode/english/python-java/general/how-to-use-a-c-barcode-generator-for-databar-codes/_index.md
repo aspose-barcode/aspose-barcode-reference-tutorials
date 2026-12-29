@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: c# barcode generator tutorial shows how to generate barcode images with
   custom aspect ratios using the Aspose.BarCode library.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

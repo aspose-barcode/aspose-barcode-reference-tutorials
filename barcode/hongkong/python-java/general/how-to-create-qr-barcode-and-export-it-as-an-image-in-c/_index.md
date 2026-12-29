@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: 學習如何在 C# 中建立 QR 條碼、產生 QR 代碼圖像，並啟用 ECI 編碼。一步一步的教學，附完整原始碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

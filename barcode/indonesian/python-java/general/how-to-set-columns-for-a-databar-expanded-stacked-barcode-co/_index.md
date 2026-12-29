@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Cara mengatur kolom untuk barcode Databar Expanded Stacked dan mempelajari
   cara menghasilkan gambar barcode, mengatur baris, serta menyimpan file barcode dalam
   C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

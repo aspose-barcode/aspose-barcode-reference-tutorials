@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Samouczek generatora kodów kreskowych w C#, który pokazuje, jak wygenerować
   obraz kodu kreskowego, ustawić kolumny, ustawić wiersze oraz stworzyć kod Databar
   w kilku linijkach kodu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

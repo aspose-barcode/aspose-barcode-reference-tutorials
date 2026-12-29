@@ -3,7 +3,7 @@ category: general
 date: 2026-11-23
 description: Aspose.BarCode를 사용하여 C#에서 우편 플래닛 바코드를 생성합니다. 플래닛 바코드 생성 방법, X‑디멘션 설정,
   채워진 바와 비어 있는 바를 저장하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

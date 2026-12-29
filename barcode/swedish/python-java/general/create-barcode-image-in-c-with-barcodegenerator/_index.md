@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Skapa streckkodbild i C# med BarCodeGenerator. Lär dig hur du genererar
   DataBar, styr streckkodens bildstorlek och skapar flera streckkoder effektivt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

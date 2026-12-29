@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Créer un code‑barres RM4SCC en C# avec un code pas à pas et apprendre
   à régler la hauteur du code‑barres pour un dimensionnement précis.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

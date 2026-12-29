@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Barcode üreticisi C# öğreticisi, barcode PNG dosyaları oluşturmayı ve
   özelleştirilebilir satır ve sütunlarla DataBar barkodları yaratmayı gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

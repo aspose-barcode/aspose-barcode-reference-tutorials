@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Pelajari cara membuat kode batang pos di Python menggunakan format RM4SCC.
   Tutorial ini mencakup dimensi X, tinggi bar, dan penyimpanan gambar sebagai PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

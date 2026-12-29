@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: เรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์ด้วย C# และควบคุมความสูงของบาร์, มิติ
   X, และรูปแบบภาพโดยใช้ไลบรารีสร้างบาร์โค้ด C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

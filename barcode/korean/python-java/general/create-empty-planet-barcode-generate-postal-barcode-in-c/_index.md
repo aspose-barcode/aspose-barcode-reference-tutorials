@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: C#를 사용하여 빈 행성 바코드를 만들고 Aspose.BarCode를 이용해 우편 바코드를 생성하는 방법을 배워보세요. 단계별
   코드와 팁이 포함되어 있습니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

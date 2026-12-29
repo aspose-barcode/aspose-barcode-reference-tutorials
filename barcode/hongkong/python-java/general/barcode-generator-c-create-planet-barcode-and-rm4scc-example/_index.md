@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: 條碼產生器 C# 教學，示範如何使用 Aspose.BarCode 建立 Planet 條碼、設定 X 尺寸，並儲存為 PNG 圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: C# में बारकोड जेनरेटर का उदाहरण, जिसमें चौड़ाई सेट करना, ऊँचाई बदलना
   और बारकोड इमेज बनाना दिखाया गया है। चरण‑दर‑चरण निर्देशों का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

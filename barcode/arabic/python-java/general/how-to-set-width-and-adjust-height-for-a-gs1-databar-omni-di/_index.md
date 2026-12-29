@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: كيفية ضبط عرض رمز الباركود GS1 DataBar Omni‑Directional وكيفية تغيير
   الارتفاع باستخدام C#. اتبع دليلًا خطوة بخطوة مع الكود الكامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

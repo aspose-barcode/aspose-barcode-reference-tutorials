@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C# में बारकोड PNG बनाएं और स्टैक्ड DataBar ओम्निडायरेक्शनल बारकोड्स के
   लिए एस्पेक्ट रेशियो 15 सेट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Learn how to save barcode images in C# with a barcode generator example,
   adjust aspect ratio, and create DataBar barcode quickly.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

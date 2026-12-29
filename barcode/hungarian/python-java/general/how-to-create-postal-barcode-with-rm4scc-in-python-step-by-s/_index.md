@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Tanulja meg, hogyan hozhat létre postai vonalkódot Pythonban az RM4SCC
   formátummal. Ez az útmutató lefedi az X-dimenziót, a vonalmagasságot, és a kép PNG
   formátumban történő mentését.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

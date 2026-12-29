@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: 如何在 C# 中使用 Aspose.BarCode 调整条形码大小。学习生成条形码的 C# 代码，定制尺寸，并高效导出条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

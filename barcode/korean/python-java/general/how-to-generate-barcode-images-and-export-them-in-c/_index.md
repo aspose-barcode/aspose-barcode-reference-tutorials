@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Aspose.BarCode를 사용하여 빠르고 신뢰할 수 있는 결과를 얻기 위해 C#에서 바코드 이미지를 생성하고 바코드 파일을
   PNG로 내보내는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C# में QR बारकोड बनाएं और इसे PNG इमेज के रूप में सहेजें। जानें कैसे
   QR जेनरेट करें, माइक्रो QR जेनरेट करें, और Aspose.BarCode के साथ QR इमेज बनाएं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

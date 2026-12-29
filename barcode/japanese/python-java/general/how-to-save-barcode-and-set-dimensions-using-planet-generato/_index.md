@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: シンプルなPythonジェネレータを使ってPlanetバーコードを作成する際の、バーコードの保存方法とサイズ設定方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

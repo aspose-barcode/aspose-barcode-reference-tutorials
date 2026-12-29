@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 學習如何在 C# 中產生郵政條碼，並使用條碼產生器 C# 函式庫控制條碼高度、X 尺寸及圖像格式。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

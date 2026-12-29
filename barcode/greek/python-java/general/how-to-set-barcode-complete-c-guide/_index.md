@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Πώς να ορίσετε τις παραμέτρους barcode σε C# και να δημιουργήσετε εικόνες
   barcode. Μάθετε βήμα‑βήμα πώς να δημιουργήσετε barcode Databar και να αποθηκεύσετε
   αρχεία PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

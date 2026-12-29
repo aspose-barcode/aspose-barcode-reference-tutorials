@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: C#'ta barkod görüntüsü oluşturmayı ve yüksekliğini, genişliğini ve formatını
   ayarlayarak barkod PNG dosyalarını hızlı bir şekilde üretmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

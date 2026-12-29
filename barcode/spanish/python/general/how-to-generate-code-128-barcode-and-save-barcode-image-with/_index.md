@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Aprenda a generar códigos de barras Code 128 y guardar la imagen del
   código de barras usando Aspose.BarCode en Python – guía paso a paso.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

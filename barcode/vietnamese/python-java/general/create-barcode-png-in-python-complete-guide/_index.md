@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Tạo mã vạch PNG nhanh chóng với Python. Tìm hiểu cách tạo databar, điều
   chỉnh chiều cao mã vạch và thay đổi cài đặt mã vạch bằng dữ liệu mẫu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: دليل تنسيق صورة الباركود لمطوري C# – تعلم كيفية تصدير الباركود بأبعاد
   مخصصة والتحكم في ارتفاع بكسل الباركود في بضع خطوات فقط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Hoe een barcode in C# in te stellen met een Barcode Generator. Pas de
   modulebreedte van de barcode aan, genereer barcode‑afbeeldingen en leer hoe je barcodebestanden
   opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

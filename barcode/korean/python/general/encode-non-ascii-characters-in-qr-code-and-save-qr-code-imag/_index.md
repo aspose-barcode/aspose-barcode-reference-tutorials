@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: 비 ASCII 문자를 QR 코드에 인코딩하고 간단한 파이썬 빌더로 QR 코드 이미지를 저장하세요. ExtCodetextBuilder와
   BarcodeGenerator를 사용한 단계별 가이드를 따라보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Créez rapidement un code‑barres Databar empilé avec C#. Apprenez à définir
   la dimension X, à ajuster le rapport d’aspect et à enregistrer des images PNG dans
   ce tutoriel complet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

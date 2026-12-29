@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Πώς να αλλάξετε το μέγεθος του barcode σε C# χρησιμοποιώντας τον δημιουργό
   DataBar Stacked Omni‑Directional. Μάθετε πώς να ορίσετε τη διάσταση X και την αναλογία
   διαστάσεων για την έξοδο PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

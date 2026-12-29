@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Как установить столбцы для штрих‑кода Databar Expanded Stacked и узнать,
   как генерировать изображения штрих‑кода, задавать строки и сохранять файл штрих‑кода
   в C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

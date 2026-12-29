@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C# बारकोड जेनरेटर के साथ प्लैनेट बारकोड बनाना सीखें। चरण‑दर‑चरण गाइड
   में खाली बार, X‑डायमेंशन, और PNG निर्यात शामिल हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

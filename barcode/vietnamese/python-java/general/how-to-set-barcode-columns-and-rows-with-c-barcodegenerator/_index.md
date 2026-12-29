@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Tìm hiểu cách thiết lập cột mã vạch trong C# bằng BarcodeGenerator và
   cũng thiết lập hàng mã vạch cho các mã vạch DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

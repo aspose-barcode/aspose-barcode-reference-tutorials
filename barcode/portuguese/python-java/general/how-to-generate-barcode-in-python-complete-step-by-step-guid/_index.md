@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Como gerar códigos de barras rapidamente usando Python. Aprenda a criar
   códigos de barras a partir de dados e exportar a imagem do código de barras com
   uma única biblioteca.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

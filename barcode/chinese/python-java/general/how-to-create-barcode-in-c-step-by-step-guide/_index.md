@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 如何使用条码生成器教程在 C# 中创建条码。学习生成条码的 C# 代码，设置自定义条码高度，并轻松更改条码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

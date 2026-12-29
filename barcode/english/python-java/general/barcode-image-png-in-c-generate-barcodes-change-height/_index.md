@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Barcode image PNG in C# – learn how to generate postal barcodes, create
   a Planet barcode, and change barcode height with a simple generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

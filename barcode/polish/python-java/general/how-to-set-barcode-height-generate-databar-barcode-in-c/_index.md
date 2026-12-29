@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Jak ustawić wysokość kodu kreskowego i wygenerować kod DataBar w C# przy
   użyciu Aspose.BarCode. Postępuj zgodnie z przewodnikiem krok po kroku z pełnym kodem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

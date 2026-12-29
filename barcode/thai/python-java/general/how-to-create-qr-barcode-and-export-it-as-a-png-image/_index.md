@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: สร้างบาร์โค้ด QR ด้วย C# และบันทึกเป็นภาพ PNG เรียนรู้วิธีสร้าง QR, สร้าง
   micro QR, และสร้างภาพ QR ด้วย Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

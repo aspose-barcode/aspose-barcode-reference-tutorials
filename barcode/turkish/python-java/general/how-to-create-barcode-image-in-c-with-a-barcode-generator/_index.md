@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Barkod jeneratörü kullanarak C#'ta barkod görüntüsü oluşturun, barkod
   piksel boyutunu kontrol edin ve özel barkod boyutları için barkod yüksekliğini ayarlayın.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

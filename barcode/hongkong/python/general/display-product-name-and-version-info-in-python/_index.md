@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: 在 Python 中顯示產品名稱，同時列印發佈日期，並從條碼函式庫取得版本資訊。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

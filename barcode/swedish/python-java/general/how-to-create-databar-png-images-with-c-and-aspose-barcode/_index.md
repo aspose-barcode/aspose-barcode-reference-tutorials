@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Skapa databar‑PNG‑filer i C# med Aspose.BarCode. Lär dig hur du genererar
   databar‑bilder, konfigurerar databar‑parametrar och sparar PNG‑utdata.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

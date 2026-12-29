@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Naučte se, jak v C# generovat obrázky čárových kódů a jak exportovat
   soubory čárových kódů jako PNG pomocí Aspose.BarCode pro rychlé a spolehlivé výsledky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Generieren Sie ein Barcode‑Bild für Planet‑Symbologie mit Java. Lernen
   Sie, einen Planet‑Barcode mit benutzerdefinierten Barcode‑Abmessungen und leeren
   Balken zu erstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

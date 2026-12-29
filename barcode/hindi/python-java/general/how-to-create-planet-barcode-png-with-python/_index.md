@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Python का उपयोग करके मिनटों में ग्रह बारकोड PNG बनाएं। यह गाइड दिखाता
   है कि ग्रह बारकोड कैसे जेनरेट करें, आयाम सेट करें, और PNG के रूप में सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

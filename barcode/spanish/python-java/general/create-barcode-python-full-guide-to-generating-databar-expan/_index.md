@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Crea códigos de barras en Python rápidamente con un ejemplo paso a paso
   de generador de códigos de barras. Aprende cómo generar Databar Expanded Stacked
   usando la biblioteca de códigos de barras de Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

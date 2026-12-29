@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Guida al codice a barre Databar Expanded Stacked – scopri come generare
   il codice a barre, impostare le dimensioni, creare il codice a barre Databar e configurare
   la dimensione del codice a barre in pochi passaggi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

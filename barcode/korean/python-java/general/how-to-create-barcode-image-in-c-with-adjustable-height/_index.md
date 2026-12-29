@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: C#에서 바코드 이미지를 생성하고 높이, 너비 및 형식을 조정하여 바코드 PNG 파일을 빠르게 만드는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

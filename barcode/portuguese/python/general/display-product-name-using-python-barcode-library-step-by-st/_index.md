@@ -4,7 +4,7 @@ date: 2026-07-21
 description: exiba o nome do produto e aprenda como obter a versão, imprimir o número
   da versão e mostrar a data de lançamento com a biblioteca de códigos de barras do
   Python em minutos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: 使用條碼產生器在 C# 中建立條碼圖像，控制條碼像素大小並調整條碼高度，以自訂條碼尺寸。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

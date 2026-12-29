@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: บทเรียนการสร้างบาร์โค้ดที่แสดงวิธีสร้างภาพบาร์โค้ด, ตรวจสอบความถูกต้องของข้อมูลเข้า,
   และจัดการข้อยกเว้นบาร์โค้ดที่ไม่ถูกต้องใน C# ด้วย Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

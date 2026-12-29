@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Créez rapidement un code‑barres postal en C#, apprenez à enregistrer
   les images de code‑barres et générez un code‑barres Planet à l’aide de la bibliothèque
   Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

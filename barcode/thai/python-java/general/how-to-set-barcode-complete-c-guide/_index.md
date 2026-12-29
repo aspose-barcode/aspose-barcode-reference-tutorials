@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: วิธีตั้งค่าพารามิเตอร์บาร์โค้ดใน C# และสร้างภาพบาร์โค้ด เรียนรู้ขั้นตอนต่อขั้นตอนเพื่อสร้างบาร์โค้ด
   Databar และบันทึกเป็นไฟล์ PNG
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

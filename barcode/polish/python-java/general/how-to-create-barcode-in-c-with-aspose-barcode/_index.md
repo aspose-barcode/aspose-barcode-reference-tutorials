@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Dowiedz się, jak tworzyć kod kreskowy w C# przy użyciu Aspose.BarCode.
   Ten przewodnik krok po kroku zawiera przykład generatora kodów kreskowych i pokazuje,
   jak dostosować wysokość pasków.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Ürün adını göster ve Python'un barkod kütüphanesiyle dakikalar içinde
   sürümü nasıl alacağını, sürüm numarasını nasıl yazdıracağını ve yayın tarihini nasıl
   göstereceğini öğren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

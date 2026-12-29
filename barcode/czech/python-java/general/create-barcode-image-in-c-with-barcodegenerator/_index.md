@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Vytvořte obrázek čárového kódu v C# pomocí BarCodeGenerator. Naučte se
   generovat DataBar, ovládat velikost obrázku čárového kódu a efektivně vytvářet více
   čárových kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

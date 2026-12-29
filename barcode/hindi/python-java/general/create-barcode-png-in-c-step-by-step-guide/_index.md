@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: C# में बारकोड PNG बनाएं और DataBar इमेजेज़ के लिए आस्पेक्ट रेशियो बदलना
   सीखें। कोड और टिप्स के साथ इस पूर्ण उदाहरण का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

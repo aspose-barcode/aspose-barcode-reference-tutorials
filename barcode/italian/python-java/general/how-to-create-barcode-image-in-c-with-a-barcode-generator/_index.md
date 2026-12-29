@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Crea un'immagine di codice a barre in C# utilizzando un generatore di
   codici a barre, controlla la dimensione dei pixel del codice a barre e regola l'altezza
   del codice a barre per dimensioni personalizzate.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

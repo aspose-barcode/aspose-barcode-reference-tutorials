@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Créer une image de code‑barres en C# à l’aide de la bibliothèque Barcode
   Generator. Suivez ce guide pour apprendre à générer des codes DataBar empilés omnidirectionnels
   étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

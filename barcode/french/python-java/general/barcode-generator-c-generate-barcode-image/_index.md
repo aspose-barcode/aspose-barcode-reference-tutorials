@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Le tutoriel de génération de code‑barres en C# montre comment créer une
   image de code‑barres avec Aspose.BarCode, définir les colonnes et les lignes, et
   enregistrer des fichiers PNG pour DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

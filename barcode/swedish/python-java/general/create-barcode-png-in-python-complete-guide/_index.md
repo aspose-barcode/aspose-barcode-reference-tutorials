@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Skapa streckkod PNG snabbt med Python. Lär dig hur du genererar databar,
   justerar streckkodens höjd och ändrar streckkodinställningarna med exempeldata.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

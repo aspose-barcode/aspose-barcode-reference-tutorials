@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: C# 바코드 생성기 예제로, 플래닛 바코드를 생성하고 바코드 이미지를 만드는 방법을 보여줍니다. 이 단계별 가이드를 따라하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

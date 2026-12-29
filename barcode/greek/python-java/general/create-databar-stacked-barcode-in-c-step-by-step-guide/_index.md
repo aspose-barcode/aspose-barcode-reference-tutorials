@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Δημιουργήστε γρήγορα στοίβαγμα DataBar barcode σε C#. Μάθετε πώς να ορίζετε
   τη διάσταση X, να ρυθμίζετε την αναλογία διαστάσεων και να εξάγετε αρχεία PNG χρησιμοποιώντας
   τη γεννήτρια DataBar Stacked Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Aspose.BarCode के साथ जावा में डेटाबार विस्तारित बारकोड बनाएं। सीखें
   कैसे डेटाबार जेनरेट करें, पंक्तियों को सेट करें, और बारकोड इमेज को PNG के रूप में
   निर्यात करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

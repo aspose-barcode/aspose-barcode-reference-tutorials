@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Skapa planet‑streckkod PNG i C# snabbt. Lär dig hur du genererar planet‑streckkodsbilder
   med Aspose.BarCode med fyllda och tomma staplar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

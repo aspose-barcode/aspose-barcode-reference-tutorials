@@ -4,7 +4,7 @@ date: 2026-09-16
 description: Tanulja meg, hogyan állíthatja be a szélességet, hogyan készíthet üres
   vonalakat, és hogyan töltheti ki a vonalakat, amikor az Aspose.BarCode segítségével
   generálja a Planet vonalkódot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

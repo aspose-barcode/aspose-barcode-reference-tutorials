@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Erfahren Sie, wie Sie erweiterten Codetext in Python mit ExtCodetextBuilder
   erstellen. Enthält Klartext‑ und ECI‑kodierte Daten, Schritt‑für‑Schritt‑Code und
   Tipps zu bewährten Verfahren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

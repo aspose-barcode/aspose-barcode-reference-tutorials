@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Руководство по PNG‑изображениям штрихкодов для разработчиков C#. Узнайте,
   как задать размер пикселя, создать штрихкод Planet и быстро генерировать изображения
   почтовых штрихкодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

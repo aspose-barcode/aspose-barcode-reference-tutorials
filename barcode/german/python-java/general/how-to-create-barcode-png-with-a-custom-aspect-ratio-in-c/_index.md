@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Erstelle ein Barcode‑PNG in C# und lerne, wie man das Seitenverhältnis
   15 für gestapelte DataBar‑omnidirektionale Barcodes einstellt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

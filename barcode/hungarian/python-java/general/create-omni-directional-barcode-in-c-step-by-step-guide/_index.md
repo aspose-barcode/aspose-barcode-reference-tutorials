@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Készítsen minden irányba olvasható vonalkódot C#-ban gyorsan az Aspose.BarCode
   segítségével – tanulja meg, hogyan generáljon vonalkódot C#-ban állítható vonalmagassággal
   és X‑dimenzióval.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

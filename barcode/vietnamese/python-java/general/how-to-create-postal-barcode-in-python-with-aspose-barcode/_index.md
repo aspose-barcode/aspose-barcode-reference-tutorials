@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Tìm hiểu cách tạo mã vạch bưu chính trong Python bằng Aspose.BarCode.
   Ví dụ trình tạo mã vạch này cho thấy cách tạo mã vạch và cách lưu mã vạch dưới dạng
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

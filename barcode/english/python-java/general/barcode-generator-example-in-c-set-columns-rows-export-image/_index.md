@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Barcode generator example in C# showing how to set columns, how to set
   rows, and export barcode image quickly. Follow this step‑by‑step guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

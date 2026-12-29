@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Cómo establecer los parámetros del código de barras en C# y generar imágenes
   de códigos de barras. Aprende paso a paso a crear códigos de barras Databar y guardar
   archivos PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Apprenez à enregistrer un PNG à l'aide d'un exemple de générateur de
   code‑barres. Ajustez le rapport d’aspect, générez un DataBar et exportez l’image
   du code‑barres étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

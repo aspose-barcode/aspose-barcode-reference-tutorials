@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Crea un código de barras planetario PNG usando Python en minutos. Esta
   guía muestra cómo generar el código de barras planetario, establecer dimensiones
   y guardarlo como PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

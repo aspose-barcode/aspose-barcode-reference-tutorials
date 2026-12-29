@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C#에서 QR 바코드를 생성하고 QR 코드 이미지를 만들며 ECI 인코딩을 활성화하는 방법을 배웁니다. 전체 소스 코드와 함께
   단계별 가이드.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

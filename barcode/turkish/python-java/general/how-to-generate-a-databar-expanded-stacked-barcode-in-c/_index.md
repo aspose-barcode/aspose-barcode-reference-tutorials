@@ -4,7 +4,7 @@ date: 2026-10-21
 description: BarcodeGenerator kullanarak C#'ta genişletilmiş yığılmış bir databar
   barkod görüntüsü oluşturun. Barkod görüntüleri oluşturmak, satır ve sütunları özelleştirmek
   ve PNG dosyalarını dışa aktarmak için bu adım adım kılavuzu izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

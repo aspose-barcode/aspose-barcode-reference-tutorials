@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Maak een postbarcode-afbeelding in C# met Aspose.BarCode. Leer Planet-
   en RM4SCC-barcodes genereren, de gevulde balken aanpassen en PNG‑bestanden opslaan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

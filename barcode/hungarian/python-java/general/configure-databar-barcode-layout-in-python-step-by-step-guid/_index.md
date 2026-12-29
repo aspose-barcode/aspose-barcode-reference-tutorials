@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Állítsd be gyorsan a Databar vonalkód elrendezését Pythonban. Tanuld
   meg, hogyan állíts be oszlopokat, sorokat, és ments képeket a vonalkód-generátor
   könyvtárral.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

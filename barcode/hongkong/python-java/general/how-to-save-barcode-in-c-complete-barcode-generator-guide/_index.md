@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: 如何在 C# 中儲存條碼，並提供一步一步的條碼產生器範例。學習產生 Planet 條碼、設定尺寸以及匯出 PNG 圖片。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

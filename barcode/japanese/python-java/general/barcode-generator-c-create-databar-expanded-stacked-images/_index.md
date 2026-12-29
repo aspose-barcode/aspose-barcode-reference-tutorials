@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: バーコードジェネレーター C# チュートリアルでは、バーコード画像の生成、列と行の設定、そして数行のコードで Databar バーコードを作成する方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Узнайте, как генерировать штрих‑код в Python, используя символьный набор
   Planet. Этот пошаговый гид также показывает, как создать штрих‑код Planet с пустыми
   полосами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

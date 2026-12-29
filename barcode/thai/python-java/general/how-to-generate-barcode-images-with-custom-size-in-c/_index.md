@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: วิธีสร้างบาร์โค้ดอย่างรวดเร็วและเรียนรู้วิธีเปลี่ยนขนาดบาร์โค้ดขณะส่งออกภาพบาร์โค้ดเป็น
   PNG ด้วย Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

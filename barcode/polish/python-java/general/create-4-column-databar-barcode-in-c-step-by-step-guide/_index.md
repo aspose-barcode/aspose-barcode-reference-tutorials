@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Szybko utwórz kod kreskowy 4‑kolumnowy databar w C# przy użyciu Aspose.BarCode.
   Dowiedz się, jak skonfigurować kolumny, wiersze i zapisać obrazy PNG w tym zwięzłym
   przewodniku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

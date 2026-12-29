@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: 使用 C# 条码生成器创建条码图像，并在几分钟内学习生成具有自定义宽高比的多个条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

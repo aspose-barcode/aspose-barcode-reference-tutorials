@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: إنشاء رمز شريطي بريدي باستخدام مولد الرموز الشريطية بلغة C#. تعلم كيفية
   إنشاء رمز شريطي Planet وحفظ صورة الرمز الشريطي في بضع أسطر من الشيفرة فقط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

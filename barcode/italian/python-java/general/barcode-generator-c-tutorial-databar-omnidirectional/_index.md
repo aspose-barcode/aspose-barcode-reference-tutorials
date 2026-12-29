@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Tutorial C# sul generatore di codici a barre che mostra come creare codici
   a barre DataBar Omnidirectional, impostare la dimensione X e regolare l'altezza
   delle barre in pixel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

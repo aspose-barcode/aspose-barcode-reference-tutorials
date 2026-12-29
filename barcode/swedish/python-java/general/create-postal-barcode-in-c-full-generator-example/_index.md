@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Skapa poststreckkod i C# snabbt. Detta exempel på streckkodsgenerator
   visar hur man exporterar streckkoden i PNG-format för Planet- och RM4SCC-streckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

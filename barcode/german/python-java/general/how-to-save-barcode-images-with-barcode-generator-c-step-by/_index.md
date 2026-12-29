@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Erfahren Sie, wie Sie Barcode‑Bilder in C# mit dem Barcode‑Generator
   speichern, einschließlich planetarer und RM4SCC‑Postleitzahlen‑Barcodes sowie gängiger
   Optionen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

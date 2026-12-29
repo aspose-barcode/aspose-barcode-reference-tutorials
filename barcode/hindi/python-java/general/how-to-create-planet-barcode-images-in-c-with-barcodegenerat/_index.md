@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: C# में प्लैनेट बारकोड जल्दी बनाना सीखें। यह गाइड भरे और खाली प्लैनेट
   बारकोड, X‑डायमेंशन सेटिंग्स, और इमेज एक्सपोर्ट को कवर करता है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

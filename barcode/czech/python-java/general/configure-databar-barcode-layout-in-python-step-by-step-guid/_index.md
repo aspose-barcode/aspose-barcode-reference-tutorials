@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Rychle nakonfigurujte rozložení čárového kódu Databar v Pythonu. Naučte
   se nastavit sloupce, řádky a ukládat obrázky pomocí knihovny generátoru čárových
   kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

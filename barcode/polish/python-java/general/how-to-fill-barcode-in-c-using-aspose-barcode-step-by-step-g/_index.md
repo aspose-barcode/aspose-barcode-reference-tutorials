@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Jak wypełnić kod kreskowy w C# przy użyciu Aspose.BarCode. Dowiedz się,
   jak generować kody pocztowe Planet, tworzyć puste warianty kodów kreskowych oraz
   dostosowywać wymiar X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

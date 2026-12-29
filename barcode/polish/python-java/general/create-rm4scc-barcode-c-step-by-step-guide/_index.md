@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Utwórz kod kreskowy RM4SCC w C# z pełnym przykładem kodu i dowiedz się,
   jak generować kod kreskowy Planet przy użyciu tej samej biblioteki. Zawiera opcje
   automatycznej i stałej wysokości.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

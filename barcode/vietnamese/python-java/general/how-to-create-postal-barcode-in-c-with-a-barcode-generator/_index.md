@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Tìm hiểu cách tạo mã vạch bưu chính trong C# bằng BarcodeGenerator, thiết
   lập chiều cao thanh và lưu hình ảnh mã vạch một cách hiệu quả.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

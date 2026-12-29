@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Készíts gyorsan bolygó vonalkódot C#-val. Tanuld meg, hogyan generálj
   bolygó vonalkódot, állíts be egyedi vonalkódmagasságot, és exportáld a vonalkód
   képét.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

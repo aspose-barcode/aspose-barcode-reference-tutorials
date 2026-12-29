@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Hogyan állítsuk be a vonalkód paramétereit C#-ban, és generáljunk vonalkód
   képeket. Tanulja meg lépésről lépésre a Databar vonalkód létrehozását és PNG fájlok
   mentését.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

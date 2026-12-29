@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Naučte se, jak vytvořit obrázek čárového kódu v C#, a zjistěte, jak upravit
   poměr stran pro DataBar stacked omni‑directional čárové kódy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

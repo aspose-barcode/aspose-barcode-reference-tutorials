@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: إنشاء صورة الباركود في C# باستخدام BarCodeGenerator. تعلّم كيفية توليد
   DataBar، التحكم في حجم صورة الباركود، وإنشاء عدة باركودات بكفاءة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

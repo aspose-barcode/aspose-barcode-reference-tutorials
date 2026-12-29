@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Impara a generare un file PNG di codice a barre in C# e a regolarne l’altezza,
   includendo come creare immagini di codici a barre e modificare facilmente l’altezza
   del codice a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

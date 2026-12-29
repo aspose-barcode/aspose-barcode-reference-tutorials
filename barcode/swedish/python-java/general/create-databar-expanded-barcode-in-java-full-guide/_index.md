@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Skapa en databar expanded‑streckkod i Java med Aspose.BarCode. Lär dig
   hur du genererar databar, ställer in rader och exporterar streckkodsbilden som PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Vytvořte planetární čárový kód PNG pomocí Pythonu během několika minut.
   Tento návod ukazuje, jak generovat planetární čárový kód, nastavit rozměry a uložit
   jako PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutorial generator barcode yang menunjukkan cara menghasilkan gambar
   barcode, memvalidasi input, dan menangkap pengecualian barcode yang tidak valid
   di C# dengan Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

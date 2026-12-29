@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Twórz szybkie obrazy kodu kreskowego Planet w C#. Dowiedz się, jak generować
   kod pocztowy i jak zapisać obraz kodu kreskowego jako PNG przy użyciu Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

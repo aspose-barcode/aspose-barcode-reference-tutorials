@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Πώς να δημιουργήσετε γραμμωτό κώδικα με το Aspose.BarCode σε Python –
   μάθετε πώς να ορίζετε διαστάσεις, να αλλάζετε το γέμισμα και να αποθηκεύετε εικόνες
   PNG σε λίγα λεπτά.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

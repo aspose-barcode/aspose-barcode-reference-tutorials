@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Tìm hiểu cách tạo hình ảnh mã vạch Postal Planet trong C# với các thanh
   đầy và trống. Thực hiện ví dụ hoàn chỉnh này bằng BarcodeGenerator và các thiết
   lập kích thước X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

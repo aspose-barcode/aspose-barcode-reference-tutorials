@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Μάθετε πώς να δημιουργήσετε εικόνα barcode σε C#—δημιουργήστε ένα barcode,
   ορίστε στήλες, ορίστε σειρές και αποθηκεύστε αρχεία PNG χρησιμοποιώντας το Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

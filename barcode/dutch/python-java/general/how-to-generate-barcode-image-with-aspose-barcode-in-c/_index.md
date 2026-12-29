@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hoe een barcode‑afbeelding te genereren met Aspose.BarCode in C#. Leer
   GS1‑conforme DataBar Expanded maken, codering in‑ en uitschakelen en fouten afhandelen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

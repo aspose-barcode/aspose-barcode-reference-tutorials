@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: C#で郵便バーコードを迅速に作成し、バーコード画像の保存方法を学び、Aspose.Barcodeライブラリを使用してPlanetバーコードを生成します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

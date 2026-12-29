@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: QR-kép mentése C#-ban QR mód beállításával, a vonalkód testreszabásával
   és egy kiterjesztett QR-kód létrehozásával UTF‑8 szöveggel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

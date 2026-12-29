@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: 快速在 C# 中建立郵政條碼圖像。了解如何產生郵政條碼、設定條碼尺寸，並產生 Planet 條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

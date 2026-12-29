@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Aspose.BarCode kullanarak C#'ta barkodu nasıl yeniden boyutlandırılır.
   Barkod C# kodu oluşturmayı, boyutu özelleştirmeyi ve barkod görüntüsünü verimli
   bir şekilde dışa aktarmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

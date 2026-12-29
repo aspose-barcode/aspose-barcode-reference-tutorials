@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-20
 description: 在 C# 中快速建立郵政條碼圖像。學習如何產生 Planet 條碼與 RM4SCC 條碼，並可自訂條紋樣式。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

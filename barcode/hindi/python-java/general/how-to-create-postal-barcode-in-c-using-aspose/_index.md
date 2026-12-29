@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C# में तेज़ी से पोस्टल बारकोड बनाएं। बारकोड जेनरेटर C# सेटअप सीखें, बारकोड
   का आकार कैसे सेट करें, और Aspose के साथ बारकोड इमेज कैसे जनरेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

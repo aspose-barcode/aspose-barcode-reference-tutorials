@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Aspose.BarCode का उपयोग करके C# में FCC 11 बारकोड बनाएं। चरण‑दर‑चरण कोड
   सीखें, आयाम कॉन्फ़िगर करें, और ऑस्ट्रेलिया पोस्ट के लिए PNG छवियां उत्पन्न करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

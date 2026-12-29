@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Naučte se, jak pomocí příkladu generátoru čárových kódů uložit PNG. Nastavte
   poměr stran, vygenerujte DataBar a exportujte obrázek čárového kódu krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

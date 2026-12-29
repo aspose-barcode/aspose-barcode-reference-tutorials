@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Wie man die Barcode-Höhe in C# schnell ändert. Lernen Sie die Nutzung
   des Barcode-Generators in C#, speichern Sie das Barcode‑Bild als PNG und passen
   Sie die Balkenhöhe Schritt für Schritt an.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

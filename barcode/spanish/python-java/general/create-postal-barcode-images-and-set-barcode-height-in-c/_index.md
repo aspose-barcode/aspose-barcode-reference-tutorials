@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Crea imágenes de códigos de barras postales en C# y aprende a cambiar
   la altura del código de barras con un ejemplo conciso de generador de códigos de
   barras en un tutorial de C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

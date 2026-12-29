@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: إنشاء شيفرة باركود Databar الموسعة في Java باستخدام Aspose.BarCode. تعلم
   كيفية إنشاء Databar، ضبط الصفوف، وتصدير صورة الباركود بصيغة PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

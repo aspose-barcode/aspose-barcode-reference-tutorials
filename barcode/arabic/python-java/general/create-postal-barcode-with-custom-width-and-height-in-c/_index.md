@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: إنشاء رمز شريطي بريدي في C# وتعلم كيفية ضبط العرض وتغيير ارتفاع الرمز
   الشريطي للحصول على مسح ضوئي مثالي.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Ismerje meg az Aspose vonalkódgenerálást lépésről‑lépésre útmutatóval,
   amely segít testreszabni a vonalkód méretét, beállítani a modul szélességét, és
   módosítani a vonalkód dimenzióit a tökéletes eredmény érdekében.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

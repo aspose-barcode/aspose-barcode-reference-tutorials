@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: Aspose.BarCode for .NET を使用して、RM4SCC バーコードの作成方法と、自动または固定高さでプラネットバーコードを生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

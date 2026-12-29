@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Δημιουργήστε εικόνα barcode σε C# και μάθετε πώς να ρυθμίσετε το ύψος
   χρησιμοποιώντας το API BarcodeGenerator. Οδηγός βήμα‑προς‑βήμα για προσαρμοσμένο
   ύψος barcode και αλλαγή του ύψους των γραμμών.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

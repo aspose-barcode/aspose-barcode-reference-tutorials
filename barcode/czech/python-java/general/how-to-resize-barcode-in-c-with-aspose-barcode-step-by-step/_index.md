@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Jak změnit velikost čárového kódu v C# pomocí Aspose.BarCode. Naučte
   se generovat čárový kód v C#, přizpůsobit velikost a efektivně exportovat obrázek
   čárového kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

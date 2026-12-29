@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Aspose.BarCode kullanarak Python'da posta barkodu oluşturmayı öğrenin.
   Bu barkod oluşturucu örneği, barkodu nasıl oluşturacağınızı ve barkodu PNG olarak
   nasıl kaydedeceğinizi gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Tạo mã vạch stacked databars trong C# nhanh chóng. Học cách đặt XDimension,
   điều chỉnh tỷ lệ khung hình và xuất hình ảnh PNG bằng trình tạo mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

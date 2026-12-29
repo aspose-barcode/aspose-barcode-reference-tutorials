@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 使用 Python 创建全方向 DataBar 条码，并学习如何使用 Aspose.BarCode 在 Python 中生成条码图像。请按照分步指南获取完整解决方案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

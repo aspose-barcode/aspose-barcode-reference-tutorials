@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Maak een planet barcode in C# en leer hoe je de afmetingen van de barcode
   instelt voor perfecte grootte. Stapsgewijs codevoorbeeld met gevulde en lege streepjes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

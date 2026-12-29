@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Tạo mã vạch QR trong C# và lưu dưới dạng ảnh PNG. Tìm hiểu cách tạo QR,
   tạo micro QR và tạo ảnh QR bằng Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

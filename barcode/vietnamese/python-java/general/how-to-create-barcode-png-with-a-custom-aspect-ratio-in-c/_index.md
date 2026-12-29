@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Tạo mã vạch PNG bằng C# và tìm hiểu cách đặt tỷ lệ khung hình 15 cho
   các mã vạch DataBar xếp chồng đa hướng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

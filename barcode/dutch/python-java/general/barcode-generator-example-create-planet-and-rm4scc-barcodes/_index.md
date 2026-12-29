@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Barcodegenerator‑voorbeeld dat laat zien hoe je een Planet‑barcode maakt
   en hoe je de barcodehoogte instelt met Python. Volg de stapsgewijze handleiding.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

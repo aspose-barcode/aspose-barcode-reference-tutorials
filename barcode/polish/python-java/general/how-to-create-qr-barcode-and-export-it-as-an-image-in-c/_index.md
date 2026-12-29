@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Dowiedz się, jak tworzyć kod QR, generować obraz kodu QR i włączać kodowanie
   ECI w C#. Przewodnik krok po kroku z pełnym kodem źródłowym.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

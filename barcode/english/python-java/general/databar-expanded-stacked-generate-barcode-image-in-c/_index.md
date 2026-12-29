@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar expanded stacked barcode generation in C#. Learn how to generate
   barcode image, set columns and rows for DataBar layouts.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

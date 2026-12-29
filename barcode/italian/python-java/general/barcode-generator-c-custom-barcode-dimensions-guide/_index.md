@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Tutorial sul generatore di codici a barre in C# che mostra come impostare
   dimensioni personalizzate del codice a barre, regolare l'altezza dei pixel del codice
   a barre e modificare rapidamente l'altezza dell'immagine del codice a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Το σεμινάριο δημιουργίας barcode σε C# δείχνει πώς να δημιουργείτε εικόνες
   barcode με προσαρμοσμένες αναλογίες διαστάσεων χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

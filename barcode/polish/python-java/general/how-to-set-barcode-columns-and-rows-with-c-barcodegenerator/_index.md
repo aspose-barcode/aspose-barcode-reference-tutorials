@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Dowiedz się, jak ustawić kolumny kodów kreskowych w C# przy użyciu BarcodeGenerator
   oraz jak ustawić wiersze kodów kreskowych dla kodów DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

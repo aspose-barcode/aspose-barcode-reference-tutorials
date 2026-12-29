@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: barcodegenerator C#‑tutorial die laat zien hoe je barcode‑PNG‑bestanden
   genereert en DataBar‑barcodes maakt met aanpasbare rijen en kolommen
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

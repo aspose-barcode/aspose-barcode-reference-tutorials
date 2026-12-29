@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Создайте почтовый штрих‑код на C# быстро, узнайте, как сохранять изображения
   штрих‑кодов, и сгенерируйте штрих‑код Planet с помощью библиотеки Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

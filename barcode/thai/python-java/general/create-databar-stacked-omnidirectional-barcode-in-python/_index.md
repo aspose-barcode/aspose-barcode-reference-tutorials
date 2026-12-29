@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: สร้างบาร์โค้ด Databar Stacked Omnidirectional ด้วย Python. ทำตามคู่มือขั้นตอนนี้เพื่อกำหนดอัตราส่วน,
   XDimension, และส่งออกเป็น PNG โดยใช้ตัวสร้างบาร์โค้ด Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

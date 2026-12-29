@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-21
 description: 學習如何在 C# 中產生條碼圖像，以及如何使用 Aspose.BarCode 將條碼檔案匯出為 PNG，以獲得快速、可靠的結果。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

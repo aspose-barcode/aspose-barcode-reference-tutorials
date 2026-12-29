@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: C# में BarcodeGenerator का उपयोग करके बारकोड कॉलम कैसे सेट करें और DataBar
   Expanded Stacked बारकोड के लिए बारकोड पंक्तियों को भी सेट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: تعلم كيفية ضبط الأعمدة والصفوف في مولد الباركود C# لإنشاء باركود DataBar.
   دليل خطوة بخطوة مع الكود الكامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

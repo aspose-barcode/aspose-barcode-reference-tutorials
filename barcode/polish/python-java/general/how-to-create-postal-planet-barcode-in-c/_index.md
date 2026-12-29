@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Utwórz kod kreskowy Planet (pocztowy) w C# przy użyciu Aspose.BarCode.
   Dowiedz się, jak generować kod Planet, ustawiać wymiar X oraz zapisywać wypełnione
   lub puste paski.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

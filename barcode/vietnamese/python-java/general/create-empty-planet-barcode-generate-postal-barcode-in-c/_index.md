@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Tạo mã vạch hành tinh trống bằng C# và học cách tạo mã vạch bưu chính
   bằng Aspose.BarCode. Bao gồm mã mẫu từng bước và các mẹo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

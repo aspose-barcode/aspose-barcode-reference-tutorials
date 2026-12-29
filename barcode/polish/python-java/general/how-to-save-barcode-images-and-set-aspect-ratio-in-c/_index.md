@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Dowiedz się, jak zapisywać obrazy kodów kreskowych w C# oraz jak ustawiać
   proporcje dla kodów DataBar Stacked Omnidirectional, korzystając z pełnego, działającego
   przykładu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

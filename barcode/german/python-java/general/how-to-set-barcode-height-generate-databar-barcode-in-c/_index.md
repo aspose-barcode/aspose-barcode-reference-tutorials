@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Wie man die Barcode‑Höhe einstellt und einen DataBar‑Barcode in C# mit
   Aspose.BarCode erzeugt. Folgen Sie einer Schritt‑für‑Schritt‑Anleitung mit vollständigem
   Code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Návod na generátor čárových kódů, který ukazuje, jak vygenerovat PNG
   čárového kódu, změnit jeho velikost a vytvořit Planet čárový kód v Pythonu s krok‑za‑krokem
   kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

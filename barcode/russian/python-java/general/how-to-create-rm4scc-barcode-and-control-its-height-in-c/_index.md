@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Узнайте, как создавать штрих‑код rm4scc на C# и генерировать почтовый
   штрих‑код с произвольной высотой. Включает пошаговый код для штрих‑кодов Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

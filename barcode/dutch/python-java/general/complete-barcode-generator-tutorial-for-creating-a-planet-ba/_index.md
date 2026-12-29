@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Barcode‑generator tutorial die laat zien hoe je een Planet‑barcode met
   lege staven maakt en genereert met Python. Volg stap‑voor‑stap instructies.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Lär dig hur du skapar en poststreckkodbild i C#. Den här guiden visar
   hur du genererar planet‑streckkod och ställer in streckkodens höjd för anpassad
   utskrift.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

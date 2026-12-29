@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Python में Databar Stacked Omnidirectional बारकोड बनाएं। इस चरण‑दर‑चरण
   गाइड का पालन करके aspect ratio, XDimension को कॉन्फ़िगर करें और Python बारकोड जेनरेटर
   का उपयोग करके PNG निर्यात करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: إنشاء صورة باركود كوكب بسرعة باستخدام C#. تعلم كيفية إنشاء باركود بريدي
   وكيفية حفظ صورة الباركود بصيغة PNG باستخدام Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

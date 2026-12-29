@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-21
 description: Aspose.BarCode を使用して C# でバーコード画像を生成し、バーコードファイルを PNG としてエクスポートする方法を学び、迅速で信頼性の高い結果を得ましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

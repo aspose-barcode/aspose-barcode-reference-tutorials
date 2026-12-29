@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Узнайте, как создать изображение штрихкода, изменить его размер и сгенерировать
   почтовый штрихкод с помощью Aspose.Barcode. Включает настройки ширины модуля штрихкода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

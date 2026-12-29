@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Crea rapidamente un'immagine di codice a barre in C# usando un esempio
   di generatore di codici a barre in C# che mostra come impostare le dimensioni e
   salvare file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

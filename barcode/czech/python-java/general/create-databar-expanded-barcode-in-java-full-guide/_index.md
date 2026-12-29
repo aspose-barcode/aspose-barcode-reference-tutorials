@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Vytvořte rozšířený databar čárový kód v Javě s Aspose.BarCode. Naučte
   se, jak generovat databar, nastavit řádky a exportovat obrázek čárového kódu jako
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

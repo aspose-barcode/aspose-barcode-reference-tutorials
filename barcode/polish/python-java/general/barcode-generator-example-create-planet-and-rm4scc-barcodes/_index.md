@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Przykład generatora kodów kreskowych, który pokazuje, jak utworzyć kod
   kreskowy Planet i jak ustawić wysokość kodu kreskowego przy użyciu Pythona. Postępuj
   zgodnie z przewodnikiem krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

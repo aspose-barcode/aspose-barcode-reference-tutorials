@@ -4,7 +4,7 @@ date: 2026-07-27
 description: C# geliştiricileri için barkod görüntü formatı öğreticisi – özel barkod
   boyutlarıyla barkodu dışa aktarmayı ve barkod piksel yüksekliğini sadece birkaç
   adımda kontrol etmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

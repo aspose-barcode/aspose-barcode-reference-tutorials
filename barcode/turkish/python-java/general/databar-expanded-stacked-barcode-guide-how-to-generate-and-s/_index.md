@@ -4,7 +4,7 @@ date: 2026-07-27
 description: databar genişletilmiş yığılmış barkod rehberi – barkod oluşturmayı, boyutları
   ayarlamayı, databar barkodu yaratmayı ve birkaç adımda barkod boyutunu yapılandırmayı
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

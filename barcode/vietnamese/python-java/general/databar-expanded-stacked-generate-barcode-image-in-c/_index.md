@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar mở rộng việc tạo mã vạch xếp chồng trong C#. Tìm hiểu cách tạo
   hình ảnh mã vạch, thiết lập số cột và hàng cho bố cục DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

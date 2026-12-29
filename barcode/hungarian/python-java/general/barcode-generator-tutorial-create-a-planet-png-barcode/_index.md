@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Vonalkód-generátor oktatóanyag, amely bemutatja, hogyan lehet vonalkód
   PNG-t generálni, a vonalkód méretét módosítani, és Planet vonalkódot létrehozni
   Pythonban lépésről‑lépésre kóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

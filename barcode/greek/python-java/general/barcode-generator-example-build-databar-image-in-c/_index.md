@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Παράδειγμα δημιουργίας barcode που δείχνει πώς να ορίσετε διαστάσεις
   και να δημιουργήσετε εικόνα barcode DataBar Stacked Omni‑Directional σε C#. Μάθετε
   γρήγορα τους τύπους κωδικοποίησης barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Pelajari cara membuat kode batang pos di C# menggunakan generator kode
   batang, sesuaikan ukurannya, dan simpan hasilnya sebagai gambar PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

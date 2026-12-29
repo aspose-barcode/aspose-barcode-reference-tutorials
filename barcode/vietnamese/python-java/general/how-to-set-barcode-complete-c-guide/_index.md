@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Cách thiết lập các tham số mã vạch trong C# và tạo hình ảnh mã vạch.
   Học từng bước để tạo mã vạch Databar và lưu tệp PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

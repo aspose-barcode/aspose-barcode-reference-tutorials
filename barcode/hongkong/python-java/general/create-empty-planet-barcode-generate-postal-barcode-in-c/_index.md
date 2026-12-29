@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: 使用 C# 建立空白的 Planet 條碼，並學習如何使用 Aspose.BarCode 產生郵政條碼。附有逐步程式碼與技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

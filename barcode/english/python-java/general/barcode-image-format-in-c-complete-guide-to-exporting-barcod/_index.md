@@ -4,7 +4,7 @@ date: 2026-07-27
 description: barcode image format tutorial for C# developers – learn how to export
   barcode with custom barcode dimensions and control barcode pixel height in just
   a few steps.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: C#でBarcode Generatorライブラリを使用してバーコード画像を作成します。このガイドに従って、DataBarスタック型全方向コードをステップバイステップで生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

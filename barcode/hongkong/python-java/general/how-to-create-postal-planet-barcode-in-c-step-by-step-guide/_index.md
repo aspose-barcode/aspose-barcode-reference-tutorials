@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: 學習如何在 C# 中建立帶有實心與空白條的郵政星球條碼圖像。請參考使用 BarcodeGenerator 與 X 軸尺寸設定的完整範例。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

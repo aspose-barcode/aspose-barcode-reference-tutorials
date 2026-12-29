@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Dowiedz się, jak ustawić szerokość, jak tworzyć puste paski oraz jak
   wypełniać paski podczas generowania kodu kreskowego Planet przy użyciu Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

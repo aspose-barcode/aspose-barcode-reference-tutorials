@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: 條碼產生器範例，示範如何設定尺寸並在 C# 中產生 DataBar Stacked Omni‑Directional 條碼圖像。快速了解條碼編碼類型。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

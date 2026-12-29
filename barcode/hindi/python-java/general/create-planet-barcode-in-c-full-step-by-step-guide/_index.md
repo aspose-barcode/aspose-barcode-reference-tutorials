@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: C# के साथ Planet बारकोड जल्दी बनाएं। सीखें कैसे भरवां और खाली बार बनाएं,
   X‑डायमेंशन सेट करें, और PNG इमेजेस सहेजें – सब कुछ एक ही ट्यूटोरियल में।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

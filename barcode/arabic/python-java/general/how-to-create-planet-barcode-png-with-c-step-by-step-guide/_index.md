@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: إنشاء باركود كوكب بصيغة PNG في C# بسرعة. تعلّم كيفية توليد صور باركود
   كوكب باستخدام Aspose.BarCode مع الأشرطة المملوءة والفارغة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

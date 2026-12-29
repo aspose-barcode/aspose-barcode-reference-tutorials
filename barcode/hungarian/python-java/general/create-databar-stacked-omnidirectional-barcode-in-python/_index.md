@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Hozzon létre Databar Stacked Omnidirectional vonalkódot Pythonban. Kövesse
   ezt a lépésről‑lépésre útmutatót az arány és az XDimension beállításához, valamint
   a PNG exportálásához egy python vonalkód‑generátorral.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

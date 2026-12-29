@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Aspose.BarCode के साथ C# में तेज़ी से ओम्नी‑डायरेक्शनल बारकोड बनाएं –
   सीखें कि कैसे समायोज्य बार ऊँचाई और X‑डायमेंशन के साथ C# में बारकोड जेनरेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

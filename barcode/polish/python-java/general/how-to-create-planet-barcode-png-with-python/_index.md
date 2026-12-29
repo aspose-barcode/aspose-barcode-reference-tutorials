@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Utwórz kod kreskowy planety w formacie PNG przy użyciu Pythona w kilka
   minut. Ten przewodnik pokazuje, jak wygenerować kod kreskowy planety, ustawić wymiary
   i zapisać jako PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

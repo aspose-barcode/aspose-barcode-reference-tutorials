@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Create planet barcode in C# with both filled and empty bars – step‑by‑step
   guide using Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

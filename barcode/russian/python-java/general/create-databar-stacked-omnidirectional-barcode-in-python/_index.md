@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Создайте штрих‑код Databar Stacked Omnidirectional на Python. Следуйте
   этому пошаговому руководству, чтобы настроить соотношение сторон, XDimension и экспортировать
   PNG с помощью генератора штрих‑кодов на Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

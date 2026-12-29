@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: C# में बारकोड जेनरेटर का उपयोग करके बारकोड कैसे सेट करें। बारकोड मॉड्यूल
   की चौड़ाई समायोजित करें, बारकोड छवियां बनाएं, और बारकोड फ़ाइलें कैसे सहेजें सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

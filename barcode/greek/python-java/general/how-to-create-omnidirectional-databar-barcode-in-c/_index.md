@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Μάθετε πώς να δημιουργήσετε πολυκατευθυντικό barcode Databar σε C# με
   το Aspose.BarCode. Ρυθμίστε τη διάσταση X, ορίστε την αναλογία διαστάσεων και αποθηκεύστε
   εικόνες PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

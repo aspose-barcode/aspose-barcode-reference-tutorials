@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: เรียนรู้วิธีสร้างบาร์โค้ด rm4scc ด้วย C# และวิธีสร้างบาร์โค้ดไปรษณีย์ที่มีความสูงกำหนดเอง
   รวมโค้ดขั้นตอนต่อขั้นตอนสำหรับบาร์โค้ด Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Buat gambar barcode di C# dan pelajari cara menyesuaikan tinggi menggunakan
   API BarcodeGenerator. Panduan langkah demi langkah untuk mengatur tinggi barcode
   khusus dan mengubah tinggi bar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

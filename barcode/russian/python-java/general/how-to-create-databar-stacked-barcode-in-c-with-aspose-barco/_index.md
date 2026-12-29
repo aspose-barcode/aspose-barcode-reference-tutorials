@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Быстро создайте штрих‑код Databar Stacked в C# с помощью Aspose.Barcode
   — узнайте, как задать столбцы, строки и сохранить изображения.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

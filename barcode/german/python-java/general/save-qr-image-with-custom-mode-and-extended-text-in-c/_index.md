@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: QR‑Bild in C# speichern, indem der QR‑Modus festgelegt, der Barcode angepasst
   und ein erweiterter QR‑Code mit UTF‑8‑Text erstellt wird.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

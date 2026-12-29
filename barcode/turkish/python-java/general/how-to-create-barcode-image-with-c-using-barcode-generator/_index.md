@@ -4,7 +4,7 @@ date: 2026-10-28
 description: C#'ta hızlıca barkod resmi oluşturun. Barkod oluşturucu C# kullanımını,
   piksel boyutunu nasıl ayarlayacağınızı ve DataBar için en‑boy oranını nasıl değiştireceğinizi
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Pelajari cara menyimpan barcode dan cara mengatur dimensi saat membuat
   barcode Planet dengan generator Python sederhana.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

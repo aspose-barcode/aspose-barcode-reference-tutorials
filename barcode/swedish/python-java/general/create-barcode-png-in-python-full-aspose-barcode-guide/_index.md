@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Skapa streckkod‑png med Aspose.Barcode i Python. Lär dig hur du genererar
   streckkod från data, ställer in dimensioner och sparar streckkodsbilden på några
   minuter.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

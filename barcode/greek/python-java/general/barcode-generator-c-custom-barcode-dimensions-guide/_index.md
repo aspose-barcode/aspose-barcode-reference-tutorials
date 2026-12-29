@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Μάθημα δημιουργίας barcode σε C# που δείχνει πώς να ορίσετε προσαρμοσμένες
   διαστάσεις barcode, να ρυθμίσετε το ύψος pixel του barcode και να αλλάξετε γρήγορα
   το ύψος της εικόνας του barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

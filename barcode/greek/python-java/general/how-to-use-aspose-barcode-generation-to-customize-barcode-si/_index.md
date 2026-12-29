@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Μάθετε τη δημιουργία barcode με το Aspose με έναν βήμα‑βήμα οδηγό για
   την προσαρμογή του μεγέθους του barcode, τον καθορισμό του πλάτους του μοντέλου
   και τη ρύθμιση των διαστάσεων του barcode για τέλεια αποτελέσματα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

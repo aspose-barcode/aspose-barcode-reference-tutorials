@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Buat barcode C# dengan cepat menggunakan Aspose.BarCode. Pelajari cara
   membuat barcode DataBar, menyesuaikan ukuran barcode, dan mengekspor gambar barcode
   dalam beberapa langkah saja.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

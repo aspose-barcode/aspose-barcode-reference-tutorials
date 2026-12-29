@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: C# 개발자를 위한 바코드 이미지 PNG 가이드. 픽셀 크기 설정 방법, 플래닛 바코드 생성 및 우편 바코드 이미지를 빠르게
   만드는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Lär dig hur du genererar en Planet‑streckkod med en C#‑streckkodsgenerator.
   Steg‑för‑steg‑guiden täcker tomma staplar, X‑dimension och PNG‑export.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

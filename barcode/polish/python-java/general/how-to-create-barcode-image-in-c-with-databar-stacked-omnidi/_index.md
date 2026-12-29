@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Utwórz obraz kodu kreskowego w C# przy użyciu biblioteki Barcode Generator.
   Skorzystaj z tego przewodnika, aby krok po kroku nauczyć się generować kody DataBar
   stacked omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

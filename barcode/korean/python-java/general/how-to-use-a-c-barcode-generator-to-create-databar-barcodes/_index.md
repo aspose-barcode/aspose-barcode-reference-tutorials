@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: C# 바코드 생성기에서 열과 행을 설정하여 DataBar 바코드를 만드는 방법을 배웁니다. 전체 코드를 포함한 단계별 가이드.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-21
 description: C#でBarcodeGeneratorを使用して、データバー拡張スタックバーコード画像を生成します。このステップバイステップガイドに従って、バーコード画像を作成し、行と列をカスタマイズし、PNGファイルとしてエクスポートしてください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

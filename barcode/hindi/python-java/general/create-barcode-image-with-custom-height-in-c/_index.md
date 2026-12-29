@@ -4,7 +4,7 @@ date: 2026-10-28
 description: C# में बारकोड इमेज बनाएं और BarcodeGenerator API का उपयोग करके ऊँचाई
   कैसे समायोजित करें, सीखें। कस्टम बारकोड ऊँचाई और बार की ऊँचाई बदलने के लिए चरण‑दर‑चरण
   गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

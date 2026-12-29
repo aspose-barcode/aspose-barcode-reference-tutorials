@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: دليل إنشاء الباركود يوضح كيفية إنشاء صورة الباركود، والتحقق من صحة الإدخال،
   ومعالجة استثناءات الباركود غير الصالحة في C# باستخدام Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

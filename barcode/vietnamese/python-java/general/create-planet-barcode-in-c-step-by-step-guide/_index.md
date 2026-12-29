@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Tạo mã vạch planet trong C# nhanh chóng—tìm hiểu cách tạo mã vạch planet
   với cài đặt chiều cao tùy chỉnh bằng Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

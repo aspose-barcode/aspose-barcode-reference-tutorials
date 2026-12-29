@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: How to set width of a GS1 DataBar Omni‑Directional barcode and how to
   change height using C#. Follow a step‑by‑step guide with full code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

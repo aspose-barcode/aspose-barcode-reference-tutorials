@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Учебник по генератору QR‑штрихкодов с байтами показывает, как кодировать
   необработанные байтовые данные и настраивать размер QR‑кода с помощью Aspose.BarCode
   в C#. Учитесь пошагово.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

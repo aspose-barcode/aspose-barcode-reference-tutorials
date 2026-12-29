@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Vytvořte PNG čárový kód v C# a naučte se, jak nastavit poměr stran 15
   pro vrstvené DataBar omnidirekcionální čárové kódy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

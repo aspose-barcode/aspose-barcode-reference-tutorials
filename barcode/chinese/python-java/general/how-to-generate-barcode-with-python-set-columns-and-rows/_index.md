@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: 学习如何在 Python 中生成条形码，设置列、设置行，并使用条形码生成器保存图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

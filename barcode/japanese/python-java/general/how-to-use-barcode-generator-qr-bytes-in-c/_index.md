@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: バーコードジェネレーター QR バイトチュートリアルでは、Aspose.BarCode を使用して C# で生のバイトデータをエンコードし、QR
   コードのサイズをカスタマイズする方法を示します。ステップバイステップで学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

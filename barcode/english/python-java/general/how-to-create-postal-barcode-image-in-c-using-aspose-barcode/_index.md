@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Create postal barcode image in C# with Aspose.BarCode. Learn to generate
   Planet and RM4SCC barcodes, customize filled bars, and save PNG files.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: توليد الباركود C# بسرعة باستخدام Aspose.BarCode. تعلم كيفية إنشاء باركود
   DataBar، تخصيص حجم الباركود، وتصدير صورة الباركود في بضع خطوات فقط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: C#에서 빠르게 플래닛 바코드를 생성하세요—Aspose.Barcode를 사용하여 사용자 지정 높이 설정으로 플래닛 바코드를
   만드는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

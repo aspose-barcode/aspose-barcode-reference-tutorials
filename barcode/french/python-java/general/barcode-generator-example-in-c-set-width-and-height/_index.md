@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Exemple de générateur de code‑barres en C# montrant comment définir la
   largeur, comment modifier la hauteur et comment générer l’image du code‑barres.
   Suivez les instructions étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Erfahren Sie, wie Sie einen QR‑Barcode erstellen, ein QR‑Code‑Bild generieren
   und ECI‑Kodierung in C# aktivieren. Schritt‑für‑Schritt‑Anleitung mit vollständigem
   Quellcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

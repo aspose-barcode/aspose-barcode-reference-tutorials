@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Học cách tạo mã vạch có văn bản và tạo mã vạch hành tinh trong Python
   — hướng dẫn từng bước để xuất ra PNG độ phân giải cao.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

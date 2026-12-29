@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Apprenez à générer un code‑barres Planet avec un générateur de code‑barres
   C#. Le guide étape par étape couvre les barres vides, la dimension X et l’exportation
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

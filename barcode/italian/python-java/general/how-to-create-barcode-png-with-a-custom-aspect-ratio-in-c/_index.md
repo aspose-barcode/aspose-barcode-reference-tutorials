@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Crea un PNG di codice a barre in C# e impara come impostare il rapporto
   d'aspetto 15 per i codici a barre DataBar impilati omnidirezionali.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

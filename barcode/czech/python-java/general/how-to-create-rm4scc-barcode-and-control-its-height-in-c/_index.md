@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Naučte se, jak vytvořit čárový kód rm4scc v C# a jak generovat poštovní
   čárový kód s vlastní výškou. Obsahuje krok‑za‑krokem kód pro Planet čárové kódy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Samouczek generatora kodów kreskowych, który pokazuje, jak generować
   PNG kodu kreskowego, zmieniać rozmiar kodu oraz tworzyć kod Planet w Pythonie, krok
   po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

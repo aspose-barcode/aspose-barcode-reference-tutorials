@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Aspose.BarCode ile C#'ta çok yönlü barkodu hızlıca oluşturun – ayarlanabilir
   çubuk yüksekliği ve X‑boyutu ile C#'ta barkod nasıl oluşturulur öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

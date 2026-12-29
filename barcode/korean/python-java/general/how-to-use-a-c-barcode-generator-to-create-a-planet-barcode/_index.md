@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C# 바코드 생성기를 사용하여 Planet 바코드를 생성하는 방법을 배워보세요. 단계별 가이드에서는 빈 바, X‑차원, PNG
   내보내기를 다룹니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

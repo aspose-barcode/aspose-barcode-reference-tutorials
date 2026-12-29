@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: ExtCodetextBuilder를 사용하여 Python에서 확장 코드텍스트를 만드는 방법을 배웁니다. 일반 데이터와 ECI
   인코딩 데이터, 단계별 코드 및 모범 사례 팁을 포함합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

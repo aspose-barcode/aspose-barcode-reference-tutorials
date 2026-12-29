@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: تعلم كيفية عرض معلومات من مكتبة الباركود، بما في ذلك اسم المنتج والإصدار
   وإصدار التجميع وتاريخ الإصدار. دليل سريع لمطوري بايثون.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

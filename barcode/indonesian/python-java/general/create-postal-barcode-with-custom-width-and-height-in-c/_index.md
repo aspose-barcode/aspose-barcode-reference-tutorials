@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Buat kode batang pos di C# dan pelajari cara mengatur lebar serta mengubah
   tinggi kode batang untuk pemindaian yang sempurna.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

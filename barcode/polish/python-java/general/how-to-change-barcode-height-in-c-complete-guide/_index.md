@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Jak szybko zmienić wysokość kodu kreskowego w C#. Poznaj użycie generatora
   kodów kreskowych w C#, zapisz obraz kodu kreskowego w formacie PNG i dostosuj wysokość
   pasków krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

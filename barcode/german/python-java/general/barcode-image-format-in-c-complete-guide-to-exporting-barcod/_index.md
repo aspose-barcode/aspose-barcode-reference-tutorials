@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Barcode-Bildformat‑Tutorial für C#‑Entwickler – lernen Sie, wie Sie Barcodes
   mit benutzerdefinierten Abmessungen exportieren und die Pixelhöhe des Barcodes in
   nur wenigen Schritten steuern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

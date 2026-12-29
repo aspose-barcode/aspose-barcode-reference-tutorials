@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: เรียนรู้วิธีสร้างภาพบาร์โค้ด, ปรับขนาดบาร์โค้ด, และสร้างบาร์โค้ดไปรษณีย์โดยใช้
   Aspose.Barcode รวมการตั้งค่าความกว้างโมดูลของบาร์โค้ด
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

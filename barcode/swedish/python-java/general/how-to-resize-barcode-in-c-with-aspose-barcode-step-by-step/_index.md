@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Hur man ändrar storlek på streckkod i C# med Aspose.BarCode. Lär dig
   att generera streckkod med C#‑kod, anpassa storlek och exportera streckkodsbilden
   effektivt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

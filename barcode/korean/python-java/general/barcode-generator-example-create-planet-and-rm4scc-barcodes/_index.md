@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Python을 사용하여 Planet 바코드를 생성하고 바코드 높이를 설정하는 방법을 보여주는 바코드 생성기 예제입니다. 단계별
   가이드를 따라하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

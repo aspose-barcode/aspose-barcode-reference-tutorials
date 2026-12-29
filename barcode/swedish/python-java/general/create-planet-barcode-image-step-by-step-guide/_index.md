@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Skapa planetstreckkodsbild snabbt. Lär dig hur du genererar planetstreckkod
   med C# och anpassar fyllda eller tomma staplar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

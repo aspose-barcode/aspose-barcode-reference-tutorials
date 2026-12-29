@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: أنشئ باركودًا بريديًا بسرعة باستخدام بايثون. تعلّم كيفية توليد صورة باركود
   من سلسلة باستخدام ترميز RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

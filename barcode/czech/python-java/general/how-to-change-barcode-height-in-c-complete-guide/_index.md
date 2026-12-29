@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Jak rychle změnit výšku čárového kódu v C#. Naučte se používat generátor
   čárových kódů v C#, uložit obrázek čárového kódu jako PNG a nastavit výšku čáry
   krok za krokem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

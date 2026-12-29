@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Enregistrer l'image QR en C# en définissant le mode QR, en personnalisant
   le code‑barres et en créant un QR code étendu avec du texte UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

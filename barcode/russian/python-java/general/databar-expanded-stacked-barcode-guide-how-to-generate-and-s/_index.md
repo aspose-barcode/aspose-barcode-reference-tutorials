@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Руководство по расширенному многослойному штрихкоду Databar — узнайте,
   как генерировать штрихкод, задавать размеры, создавать штрихкод Databar и настраивать
   размер штрихкода за несколько шагов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

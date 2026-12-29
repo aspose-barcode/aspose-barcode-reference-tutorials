@@ -4,7 +4,7 @@ date: 2026-08-15
 description: C#'ta gezegen barkodu oluşturun ve mükemmel boyutlandırma için barkod
   boyutlarını nasıl ayarlayacağınızı öğrenin. Dolu ve boş çubuklarla adım adım kod
   örneği.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

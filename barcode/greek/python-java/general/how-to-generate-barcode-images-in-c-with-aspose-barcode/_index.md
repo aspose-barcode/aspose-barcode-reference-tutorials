@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Πώς να δημιουργήσετε γρήγορα barcode σε C#. Μάθετε να δημιουργείτε κενό
   barcode και να προσαρμόζετε το πλάτος των γραμμών για καθαρά ταχυδρομικά barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

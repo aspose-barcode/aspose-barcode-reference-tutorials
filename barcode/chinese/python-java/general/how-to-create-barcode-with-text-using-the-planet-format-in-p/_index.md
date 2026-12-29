@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 学习如何在 Python 中创建带文本的条形码并生成星球条形码——一步步指南，输出高分辨率 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

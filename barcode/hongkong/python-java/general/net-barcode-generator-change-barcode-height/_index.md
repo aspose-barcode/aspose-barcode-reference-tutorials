@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: 了解如何使用 .net 條碼產生器產生條碼圖像，並輕鬆調整 GS1‑Databar 全方向符號的條碼高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

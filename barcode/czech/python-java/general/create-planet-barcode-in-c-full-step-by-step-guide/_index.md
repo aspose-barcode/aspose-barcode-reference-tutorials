@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Rychle vytvořte čárový kód Planet pomocí C#. Naučte se generovat plné
   i prázdné pruhy, nastavit X‑rozměr a uložit PNG obrázky – vše v jednom tutoriálu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

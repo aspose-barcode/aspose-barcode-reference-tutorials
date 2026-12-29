@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Быстро создавайте PNG‑изображения штрихкодов с помощью Python. Узнайте,
   как генерировать databar, регулировать высоту штрихкода и изменять настройки штрихкода,
   используя примерные данные.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

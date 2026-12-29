@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Tanulja meg, hogyan mentse el a vonalkódot, és hogyan állítsa be a méreteket
   egy egyszerű Python generátorral készített Planet vonalkód létrehozásakor.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

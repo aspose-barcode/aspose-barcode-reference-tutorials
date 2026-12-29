@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Leer hoe je een postbarcode‑afbeelding maakt in C#. Deze gids laat je
   zien hoe je een planet‑barcode genereert en de barcodehoogte instelt voor een aangepaste
   uitvoer.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

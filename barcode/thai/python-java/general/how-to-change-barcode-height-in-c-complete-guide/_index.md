@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: วิธีเปลี่ยนความสูงของบาร์โค้ดใน C# อย่างรวดเร็ว เรียนรู้การใช้ตัวสร้างบาร์โค้ด
   C# บันทึกรูปภาพบาร์โค้ดเป็น PNG และปรับความสูงของบาร์โค้ดขั้นตอนต่อขั้นตอน
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-27
 description: DataBar Omni‑Directional बारकोड जेनरेटर में बारकोड की बार ऊँचाई को कैसे
   समायोजित करें, सीखें। चरण‑दर‑चरण कोड दिखाता है कि ऊँचाई को 30 px और 60 px पर कैसे
   सेट किया जाए।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

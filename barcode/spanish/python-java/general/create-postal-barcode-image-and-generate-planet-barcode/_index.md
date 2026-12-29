@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Crea rápidamente una imagen de código de barras postal en C#. Aprende
   a generar códigos de barras Planet y RM4SCC con estilos de barra personalizables.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

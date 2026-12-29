@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Tạo mã vạch bưu chính trong C# nhanh chóng, học cách lưu hình ảnh mã
   vạch và tạo mã vạch Planet bằng thư viện Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: สร้างภาพบาร์โค้ดสำหรับสัญลักษณ์ Planet ด้วย Java. เรียนรู้วิธีสร้างบาร์โค้ด
   Planet ด้วยขนาดบาร์โค้ดที่กำหนดเองและบาร์ว่าง.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

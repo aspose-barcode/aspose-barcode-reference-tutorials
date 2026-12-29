@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Hướng dẫn tạo mã vạch C# cho thấy cách tạo hình ảnh mã vạch bằng Aspose.BarCode,
   thiết lập cột và hàng, và lưu các tệp PNG cho DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: '바코드 생성기 C# 튜토리얼: 사용자 정의 바코드 크기 설정, 바코드 픽셀 높이 조정, 바코드 이미지 높이를 빠르게 변경하는
   방법을 보여줍니다.'
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

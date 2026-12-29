@@ -4,7 +4,7 @@ date: 2026-08-19
 description: C# बारकोड जेनरेटर ट्यूटोरियल दिखाता है कि कैसे DataBar Expanded Stacked
   बारकोड बनाएं, बारकोड का आकार कस्टमाइज़ करें, और पंक्तियों और स्तंभों को कॉन्फ़िगर
   करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

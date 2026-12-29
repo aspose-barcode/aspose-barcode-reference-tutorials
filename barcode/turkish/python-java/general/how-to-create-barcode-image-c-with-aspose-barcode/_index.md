@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Aspose.BarCode kullanarak birkaç dakikada C# ile barkod resmi oluşturun.
   Bu adım adım barkod oluşturucu örneği C#, en boy oranlarını nasıl ayarlayacağınızı
   ve PNG dosyalarını nasıl kaydedeceğinizi gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

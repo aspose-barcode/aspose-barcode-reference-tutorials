@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Készíts RM4SCC vonalkódot C#-ban teljes kódrészlettel, és tanulj meg
   Planet vonalkódot generálni ugyanazzal a könyvtárral. Tartalmaz automatikus és rögzített
   magasságú beállításokat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

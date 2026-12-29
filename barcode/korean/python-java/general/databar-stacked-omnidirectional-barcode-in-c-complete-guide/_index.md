@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: C# 튜토리얼에서 databar 스택형 전방향 바코드. databar 생성 방법, 종횡비 설정 방법, 그리고 완벽한 결과를
   위한 C# 바코드 생성기 사용법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

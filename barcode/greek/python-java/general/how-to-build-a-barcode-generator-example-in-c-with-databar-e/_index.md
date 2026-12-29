@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Παράδειγμα δημιουργού barcode σε C# που δείχνει πώς να δημιουργήσετε
   barcode σε C# χρησιμοποιώντας το Aspose.BarCode για διατάξεις στήλης και γραμμής.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

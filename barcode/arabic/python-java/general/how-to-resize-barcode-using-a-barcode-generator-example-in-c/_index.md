@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: تعلم كيفية تغيير حجم صور الباركود باستخدام مثال مولد باركود بلغة C#،
   مع تعديل ارتفاع الخط من 30 بكسل إلى 60 بكسل في بضع أسطر من الشيفرة فقط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

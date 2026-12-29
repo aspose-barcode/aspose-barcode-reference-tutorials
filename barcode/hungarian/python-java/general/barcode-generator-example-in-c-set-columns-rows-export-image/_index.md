@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Vonalkód-generátor példa C#-ban, amely megmutatja, hogyan állítsuk be
   az oszlopokat, a sorokat, és hogyan exportáljuk gyorsan a vonalkód képet. Kövesse
   ezt a lépésről‑lépésre útmutatót.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

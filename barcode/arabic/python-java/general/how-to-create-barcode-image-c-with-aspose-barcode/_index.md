@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: إنشاء صورة باركود باستخدام C# و Aspose.BarCode في دقائق. يوضح مثال مولد
   الباركود خطوة بخطوة بلغة C# كيفية ضبط نسب الأبعاد وحفظ ملفات PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

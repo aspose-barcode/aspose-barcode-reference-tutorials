@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Создайте QR‑штрихкод на Python с помощью Aspose.BarCode. Узнайте, как
   построить расширенный код текста, настроить внешний вид и сохранить изображение —
   всё в одном руководстве.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

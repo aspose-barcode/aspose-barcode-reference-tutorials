@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-18
 description: Java を使用して Planet シンボロジーのバーコード画像を生成します。カスタムのバーコード寸法と空白バーで Planet バーコードを作成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

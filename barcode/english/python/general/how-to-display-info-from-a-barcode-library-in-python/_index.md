@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Learn how to display info from a barcode library, including product name,
   version, assembly version, and release date. Quick guide for Python developers.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

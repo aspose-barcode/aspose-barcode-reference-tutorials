@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Tạo mã vạch bưu chính bằng C# và học cách thiết lập độ rộng cũng như
   thay đổi chiều cao mã vạch để quét hoàn hảo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

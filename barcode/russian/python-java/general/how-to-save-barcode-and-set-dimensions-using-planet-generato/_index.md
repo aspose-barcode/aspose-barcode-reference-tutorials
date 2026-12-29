@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Узнайте, как сохранять штрих‑код и задавать его размеры при создании
   штрих‑кода Planet с помощью простого генератора на Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

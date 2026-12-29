@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Cách tạo mã vạch bằng Aspose.BarCode trong Python – học cách đặt kích
   thước, thay đổi màu nền và lưu ảnh PNG trong vài phút.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

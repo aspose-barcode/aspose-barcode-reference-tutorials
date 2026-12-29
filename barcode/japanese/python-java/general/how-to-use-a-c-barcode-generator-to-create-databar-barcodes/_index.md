@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: C# のバーコードジェネレーターで列と行を設定し、DataBar バーコードを作成する方法を学びましょう。完全なコード付きのステップバイステップガイド。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

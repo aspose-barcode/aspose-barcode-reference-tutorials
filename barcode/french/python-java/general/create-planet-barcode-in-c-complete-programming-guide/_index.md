@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Créez un code‑barres planet en C# et apprenez à définir les dimensions
   du code‑barres pour un dimensionnement parfait. Exemple de code étape par étape
   avec des barres pleines et vides.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

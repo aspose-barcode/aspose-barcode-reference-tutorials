@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: RM4SCC barkodunu nasıl oluşturacağınızı ve Aspose.BarCode for .NET kullanarak
   otomatik ya da sabit yükseklikte gezegen barkodu üretmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: C#でプラネットバーコードをすばやく作成する方法を学びましょう。このガイドでは、塗りつぶしあり・なしのプラネットバーコード、X寸法設定、画像エクスポートについて説明します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

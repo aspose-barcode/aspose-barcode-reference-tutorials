@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: Pythonでバーコードを生成し、列と行を設定し、バーコードジェネレーターを使用して画像を保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

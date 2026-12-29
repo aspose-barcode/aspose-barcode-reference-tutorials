@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hướng dẫn tạo mã vạch cho thấy cách tùy chỉnh giao diện mã vạch và xuất
   hình ảnh mã vạch. Học cách tạo mã vạch từ văn bản với Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

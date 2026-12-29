@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Jak rychle generovat čárový kód pomocí Aspose.BarCode pro C#. Naučte
   se vytvářet čárové kódy s Aspose, upravovat poměry stran a během několika minut
   ukládat PNG soubory.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

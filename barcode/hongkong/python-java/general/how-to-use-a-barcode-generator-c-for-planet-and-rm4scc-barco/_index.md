@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 學習如何使用 C# 條碼產生器設定條碼高度，並產生 Planet 條碼圖像。完整的逐步指南，附上完整程式碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

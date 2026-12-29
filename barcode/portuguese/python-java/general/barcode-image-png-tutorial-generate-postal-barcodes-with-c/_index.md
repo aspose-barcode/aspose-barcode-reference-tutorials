@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Guia de imagem de código de barras PNG para desenvolvedores C#. Aprenda
   como definir o tamanho do pixel, criar código de barras planetário e gerar imagens
   de código de barras postal rapidamente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

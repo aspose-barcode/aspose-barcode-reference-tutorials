@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Skapa streckkodbild i C# med den här steg‑för‑steg‑guiden. Lär dig hur
   du genererar streckkod, justerar streckkodens höjd i pixlar och skapar flera streckkoder
   effektivt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

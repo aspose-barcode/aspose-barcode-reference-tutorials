@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: Pythonで郵便バーコードを素早く作成しましょう。RM4SCCシンボロジーを使用して文字列からバーコード画像を生成する方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

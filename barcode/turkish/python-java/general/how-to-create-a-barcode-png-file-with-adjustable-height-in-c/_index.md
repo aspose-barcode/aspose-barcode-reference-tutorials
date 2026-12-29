@@ -4,7 +4,7 @@ date: 2026-08-19
 description: C# ile bir barkod PNG dosyası oluşturmayı ve yüksekliğini ayarlamayı
   öğrenin; barkod görüntülerinin nasıl üretileceğini ve barkod yüksekliğinin kolayca
   nasıl değiştirileceğini kapsar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

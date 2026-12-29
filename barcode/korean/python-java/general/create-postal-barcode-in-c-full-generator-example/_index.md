@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: C#에서 우편 바코드를 빠르게 생성합니다. 이 바코드 생성기 예제는 Planet 및 RM4SCC 바코드를 PNG 형식으로 내보내는
   방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

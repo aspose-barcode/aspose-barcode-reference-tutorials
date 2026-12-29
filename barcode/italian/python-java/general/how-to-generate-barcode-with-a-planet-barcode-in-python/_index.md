@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Impara a generare codici a barre in Python usando la simbologia Planet.
   Questa guida passo passo mostra anche come creare un codice a barre Planet con barre
   vuote.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

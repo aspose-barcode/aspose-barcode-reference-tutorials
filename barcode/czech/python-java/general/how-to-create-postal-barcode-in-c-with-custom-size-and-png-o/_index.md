@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Naučte se, jak v C# vytvořit poštovní čárový kód pomocí generátoru čárových
   kódů, přizpůsobit jeho velikost a uložit výsledek jako PNG obrázek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

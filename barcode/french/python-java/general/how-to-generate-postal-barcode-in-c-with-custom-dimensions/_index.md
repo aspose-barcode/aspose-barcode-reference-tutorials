@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Apprenez à générer des codes-barres postaux en C# et à contrôler la hauteur
   des barres, la dimension X et le format d'image à l'aide de la bibliothèque de génération
   de codes-barres C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

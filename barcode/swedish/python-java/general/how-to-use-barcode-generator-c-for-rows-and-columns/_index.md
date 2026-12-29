@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Barcodegeneratorns C#‑guide visar hur man anger rader och hur man anger
   kolumner när man skapar Databar Expanded Stacked‑streckkoder i C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

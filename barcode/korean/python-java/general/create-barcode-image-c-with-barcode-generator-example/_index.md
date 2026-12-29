@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: 바코드 생성기 예제 C#를 사용하여 C#에서 바코드 이미지를 빠르게 만들고, 크기를 설정한 뒤 PNG 파일로 저장하는 방법을
   보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

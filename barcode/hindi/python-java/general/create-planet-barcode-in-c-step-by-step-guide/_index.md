@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: C# में तेज़ी से प्लैनेट बारकोड बनाएं—Aspose.Barcode का उपयोग करके कस्टम
   ऊँचाई सेटिंग्स के साथ प्लैनेट बारकोड कैसे जनरेट करें, जानें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

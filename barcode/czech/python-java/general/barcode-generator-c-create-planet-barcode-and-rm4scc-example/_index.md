@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Návod na generování čárových kódů v C# ukazující, jak vytvořit Planet
   čárový kód pomocí Aspose.BarCode, nastavit X‑rozměr a uložit jako PNG obrázky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

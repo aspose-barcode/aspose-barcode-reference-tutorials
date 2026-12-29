@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Obraz kodu kreskowego PNG w C# – dowiedz się, jak generować kody pocztowe,
   tworzyć kod Planet oraz zmieniać wysokość kodu kreskowego przy użyciu prostego generatora.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

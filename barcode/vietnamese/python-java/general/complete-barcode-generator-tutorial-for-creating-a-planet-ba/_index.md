@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Hướng dẫn tạo mã vạch cho thấy cách tạo và sinh mã vạch Planet với các
   thanh trống bằng Python. Thực hiện theo các hướng dẫn từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

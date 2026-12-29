@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Naučte se, jak v C# vytvořit obrázky čárových kódů Postal Planet s vyplněnými
   a prázdnými pruhy. Postupujte podle tohoto kompletního příkladu s využitím BarcodeGenerator
   a nastavení X‑dimenze.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

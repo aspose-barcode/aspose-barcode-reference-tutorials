@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Учебник по генерации штрихкодов на C#, показывающий, как создавать штрихкоды
   DataBar Omnidirectional, задавать X‑размер и регулировать высоту штриха в пикселях.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

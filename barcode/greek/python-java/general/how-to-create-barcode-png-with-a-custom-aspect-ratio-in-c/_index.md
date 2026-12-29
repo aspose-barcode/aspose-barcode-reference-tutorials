@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Δημιουργήστε PNG barcode σε C# και μάθετε πώς να ορίσετε λόγο διαστάσεων
   15 για στοιβαγμένα DataBar παντοπρόσαπτα γραμμωτούς κώδικες.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

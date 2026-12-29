@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Apprenez à régler la hauteur du code‑barres avec un générateur de code‑barres
   C# et à générer des images de code‑barres Planet. Guide complet, étape par étape,
   avec le code complet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

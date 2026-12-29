@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Tanulja meg, hogyan hozhat létre rm4scc vonalkódot C#-ban, és hogyan
   generálhat postai vonalkódot egyedi magassággal. Lépésről‑lépésre kódot tartalmaz
   a Planet vonalkódokhoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: 使用 Aspose.BarCode，於數分鐘內於 C# 建立條碼圖像。此一步一步的 C# 條碼產生器範例示範如何設定長寬比並儲存 PNG
   檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-10
 description: Barcode Generator を使用して C# でバーコードを設定する方法。バーコードのモジュール幅を調整し、バーコード画像を生成し、バーコードファイルの保存方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

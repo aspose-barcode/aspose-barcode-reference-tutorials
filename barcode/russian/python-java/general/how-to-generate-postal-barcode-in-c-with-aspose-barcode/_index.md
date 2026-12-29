@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Узнайте, как генерировать почтовый штрих‑код в C# с помощью Aspere.BarCode.
   Это пошаговое руководство показывает, как создавать штрих‑коды форматов Planet и
   RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

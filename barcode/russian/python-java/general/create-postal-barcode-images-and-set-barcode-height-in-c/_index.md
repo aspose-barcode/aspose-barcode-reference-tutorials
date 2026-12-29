@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Создавайте изображения почтовых штрихкодов на C# и узнайте, как изменить
   высоту штрихкода с помощью лаконичного примера генератора штрихкодов в учебнике
   C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

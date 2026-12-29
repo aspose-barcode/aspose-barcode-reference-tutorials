@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: बारकोड जेनरेटर उदाहरण C# का उपयोग करके C# में जल्दी से बारकोड इमेज बनाएं,
   जिसमें आयाम सेट करना और PNG फ़ाइलें सहेजना दिखाया गया है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

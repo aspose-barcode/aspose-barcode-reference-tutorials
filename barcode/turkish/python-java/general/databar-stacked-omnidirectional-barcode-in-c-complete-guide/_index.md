@@ -4,7 +4,7 @@ date: 2026-07-15
 description: C# ile databar stacked omnidirectional barkod öğreticisi. Databar nasıl
   oluşturulur, en‑boy oranı nasıl ayarlanır ve mükemmel sonuçlar için C# barkod oluşturucusu
   nasıl kullanılır öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

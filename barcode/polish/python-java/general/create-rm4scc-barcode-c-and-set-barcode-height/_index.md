@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Utwórz kod kreskowy RM4SCC w C# z instrukcją krok po kroku i dowiedz
   się, jak ustawić wysokość kodu kreskowego dla precyzyjnego wymiarowania.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

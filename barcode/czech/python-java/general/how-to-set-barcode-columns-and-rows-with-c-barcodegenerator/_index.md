@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Naučte se, jak nastavit sloupce čárových kódů v C# pomocí BarcodeGenerator
   a také nastavit řádky čárových kódů pro DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

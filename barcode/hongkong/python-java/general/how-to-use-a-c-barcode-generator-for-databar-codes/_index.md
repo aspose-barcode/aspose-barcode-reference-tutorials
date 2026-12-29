@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: C# 條碼產生器教學示範如何使用 Aspose.BarCode 函式庫產生具有自訂長寬比的條碼圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: C#-ban gyorsan hozzon létre postai vonalkódot. Ez a vonalkód-generátor
   példa bemutatja, hogyan lehet PNG formátumban exportálni a Planet és az RM4SCC vonalkódokat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: C#で空のプラネットバーコードを作成し、Aspose.BarCodeを使用して郵便バーコードの生成方法を学びましょう。ステップバイステップのコードとヒントが含まれています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

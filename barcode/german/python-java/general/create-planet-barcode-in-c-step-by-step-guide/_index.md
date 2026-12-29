@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Erstellen Sie schnell einen Planet-Barcode in C# – erfahren Sie, wie
   Sie mit Aspose.Barcode einen Planet-Barcode mit benutzerdefinierten Höheneinstellungen
   generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

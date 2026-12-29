@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: إنشاء باركود Databar مكدس في C# بسرعة باستخدام Aspose.Barcode – تعلم
   كيفية ضبط الأعمدة والصفوف وحفظ الصور.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

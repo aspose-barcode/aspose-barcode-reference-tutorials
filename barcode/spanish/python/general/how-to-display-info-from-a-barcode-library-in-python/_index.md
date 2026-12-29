@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Aprende a mostrar información de una biblioteca de códigos de barras,
   incluyendo el nombre del producto, la versión, la versión del ensamblado y la fecha
   de lanzamiento. Guía rápida para desarrolladores de Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

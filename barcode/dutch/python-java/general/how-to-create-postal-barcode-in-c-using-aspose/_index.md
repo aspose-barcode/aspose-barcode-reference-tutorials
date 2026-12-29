@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Maak snel een postbarcode in C#. Leer de barcode‑generator C#‑configuratie,
   hoe je de barcodegrootte instelt en hoe je een barcode‑afbeelding genereert met
   Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

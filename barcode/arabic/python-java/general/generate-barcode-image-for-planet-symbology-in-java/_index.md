@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: إنشاء صورة باركود لرموز الكواكب باستخدام جافا. تعلم كيفية إنشاء باركود
   كوكب بأبعاد مخصصة للباركود وأشرطة فارغة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

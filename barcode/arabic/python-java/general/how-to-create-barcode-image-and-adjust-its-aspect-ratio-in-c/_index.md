@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: تعلم كيفية إنشاء صورة باركود في C# واكتشف كيفية ضبط نسبة العرض إلى الارتفاع
   لباركود DataBar المكدس متعدد الاتجاهات.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

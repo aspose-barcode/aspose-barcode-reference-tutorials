@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Skapa streckkod‑PNG snabbt med den här guiden. Lär dig hur du genererar
   en streckkodsbild med Aspose.BarCode och skapar en planet‑streckkod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Tạo mã vạch databar 4 cột trong C# nhanh chóng với Aspose.BarCode. Tìm
   hiểu cách cấu hình cột, hàng và lưu ảnh PNG trong hướng dẫn ngắn gọn này.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

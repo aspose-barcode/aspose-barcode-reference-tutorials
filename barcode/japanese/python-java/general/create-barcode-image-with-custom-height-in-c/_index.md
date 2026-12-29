@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: C#でバーコード画像を作成し、BarcodeGenerator APIを使用して高さを調整する方法を学びます。カスタムバーコードの高さとバーの高さを変更するステップバイステップガイド。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

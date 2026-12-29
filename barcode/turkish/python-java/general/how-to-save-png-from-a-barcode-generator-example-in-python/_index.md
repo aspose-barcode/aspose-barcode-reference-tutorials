@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Bir barkod oluşturucu örneğiyle PNG kaydetmeyi öğrenin. En‑boy oranını
   ayarlayın, DataBar oluşturun ve barkod görüntüsünü adım adım dışa aktarın.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Créez un code‑barres Planet en C# rapidement — apprenez comment générer
   un code‑barres Planet avec des réglages de hauteur personnalisés en utilisant Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: PythonでAspose.Barcodeを使用してバーコードPNGを作成します。データからバーコードを生成し、サイズを設定し、数分でバーコード画像を保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

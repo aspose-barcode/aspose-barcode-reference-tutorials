@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Tampilkan nama produk dan pelajari cara mendapatkan versi, cetak nomor
   versi, serta tampilkan tanggal rilis dengan pustaka barcode Python dalam hitungan
   menit.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

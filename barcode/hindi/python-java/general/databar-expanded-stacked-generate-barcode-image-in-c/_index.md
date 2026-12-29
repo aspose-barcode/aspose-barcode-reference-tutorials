@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: डेटाबार ने C# में विस्तारित स्टैक्ड बारकोड जेनरेशन जोड़ा। जानिए कैसे
   बारकोड इमेज बनाएं, और डेटा बार लेआउट्स के लिए कॉलम और रो सेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

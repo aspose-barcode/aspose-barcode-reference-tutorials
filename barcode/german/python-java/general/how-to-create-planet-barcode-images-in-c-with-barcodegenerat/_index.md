@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Erfahren Sie, wie Sie schnell einen Planet‑Barcode in C# erstellen. Dieser
   Leitfaden behandelt gefüllte und leere Planet‑Barcodes, X‑Dimensionseinstellungen
   und den Bildexport.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

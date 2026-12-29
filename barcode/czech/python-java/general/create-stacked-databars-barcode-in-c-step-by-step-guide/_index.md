@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Rychle vytvořte vrstvený databars čárový kód v C#. Naučte se nastavit
   XDimension, upravit poměr stran a exportovat PNG obrázky pomocí generátoru čárových
   kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

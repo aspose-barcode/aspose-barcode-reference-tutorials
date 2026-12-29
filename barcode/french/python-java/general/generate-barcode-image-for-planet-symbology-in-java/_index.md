@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Générez une image de code‑barres pour la symbologie Planet en utilisant
   Java. Apprenez à créer un code‑barres Planet avec des dimensions de code‑barres
   personnalisées et des barres vides.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

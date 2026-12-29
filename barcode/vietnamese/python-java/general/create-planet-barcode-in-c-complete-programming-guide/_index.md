@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Tạo mã vạch hành tinh bằng C# và tìm hiểu cách thiết lập kích thước mã
   vạch để đạt kích thước hoàn hảo. Ví dụ mã nguồn từng bước với các thanh đầy và trống.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

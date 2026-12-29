@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Δημιουργήστε εικόνες ταχυδρομικών barcode και μάθετε πώς να αλλάξετε
   το ύψος του barcode σε C#. Οδηγός βήμα‑βήμα με πλήρη κώδικα και συμβουλές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

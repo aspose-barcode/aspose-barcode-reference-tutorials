@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Tìm hiểu cách tạo hình ảnh mã vạch bưu chính trong C# với Aspose.BarCode
   – tạo mã vạch Planet và RM4SCC, kiểm soát các thanh đã tô và lưu dưới dạng file
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

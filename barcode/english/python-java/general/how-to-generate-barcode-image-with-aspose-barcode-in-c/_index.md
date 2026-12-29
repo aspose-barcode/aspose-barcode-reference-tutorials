@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: How to generate barcode image using Aspose.BarCode in C#. Learn GS1‑compliant
   DataBar Expanded creation, toggle encoding, and handle errors.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

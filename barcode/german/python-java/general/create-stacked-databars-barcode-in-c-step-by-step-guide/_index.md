@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Erstellen Sie schnell einen gestapelten Databarcode in C#. Lernen Sie,
   XDimension einzustellen, das Seitenverhältnis anzupassen und PNG‑Bilder mit einem
   Barcode‑Generator zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: बारकोड जेनरेटर उदाहरण जो दिखाता है कि ऊँचाई कैसे बदलें, डेटा बार ओम्नी‑डायरेक्शनल
   बनाएं, और C# इमेज आउटपुट के लिए बारकोड आयाम समायोजित करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

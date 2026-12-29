@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 如何在 C# 中使用 Aspose.BarCode 產生條碼圖像。了解符合 GS1 標準的 DataBar Expanded 建立、切換編碼以及處理錯誤。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Δημιουργήστε κωδικό databar expanded σε Java με το Aspose.BarCode. Μάθετε
   πώς να δημιουργείτε databar, να ορίζετε σειρές και να εξάγετε την εικόνα του barcode
   σε μορφή PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

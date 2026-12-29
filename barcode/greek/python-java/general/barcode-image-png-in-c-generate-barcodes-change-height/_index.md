@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Εικόνα barcode PNG σε C# – μάθετε πώς να δημιουργείτε ταχυδρομικούς κωδικούς,
   να δημιουργείτε έναν κωδικό Planet και να αλλάζετε το ύψος του barcode με έναν απλό
   γεννήτρια.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

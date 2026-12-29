@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: สร้างบาร์โค้ดดาวเคราะห์เป็นไฟล์ PNG ด้วย C# อย่างรวดเร็ว เรียนรู้วิธีสร้างภาพบาร์โค้ดดาวเคราะห์โดยใช้
   Aspose.BarCode พร้อมบาร์ที่เต็มและบาร์ที่ว่าง
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

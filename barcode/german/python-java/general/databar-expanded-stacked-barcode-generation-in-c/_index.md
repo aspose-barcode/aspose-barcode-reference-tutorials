@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Erfahren Sie, wie Sie einen Databar Expanded Stacked‑Barcode erstellen
   und ein Barcode‑Bild in C# generieren. Diese Schritt‑für‑Schritt‑Anleitung zeigt,
   wie Sie Zeilen und Spalten mit BarcodeGenerator festlegen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

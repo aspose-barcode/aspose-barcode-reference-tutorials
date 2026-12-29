@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: إنشاء باركود كوكب بصيغة PNG باستخدام بايثون في دقائق. يوضح هذا الدليل
   كيفية توليد باركود كوكب، وتحديد الأبعاد، وحفظه كملف PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

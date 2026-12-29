@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Создавайте изображение штрихкода планеты быстро с помощью C#. Узнайте,
   как генерировать почтовый штрихкод и как сохранять изображение штрихкода в формате
   PNG с использованием Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

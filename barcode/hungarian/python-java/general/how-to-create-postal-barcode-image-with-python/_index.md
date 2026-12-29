@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Készíts postai vonalkód képet Pythonban az Aspose.BarCode segítségével.
   Tanulja meg, hogyan generáljon vonalkód PNG-t, állítsa be a méreteket, és ágyazzon
   be adatokat gyorsan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: C#でrm4sccバーコードを作成する方法と、カスタム高さで郵便バーコードを生成する方法を学びましょう。Planetバーコードのステップバイステップコードが含まれています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

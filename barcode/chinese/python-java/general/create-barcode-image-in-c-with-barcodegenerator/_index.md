@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 使用 BarCodeGenerator 在 C# 中创建条形码图像。了解如何生成 DataBar、控制条形码图像尺寸，以及高效创建多个条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

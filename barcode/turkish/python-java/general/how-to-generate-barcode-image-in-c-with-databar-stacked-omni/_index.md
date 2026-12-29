@@ -4,7 +4,7 @@ date: 2026-09-26
 description: C#'ta DataBar Stacked Omni‑Directional formatını kullanarak barkod resmi
   nasıl oluşturulur öğrenin. Adım adım rehber, en‑boy oranı ayarlarını ve PNG dışa
   aktarmayı kapsar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

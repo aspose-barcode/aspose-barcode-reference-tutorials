@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Dowiedz się, jak stworzyć kod kreskowy pocztowy w Pythonie przy użyciu
   formatu RM4SCC. Ten samouczek obejmuje wymiar X, wysokość kreski oraz zapisywanie
   obrazu jako PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

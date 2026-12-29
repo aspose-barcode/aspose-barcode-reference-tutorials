@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Exempel på streckkodsgenerator som visar hur man ställer in dimensioner
   och genererar en DataBar Stacked Omni‑Directional‑streckkodsbild i C#. Lär dig snabbt
   streckkodskodningstyper.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

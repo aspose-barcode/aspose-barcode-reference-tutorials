@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: 바코드 생성기 튜토리얼로, 바코드 PNG 생성, 바코드 크기 변경, 그리고 파이썬에서 단계별 코드로 플래닛 바코드 만들기를
   보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

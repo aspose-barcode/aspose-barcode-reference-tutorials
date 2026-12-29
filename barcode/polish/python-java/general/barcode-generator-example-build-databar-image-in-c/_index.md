@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Przykład generatora kodów kreskowych pokazujący, jak ustawić wymiary
   i wygenerować obraz kodu DataBar Stacked Omni‑Directional w C#. Szybko poznaj typy
   kodowania kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

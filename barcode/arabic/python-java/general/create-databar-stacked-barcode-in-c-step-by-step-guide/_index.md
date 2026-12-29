@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: أنشئ شريط بيانات مكدس كود شريطي في C# بسرعة. تعلم كيفية ضبط البُعد X،
   وضبط نسبة العرض إلى الارتفاع، وتصدير ملفات PNG باستخدام مولد DataBar Stacked Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

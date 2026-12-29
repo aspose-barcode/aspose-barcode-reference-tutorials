@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Pelajari cara membuat gambar barcode di C# dan sesuaikan tinggi, lebar,
   serta formatnya untuk menghasilkan file PNG barcode dengan cepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

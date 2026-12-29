@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Przykład generatora kodów kreskowych w C# pokazujący, jak ustawić szerokość,
   jak zmienić wysokość i jak wygenerować obraz kodu kreskowego. Postępuj zgodnie z
   instrukcjami krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

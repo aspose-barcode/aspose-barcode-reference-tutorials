@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Tìm hiểu cách tạo hình ảnh mã vạch, thay đổi kích thước mã vạch và tạo
   mã vạch bưu chính bằng Aspose.Barcode. Bao gồm cài đặt độ rộng mô-đun mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Aspose.BarCode के साथ C# में जल्दी से 4‑कॉलम डेटाबार बारकोड बनाएं। इस
   संक्षिप्त गाइड में कॉलम, रो को कैसे कॉन्फ़िगर करें और PNG इमेजेस को कैसे सहेजें,
   सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

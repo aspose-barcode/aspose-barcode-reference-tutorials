@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Il tutorial del generatore di codici a barre QR bytes mostra come codificare
   dati byte grezzi e personalizzare le dimensioni del codice QR usando Aspose.BarCode
   in C#. Impara passo passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

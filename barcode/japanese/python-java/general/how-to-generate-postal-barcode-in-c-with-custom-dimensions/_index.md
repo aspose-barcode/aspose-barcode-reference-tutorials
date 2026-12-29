@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: C# のバーコード生成ライブラリを使用して、郵便バーコードの生成方法とバーの高さ、X 次元、画像形式の制御方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

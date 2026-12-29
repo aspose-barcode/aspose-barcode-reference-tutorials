@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Streckkodbild PNG i C# – lär dig hur du genererar poststreckkoder, skapar
   en Planet‑streckkod och ändrar streckkodens höjd med en enkel generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

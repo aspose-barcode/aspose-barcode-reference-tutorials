@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Pelajari cara membuat gambar kode batang di C# dan temukan cara menyesuaikan
   rasio aspek untuk kode batang DataBar stacked omni‑directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

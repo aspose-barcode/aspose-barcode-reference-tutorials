@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: 快速使用本指南建立條碼 PNG。了解如何使用 Aspose.BarCode 產生條碼圖像以及產生 Planet 條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: يُظهر دليل مولد الباركود QR للبايتات كيفية ترميز بيانات البايت الخام
   وتخصيص حجم رمز QR باستخدام Aspose.BarCode في C#. تعلم خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

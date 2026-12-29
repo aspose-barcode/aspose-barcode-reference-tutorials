@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Μάθετε πώς να ρυθμίσετε το ύψος των γραμμών του barcode σε έναν δημιουργό
   barcode DataBar Omni‑Directional. Ο κώδικας βήμα‑προς‑βήμα δείχνει τη ρύθμιση του
   ύψους σε 30 px και 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

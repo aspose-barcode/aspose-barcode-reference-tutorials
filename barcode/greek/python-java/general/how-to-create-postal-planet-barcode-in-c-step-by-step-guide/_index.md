@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Μάθετε πώς να δημιουργείτε εικόνες γραμμωτού κώδικα Postal Planet σε
   C# με γεμιστές και κενές γραμμές. Ακολουθήστε αυτό το πλήρες παράδειγμα χρησιμοποιώντας
   το BarcodeGenerator και τις ρυθμίσεις X‑διάστασης.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

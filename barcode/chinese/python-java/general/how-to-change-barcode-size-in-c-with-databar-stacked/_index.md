@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: 如何在 C# 中使用 DataBar Stacked Omni‑Directional 生成器更改条码尺寸。了解如何为 PNG 输出设置
   X 维度和纵横比。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

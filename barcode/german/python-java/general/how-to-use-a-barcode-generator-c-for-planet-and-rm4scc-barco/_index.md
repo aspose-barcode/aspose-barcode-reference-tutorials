@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Erfahren Sie, wie Sie die Barcode‑Höhe mit einem Barcode‑Generator in
   C# einstellen und Planet‑Barcode‑Bilder erzeugen. Vollständige Schritt‑für‑Schritt‑Anleitung
   mit vollständigem Code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

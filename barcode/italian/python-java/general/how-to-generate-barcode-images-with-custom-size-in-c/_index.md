@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Come generare rapidamente un codice a barre e imparare a modificare le
   dimensioni del codice a barre durante l'esportazione dell'immagine in PNG usando
   Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

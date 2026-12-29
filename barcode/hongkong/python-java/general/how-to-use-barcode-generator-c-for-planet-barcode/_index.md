@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: 條碼產生器 C# 指南示範如何產生 Planet 條碼，並只需幾行程式碼即可將條碼圖像匯出為 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

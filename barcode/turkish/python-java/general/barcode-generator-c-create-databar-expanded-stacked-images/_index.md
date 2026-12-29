@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Barkod Oluşturucu C# öğreticisi, barkod görüntüsü oluşturmayı, sütunları
   ayarlamayı, satırları ayarlamayı ve sadece birkaç satır kodla Databar barkodu yaratmayı
   gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

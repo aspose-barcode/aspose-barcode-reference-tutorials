@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Cara menghasilkan barcode di C# dengan cepat. Pelajari cara membuat barcode
   kosong dan menyesuaikan lebar bar untuk barcode pos yang jelas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

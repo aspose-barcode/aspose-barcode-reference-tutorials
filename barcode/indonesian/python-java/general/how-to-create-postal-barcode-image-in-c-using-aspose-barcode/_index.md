@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Buat gambar kode batang pos di C# dengan Aspose.BarCode. Pelajari cara
   menghasilkan kode batang Planet dan RM4SCC, sesuaikan batang yang terisi, dan simpan
   file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

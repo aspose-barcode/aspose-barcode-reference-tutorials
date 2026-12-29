@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Learn how to generate postal barcode in C# and control bar height, X
   dimension, and image format using the barcode generator C# library.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

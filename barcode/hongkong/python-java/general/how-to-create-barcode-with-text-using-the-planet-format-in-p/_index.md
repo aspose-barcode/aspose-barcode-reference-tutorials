@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 學習如何在 Python 中建立帶文字的條碼並產生 Planet 條碼——一步一步的教學，提供高解析度 PNG 輸出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

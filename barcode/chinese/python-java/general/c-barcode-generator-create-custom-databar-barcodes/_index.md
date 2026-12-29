@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-19
 description: C# 条码生成器教程展示了如何生成 DataBar Expanded Stacked 条码、定制条码尺寸以及配置行和列。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

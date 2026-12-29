@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Készíts planet barcode PNG-t Python segítségével percek alatt. Ez az
   útmutató megmutatja, hogyan generálj planet barcode-ot, állítsd be a méreteket,
   és mentsd PNG formátumban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

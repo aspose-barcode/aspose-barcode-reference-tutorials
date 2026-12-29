@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Tanulja meg, hogyan állíthatja be a vonalkód sávmagasságát egy DataBar
   Omni‑Directional vonalkódgenerátorban. A lépésről‑lépésre bemutatott kód megmutatja,
   hogyan állítható a magasság 30 px és 60 px értékre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

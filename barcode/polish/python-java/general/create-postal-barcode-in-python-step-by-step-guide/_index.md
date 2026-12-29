@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Szybko twórz kod pocztowy w Pythonie. Dowiedz się, jak wygenerować obraz
   kodu kreskowego z ciągu znaków przy użyciu symbologii RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

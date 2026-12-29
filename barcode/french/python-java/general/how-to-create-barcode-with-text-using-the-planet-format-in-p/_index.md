@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Apprenez à créer un code‑barres avec du texte et à générer un code‑barres
   planétaire en Python — guide étape par étape pour une sortie PNG haute résolution.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

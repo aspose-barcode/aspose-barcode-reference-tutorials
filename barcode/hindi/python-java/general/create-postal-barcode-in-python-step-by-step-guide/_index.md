@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Python के साथ तेज़ी से पोस्टल बारकोड बनाएं। RM4SCC सिम्बोलॉजी का उपयोग
   करके स्ट्रिंग से बारकोड इमेज कैसे जेनरेट करें, सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

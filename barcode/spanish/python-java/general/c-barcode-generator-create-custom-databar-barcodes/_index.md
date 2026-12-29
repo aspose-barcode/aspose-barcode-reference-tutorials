@@ -4,7 +4,7 @@ date: 2026-08-19
 description: El tutorial del generador de códigos de barras en C# muestra cómo generar
   códigos de barras DataBar Expanded Stacked, personalizar el tamaño del código de
   barras y configurar filas y columnas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

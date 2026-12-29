@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Узнайте, как создать штрих‑код с текстом и сгенерировать планетарный
   штрих‑код в Python — пошаговое руководство для получения PNG высокого разрешения.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

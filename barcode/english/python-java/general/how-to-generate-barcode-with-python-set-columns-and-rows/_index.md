@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Learn how to generate barcode in Python, set columns, set rows, and save
   the image using a barcode generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

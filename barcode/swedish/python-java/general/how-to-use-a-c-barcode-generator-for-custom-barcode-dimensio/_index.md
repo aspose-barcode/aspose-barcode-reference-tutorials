@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Lär dig hur en C#-streckkodsgenerator kan ändra streckkodens storlek,
   justera dimensioner och generera flera rader i en DataBar Expanded Stacked‑streckkod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

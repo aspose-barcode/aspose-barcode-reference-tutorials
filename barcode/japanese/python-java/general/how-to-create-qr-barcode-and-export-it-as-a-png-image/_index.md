@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C#でQRバーコードを作成し、PNG画像として保存します。QRコードの生成、マイクロQRの生成、そして Aspose.BarCode を使用した
   QR 画像の作成方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

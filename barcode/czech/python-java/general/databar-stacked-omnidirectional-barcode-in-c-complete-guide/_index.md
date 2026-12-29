@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Databar stacked omnidirectional čárový kód v C# tutoriál. Naučte se,
   jak generovat databar, nastavit poměr stran a použít generátor čárových kódů v C#
   pro dokonalé výsledky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

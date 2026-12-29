@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 学习如何使用 Barcode Generator 在 C# 中保存条形码图像，涵盖行星码和 RM4SCC 邮政条码以及常用选项。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

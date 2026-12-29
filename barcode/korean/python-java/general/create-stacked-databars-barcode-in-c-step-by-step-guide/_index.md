@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: C#에서 스택형 데이터바 바코드를 빠르게 생성하세요. XDimension 설정, 종횡비 조정, 바코드 생성기로 PNG 이미지를
   내보내는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

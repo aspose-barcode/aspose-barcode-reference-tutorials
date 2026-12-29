@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Zakoduj znaki nie‑ASCII w kodzie QR i zapisz obraz kodu QR przy użyciu
   prostego kreatora w Pythonie. Postępuj zgodnie z przewodnikiem krok po kroku, korzystając
   z ExtCodetextBuilder i BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

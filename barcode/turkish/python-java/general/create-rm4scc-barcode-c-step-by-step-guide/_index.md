@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Tam bir kod örneğiyle C#’ta RM4SCC barkodu oluşturun ve aynı kütüphaneyi
   kullanarak Planet barkodu nasıl oluşturacağınızı öğrenin. Otomatik ve sabit yükseklik
   seçeneklerini içerir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

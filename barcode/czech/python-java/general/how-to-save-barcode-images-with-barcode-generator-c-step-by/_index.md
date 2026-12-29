@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Naučte se, jak ukládat obrázky čárových kódů v C# pomocí Barcode Generatoru,
   zahrnující planetární a poštovní čárové kódy RM4SCC a běžné možnosti.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

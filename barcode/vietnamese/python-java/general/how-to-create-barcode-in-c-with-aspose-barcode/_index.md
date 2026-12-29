@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Tìm hiểu cách tạo mã vạch trong C# bằng Aspose.BarCode. Hướng dẫn từng
   bước này bao gồm ví dụ về trình tạo mã vạch và chỉ ra cách điều chỉnh chiều cao
   của thanh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

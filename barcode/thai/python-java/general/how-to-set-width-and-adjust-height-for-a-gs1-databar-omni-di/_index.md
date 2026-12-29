@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: วิธีตั้งความกว้างของบาร์โค้ด GS1 DataBar Omni‑Directional และวิธีเปลี่ยนความสูงโดยใช้
   C# ทำตามคู่มือขั้นตอนต่อขั้นตอนพร้อมโค้ดเต็ม
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

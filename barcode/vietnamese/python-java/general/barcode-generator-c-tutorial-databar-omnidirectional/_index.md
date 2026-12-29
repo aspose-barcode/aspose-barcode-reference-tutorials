@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Hướng dẫn tạo mã vạch C# cho thấy cách tạo mã DataBar Omnidirectional,
   thiết lập kích thước X và điều chỉnh chiều cao thanh tính bằng pixel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

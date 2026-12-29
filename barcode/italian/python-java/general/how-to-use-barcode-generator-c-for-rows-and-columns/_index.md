@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: La guida del generatore di codici a barre C# mostra come impostare le
   righe e le colonne quando si creano codici a barre Databar Expanded Stacked in C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

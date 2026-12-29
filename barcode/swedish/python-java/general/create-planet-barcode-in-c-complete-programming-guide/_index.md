@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Skapa planetstreckkod i C# och lär dig hur du ställer in streckkodens
   dimensioner för perfekt storlek. Steg‑för‑steg‑kodexempel med fyllda och tomma staplar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

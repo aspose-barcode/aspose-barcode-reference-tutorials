@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Dowiedz się, jak ustawić wysokość kodu kreskowego przy użyciu generatora
   kodów kreskowych w C# i generować obrazy kodów Planet. Kompletny przewodnik krok
   po kroku z pełnym kodem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: C# में बारकोड बनाना सीखें, बारकोड का आकार कस्टमाइज़ करें, और Aspose.BarCode
   का उपयोग करके बारकोड इमेज को PNG के रूप में सहेजें। पूर्ण चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

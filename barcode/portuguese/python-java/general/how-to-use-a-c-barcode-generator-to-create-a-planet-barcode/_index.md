@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Aprenda a gerar um código de barras Planet com um gerador de códigos
   de barras em C#. Guia passo a passo cobre barras vazias, dimensão X e exportação
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

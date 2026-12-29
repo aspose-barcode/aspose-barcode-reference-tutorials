@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Apprenez à générer des images de codes‑barres en C# et à exporter les
   fichiers de codes‑barres au format PNG en utilisant Aspose.BarCode pour des résultats
   rapides et fiables.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

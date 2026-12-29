@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: '바코드 생성기 예제: 높이 변경 방법, DataBar Omni‑Directional 생성, C# 이미지 출력용 바코드 크기
   조정.'
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

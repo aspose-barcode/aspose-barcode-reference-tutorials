@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: 学习如何在 C# 中创建条形码图像，并了解如何调整 DataBar 堆叠全向条码的宽高比。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Create postal barcode in C# and learn how to set width and change barcode
   height for perfect scanning.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

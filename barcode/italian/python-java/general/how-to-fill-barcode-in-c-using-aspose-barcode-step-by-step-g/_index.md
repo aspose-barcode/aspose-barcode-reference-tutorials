@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Come generare barcode in C# con Aspose.BarCode. Impara a creare codici
   a barre postali Planet, a creare varianti di barcode vuote e a personalizzare la
   dimensione X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

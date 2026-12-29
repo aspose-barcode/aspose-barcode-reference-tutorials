@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Aprenda como salvar o código de barras e como definir as dimensões ao
   criar um código de barras Planet com um gerador simples em Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

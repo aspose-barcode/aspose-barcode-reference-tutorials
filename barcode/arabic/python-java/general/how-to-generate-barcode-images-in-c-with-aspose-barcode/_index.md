@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: كيفية إنشاء الباركود في C# بسرعة. تعلم كيفية إنشاء باركود فارغ وتخصيص
   عرض الخطوط للحصول على باركود بريدي واضح.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

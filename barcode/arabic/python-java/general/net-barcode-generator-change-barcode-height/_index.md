@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: تعلم كيفية إنشاء صور الباركود باستخدام مولد باركود .net وتغيير ارتفاع
   الباركود بسهولة لرموز GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Generate postal barcode in C# using the Planet format. This planet barcode
   example shows how to set barcode width and save both filled and empty bars.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

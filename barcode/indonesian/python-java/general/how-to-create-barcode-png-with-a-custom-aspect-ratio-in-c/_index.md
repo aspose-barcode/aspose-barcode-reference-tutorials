@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Buat PNG barcode dalam C# dan pelajari cara mengatur rasio aspek 15 untuk
   barcode DataBar omnidirectional yang ditumpuk.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

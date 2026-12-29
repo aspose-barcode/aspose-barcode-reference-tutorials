@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: C# में पोस्टल बारकोड इमेज बनाएं और एक संक्षिप्त बारकोड जेनरेटर उदाहरण
   C# ट्यूटोरियल के साथ बारकोड की ऊँचाई बदलना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

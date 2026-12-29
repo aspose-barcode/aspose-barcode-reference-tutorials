@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Tanulja meg, hogyan méretezheti át a vonalkód képeket egy C# vonalkód-generátor
   példával, a vonalmagasságot 30 px‑ről 60 px‑re állítva, mindössze néhány kódsorral.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

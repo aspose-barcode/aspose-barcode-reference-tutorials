@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: バーコードライブラリから製品名、バージョン、アセンブリ バージョン、リリース日などの情報を表示する方法を学びましょう。Python 開発者向けのクイックガイドです。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

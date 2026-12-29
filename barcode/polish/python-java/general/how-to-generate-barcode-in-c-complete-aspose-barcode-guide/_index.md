@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Jak szybko generować kod kreskowy przy użyciu Aspose.BarCode dla C#.
   Dowiedz się, jak tworzyć kod kreskowy za pomocą Aspose, dostosowywać proporcje i
   zapisywać pliki PNG w ciągu kilku minut.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

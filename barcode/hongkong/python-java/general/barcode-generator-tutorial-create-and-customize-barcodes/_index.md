@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 條碼產生器教學，示範如何自訂條碼外觀及匯出條碼圖像。學習使用 Aspose 從文字產生條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: تعلم كيفية إنشاء باركود QR، توليد صورة رمز QR، وتمكين ترميز ECI في C#.
   دليل خطوة بخطوة مع الشيفرة المصدرية الكاملة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

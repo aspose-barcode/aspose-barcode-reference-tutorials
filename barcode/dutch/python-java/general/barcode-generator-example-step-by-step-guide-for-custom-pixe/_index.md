@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Barcodegenerator‑voorbeeld dat laat zien hoe je een barcode genereert
   met precieze pixelgrootte. Leer hoe je de modulebreedte, balkhoogte instelt en Planet‑barcodes
   maakt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

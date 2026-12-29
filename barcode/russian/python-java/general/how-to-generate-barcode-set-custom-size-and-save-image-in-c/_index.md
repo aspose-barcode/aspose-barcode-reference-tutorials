@@ -4,7 +4,7 @@ date: 2026-09-13
 description: Узнайте, как генерировать штрих‑код в C#, настраивать размер штрих‑кода
   и сохранять изображение штрих‑кода в формате PNG с помощью Aspose.BarCode. Полное
   пошаговое руководство.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

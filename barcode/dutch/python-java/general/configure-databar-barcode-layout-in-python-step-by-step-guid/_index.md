@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Configureer de Databar-barcode-indeling snel in Python. Leer kolommen
   en rijen instellen en afbeeldingen opslaan met de barcode-generatorbibliotheek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

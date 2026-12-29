@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Δημιουργήστε γρήγορα εικόνα barcode πλανήτη. Μάθετε πώς να δημιουργήσετε
   barcode πλανήτη με C# και να προσαρμόσετε γεμάτες ή κενές γραμμές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

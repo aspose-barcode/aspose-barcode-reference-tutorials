@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Δημιουργήστε εικόνα barcode σε C# χρησιμοποιώντας έναν δημιουργό barcode,
   ελέγξτε το μέγεθος των εικονοστοιχείων του barcode και προσαρμόστε το ύψος του barcode
   για προσαρμοσμένες διαστάσεις barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

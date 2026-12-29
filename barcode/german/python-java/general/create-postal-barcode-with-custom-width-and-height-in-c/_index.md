@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Erstellen Sie einen Post-Barcode in C# und lernen Sie, wie Sie die Breite
   festlegen und die Höhe des Barcodes ändern, um ein perfektes Scannen zu ermöglichen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

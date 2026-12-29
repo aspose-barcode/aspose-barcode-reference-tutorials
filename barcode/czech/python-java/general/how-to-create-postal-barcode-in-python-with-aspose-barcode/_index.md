@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Naučte se, jak vytvořit poštovní čárový kód v Pythonu pomocí Aspose.BarCode.
   Tento příklad generátoru čárových kódů ukazuje, jak vygenerovat čárový kód a jak
   jej uložit jako PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

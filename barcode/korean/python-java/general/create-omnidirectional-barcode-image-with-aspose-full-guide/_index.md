@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Aspose.BarCode를 사용하여 전방위 바코드 이미지를 생성합니다. Aspose로 바코드를 생성하고, 종횡비를 조정하며,
   PNG 파일로 저장하는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

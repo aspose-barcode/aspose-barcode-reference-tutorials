@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: C# kullanarak bir barkod oluşturucu ile posta barkodu oluşturmayı, boyutunu
   özelleştirmeyi ve sonucu PNG görüntüsü olarak kaydetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

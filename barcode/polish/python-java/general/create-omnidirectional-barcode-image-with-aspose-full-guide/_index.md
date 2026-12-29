@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Utwórz wszechkierunkowy obraz kodu kreskowego przy użyciu Aspose.BarCode.
   Dowiedz się, jak generować kod kreskowy za pomocą Aspose, dostosować proporcje obrazu
   i zapisywać pliki PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

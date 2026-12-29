@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C#'ta barkod oluşturucu örneği, gezegen barkodu oluşturmayı ve barkod
   görüntüsü yaratmayı gösterir. Bu adım adım rehberi izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

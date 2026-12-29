@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: เรียนรู้การสร้างบาร์โค้ดด้วย Aspose ผ่านคู่มือขั้นตอนต่อขั้นตอนเพื่อปรับขนาดบาร์โค้ด
   ตั้งค่าความกว้างโมดูล และปรับมิติของบาร์โค้ดให้ได้ผลลัพธ์ที่สมบูรณ์แบบ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

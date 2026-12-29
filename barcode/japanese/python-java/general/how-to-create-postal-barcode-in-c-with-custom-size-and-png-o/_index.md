@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: バーコードジェネレーターを使用してC#で郵便バーコードを作成し、サイズをカスタマイズして、結果をPNG画像として保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

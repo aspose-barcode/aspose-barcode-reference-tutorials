@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Utwórz obraz kodu kreskowego w C# za pomocą tego przewodnika krok po
   kroku. Dowiedz się, jak generować kod kreskowy, dostosować wysokość kodu w pikselach
   oraz efektywnie tworzyć wiele kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Maak postbarcode‑afbeeldingen in C# en leer hoe je de barcodehoogte kunt
   aanpassen met een beknopt barcode‑generator voorbeeld C#‑tutorial.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

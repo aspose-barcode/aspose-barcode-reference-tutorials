@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Wie man die Breite eines GS1 DataBar Omni‑Directional Barcodes festlegt
   und die Höhe mit C# ändert. Folgen Sie einer Schritt‑für‑Schritt‑Anleitung mit vollständigem
   Code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

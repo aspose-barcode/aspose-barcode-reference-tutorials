@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Python’da RM4SCC formatını kullanarak posta barkodu oluşturmayı öğrenin.
   Bu öğreticide X boyutu, çubuk yüksekliği ve görüntünün PNG olarak kaydedilmesi ele
   alınmaktadır.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

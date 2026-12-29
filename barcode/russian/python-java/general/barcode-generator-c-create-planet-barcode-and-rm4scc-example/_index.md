@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Учебник по генерации штрихкодов на C#, показывающий, как создать штрихкод
   Planet с помощью Aspose.BarCode, установить X‑размер и сохранить в виде PNG‑изображений.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

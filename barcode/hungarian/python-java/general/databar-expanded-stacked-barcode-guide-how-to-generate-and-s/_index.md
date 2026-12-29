@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Databar kiterjesztett rétegezett vonalkód útmutató – tanulja meg, hogyan
   generáljon vonalkódot, állítsa be a méreteket, hozza létre a databar vonalkódot,
   és néhány lépésben konfigurálja a vonalkód méretét.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Erstellen Sie ein Barcode‑Bild in C# mit Aspose.BarCode in wenigen Minuten.
   Dieses Schritt‑für‑Schritt‑Beispiel für einen Barcode‑Generator in C# zeigt, wie
   man Seitenverhältnisse festlegt und PNG‑Dateien speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

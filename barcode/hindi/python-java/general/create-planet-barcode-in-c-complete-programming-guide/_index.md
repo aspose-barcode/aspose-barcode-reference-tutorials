@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: C# में प्लैनेट बारकोड बनाएं और परिपूर्ण आकार के लिए बारकोड आयाम कैसे
   सेट करें, सीखें। भरे और खाली बारों के साथ चरण‑दर‑चरण कोड उदाहरण।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

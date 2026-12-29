@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: إنشاء صورة باركود باستخدام مولد باركود C# وتعلم كيفية إنشاء عدة باركودات
   بنسب أبعاد مخصصة في دقائق.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

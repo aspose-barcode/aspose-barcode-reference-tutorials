@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Samouczek kodu kreskowego Databar Stacked Omnidirectional w C#. Dowiedz
   się, jak generować Databar, ustawiać proporcje i używać generatora kodów kreskowych
   w C# dla perfekcyjnych rezultatów.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

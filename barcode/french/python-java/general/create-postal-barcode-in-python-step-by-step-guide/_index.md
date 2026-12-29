@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Créez rapidement un code‑barres postal avec Python. Apprenez à générer
   une image de code‑barres à partir d’une chaîne en utilisant la symbologie RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

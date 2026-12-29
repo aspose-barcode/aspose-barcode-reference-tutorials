@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-18
 description: バーコードジェネレータの例を使って PNG の保存方法を学びましょう。アスペクト比を調整し、DataBar を生成し、ステップバイステップでバーコード画像をエクスポートします。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

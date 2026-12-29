@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Erstellen Sie einen Planet‑Barcode in C# mit gefüllten und leeren Balken
   – Schritt‑für‑Schritt‑Anleitung mit Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

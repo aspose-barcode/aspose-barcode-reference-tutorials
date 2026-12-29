@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Comment créer un code-barres en C# avec un tutoriel de générateur de
   code-barres. Apprenez à générer du code C# pour les codes-barres, à définir une
   hauteur de code-barres personnalisée et à modifier facilement la hauteur du code-barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

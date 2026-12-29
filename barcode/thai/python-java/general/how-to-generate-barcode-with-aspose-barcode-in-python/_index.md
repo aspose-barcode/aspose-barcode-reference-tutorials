@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: วิธีสร้างบาร์โค้ดด้วย Aspose.BarCode ใน Python – เรียนรู้วิธีตั้งค่าขนาด,
   เปลี่ยนสีพื้น, และบันทึกภาพ PNG ในเวลาไม่กี่นาที.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

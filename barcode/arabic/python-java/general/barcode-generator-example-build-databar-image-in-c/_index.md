@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: مثال على مولد الباركود يوضح كيفية ضبط الأبعاد وإنشاء صورة باركود DataBar
   Stacked Omni‑Directional باستخدام C#. تعلم أنواع ترميز الباركود بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Создайте почтовый штрих‑код на C# и узнайте, как задать ширину и изменить
   высоту штрих‑кода для идеального сканирования.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

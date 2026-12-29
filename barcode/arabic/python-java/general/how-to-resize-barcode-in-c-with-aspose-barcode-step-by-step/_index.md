@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: كيفية تغيير حجم الباركود في C# باستخدام Aspose.BarCode. تعلم إنشاء رمز
   باركود باستخدام C#، تخصيص الحجم، وتصدير صورة الباركود بكفاءة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

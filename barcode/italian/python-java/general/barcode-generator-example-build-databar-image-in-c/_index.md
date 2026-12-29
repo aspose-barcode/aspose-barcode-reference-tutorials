@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Esempio di generatore di codici a barre che mostra come impostare le
   dimensioni e generare un'immagine di codice a barre DataBar Stacked Omni‑Directional
   in C#. Impara rapidamente i tipi di codifica dei codici a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

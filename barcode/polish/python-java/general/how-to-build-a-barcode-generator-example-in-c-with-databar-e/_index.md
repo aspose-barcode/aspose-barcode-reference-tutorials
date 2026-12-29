@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: przykład generatora kodów kreskowych w C# pokazujący, jak generować kody
   kreskowe w C# przy użyciu Aspose.BarCode dla układów kolumnowych i wierszowych
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

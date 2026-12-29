@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Příklad generátoru čárových kódů, který ukazuje, jak vytvořit čárový
   kód Planet a jak nastavit výšku čárového kódu pomocí Pythonu. Postupujte podle průvodce
   krok za krokem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

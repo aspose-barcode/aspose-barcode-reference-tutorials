@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C# में Mailmark बारकोड के आयाम सेट करना और उन्हें PNG छवियों के रूप में
   सहेजना सीखें। इसमें पूर्ण कोड, व्याख्याएँ और टिप्स शामिल हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

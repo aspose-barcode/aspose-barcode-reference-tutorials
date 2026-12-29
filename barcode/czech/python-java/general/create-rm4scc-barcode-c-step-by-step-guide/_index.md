@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Vytvořte RM4SCC čárový kód v C# s kompletním příkladem kódu a naučte
   se, jak generovat Planet čárový kód pomocí stejné knihovny. Obsahuje možnosti automatické
   i pevné výšky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

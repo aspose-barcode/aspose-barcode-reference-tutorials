@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: C#でスタック型データバーコードをすばやく作成します。XDimensionの設定、アスペクト比の調整、そしてバーコードジェネレータでPNG画像をエクスポートする方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

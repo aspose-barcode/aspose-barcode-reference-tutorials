@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Lär dig hur du skapar utökad kodtext i Python med ExtCodetextBuilder.
   Inkluderar vanlig och ECI‑kodad data, steg‑för‑steg‑kod och bästa‑praxis‑tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

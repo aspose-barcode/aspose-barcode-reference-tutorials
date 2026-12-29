@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Dowiedz się, jak tworzyć obrazy kodów kreskowych pocztowych w C# przy
   użyciu Aspose.BarCode – generuj kody Planet i RM4SCC, kontroluj wypełnione paski
   i zapisuj pliki PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

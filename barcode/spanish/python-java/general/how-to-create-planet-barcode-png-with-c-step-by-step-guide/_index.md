@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Crea códigos de barras planetarios PNG en C# rápidamente. Aprende cómo
   generar imágenes de códigos de barras planetarios usando Aspose.BarCode con barras
   rellenas y vacías.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

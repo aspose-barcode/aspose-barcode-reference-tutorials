@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: วิธีตั้งค่าคอลัมน์สำหรับบาร์โค้ด Databar Expanded Stacked และเรียนรู้วิธีสร้างภาพบาร์โค้ด
   ตั้งค่าแถว และบันทึกไฟล์บาร์โค้ดด้วย C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

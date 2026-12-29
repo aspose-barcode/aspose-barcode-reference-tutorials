@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Genereer postbarcode in C# met het Planet‑formaat. Dit Planet‑barcodevoorbeeld
   laat zien hoe je de barcodebreedte instelt en zowel gevulde als lege staven opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

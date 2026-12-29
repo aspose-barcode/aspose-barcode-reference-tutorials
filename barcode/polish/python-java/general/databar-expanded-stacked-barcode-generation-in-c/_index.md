@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Dowiedz się, jak utworzyć kod kreskowy Databar Expanded Stacked i wygenerować
   obraz kodu kreskowego w C#. Ten przewodnik krok po kroku pokazuje, jak ustawić wiersze
   i kolumny przy użyciu BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

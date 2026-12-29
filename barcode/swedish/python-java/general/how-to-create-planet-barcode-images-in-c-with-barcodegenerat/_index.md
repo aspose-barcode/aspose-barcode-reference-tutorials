@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Lär dig hur du snabbt skapar Planet-streckkod i C#. Den här guiden täcker
   fyllda och tomma Planet-streckkoder, X‑dimensionsinställningar och bildexport.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

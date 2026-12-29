@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Vonalkód kép PNG C#-ban – tanulja meg, hogyan generáljon postai vonalkódokat,
   készítsen Planet vonalkódot, és módosítsa a vonalkód magasságát egy egyszerű generátorral.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Tạo hình ảnh mã vạch bưu chính trong Python bằng Aspose.BarCode. Tìm
   hiểu cách tạo mã vạch PNG, thiết lập kích thước và nhúng dữ liệu nhanh chóng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

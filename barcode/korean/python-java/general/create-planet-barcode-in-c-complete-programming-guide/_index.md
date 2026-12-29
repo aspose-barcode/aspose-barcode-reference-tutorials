@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: C#에서 플래닛 바코드를 만들고 완벽한 크기를 위한 바코드 치수 설정 방법을 배워보세요. 채워진 바와 빈 바가 포함된 단계별
   코드 예제.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

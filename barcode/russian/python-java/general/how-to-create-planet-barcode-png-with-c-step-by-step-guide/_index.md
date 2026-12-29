@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Быстро создавайте PNG‑изображения планетного штрих‑кода на C#. Узнайте,
   как генерировать изображения планетного штрих‑кода с помощью Aspose.BarCode, используя
   заполненные и пустые полосы.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

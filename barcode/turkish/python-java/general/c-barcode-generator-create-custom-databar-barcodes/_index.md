@@ -4,7 +4,7 @@ date: 2026-08-19
 description: C# barkod oluşturucu öğreticisi, DataBar Expanded Stacked barkodları
   nasıl oluşturacağını, barkod boyutunu özelleştirmeyi ve satır ve sütunları yapılandırmayı
   gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

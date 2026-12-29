@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: إنشاء صورة الباركود في C# باستخدام Aspose.BarCode. تعلّم كيفية إنشاء
   Databar، وضبط حجم الباركود المخصص، وتغيير ارتفاع الباركود باستخدام كود بسيط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: 使用 C# 快速產生 Planet 條碼圖像。了解如何生成郵政條碼以及如何使用 Aspose.BarCode 將條碼圖像儲存為 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

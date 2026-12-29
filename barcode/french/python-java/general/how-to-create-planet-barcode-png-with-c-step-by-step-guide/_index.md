@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Créez rapidement un code‑barres Planet au format PNG en C#. Apprenez
   à générer des images de code‑barres Planet à l’aide d’Aspose.BarCode avec des barres
   remplies et vides.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

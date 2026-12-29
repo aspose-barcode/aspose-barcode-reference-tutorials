@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Το σεμινάριο δημιουργίας barcode με C# δείχνει πώς να δημιουργήσετε κωδικούς
   DataBar Expanded Stacked, να προσαρμόσετε το μέγεθος του barcode και να ρυθμίσετε
   γραμμές και στήλες.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

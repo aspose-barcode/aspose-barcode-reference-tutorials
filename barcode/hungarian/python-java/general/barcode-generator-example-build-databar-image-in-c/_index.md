@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Vonalkód-generátor példa, amely bemutatja, hogyan állíthatók be a méretek,
   és hogyan generálható DataBar Stacked Omni‑Directional vonalkód kép C#-ban. Tanulja
   meg gyorsan a vonalkód kódolási típusokat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

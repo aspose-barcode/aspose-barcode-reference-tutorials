@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Skapa poststreckkod i C# snabbt, lär dig hur du sparar streckkodsbilder
   och genererar en Planet‑streckkod med Aspose.Barcode‑biblioteket.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

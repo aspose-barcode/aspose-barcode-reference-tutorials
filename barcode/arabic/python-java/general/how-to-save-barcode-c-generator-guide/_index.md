@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: كيفية حفظ صور الباركود في C# باستخدام فئة BarcodeGenerator – تعلم كيفية
   إنشاء DataBar وتصدير صورة الباركود بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

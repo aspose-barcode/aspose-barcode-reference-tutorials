@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Vonalkód-generátor példa C#-ban, amely bemutatja, hogyan lehet C#-ban
   vonalkódot generálni az Aspose.BarCode használatával oszlop- és sorelrendezésekhez.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: 在 C# 中快速创建行星条形码 PNG。了解如何使用 Aspose.BarCode 生成带有实心和空心条的行星条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

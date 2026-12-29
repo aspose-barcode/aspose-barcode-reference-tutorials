@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Erfahren Sie, wie Sie den Barcode speichern und die Abmessungen festlegen,
   wenn Sie einen Planet‑Barcode mit einem einfachen Python‑Generator erstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

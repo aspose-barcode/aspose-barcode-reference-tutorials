@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: C#でプラネットバーコード画像を素早く作成します。郵便バーコードの生成方法と、Aspose.BarCode を使用してバーコード画像を PNG
   として保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

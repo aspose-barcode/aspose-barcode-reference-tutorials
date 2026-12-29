@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: 使用 C# 创建空的星球条形码，并学习如何使用 Aspose.BarCode 生成邮政条形码。包括一步一步的代码和技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

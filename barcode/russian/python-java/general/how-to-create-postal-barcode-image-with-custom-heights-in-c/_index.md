@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Узнайте, как создать изображение почтового штрихкода в C#. Это руководство
   покажет, как сгенерировать штрихкод Planet и задать высоту штрихкода для пользовательского
   вывода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: barcode generator C# チュートリアルでは、数ステップでバーコードの PNG ファイルを生成し、DataBar バーコードを作成し、バーコードの高さを調整する方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

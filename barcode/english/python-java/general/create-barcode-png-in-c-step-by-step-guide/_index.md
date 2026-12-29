@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Create barcode PNG in C# and learn how to change aspect ratio for DataBar
   images. Follow this complete example with code and tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

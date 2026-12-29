@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Learn how to generate Code 128 barcode and save barcode image using Aspose.BarCode
   in Python – step‑by‑step guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

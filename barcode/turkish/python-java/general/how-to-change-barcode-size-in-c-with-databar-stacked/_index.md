@@ -4,7 +4,7 @@ date: 2026-08-22
 description: C#'ta DataBar Stacked Omni‑Directional üreteci kullanarak barkod boyutunu
   nasıl değiştireceğinizi öğrenin. PNG çıktısı için X‑boyutunu ve en‑boy oranını ayarlamayı
   keşfedin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

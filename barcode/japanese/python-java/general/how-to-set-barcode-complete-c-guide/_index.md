@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: C#でバーコードのパラメータを設定し、バーコード画像を生成する方法。ステップバイステップでDatabarバーコードを作成し、PNGファイルとして保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

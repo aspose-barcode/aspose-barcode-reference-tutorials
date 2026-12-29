@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: 使用 C# 建立 RM4SCC 條碼，提供完整程式碼範例，並學習如何使用相同的函式庫產生 Planet 條碼。包含自動與固定高度選項。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

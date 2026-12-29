@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Dowiedz się, jak zmienić rozmiar obrazów kodów kreskowych przy użyciu
   przykładu generatora kodów kreskowych w C#, dostosowując wysokość kreski z 30 px
   do 60 px w zaledwie kilku linijkach kodu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

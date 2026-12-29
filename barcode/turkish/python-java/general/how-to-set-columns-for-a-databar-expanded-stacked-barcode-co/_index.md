@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Databar Expanded Stacked barkod için sütunları nasıl ayarlayacağınızı
   ve barkod görüntülerini nasıl oluşturacağınızı, satırları nasıl ayarlayacağınızı
   ve C#'ta barkod dosyasını nasıl kaydedeceğinizi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

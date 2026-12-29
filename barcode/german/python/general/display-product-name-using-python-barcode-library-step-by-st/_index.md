@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Produktnamen anzeigen und lernen, wie man die Version abruft, die Versionsnummer
   ausgibt und das Veröffentlichungsdatum mit Pythons Barcode‑Bibliothek in wenigen
   Minuten anzeigt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

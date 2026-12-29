@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Δημιουργήστε ταχυδρομικό barcode σε C# χρησιμοποιώντας τη μορφή Planet.
   Αυτό το παράδειγμα barcode Planet δείχνει πώς να ορίσετε το πλάτος του barcode και
   να αποθηκεύσετε τόσο τις γεμάτες όσο και τις κενές μπάρες.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

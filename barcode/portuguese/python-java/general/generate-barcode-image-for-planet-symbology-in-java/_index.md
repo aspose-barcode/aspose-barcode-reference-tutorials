@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Gere imagem de código de barras para a simbologia Planet usando Java.
   Aprenda a criar código de barras Planet com dimensões personalizadas e barras vazias.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: تعلم كيفية إنشاء صورة الباركود، وتغيير حجم الباركود، وإنشاء باركود بريدي
   باستخدام Aspose.Barcode. يتضمن إعدادات عرض وحدة الباركود.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

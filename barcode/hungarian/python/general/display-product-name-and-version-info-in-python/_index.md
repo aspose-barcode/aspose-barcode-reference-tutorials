@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: A termék nevét jelenítse meg Pythonban, miközben kiírja a kiadási dátumot,
   és a vonalkód könyvtárból lekéri a verzió részleteit.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

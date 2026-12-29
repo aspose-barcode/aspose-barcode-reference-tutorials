@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Come generare rapidamente un codice a barre usando Python. Impara a creare
   un codice a barre dai dati ed esportare l'immagine del codice a barre con una singola
   libreria.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

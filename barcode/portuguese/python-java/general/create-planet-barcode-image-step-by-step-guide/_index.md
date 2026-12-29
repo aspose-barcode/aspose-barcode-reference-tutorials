@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Crie rapidamente uma imagem de código de barras planetário. Aprenda como
   gerar código de barras planetário com C# e personalize barras preenchidas ou vazias.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

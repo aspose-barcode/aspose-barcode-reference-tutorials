@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: เรียนรู้วิธีสร้างบาร์โค้ดใน C# ปรับขนาดบาร์โค้ด และบันทึกภาพบาร์โค้ดเป็น
   PNG ด้วย Aspose.BarCode คู่มือขั้นตอนเต็มรูปแบบ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

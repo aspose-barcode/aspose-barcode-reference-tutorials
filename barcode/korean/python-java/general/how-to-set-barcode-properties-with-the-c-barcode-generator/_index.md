@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: 바코드 생성기를 사용하여 C#에서 바코드를 설정하는 방법. 바코드 모듈 너비를 조정하고, 바코드 이미지를 생성하며, 바코드
   파일을 저장하는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

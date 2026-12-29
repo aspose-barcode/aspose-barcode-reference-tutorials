@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-16
 description: 了解如何設定寬度、如何製作空白條，以及在使用 Aspose.BarCode 產生 Planet 條碼時如何填充條。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

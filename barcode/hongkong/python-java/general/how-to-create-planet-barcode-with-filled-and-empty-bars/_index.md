@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: 使用 Aspose.Barcode 的逐步指南：在 C# 中建立包含實心與空白條的行星條碼
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

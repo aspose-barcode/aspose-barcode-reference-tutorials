@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Tutorial sul generatore di codici a barre che mostra come creare e generare
   un codice a barre Planet con barre vuote usando Python. Segui le istruzioni passo‑passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar rozšířil generování vrstvených čárových kódů v C#. Naučte se,
   jak vytvořit obrázek čárového kódu a nastavit sloupce a řádky pro rozvržení DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

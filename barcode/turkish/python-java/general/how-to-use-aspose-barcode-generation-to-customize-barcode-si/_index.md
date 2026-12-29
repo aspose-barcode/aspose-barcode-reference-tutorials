@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Aspose barkod oluşturmayı adım adım kılavuzla öğrenin; barkod boyutunu
   özelleştirin, modül genişliğini ayarlayın ve mükemmel sonuçlar için barkod ölçülerini
   düzenleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

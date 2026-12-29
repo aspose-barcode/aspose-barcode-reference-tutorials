@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: 在 C# 中如何保存条码——一步步的条码生成器示例。学习生成 Planet 条码、设置尺寸并导出 PNG 图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

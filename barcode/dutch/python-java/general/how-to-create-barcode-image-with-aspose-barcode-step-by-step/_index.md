@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Leer hoe u een barcode‑afbeelding maakt, de barcodegrootte wijzigt en
   een postbarcode genereert met Aspose.Barcode. Bevat instellingen voor de modulebreedte
   van de barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

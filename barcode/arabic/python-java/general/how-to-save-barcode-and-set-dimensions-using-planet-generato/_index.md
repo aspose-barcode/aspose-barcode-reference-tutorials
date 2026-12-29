@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: تعلم كيفية حفظ الباركود وكيفية ضبط الأبعاد عند إنشاء باركود Planet باستخدام
   مولد بايثون بسيط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

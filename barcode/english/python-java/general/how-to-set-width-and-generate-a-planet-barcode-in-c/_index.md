@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Learn how to set width, how to make empty bars, and how to fill bars
   when you generate Planet barcode using Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

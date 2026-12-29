@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: يُظهر دليل توليد الباركود بلغة C# كيفية إنشاء صور الباركود بنسب أبعاد
   مخصصة باستخدام مكتبة Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

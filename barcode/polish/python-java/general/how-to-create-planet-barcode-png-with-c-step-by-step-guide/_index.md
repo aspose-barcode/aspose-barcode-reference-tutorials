@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Szybko utwórz obraz PNG kodu kreskowego planet w C#. Dowiedz się, jak
   generować obrazy kodu kreskowego planet przy użyciu Aspose.BarCode z wypełnionymi
   i pustymi paskami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

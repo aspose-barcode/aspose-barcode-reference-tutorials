@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Hogyan mentse el a vonalkódot C#‑ban egy lépésről‑lépésre útmutatóval
   a vonalkódgenerátor példával. Tanulja meg, hogyan generáljon Planet vonalkódokat,
   állítson be méreteket, és exportáljon PNG képeket.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

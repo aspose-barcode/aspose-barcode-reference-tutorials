@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Průvodce generátorem čárových kódů v C# ukazuje, jak nastavit řádky a
   sloupce při vytváření čárových kódů Databar Expanded Stacked v C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

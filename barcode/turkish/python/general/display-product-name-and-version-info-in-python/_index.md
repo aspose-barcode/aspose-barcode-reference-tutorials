@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Python'da ürün adını gösterirken, yayın tarihini yazdırın ve barkod kütüphanesinden
   sürüm detaylarını alın.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

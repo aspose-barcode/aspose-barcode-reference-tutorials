@@ -4,7 +4,7 @@ date: 2026-11-14
 description: DataBar Omnidirectional barkodları oluşturmayı, X‑boyutunu ayarlamayı
   ve çubuk yüksekliğini piksel cinsinden düzenlemeyi gösteren C# barkod oluşturucu
   öğreticisi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

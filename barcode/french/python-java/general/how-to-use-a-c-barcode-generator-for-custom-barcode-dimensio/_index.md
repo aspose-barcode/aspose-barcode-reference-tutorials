@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Apprenez comment un générateur de codes‑barres C# peut modifier la taille
   du code‑barres, ajuster les dimensions et générer plusieurs lignes dans un code‑barres
   DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

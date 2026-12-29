@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: เรียนรู้วิธีบันทึกภาพบาร์โค้ดใน C# ด้วยตัวอย่างเครื่องสร้างบาร์โค้ด ปรับอัตราส่วนภาพ
   และสร้างบาร์โค้ด DataBar อย่างรวดเร็ว
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

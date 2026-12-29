@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Pelajari cara menghasilkan barcode pos di C# menggunakan Aspere.BarCode.
   Panduan langkah demi langkah ini menunjukkan cara menghasilkan barcode untuk format
   Planet dan RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

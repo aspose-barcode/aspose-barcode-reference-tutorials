@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: 在 C# 中创建条形码 PNG，并学习如何为堆叠式 DataBar 全向条码设置宽高比为 15。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

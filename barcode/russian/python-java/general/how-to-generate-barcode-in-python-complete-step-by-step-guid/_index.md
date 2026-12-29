@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Как быстро генерировать штрих‑код с помощью Python. Узнайте, как создать
   штрих‑код из данных и экспортировать изображение штрих‑кода с помощью одной библиотеки.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

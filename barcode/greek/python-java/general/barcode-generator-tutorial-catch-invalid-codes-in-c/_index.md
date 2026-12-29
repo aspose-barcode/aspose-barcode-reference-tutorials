@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Μάθημα δημιουργίας barcode που δείχνει πώς να δημιουργήσετε εικόνα barcode,
   να επικυρώσετε την είσοδο και να εντοπίσετε εξαιρέσεις μη έγκυρου barcode σε C#
   με το Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

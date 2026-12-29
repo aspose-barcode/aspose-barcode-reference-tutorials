@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: دليل مولد الباركود C# يوضح كيفية تعيين الصفوف وكيفية تعيين الأعمدة عند
   إنشاء باركود Databar Expanded Stacked في C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

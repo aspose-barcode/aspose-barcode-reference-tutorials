@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Cách tạo mã vạch nhanh chóng bằng Aspose.BarCode cho C#. Học cách tạo
   mã vạch với Aspose, điều chỉnh tỷ lệ khung hình và lưu PNG trong vài phút.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

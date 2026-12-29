@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Créez des images de codes‑barres postaux en C# et apprenez à modifier
   la hauteur du code‑barres avec un exemple concis de générateur de codes‑barres –
   tutoriel C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

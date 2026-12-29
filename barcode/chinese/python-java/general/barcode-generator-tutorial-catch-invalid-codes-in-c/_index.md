@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 条形码生成器教程，展示如何使用 Aspose.BarCode 在 C# 中生成条形码图像、验证输入并捕获无效条形码异常。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

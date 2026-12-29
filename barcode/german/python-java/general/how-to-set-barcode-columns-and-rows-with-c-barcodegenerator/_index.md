@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Erfahren Sie, wie Sie Barcode‑Spalten in C# mit BarcodeGenerator festlegen
   und außerdem Barcode‑Zeilen für DataBar Expanded Stacked‑Barcodes setzen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

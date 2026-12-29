@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Maak een omnidirectionele databar met Python en leer hoe je een barcode‑afbeelding
   maakt met Python met behulp van Aspose.BarCode. Volg de stap‑voor‑stap‑handleiding
   voor een complete oplossing.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Készítsen gyorsan rétegezett adatcsíkokból álló vonalkódot C#-ban. Tanulja
   meg beállítani az XDimension-t, módosítani az oldalarányt, és PNG képeket exportálni
   egy vonalkód-generátorral.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-18
 description: 學習如何使用條碼產生器範例儲存 PNG。調整長寬比、產生 DataBar，並一步一步匯出條碼圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

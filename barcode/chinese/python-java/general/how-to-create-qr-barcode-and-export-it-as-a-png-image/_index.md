@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: 在 C# 中创建 QR 条码并将其保存为 PNG 图像。了解如何生成 QR、生成微型 QR，以及使用 Aspose.BarCode 创建
   QR 图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

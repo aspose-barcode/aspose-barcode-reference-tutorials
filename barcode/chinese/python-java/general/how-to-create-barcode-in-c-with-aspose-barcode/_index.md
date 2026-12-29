@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: 学习如何使用 Aspose.BarCode 在 C# 中创建条形码。本分步指南包含条形码生成器示例，并展示如何调整条码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

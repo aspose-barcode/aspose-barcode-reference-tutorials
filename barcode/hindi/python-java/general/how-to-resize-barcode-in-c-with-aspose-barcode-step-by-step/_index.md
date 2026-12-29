@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Aspose.BarCode का उपयोग करके C# में बारकोड का आकार कैसे बदलें। C# कोड
   से बारकोड बनाना सीखें, आकार को कस्टमाइज़ करें, और बारकोड इमेज को प्रभावी ढंग से
   एक्सपोर्ट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

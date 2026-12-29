@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Aspose.BarCode के साथ C# में पोस्टल बारकोड इमेज बनाना सीखें – प्लैनेट
   और RM4SCC बारकोड जेनरेट करें, भरे हुए बार को नियंत्रित करें, और PNG फ़ाइलें सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

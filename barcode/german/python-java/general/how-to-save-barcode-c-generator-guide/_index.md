@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Wie man Barcode‑Bilder in C# mit der BarcodeGenerator‑Klasse speichert
   – lernen Sie, DataBar zu erzeugen und Barcode‑Bilder schnell zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

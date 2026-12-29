@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Lär dig hur du skapar poststreckkod i Python med Aspose.BarCode. Detta
   exempel på streckkodsgenerator visar hur du genererar streckkod och hur du sparar
   streckkoden som PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Pelajari cara menghasilkan gambar barcode dengan generator barcode .net
   dan dengan mudah mengubah tinggi barcode untuk simbol GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

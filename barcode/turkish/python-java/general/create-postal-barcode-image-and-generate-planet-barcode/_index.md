@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: C#'ta posta barkodu görüntüsü hızlı bir şekilde oluşturun. Özelleştirilebilir
   çubuk stilleriyle planet barkodu ve RM4SCC barkodlarını nasıl oluşturacağınızı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

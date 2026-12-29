@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: बारकोड जेनरेटर C# ट्यूटोरियल जो दिखाता है कि कैसे बारकोड इमेज जेनरेट
   करें, कॉलम सेट करें, रो सेट करें, और कुछ ही कोड लाइनों में डेटाबार बारकोड बनाएं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

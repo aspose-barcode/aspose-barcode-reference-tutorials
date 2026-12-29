@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Create barcode PNG quickly with Python. Learn how to generate databar,
   adjust barcode height, and change barcode settings using sample data.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: C#でバーコード画像PNG – 郵便バーコードの生成方法、Planetバーコードの作成方法、シンプルなジェネレータでバーコードの高さを変更する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

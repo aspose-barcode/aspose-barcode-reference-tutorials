@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: twórz wielokierunkowy kod kreskowy w C# szybko z Aspose.BarCode – dowiedz
   się, jak generować kod kreskowy w C# z regulowaną wysokością kreski i wymiarem X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

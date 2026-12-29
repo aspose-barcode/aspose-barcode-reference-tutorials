@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Узнайте, как задать высоту штрих‑кода с помощью генератора штрих‑кодов
   C# и создавать изображения штрих‑кода Planet. Полное пошаговое руководство с полным
   кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

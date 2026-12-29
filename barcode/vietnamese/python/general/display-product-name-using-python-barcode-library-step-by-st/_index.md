@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Hiển thị tên sản phẩm và học cách lấy phiên bản, in số phiên bản, và
   hiển thị ngày phát hành với thư viện barcode của Python trong vài phút.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

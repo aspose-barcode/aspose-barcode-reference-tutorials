@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: C#'ta RM4SCC barkodu hızlı bir şekilde oluşturun; barkod yüksekliğini
   nasıl ayarlayacağınızı öğrenin ve ayrıca özel boyutlarla Planet barkodu üretin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

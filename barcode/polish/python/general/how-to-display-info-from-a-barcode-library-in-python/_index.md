@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Dowiedz się, jak wyświetlać informacje z biblioteki kodów kreskowych,
   w tym nazwę produktu, wersję, wersję zestawu i datę wydania. Szybki przewodnik dla
   programistów Pythona.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

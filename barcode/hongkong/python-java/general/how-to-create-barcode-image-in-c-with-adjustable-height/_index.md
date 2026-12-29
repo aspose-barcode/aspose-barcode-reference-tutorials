@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: 學習如何在 C# 中建立條碼圖像，並調整其高度、寬度及格式，以快速產生條碼 PNG 檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

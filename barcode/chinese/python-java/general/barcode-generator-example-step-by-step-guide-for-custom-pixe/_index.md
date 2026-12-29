@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 条形码生成器示例，展示如何生成具有精确像素尺寸的条形码。学习设置模块宽度、条码高度并创建 Planet 条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

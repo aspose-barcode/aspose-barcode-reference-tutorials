@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: C#でバーコード画像を作成する方法を学びましょう—バーコードを生成し、列と行を設定し、Aspose.BarCodeを使用してPNGファイルを保存します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

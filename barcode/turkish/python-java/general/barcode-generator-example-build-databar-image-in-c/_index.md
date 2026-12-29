@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Boyutları nasıl ayarlayacağınızı ve C#'ta DataBar Stacked Omni‑Directional
   barkod görüntüsü oluşturmayı gösteren barkod oluşturucu örneği. Barkod kodlama türlerini
   hızlıca öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

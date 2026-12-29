@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: C#でQRバーコードの作成方法、QRコード画像の生成方法、ECIエンコーディングの有効化方法を学びましょう。ステップバイステップのガイドと完全なソースコード付き。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

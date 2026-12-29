@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: บันทึกรูป QR ใน C# โดยตั้งค่าโหมด QR ปรับแต่งบาร์โค้ด และสร้าง QR โค้ดแบบขยายด้วยข้อความ
   UTF‑8
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

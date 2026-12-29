@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: 使用 Barcode Generator 库在 C# 中创建条形码图像。请按照本指南逐步学习如何生成 DataBar 堆叠全方向代码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

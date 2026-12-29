@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: PythonでバーコードPNGを素早く作成する。サンプルデータを使用して、データバーの生成、バーコードの高さ調整、設定の変更方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Cómo cambiar el tamaño del código de barras en C# usando el generador
   DataBar Stacked Omni‑Directional. Aprende a establecer la dimensión X y la relación
   de aspecto para la salida PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

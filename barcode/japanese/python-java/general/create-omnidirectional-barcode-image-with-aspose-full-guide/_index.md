@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Aspose.BarCode を使用して全方向バーコード画像を作成します。Aspose でバーコードを生成し、アスペクト比を調整し、PNG
   ファイルとして保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Создайте изображение штрихкода на C# с помощью Aspose.BarCode за считанные
   минуты. Этот пошаговый пример генератора штрихкодов на C# показывает, как установить
   соотношения сторон и сохранить файлы PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Wygeneruj obraz kodu kreskowego dla symbologii Planet przy użyciu Javy.
   Dowiedz się, jak stworzyć kod kreskowy Planet z niestandardowymi wymiarami kodu
   i pustymi paskami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

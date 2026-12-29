@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Hozzon létre planet vonalkódot C#-ban gyorsan – tanulja meg, hogyan generáljon
   planet vonalkódot egyéni magasságbeállításokkal az Aspose.Barcode használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

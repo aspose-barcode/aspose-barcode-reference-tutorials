@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Rychle vytvořte poštovní čárový kód v C#. Tento příklad generátoru čárových
   kódů ukazuje, jak exportovat čárový kód ve formátu PNG pro čárové kódy Planet a
   RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

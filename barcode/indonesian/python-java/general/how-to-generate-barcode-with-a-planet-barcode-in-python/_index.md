@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Pelajari cara menghasilkan barcode di Python menggunakan simbol Planet.
   Panduan langkah demi langkah ini juga menunjukkan cara membuat barcode Planet dengan
   bar kosong.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

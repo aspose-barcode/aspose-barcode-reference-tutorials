@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Tam piksel boyutuyla barkod oluşturmayı gösteren barkod oluşturucu örneği.
   Modül genişliğini, çubuk yüksekliğini ayarlamayı öğrenin ve Planet barkodları oluşturun.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

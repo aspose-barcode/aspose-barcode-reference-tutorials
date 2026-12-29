@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Leer hoe je barcode‑afbeeldingen in C# kunt opslaan met een barcodegenerator‑voorbeeld,
   de beeldverhouding kunt aanpassen en snel een DataBar‑barcode kunt maken.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

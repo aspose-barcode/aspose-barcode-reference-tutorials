@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: إنشاء رمز QR في C# وحفظه كصورة PNG. تعلم كيفية توليد QR، وتوليد Micro
   QR، وإنشاء صورة QR باستخدام Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

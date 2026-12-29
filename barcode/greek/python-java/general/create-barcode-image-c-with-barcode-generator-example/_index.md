@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Δημιουργήστε γρήγορα εικόνα barcode με C# χρησιμοποιώντας ένα παράδειγμα
   γεννήτριας barcode σε C# που δείχνει πώς να ορίσετε διαστάσεις και να αποθηκεύσετε
   αρχεία PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

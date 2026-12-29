@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Создайте PNG‑изображение штрихкода на C# и узнайте, как изменить соотношение
   сторон для изображений DataBar. Следуйте этому полному примеру с кодом и советами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

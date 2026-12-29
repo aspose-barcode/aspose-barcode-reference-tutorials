@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Maak een barcode‑afbeelding in C# met een barcodegenerator, beheer de
   pixelgrootte van de barcode en pas de barcodehoogte aan voor aangepaste barcodeafmetingen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

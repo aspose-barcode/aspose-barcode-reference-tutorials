@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Szybko utwórz kod kreskowy pocztowy w C#, dowiedz się, jak zapisywać
   obrazy kodów kreskowych i generować kod Planet przy użyciu biblioteki Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

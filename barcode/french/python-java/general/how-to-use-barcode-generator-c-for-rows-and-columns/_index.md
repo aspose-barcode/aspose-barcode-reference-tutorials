@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Le guide du générateur de codes‑barres C# montre comment définir les
   lignes et les colonnes lors de la création de codes‑barres Databar Expanded Stacked
   en C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

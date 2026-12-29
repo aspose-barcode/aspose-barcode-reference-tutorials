@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Erfahren Sie, wie Sie in C# einen Post‑Barcode erzeugen und die Strichhöhe,
   X‑Dimension sowie das Bildformat mit der Barcode‑Generator‑C#‑Bibliothek steuern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

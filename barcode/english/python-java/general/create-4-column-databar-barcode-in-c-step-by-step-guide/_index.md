@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Create 4‑column databar barcode in C# quickly with Aspose.BarCode. Learn
   how to configure columns, rows, and save PNG images in this concise guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

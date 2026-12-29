@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-15
 description: 使用 Aspose.BarCode 用几行代码在 Python 中创建条形码图像——快速学习如何用 Python 生成条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

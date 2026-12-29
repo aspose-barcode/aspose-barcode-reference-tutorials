@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Apprenez la génération de codes‑barres avec Aspose grâce à un guide pas
   à pas pour personnaliser la taille du code‑barres, définir la largeur du module
   et ajuster les dimensions du code‑barres afin d’obtenir des résultats parfaits.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

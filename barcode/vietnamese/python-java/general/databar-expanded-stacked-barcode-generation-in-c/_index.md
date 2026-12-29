@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Học cách tạo mã vạch Databar Expanded Stacked và tạo hình ảnh mã vạch
   trong C#. Hướng dẫn từng bước này cho thấy cách đặt số hàng và cột bằng BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

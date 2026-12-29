@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Tạo mã vạch Python nhanh chóng với ví dụ tạo mã vạch từng bước. Tìm hiểu
   cách tạo Databar Expanded Stacked bằng thư viện mã vạch Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

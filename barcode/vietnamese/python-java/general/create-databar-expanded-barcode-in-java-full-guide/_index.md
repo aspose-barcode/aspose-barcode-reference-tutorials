@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Tạo mã vạch Databar mở rộng trong Java với Aspose.BarCode. Tìm hiểu cách
   tạo Databar, thiết lập số hàng và xuất hình ảnh mã vạch dưới dạng PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

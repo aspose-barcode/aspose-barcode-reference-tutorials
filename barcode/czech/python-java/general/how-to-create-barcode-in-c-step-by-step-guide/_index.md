@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Jak vytvořit čárový kód v C# pomocí tutoriálu generátoru čárových kódů.
   Naučte se generovat čárový kód v C#, nastavit vlastní výšku čárového kódu a snadno
   změnit výšku čárového kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

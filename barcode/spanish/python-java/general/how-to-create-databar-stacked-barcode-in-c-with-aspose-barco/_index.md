@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: 'Crea códigos de barras Databar apilados en C# rápidamente con Aspose.Barcode:
   aprende a configurar columnas, filas y guardar imágenes.'
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

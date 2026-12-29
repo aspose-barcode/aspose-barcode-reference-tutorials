@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Aprenda a gerar código de barras postal em C# e controlar a altura das
   barras, a dimensão X e o formato da imagem usando a biblioteca de geração de códigos
   de barras C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

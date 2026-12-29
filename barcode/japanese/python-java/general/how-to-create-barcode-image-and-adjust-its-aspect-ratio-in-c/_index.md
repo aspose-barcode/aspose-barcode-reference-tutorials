@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: C#でバーコード画像の作成方法を学び、DataBar スタック型全方向バーコードのアスペクト比の調整方法を発見しましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

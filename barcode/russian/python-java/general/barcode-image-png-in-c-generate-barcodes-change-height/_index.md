@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Изображение штрихкода PNG в C# – узнайте, как генерировать почтовые штрихкоды,
   создавать штрихкод Planet и изменять высоту штрихкода с помощью простого генератора.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

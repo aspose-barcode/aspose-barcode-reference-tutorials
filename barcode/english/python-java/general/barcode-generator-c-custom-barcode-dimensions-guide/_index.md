@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Barcode generator c# tutorial showing how to set custom barcode dimensions,
   adjust barcode pixel height, and change barcode image height quickly.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

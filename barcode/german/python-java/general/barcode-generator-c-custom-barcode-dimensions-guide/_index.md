@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Barcode-Generator‑C#‑Tutorial, das zeigt, wie man benutzerdefinierte
   Barcode‑Abmessungen festlegt, die Pixelhöhe des Barcodes anpasst und die Bildhöhe
   des Barcodes schnell ändert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

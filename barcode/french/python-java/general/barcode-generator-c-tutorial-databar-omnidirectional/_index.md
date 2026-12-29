@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Tutoriel C# sur le générateur de codes‑barres montrant comment créer
   des codes‑barres DataBar omnidirectionnels, définir la dimension X et ajuster la
   hauteur des barres en pixels.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

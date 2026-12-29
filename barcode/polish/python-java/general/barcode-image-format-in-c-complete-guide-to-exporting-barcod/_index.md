@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Samouczek formatu obrazu kodu kreskowego dla programistów C# – dowiedz
   się, jak wyeksportować kod kreskowy o niestandardowych wymiarach i kontrolować wysokość
   pikseli kodu kreskowego w kilku prostych krokach.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

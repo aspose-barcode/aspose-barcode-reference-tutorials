@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: C# と Aspere.BarCode を使用して郵便バーコードを生成する方法を学びましょう。このステップバイステップガイドでは、Planet
   と RM4SCC 形式のバーコードの生成方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

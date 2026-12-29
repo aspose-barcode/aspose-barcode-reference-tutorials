@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Tìm hiểu cách tạo mã vạch bưu chính trong C# và kiểm soát chiều cao thanh,
   kích thước X và định dạng ảnh bằng thư viện tạo mã vạch C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

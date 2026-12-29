@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Crea un código QR en Python usando Aspose.BarCode. Aprende cómo generar
   un codetext extendido, ajustar la apariencia y guardar la imagen, todo en un solo
   tutorial.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

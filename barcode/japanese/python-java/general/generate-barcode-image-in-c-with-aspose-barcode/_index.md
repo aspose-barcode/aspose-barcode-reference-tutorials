@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-06
 description: Aspose.BarCode を使用して C# でバーコード画像を生成します。Databar の生成方法、カスタムバーコードサイズの調整、バーコードの高さ変更をシンプルなコードで学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

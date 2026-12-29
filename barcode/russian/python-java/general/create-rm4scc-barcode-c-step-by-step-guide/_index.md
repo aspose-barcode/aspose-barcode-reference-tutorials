@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Создайте штрих‑код RM4SCC на C# с полным примером кода и узнайте, как
   генерировать штрих‑код Planet, используя ту же библиотеку. Включает варианты автоматической
   и фиксированной высоты.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

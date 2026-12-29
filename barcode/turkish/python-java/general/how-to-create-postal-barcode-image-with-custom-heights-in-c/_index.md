@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: C#'ta posta barkodu resmi nasıl oluşturulur öğrenin. Bu kılavuz, planet
   barkodu oluşturmayı ve özel çıktı için barkod yüksekliğini ayarlamayı gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

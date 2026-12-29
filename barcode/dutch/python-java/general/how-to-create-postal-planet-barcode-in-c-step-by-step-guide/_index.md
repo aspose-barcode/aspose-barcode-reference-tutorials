@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Leer hoe je postal planet‑barcode‑afbeeldingen maakt in C# met gevulde
   en lege staven. Volg dit volledige voorbeeld met BarcodeGenerator en X‑dimensie‑instellingen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

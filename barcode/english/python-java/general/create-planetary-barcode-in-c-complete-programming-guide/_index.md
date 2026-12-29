@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Create planetary barcode quickly with C#. Learn how to generate planet
   barcode, set custom barcode height, and export barcode image.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

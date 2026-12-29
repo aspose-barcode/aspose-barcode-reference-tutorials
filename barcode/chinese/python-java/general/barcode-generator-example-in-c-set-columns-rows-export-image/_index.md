@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: C# 条码生成器示例，展示如何设置列、如何设置行，以及快速导出条码图像。请按照此分步指南操作。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

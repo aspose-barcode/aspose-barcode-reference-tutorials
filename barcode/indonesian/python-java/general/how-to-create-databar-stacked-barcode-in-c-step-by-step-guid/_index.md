@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Buat kode batang databar stacked dengan cepat menggunakan C#. Pelajari
   cara mengatur dimensi X, menyesuaikan rasio aspek, dan menyimpan gambar PNG dalam
   tutorial lengkap ini.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

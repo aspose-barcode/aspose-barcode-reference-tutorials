@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Pelajari cara membuat barcode Databar Expanded Stacked dan menghasilkan
   gambar barcode dalam C#. Panduan langkah demi langkah ini menunjukkan cara mengatur
   baris dan kolom menggunakan BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

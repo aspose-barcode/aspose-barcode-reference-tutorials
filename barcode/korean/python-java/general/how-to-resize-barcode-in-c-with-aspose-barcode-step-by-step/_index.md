@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Aspose.BarCode를 사용하여 C#에서 바코드 크기를 조정하는 방법. 바코드 C# 코드를 생성하고, 크기를 맞춤 설정하며,
   바코드 이미지를 효율적으로 내보내는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

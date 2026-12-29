@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Hướng dẫn tạo mã vạch C# cho thấy cách đặt kích thước mã vạch tùy chỉnh,
   điều chỉnh chiều cao pixel của mã vạch và thay đổi chiều cao hình ảnh mã vạch một
   cách nhanh chóng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

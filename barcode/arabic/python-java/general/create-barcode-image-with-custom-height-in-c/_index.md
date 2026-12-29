@@ -4,7 +4,7 @@ date: 2026-10-28
 description: إنشاء صورة الباركود في C# وتعلم كيفية تعديل الارتفاع باستخدام واجهة برمجة
   تطبيقات BarcodeGenerator. دليل خطوة بخطوة لضبط ارتفاع الباركود المخصص وتغيير ارتفاع
   الخط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

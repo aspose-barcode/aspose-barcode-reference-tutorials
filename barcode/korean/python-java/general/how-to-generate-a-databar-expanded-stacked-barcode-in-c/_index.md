@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: BarcodeGenerator를 사용하여 C#에서 데이터바 확장 스택형 바코드 이미지를 생성합니다. 단계별 가이드를 따라 바코드
   이미지를 만들고, 행과 열을 사용자 정의하며, PNG 파일로 내보내세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

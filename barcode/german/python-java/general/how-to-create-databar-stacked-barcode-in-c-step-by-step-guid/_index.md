@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Erstelle schnell einen DataBar Stacked Barcode mit C#. Lerne, die X‑Dimension
   einzustellen, das Seitenverhältnis anzupassen und PNG‑Bilder zu speichern in diesem
   umfassenden Tutorial.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

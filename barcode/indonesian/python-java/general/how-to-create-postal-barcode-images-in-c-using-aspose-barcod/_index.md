@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Pelajari cara membuat gambar barcode pos di C# dengan Aspose.BarCode
   – menghasilkan barcode Planet dan RM4SCC, mengontrol batang yang terisi, dan menyimpan
   file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

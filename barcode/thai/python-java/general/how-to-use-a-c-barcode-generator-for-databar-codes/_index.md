@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: บทแนะนำการสร้างบาร์โค้ดด้วย C# แสดงวิธีการสร้างภาพบาร์โค้ดที่มีอัตราส่วนภาพกำหนดเองโดยใช้ไลบรารี
   Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

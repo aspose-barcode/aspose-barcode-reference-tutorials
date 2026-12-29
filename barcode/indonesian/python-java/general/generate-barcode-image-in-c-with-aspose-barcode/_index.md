@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Hasilkan gambar barcode di C# menggunakan Aspose.BarCode. Pelajari cara
   menghasilkan Databar, menyesuaikan ukuran barcode khusus, dan mengubah tinggi barcode
   dengan kode sederhana.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

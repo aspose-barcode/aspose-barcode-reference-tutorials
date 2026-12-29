@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Jak vyplnit čárový kód v C# pomocí Aspose.BarCode. Naučte se generovat
   poštovní čárové kódy Planet, vytvářet prázdné varianty čárových kódů a přizpůsobovat
   X‑rozměr.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

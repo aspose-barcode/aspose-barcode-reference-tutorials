@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Apprenez à enregistrer des images de codes‑barres en C# à l’aide de Barcode
   Generator, en couvrant les codes‑barres postaux Planetary et RM4SCC ainsi que les
   options courantes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

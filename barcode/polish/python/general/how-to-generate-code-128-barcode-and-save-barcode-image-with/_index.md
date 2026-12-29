@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Dowiedz się, jak generować kod kreskowy Code 128 i zapisywać jego obraz
   przy użyciu Aspose.BarCode w Pythonie – przewodnik krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

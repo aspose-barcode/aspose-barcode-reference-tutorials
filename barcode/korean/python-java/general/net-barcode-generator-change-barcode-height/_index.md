@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: .net 바코드 생성기를 사용하여 바코드 이미지를 생성하는 방법을 배우고, GS1‑Databar Omni‑Directional
   기호의 바코드 높이를 쉽게 변경하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

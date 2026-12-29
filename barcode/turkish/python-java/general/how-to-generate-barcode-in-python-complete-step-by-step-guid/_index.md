@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Python kullanarak barkodu hızlı bir şekilde nasıl oluşturabilirsiniz.
   Veriden barkod oluşturmayı ve tek bir kütüphane ile barkod görüntüsünü dışa aktarmayı
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

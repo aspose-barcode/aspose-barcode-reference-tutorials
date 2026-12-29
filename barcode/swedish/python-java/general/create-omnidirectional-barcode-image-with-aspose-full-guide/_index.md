@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Skapa en omnidirektionell streckkodsbild med Aspose.BarCode. Lär dig
   hur du genererar streckkod med Aspose, justerar bildförhållandet och sparar PNG-filer.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

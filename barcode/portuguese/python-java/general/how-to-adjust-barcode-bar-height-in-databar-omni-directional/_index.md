@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Aprenda como ajustar a altura das barras do código de barras em um gerador
   de código de barras DataBar Omni‑Directional. Código passo a passo mostra como definir
   alturas de 30 px e 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

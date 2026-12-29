@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Создайте штрих‑код Planet быстро с помощью C#. Узнайте, как генерировать
   заполненные и пустые полосы, задавать X‑размер и сохранять PNG‑изображения — всё
   в одном руководстве.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

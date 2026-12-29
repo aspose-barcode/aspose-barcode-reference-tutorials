@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 如何在 C# 中使用 DataBar 堆疊全方向產生器更改條碼尺寸。學習設定 X 方向尺寸與長寬比以產生 PNG 輸出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

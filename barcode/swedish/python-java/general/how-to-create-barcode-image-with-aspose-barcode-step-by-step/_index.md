@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Lär dig hur du skapar streckkodsbilder, ändrar streckkodens storlek och
   genererar poststreckkoder med Aspose.Barcode. Inkluderar inställningar för streckkodens
   modulbredd.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

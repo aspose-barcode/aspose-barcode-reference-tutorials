@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: تعلم كيفية إنشاء باركود بريدي في C# باستخدام Aspere.BarCode. يوضح هذا
   الدليل خطوة بخطوة كيفية إنشاء باركود لتنسيقات Planet و RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

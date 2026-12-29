@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Vytvořte rychle čárový kód RM4SCC v C#; naučte se nastavit výšku čárového
   kódu a také generovat Planet čárový kód s vlastními rozměry.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

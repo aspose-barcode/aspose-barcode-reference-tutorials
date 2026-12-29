@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Узнайте, как создавать почтовый штрих‑код в C# с помощью BarcodeGenerator,
   устанавливать высоту полосы и эффективно сохранять изображения штрих‑кода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

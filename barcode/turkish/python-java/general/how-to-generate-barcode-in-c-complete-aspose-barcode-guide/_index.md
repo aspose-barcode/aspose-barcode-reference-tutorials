@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Aspose.BarCode for C# kullanarak barkodu hızlı bir şekilde nasıl oluşturabilirsiniz.
   Aspose ile barkod oluşturmayı, en‑boy oranlarını ayarlamayı ve dakikalar içinde
   PNG olarak kaydetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

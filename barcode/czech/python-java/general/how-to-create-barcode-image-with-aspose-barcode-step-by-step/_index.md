@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Naučte se, jak vytvořit obrázek čárového kódu, změnit jeho velikost a
   generovat poštovní čárový kód pomocí Aspose.Barcode. Zahrnuje nastavení šířky modulů
   čárového kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

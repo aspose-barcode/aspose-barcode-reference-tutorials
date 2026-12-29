@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: เรียนรู้วิธีแสดงข้อมูลจากไลบรารีบาร์โค้ด รวมถึงชื่อผลิตภัณฑ์, เวอร์ชัน,
   เวอร์ชันของแอสเซมบลี, และวันที่ปล่อยออกมา คู่มือสั้นสำหรับนักพัฒนา Python
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Crea un'immagine di codice a barre in C# e impara come regolare l'altezza
   utilizzando l'API BarcodeGenerator. Guida passo‑passo per personalizzare l'altezza
   del codice a barre e modificare l'altezza delle barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

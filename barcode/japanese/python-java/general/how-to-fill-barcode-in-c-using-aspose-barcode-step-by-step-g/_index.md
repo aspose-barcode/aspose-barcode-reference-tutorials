@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-14
 description: C#でAspose.BarCodeを使用してバーコードを埋める方法。郵便用Planetバーコードの生成、空のバーコードバリアントの作成、Xディメンションのカスタマイズを学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

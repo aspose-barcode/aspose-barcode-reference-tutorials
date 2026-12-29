@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Hogyan generáljunk vonalkód képet az Aspose.BarCode használatával C#‑ban.
   Ismerje meg a GS1‑nek megfelelő DataBar Expanded létrehozását, a kódolás váltását
   és a hibakezelést.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

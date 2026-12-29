@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Tìm hiểu cách tạo mã vạch RM4SCC và tạo mã vạch planet với chiều cao
   tự động hoặc cố định bằng Aspose.BarCode cho .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

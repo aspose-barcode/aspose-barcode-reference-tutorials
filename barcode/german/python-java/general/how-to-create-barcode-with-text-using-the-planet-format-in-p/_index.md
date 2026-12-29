@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Erfahren Sie, wie Sie einen Barcode mit Text erstellen und einen Planet‑Barcode
   in Python generieren – Schritt‑für‑Schritt‑Anleitung für hochauflösende PNG‑Ausgabe.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

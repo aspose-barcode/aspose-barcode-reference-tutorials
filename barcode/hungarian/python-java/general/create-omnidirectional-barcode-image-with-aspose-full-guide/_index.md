@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Készítsen többirányú vonalkód képet az Aspose.BarCode használatával.
   Ismerje meg, hogyan generáljon vonalkódot az Aspose-szal, állítsa be a képarányt,
   és mentse PNG fájlokként.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

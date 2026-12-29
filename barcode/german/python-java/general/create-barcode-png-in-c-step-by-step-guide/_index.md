@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Erstelle ein Barcode‑PNG in C# und lerne, wie man das Seitenverhältnis
   von DataBar‑Bildern ändert. Folge diesem vollständigen Beispiel mit Code und Tipps.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

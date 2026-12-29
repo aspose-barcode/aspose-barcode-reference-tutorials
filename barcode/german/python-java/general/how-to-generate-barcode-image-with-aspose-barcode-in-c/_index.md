@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Wie man ein Barcode‑Bild mit Aspose.BarCode in C# erzeugt. Lernen Sie
   die Erstellung von GS1‑konformen DataBar‑Expanded, das Umschalten der Codierung
   und die Fehlerbehandlung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Hoe kolommen in te stellen voor een Databar Expanded Stacked‑barcode
   en leren hoe barcode‑afbeeldingen te genereren, rijen in te stellen en het barcode‑bestand
   op te slaan in C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

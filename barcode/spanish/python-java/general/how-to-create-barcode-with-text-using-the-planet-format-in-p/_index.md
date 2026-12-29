@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: 'Aprende a crear códigos de barras con texto y generar códigos de barras
   planetarios en Python: guía paso a paso para obtener imágenes PNG de alta resolución.'
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

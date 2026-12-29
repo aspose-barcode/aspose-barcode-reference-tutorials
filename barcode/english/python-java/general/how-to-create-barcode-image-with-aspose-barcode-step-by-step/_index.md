@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Learn how to create barcode image, change barcode size, and generate
   postal barcode using Aspose.Barcode. Includes barcode module width settings.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

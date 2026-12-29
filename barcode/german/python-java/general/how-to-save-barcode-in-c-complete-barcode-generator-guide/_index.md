@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Wie man Barcodes in C# speichert – ein Schritt‑für‑Schritt‑Beispiel für
   einen Barcode‑Generator. Lernen Sie, Planet‑Barcodes zu erzeugen, Abmessungen festzulegen
   und PNG‑Bilder zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

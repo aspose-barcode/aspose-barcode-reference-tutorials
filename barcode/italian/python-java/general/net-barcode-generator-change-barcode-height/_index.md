@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Scopri come generare immagini di codici a barre con un generatore di
   codici a barre .net e modifica facilmente l'altezza del codice a barre per i simboli
   GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

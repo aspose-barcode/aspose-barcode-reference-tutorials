@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Készítsen vonalkód képet C#-ban ezzel a lépésről‑lépésre útmutatóval.
   Tanulja meg, hogyan generáljon vonalkódot, állítsa be a vonalkód magasságát pixelekben,
   és hatékonyan hozzon létre több vonalkódot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

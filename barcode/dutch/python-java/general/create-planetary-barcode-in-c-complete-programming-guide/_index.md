@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Maak snel een planetaire barcode met C#. Leer hoe je een planeetbarcode
   genereert, een aangepaste barcodehoogte instelt en de barcode‑afbeelding exporteert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

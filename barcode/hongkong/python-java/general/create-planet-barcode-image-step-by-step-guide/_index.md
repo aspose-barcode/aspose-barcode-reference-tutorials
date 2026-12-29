@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: 快速建立星球條碼圖像。學習如何使用 C# 產生星球條碼，並自訂實心或空白條。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

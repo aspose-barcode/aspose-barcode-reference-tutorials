@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 针对 C# 开发者的条形码 PNG 图像指南。学习如何设置像素大小、创建行星条形码并快速生成邮政条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

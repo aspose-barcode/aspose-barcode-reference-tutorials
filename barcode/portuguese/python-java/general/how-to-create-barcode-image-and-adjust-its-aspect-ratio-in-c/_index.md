@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Aprenda a criar imagens de código de barras em C# e descubra como ajustar
   a proporção de aspecto para códigos de barras DataBar empilhados omni‑direcionais.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

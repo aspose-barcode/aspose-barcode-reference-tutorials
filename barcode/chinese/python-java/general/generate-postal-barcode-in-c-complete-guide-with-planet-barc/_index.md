@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 使用 C# 条码生成器生成邮政条码。学习如何创建 Planet 条码并仅用几行代码保存条码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

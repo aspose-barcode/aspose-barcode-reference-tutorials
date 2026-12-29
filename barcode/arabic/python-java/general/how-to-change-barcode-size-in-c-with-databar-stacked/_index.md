@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: كيفية تغيير حجم الباركود في C# باستخدام مولد DataBar Stacked Omni‑Directional.
   تعلّم ضبط البُعد X ونسبة الأبعاد لإخراج PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

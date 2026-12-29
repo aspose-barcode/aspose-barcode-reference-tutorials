@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: C# का उपयोग करके GS1 DataBar Omni‑Directional बारकोड की चौड़ाई कैसे सेट
   करें और ऊँचाई कैसे बदलें। पूर्ण कोड के साथ चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

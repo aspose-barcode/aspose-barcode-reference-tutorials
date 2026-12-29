@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C# में BarcodeGenerator का उपयोग करके पोस्टल बारकोड बनाना सीखें, बार
   की ऊँचाई सेट करें, और बारकोड छवियों को कुशलतापूर्वक सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

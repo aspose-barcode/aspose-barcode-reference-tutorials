@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Utwórz wielokierunkowy DataBar w Pythonie i dowiedz się, jak tworzyć
   obrazy kodów kreskowych w Pythonie przy użyciu Aspose.BarCode. Postępuj zgodnie
   z przewodnikiem krok po kroku, aby uzyskać pełne rozwiązanie.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

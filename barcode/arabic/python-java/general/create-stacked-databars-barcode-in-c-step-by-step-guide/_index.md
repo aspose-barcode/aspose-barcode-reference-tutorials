@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: إنشاء شيفرة شريطية مكدسة للبيانات في C# بسرعة. تعلم كيفية ضبط XDimension،
   تعديل نسبة العرض إلى الارتفاع، وتصدير صور PNG باستخدام مولد الشيفرات الشريطية.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

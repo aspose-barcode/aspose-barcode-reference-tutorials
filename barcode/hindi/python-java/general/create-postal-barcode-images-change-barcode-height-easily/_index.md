@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: पोस्टल बारकोड छवियां बनाएं और C# में बारकोड की ऊँचाई बदलना सीखें। पूर्ण
   कोड और टिप्स के साथ चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

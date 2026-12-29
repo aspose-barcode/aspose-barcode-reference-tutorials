@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: C# を使用して GS1 DataBar Omni‑Directional バーコードの幅を設定し、高さを変更する方法。フルコード付きのステップバイステップガイドをご覧ください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

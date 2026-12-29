@@ -4,7 +4,7 @@ date: 2026-07-15
 description: C#'ta sütunları ve satırları nasıl ayarlayacağınızı gösteren ve barkod
   görüntüsünü hızlıca dışa aktaran barkod oluşturucu örneği. Bu adım adım kılavuzu
   izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

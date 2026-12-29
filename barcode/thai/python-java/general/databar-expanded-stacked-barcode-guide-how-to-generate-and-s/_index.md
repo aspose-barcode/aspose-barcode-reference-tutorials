@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: คู่มือบาร์โค้ด Databar Expanded Stacked – เรียนรู้วิธีสร้างบาร์โค้ด ตั้งค่ามิติ
   สร้างบาร์โค้ด Databar และกำหนดขนาดบาร์โค้ดในไม่กี่ขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

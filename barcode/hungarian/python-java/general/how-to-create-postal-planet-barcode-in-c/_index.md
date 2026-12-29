@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Hozzon létre postai planet vonalkódot C#‑ban az Aspose.BarCode segítségével.
   Tanulja meg, hogyan generáljon planet vonalkódot, állítsa be az X‑dimenziót, és
   mentse a kitöltött vagy üres sávokat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

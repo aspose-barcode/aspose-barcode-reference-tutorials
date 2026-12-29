@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: สร้าง Omni Directional Databar ด้วย Python และเรียนรู้วิธีสร้างภาพบาร์โค้ดด้วย
   Python โดยใช้ Aspose.BarCode. ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอนเพื่อรับโซลูชันที่ครบถ้วน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

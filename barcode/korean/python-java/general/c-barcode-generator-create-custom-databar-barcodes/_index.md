@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: C# 바코드 생성기 튜토리얼에서는 DataBar Expanded Stacked 바코드를 생성하는 방법, 바코드 크기를 맞춤
   설정하는 방법, 그리고 행과 열을 구성하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

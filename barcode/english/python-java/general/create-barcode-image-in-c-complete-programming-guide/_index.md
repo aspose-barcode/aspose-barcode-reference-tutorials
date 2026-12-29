@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Create barcode image in C# with this step-by-step guide. Learn how to
   generate barcode, adjust barcode height pixels, and create multiple barcodes efficiently.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

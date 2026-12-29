@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Barcode‑generator C#‑handledning visar hur man genererar streckkodsbilder
   med Aspose.BarCode, ställer in kolumner och rader samt sparar PNG‑filer för DataBar
   Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

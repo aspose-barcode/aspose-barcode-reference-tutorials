@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: สร้างบาร์โค้ดไปรษณีย์ใน C# โดยใช้รูปแบบ Planet ตัวอย่างบาร์โค้ด Planet
   นี้แสดงวิธีตั้งความกว้างของบาร์โค้ดและบันทึกบาร์ที่เต็มและบาร์ที่ว่าง.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Παράδειγμα δημιουργίας barcode που δείχνει πώς να δημιουργήσετε το barcode
   Planet και πώς να ορίσετε το ύψος του barcode χρησιμοποιώντας Python. Ακολουθήστε
   τον οδηγό βήμα‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

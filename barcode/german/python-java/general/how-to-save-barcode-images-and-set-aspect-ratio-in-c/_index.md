@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Erfahren Sie, wie Sie Barcode‑Bilder in C# speichern und das Seitenverhältnis
   für DataBar Stacked Omnidirectional‑Barcodes mit einem vollständigen, ausführbaren
   Beispiel festlegen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

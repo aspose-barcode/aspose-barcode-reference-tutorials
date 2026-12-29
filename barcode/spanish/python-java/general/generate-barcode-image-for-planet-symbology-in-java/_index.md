@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Genera una imagen de código de barras para la simbología Planet usando
   Java. Aprende a crear un código de barras Planet con dimensiones personalizadas
   y barras vacías.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

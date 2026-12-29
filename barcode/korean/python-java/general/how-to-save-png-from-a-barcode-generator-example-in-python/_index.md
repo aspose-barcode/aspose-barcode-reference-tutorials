@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: 바코드 생성기 예제를 사용하여 PNG를 저장하는 방법을 배웁니다. 종횡비를 조정하고 DataBar를 생성하며 바코드 이미지를
   단계별로 내보냅니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

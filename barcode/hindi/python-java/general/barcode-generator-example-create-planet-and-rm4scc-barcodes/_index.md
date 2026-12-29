@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: बारकोड जेनरेटर उदाहरण जो दिखाता है कि प्लैनेट बारकोड कैसे बनाएं और पाइथन
   का उपयोग करके बारकोड की ऊँचाई कैसे सेट करें। चरण‑दर‑चरण मार्गदर्शिका का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: تعلم كيفية إنشاء صورة باركود في C# وضبط ارتفاعها وعرضها وتنسيقها لتوليد
   ملفات PNG للباركود بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Δημιουργήστε εικόνα barcode σε C# γρήγορα. Μάθετε τη χρήση του barcode
   generator σε C#, πώς να ορίσετε το μέγεθος pixel και πώς να αλλάξετε την αναλογία
   διαστάσεων για το DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

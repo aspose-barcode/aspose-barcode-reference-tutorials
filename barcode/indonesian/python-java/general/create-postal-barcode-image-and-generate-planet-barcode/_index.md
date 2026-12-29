@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Buat gambar barcode pos di C# dengan cepat. Pelajari cara menghasilkan
   barcode planet dan barcode RM4SCC dengan gaya bar yang dapat disesuaikan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

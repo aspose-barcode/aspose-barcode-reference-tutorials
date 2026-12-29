@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Készítsen vonalkód PNG-t C#-ban, és tanulja meg, hogyan állítható be
   a 15-ös képarány a rétegezett DataBar omnidirekcionális vonalkódokhoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

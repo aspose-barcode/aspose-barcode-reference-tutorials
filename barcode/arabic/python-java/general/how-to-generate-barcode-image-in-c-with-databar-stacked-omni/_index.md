@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: تعلم كيفية إنشاء صورة باركود في C# باستخدام تنسيق DataBar Stacked Omni‑Directional.
   يغطي الدليل خطوة بخطوة إعدادات نسبة العرض إلى الارتفاع وتصدير PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Tạo hình ảnh mã vạch databar expanded stacked bằng C# sử dụng BarcodeGenerator.
   Thực hiện theo hướng dẫn từng bước này để tạo hình ảnh mã vạch, tùy chỉnh hàng và
   cột, và xuất file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

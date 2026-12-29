@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Δημιουργήστε εικόνα barcode παντοπλής κατεύθυνσης χρησιμοποιώντας το
   Aspose.BarCode. Μάθετε πώς να δημιουργείτε barcode με το Aspose, να ρυθμίζετε την
   αναλογία διαστάσεων και να αποθηκεύετε αρχεία PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

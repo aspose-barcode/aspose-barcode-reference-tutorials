@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Erfahren Sie, wie Sie ein Post‑Barcode‑Bild in C# erstellen. Dieser Leitfaden
   zeigt Ihnen, wie Sie einen Planet‑Barcode generieren und die Barcode‑Höhe für benutzerdefinierte
   Ausgaben festlegen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

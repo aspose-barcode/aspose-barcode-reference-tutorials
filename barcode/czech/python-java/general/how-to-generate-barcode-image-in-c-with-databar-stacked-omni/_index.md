@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Naučte se, jak v C# generovat obrázek čárového kódu pomocí formátu DataBar
   Stacked Omni‑Directional. Průvodce krok za krokem pokrývá nastavení poměru stran
   a export do PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

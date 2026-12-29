@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: 快速在 C# 中建立 Planet 條碼 PNG。了解如何使用 Aspose.BarCode 產生填滿與空白條紋的 Planet 條碼圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Python'da Aspose.Barcode kullanarak barkod PNG oluşturun. Veriden barkod
   üretmeyi, boyutları ayarlamayı ve barkod görüntüsünü dakikalar içinde kaydetmeyi
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

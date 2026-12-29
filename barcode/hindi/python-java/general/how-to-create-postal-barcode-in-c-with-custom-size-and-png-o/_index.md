@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: बारकोड जेनरेटर का उपयोग करके C# में पोस्टल बारकोड बनाना सीखें, उसके आकार
   को अनुकूलित करें, और परिणाम को PNG इमेज के रूप में सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

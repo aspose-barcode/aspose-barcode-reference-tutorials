@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Как заполнить штрих‑код в C# с помощью Aspose.BarCode. Узнайте, как генерировать
   почтовые штрих‑коды Planet, создавать пустые варианты штрих‑кодов и настраивать
   X‑размер.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

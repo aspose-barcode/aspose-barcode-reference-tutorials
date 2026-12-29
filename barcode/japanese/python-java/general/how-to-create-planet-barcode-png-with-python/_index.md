@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-15
 description: Pythonで数分で惑星バーコードPNGを作成します。このガイドでは、惑星バーコードの生成方法、サイズ設定、PNGとしての保存方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

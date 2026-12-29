@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Быстро генерируйте штрих‑коды на C# с помощью Aspose.BarCode. Узнайте,
   как создать штрих‑код DataBar, настроить его размер и экспортировать изображение
   штрих‑кода за несколько шагов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

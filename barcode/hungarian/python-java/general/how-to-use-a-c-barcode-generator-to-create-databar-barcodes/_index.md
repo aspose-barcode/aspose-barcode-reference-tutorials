@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Tanulja meg, hogyan állíthat be oszlopokat és sorokat egy C# vonalkódgenerátorban
   a DataBar vonalkódok létrehozásához. Lépésről‑lépésre útmutató teljes kóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

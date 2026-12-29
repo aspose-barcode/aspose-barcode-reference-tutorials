@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: 快速在 C# 中创建条形码 PNG ——一步一步的指南，展示如何生成 Planet 条码、定制其尺寸并保存图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

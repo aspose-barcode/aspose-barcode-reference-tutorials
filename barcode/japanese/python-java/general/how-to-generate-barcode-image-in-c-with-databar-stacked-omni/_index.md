@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: C#でDataBar Stacked Omni‑Directional形式を使用してバーコード画像を生成する方法を学びましょう。ステップバイステップのガイドでは、アスペクト比の設定とPNGエクスポートについて説明します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

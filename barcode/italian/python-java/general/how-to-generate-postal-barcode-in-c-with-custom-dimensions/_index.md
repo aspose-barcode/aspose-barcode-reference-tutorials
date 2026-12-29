@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Scopri come generare il codice a barre postale in C# e controllare l'altezza
   delle barre, la dimensione X e il formato dell'immagine usando la libreria generatore
   di codici a barre C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

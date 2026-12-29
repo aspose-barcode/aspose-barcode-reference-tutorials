@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Lär dig hur du skapar postal planet‑streckkodsbilder i C# med fyllda
   och tomma staplar. Följ detta kompletta exempel med BarcodeGenerator och X‑dimension‑inställningar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

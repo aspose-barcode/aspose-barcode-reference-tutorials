@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Szybko utwórz obraz kodu kreskowego w C#. Dowiedz się, jak używać generatora
   kodów kreskowych w C#, jak ustawić rozmiar piksela oraz jak zmienić współczynnik
   proporcji dla DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

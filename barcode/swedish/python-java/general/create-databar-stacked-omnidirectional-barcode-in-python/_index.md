@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Skapa Databar Stacked Omnidirectional streckkod i Python. Följ den här
   steg‑för‑steg‑guiden för att konfigurera bildförhållande, XDimension och exportera
   PNG med en python‑streckkodsgenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

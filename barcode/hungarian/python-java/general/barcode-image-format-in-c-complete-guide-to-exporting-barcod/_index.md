@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Vonalkód képformátum útmutató C# fejlesztőknek – tanulja meg, hogyan
   exportáljon vonalkódot egyedi méretekkel, és szabályozza a vonalkód pixelmagasságát
   néhány lépésben.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

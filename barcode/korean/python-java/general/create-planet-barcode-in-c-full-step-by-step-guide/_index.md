@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: C#로 Planet 바코드를 빠르게 만들기. 채워진 바와 빈 바를 생성하고, X‑디멘션을 설정하며, PNG 이미지를 저장하는
   방법을 한 번에 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

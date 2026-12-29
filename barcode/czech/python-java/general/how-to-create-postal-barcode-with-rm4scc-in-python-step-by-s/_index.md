@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Naučte se, jak vytvořit poštovní čárový kód v Pythonu pomocí formátu
   RM4SCC. Tento tutoriál pokrývá X rozměr, výšku čáry a ukládání obrázku ve formátu
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: C# में rm4scc बारकोड बनाना और कस्टम ऊँचाई के साथ पोस्टल बारकोड जेनरेट
   करना सीखें। प्लैनेट बारकोड के लिए चरण‑दर‑चरण कोड शामिल है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

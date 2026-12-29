@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: 在 C# 中创建行星条形码，并学习如何设置条形码尺寸以实现完美大小。逐步代码示例，包含实心和空心条。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

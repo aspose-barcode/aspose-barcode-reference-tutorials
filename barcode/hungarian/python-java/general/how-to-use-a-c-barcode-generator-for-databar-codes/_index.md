@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: c# vonalkód generátor útmutató bemutatja, hogyan lehet egyedi képarányú
   vonalkód képeket generálni az Aspose.BarCode könyvtár segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

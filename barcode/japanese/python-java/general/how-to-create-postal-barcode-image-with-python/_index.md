@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: Aspose.BarCode を使用して Python で郵便バーコード画像を作成します。バーコード PNG の生成方法、サイズ設定、データ埋め込みをすばやく学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: สร้างบาร์โค้ดแบบ Planet ด้วย C# และเรียนรู้วิธีตั้งขนาดบาร์โค้ดให้พอดีอย่างสมบูรณ์
   ตัวอย่างโค้ดขั้นตอนต่อขั้นตอนพร้อมบาร์ที่เต็มและบาร์ที่ว่าง
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

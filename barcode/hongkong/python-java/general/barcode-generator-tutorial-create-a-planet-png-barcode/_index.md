@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 條碼產生器教學，示範如何在 Python 中產生條碼 PNG、調整條碼尺寸，以及建立 Planet 條碼，並提供逐步程式碼說明。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Databar gestapelt omnidirektionaler Barcode in C#‑Tutorial. Lernen Sie,
   wie Sie Databar erzeugen, das Seitenverhältnis einstellen und einen Barcode‑Generator
   in C# für perfekte Ergebnisse verwenden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

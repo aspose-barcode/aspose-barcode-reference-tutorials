@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Tutorial generator barcode C# yang menunjukkan cara mengatur dimensi
   barcode khusus, menyesuaikan tinggi piksel barcode, dan mengubah tinggi gambar barcode
   dengan cepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

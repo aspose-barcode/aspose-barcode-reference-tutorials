@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-12
 description: 如何快速在 C# 中生成条形码。学习创建空白条形码并自定义条宽，以获得清晰的邮政条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: เรียนรู้วิธีบันทึกรูปภาพบาร์โค้ดใน C# ด้วย Barcode Generator รวมถึงบาร์โค้ดแบบ
   planetary และ RM4SCC สำหรับไปรษณีย์และตัวเลือกทั่วไป.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

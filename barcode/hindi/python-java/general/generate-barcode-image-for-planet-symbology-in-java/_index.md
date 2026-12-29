@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: जावा का उपयोग करके प्लैनेट सिम्बोलॉजी के लिए बारकोड छवि बनाएं। कस्टम
   बारकोड आयाम और खाली बार के साथ प्लैनेट बारकोड बनाना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

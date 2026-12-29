@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: C# 中的條碼 PNG 圖像 – 學習如何產生郵政條碼、建立 Planet 條碼，並使用簡易產生器調整條碼高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: 學習如何使用 C# 條碼產生器產生 Planet 條碼。一步一步的指南涵蓋空白條、X 尺寸以及 PNG 匯出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

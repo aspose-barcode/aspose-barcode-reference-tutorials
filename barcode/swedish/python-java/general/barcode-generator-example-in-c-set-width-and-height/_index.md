@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Barcode‑generatorexempel i C# som visar hur man ställer in bredd, hur
   man ändrar höjd och hur man genererar en streckkodsbild. Följ steg‑för‑steg‑instruktionerna.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

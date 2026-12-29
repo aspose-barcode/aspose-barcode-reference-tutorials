@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Crea una imagen de código de barras en C# con esta guía paso a paso.
   Aprende a generar códigos de barras, ajustar la altura del código de barras en píxeles
   y crear múltiples códigos de barras de manera eficiente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

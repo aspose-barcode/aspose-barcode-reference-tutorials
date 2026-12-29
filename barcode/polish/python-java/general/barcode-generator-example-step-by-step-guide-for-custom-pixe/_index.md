@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Przykład generatora kodów kreskowych, który pokazuje, jak generować kod
   kreskowy o precyzyjnym rozmiarze w pikselach. Dowiedz się, jak ustawić szerokość
   modułu, wysokość kreski i tworzyć kody kreskowe Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

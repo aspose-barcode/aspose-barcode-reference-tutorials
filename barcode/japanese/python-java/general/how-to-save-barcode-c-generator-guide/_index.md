@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: BarcodeGenerator クラスを使用して C# でバーコード画像を保存する方法 – DataBar を生成し、バーコード画像を迅速にエクスポートする方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

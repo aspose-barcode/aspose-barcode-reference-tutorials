@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: C#에서 차원을 설정하고 DataBar Stacked Omni‑Directional 바코드 이미지를 생성하는 방법을 보여주는
   바코드 생성기 예제입니다. 바코드 인코딩 유형을 빠르게 배우세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

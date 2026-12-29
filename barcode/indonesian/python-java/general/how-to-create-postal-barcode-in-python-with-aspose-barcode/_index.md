@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Pelajari cara membuat kode batang pos di Python menggunakan Aspose.BarCode.
   Contoh generator kode batang ini menunjukkan cara menghasilkan kode batang dan cara
   menyimpan kode batang sebagai PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Toon de productnaam in Python terwijl je de releasedatum afdrukt en versiegegevens
   ophaalt uit de barcodebibliotheek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

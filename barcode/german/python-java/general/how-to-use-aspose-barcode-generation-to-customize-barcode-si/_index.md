@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Lernen Sie die Aspose-Barcode-Generierung mit einer Schritt‑für‑Schritt‑Anleitung,
   um die Barcode‑Größe anzupassen, die Modulbreite festzulegen und die Barcode‑Abmessungen
   für perfekte Ergebnisse zu justieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

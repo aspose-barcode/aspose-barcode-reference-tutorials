@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Pelajari cara mengatur kolom dan baris dalam generator barcode C# untuk
   membuat barcode DataBar. Panduan langkah demi langkah dengan kode lengkap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

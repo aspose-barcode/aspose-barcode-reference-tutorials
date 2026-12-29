@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Pelajari cara membuat barcode QR, menghasilkan gambar kode QR, dan mengaktifkan
   enkoding ECI di C#. Panduan langkah demi langkah dengan kode sumber lengkap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

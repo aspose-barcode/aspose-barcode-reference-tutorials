@@ -4,7 +4,7 @@ date: 2026-11-30
 description: बारकोड जेनरेटर QR बाइट्स ट्यूटोरियल दिखाता है कि कैसे रॉ बाइट डेटा को
   एन्कोड करें और Aspose.BarCode का उपयोग करके C# में QR कोड का आकार कस्टमाइज़ करें।
   चरण‑दर‑चरण सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

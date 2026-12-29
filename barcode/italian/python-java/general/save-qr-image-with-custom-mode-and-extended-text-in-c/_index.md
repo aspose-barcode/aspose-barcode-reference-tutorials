@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Salva l'immagine QR in C# impostando la modalità QR, personalizzando
   il codice a barre e creando un QR code esteso con testo UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

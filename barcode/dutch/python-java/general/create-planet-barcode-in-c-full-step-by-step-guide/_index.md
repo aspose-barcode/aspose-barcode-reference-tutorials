@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Maak snel een Planet‑barcode met C#. Leer hoe je gevulde en lege staven
   genereert, de X‑dimensie instelt en PNG‑afbeeldingen opslaat – allemaal in één tutorial.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

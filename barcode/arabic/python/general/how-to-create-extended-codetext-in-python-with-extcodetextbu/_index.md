@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: تعرّف على كيفية إنشاء نص مشفر موسّع في بايثون باستخدام ExtCodetextBuilder.
   يتضمن بيانات عادية ومشفّرة بـ ECI، كود خطوة بخطوة ونصائح لأفضل الممارسات.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

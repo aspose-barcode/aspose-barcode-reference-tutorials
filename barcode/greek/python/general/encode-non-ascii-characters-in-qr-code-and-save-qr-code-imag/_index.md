@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Κωδικοποιήστε μη‑ASCII χαρακτήρες σε κώδικα QR και αποθηκεύστε την εικόνα
   του QR κώδικα με έναν απλό κατασκευαστή Python. Ακολουθήστε έναν οδηγό βήμα‑βήμα
   χρησιμοποιώντας το ExtCodetextBuilder και το BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

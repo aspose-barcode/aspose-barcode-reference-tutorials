@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Barcode‑Generator‑Beispiel, das zeigt, wie man die Abmessungen festlegt
   und ein DataBar Stacked Omni‑Directional‑Barcode‑Bild in C# erzeugt. Lernen Sie
   Barcode‑Codierungstypen schnell.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

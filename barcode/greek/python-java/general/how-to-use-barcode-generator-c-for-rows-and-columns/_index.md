@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Ο οδηγός δημιουργίας barcode C# δείχνει πώς να ορίσετε σειρές και στήλες
   κατά τη δημιουργία κωδικών Databar Expanded Stacked σε C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Μάθετε πώς να αποθηκεύετε εικόνες barcode σε C# και πώς να ορίζετε την
   αναλογία διαστάσεων για τα DataBar Stacked Omnidirectional barcode με ένα πλήρες,
   εκτελέσιμο παράδειγμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

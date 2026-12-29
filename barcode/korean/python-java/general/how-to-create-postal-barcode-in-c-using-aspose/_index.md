@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C#에서 우편 바코드를 빠르게 생성하세요. 바코드 생성기 C# 설정, 바코드 크기 설정 방법, 그리고 Aspose를 사용한
   바코드 이미지 생성 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

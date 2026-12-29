@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Barcodegenerator‑voorbeeld dat laat zien hoe je afmetingen instelt en
   een DataBar Stacked Omni‑Directional barcode‑afbeelding genereert in C#. Leer barcode‑encodeertypen
   snel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

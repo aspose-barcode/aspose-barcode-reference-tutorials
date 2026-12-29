@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Skapa streckkodbild i C# och lär dig hur du justerar höjden med BarcodeGenerator‑API:t.
   Steg‑för‑steg‑guide för anpassad streckkodshöjd och ändring av stapelhöjd.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

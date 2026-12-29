@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: دورة تعليمية لمولد الباركود بلغة C# تُظهر كيفية إنشاء صورة باركود، ضبط
   الأعمدة، ضبط الصفوف، وإنشاء باركود Databar في بضع أسطر من الشيفرة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

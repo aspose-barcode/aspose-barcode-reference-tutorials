@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Příklad generátoru čárových kódů v C# ukazující, jak nastavit šířku,
   jak změnit výšku a jak vygenerovat obrázek čárového kódu. Postupujte podle krok‑za‑krokem
   instrukcí.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: C#에서 바코드 PNG를 생성하고 DataBar 이미지의 종횡비를 변경하는 방법을 배워보세요. 코드와 팁이 포함된 전체 예제를
   따라해 보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

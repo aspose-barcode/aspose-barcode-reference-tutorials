@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 使用 C# 條碼產生器產生郵政條碼。學習如何在僅幾行程式碼內建立 Planet 條碼並將條碼儲存為圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

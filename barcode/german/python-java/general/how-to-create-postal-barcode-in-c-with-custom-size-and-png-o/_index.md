@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Erfahren Sie, wie Sie in C# einen Post‑Barcode mit einem Barcode‑Generator
   erstellen, die Größe anpassen und das Ergebnis als PNG‑Bild speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

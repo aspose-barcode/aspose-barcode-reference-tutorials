@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Tutorial de geração de código de barras em C# mostrando como criar código
   de barras Planet com Aspose.BarCode, definir a dimensão X e salvar como imagens
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

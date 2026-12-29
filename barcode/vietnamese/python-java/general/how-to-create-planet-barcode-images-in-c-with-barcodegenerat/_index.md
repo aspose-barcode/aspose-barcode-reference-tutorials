@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Tìm hiểu cách tạo mã vạch Planet trong C# một cách nhanh chóng. Hướng
   dẫn này bao gồm mã vạch Planet đầy và rỗng, cài đặt kích thước X và xuất ảnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

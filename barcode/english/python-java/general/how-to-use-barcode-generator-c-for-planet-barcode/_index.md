@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: barcode generator C# guide shows how to generate a Planet barcode and
   export barcode image as PNG in just a few lines.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

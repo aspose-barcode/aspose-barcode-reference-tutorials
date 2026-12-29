@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: دليل توليد الباركود بلغة C# يوضح كيفية ضبط أبعاد الباركود المخصصة، تعديل
   ارتفاع بكسل الباركود، وتغيير ارتفاع صورة الباركود بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

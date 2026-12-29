@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: ตัวอย่างการสร้างบาร์โค้ดด้วย C# แสดงวิธีตั้งค่าความกว้าง วิธีเปลี่ยนความสูง
   และวิธีสร้างภาพบาร์โค้ด ปฏิบัติตามขั้นตอนทีละขั้นตอน
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

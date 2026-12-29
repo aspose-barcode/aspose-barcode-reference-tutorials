@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Aprende a configurar columnas de códigos de barras en C# usando BarcodeGenerator
   y también a establecer filas para los códigos de barras DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

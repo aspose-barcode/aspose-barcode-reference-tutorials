@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C#'ta QR barkod oluşturmayı, QR kod görüntüsü üretmeyi ve ECI kodlamasını
   etkinleştirmeyi öğrenin. Tam kaynak kodlu adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

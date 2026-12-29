@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 條碼產生器範例，示範如何以精確的像素尺寸產生條碼。學習設定模組寬度、條碼高度，並建立 Planet 條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

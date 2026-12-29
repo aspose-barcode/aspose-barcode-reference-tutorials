@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: 在 C# 中创建条形码图像，并学习如何使用 BarcodeGenerator API 调整高度。一步步指南，帮助自定义条形码高度和更改条形高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Tìm hiểu cách tạo hình ảnh mã vạch bằng trình tạo mã vạch .net và dễ
   dàng thay đổi chiều cao mã vạch cho các ký hiệu GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-02
 description: C#'ta yığılmış veri çubukları barkodu hızlıca oluşturun. XDimension'ı
   ayarlamayı, en‑boy oranını düzenlemeyi ve bir barkod üreteciyle PNG görüntülerini
   dışa aktarmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Scopri come impostare la larghezza, come creare barre vuote e come riempire
   le barre quando generi il codice a barre Planet usando Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

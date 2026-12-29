@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Aprende a crear una imagen de código de barras en C# y a ajustar su altura,
   ancho y formato para generar archivos PNG de códigos de barras rápidamente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Cara mengubah ukuran barcode di C# menggunakan generator DataBar Stacked
   Omni‑Directional. Pelajari cara mengatur dimensi X dan rasio aspek untuk output
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

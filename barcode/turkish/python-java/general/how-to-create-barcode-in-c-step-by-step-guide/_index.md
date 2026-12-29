@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C# ile barkod oluşturma rehberi. Barkod C# kodu oluşturmayı öğrenin,
   özel barkod yüksekliği ayarlayın ve barkod yüksekliğini kolayca değiştirin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

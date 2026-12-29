@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: เรียนรู้วิธีตั้งความกว้าง วิธีสร้างบาร์ว่าง และวิธีเติมบาร์เมื่อคุณสร้างบาร์โค้ด
   Planet ด้วย Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Bu kılavuzla barkod PNG'sini hızlıca oluşturun. Aspose.BarCode kullanarak
   barkod görüntüsü oluşturmayı ve gezegen barkodu üretmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

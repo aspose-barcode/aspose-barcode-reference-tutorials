@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 使用 Aspose.BarCode 快速生成 C# 条形码。学习创建 DataBar 条形码、定制条形码尺寸，并在几步内导出条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

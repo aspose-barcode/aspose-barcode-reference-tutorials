@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Создайте изображение штрихкода для символики Planet с использованием
   Java. Узнайте, как создать штрихкод Planet с пользовательскими размерами штрихкода
   и пустыми полосами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

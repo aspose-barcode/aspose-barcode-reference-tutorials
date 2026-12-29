@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Skapa streckkodbild i C# snabbt med ett streckkodsgenerator‑exempel i
   C# som visar hur man ställer in dimensioner och sparar PNG‑filer.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Vonalkód-generátor oktatóanyag, amely bemutatja, hogyan generáljunk vonalkód
   képet, ellenőrizzük a bemenetet, és kezeljük az érvénytelen vonalkód kivételeket
   C#‑ban az Aspose.BarCode segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

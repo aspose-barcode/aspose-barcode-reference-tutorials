@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: C# と Aspose.BarCode を使用してデータバー PNG ファイルを作成します。データバー画像の生成方法、データバー パラメータの設定方法、PNG
   出力の保存方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

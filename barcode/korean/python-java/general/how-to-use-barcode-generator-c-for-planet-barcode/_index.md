@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: 바코드 생성기 C# 가이드는 몇 줄만으로 Planet 바코드를 생성하고 바코드 이미지를 PNG로 내보내는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

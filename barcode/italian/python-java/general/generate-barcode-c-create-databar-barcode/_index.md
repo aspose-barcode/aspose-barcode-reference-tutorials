@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Genera rapidamente codici a barre in C# con Aspose.BarCode. Scopri come
   creare un codice a barre DataBar, personalizzare le dimensioni del codice a barre
   ed esportare l'immagine del codice a barre in pochi passaggi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

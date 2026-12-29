@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Poradnik generatora kodów kreskowych w C# pokazuje, jak wygenerować kod
   kreskowy Planet i wyeksportować obraz kodu kreskowego jako PNG w kilku linijkach.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Maak een postbarcode in C# en leer hoe je de breedte instelt en de hoogte
   van de barcode aanpast voor een perfecte scan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

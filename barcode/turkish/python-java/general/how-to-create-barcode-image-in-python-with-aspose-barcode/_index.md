@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Aspose.BarCode ile Python’da birkaç satırda barkod resmi oluşturun –
   Python ile barkodu hızlıca nasıl oluşturacağınızı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

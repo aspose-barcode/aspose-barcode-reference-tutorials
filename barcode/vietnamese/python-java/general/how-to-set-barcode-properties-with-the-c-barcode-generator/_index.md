@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Cách thiết lập mã vạch trong C# bằng Trình tạo mã vạch. Điều chỉnh độ
   rộng mô-đun mã vạch, tạo hình ảnh mã vạch và học cách lưu các tệp mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

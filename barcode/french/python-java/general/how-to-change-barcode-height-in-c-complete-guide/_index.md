@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Comment modifier rapidement la hauteur du code‑barres en C#. Apprenez
   à utiliser le générateur de code‑barres C#, à enregistrer l’image du code‑barres
   au format PNG, et à ajuster la hauteur des barres étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

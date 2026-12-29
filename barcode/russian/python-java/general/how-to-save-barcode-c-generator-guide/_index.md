@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Как сохранять изображения штрихкодов в C# с помощью класса BarcodeGenerator
   — научитесь быстро генерировать DataBar и экспортировать изображение штрихкода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Naučte se, jak nastavit šířku, jak vytvořit prázdné pruhy a jak vyplnit
   pruhy při generování Planet čárového kódu pomocí Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

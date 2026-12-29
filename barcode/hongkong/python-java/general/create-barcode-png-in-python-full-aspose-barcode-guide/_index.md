@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 使用 Aspose.Barcode 在 Python 中建立條碼 PNG。了解如何從資料產生條碼、設定尺寸，並在數分鐘內儲存條碼圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

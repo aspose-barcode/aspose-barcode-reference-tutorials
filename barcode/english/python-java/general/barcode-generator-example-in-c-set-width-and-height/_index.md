@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Barcode generator example in C# showing how to set width, how to change
   height, and how to generate barcode image. Follow step‑by‑step instructions.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

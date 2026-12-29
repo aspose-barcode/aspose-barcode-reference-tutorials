@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Создайте штрих‑код Planet в C# с заполненными и пустыми полосами — пошаговое
   руководство с использованием Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Jak nastavit parametry čárového kódu v C# a generovat obrázky čárových
   kódů. Naučte se krok za krokem vytvořit Databar čárový kód a uložit soubory PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

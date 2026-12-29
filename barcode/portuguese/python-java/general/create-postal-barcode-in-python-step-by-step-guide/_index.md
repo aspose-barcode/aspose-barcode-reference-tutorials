@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Crie códigos de barras postais rapidamente com Python. Aprenda a gerar
   uma imagem de código de barras a partir de uma string usando a simbologia RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

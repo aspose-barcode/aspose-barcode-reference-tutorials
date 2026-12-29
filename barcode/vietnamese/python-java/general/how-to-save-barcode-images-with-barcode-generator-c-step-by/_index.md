@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Tìm hiểu cách lưu hình ảnh mã vạch trong C# bằng Barcode Generator, bao
   gồm các mã vạch planetary và RM4SCC cho bưu chính và các tùy chọn phổ biến.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

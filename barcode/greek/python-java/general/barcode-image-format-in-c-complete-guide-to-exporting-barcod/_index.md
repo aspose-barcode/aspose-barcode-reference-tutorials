@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Εκπαιδευτικό για τη μορφή εικόνας barcode για προγραμματιστές C# – μάθετε
   πώς να εξάγετε barcode με προσαρμοσμένες διαστάσεις και να ελέγχετε το ύψος των
   pixel του barcode σε λίγα μόνο βήματα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

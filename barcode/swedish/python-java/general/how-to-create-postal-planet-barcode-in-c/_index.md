@@ -3,7 +3,7 @@ category: general
 date: 2026-11-23
 description: Skapa postplanetstreckkod i C# med Aspose.BarCode. Lär dig hur du genererar
   planetstreckkod, ställer in X‑dimension och sparar fyllda eller tomma staplar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

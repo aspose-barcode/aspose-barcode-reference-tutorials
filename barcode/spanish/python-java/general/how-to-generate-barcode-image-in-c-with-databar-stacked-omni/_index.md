@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Aprende cómo generar una imagen de código de barras en C# usando el formato
   DataBar Stacked Omni‑Directional. Guía paso a paso que cubre la configuración de
   la relación de aspecto y la exportación a PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

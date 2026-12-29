@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode Generator का उपयोग करके C# में बारकोड छवियों को सहेजना सीखें,
   जिसमें प्लैनेटरी और RM4SCC पोस्टल बारकोड और सामान्य विकल्प शामिल हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

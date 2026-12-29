@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Generuj obraz kodu kreskowego w C# przy użyciu Aspose.BarCode. Dowiedz
   się, jak generować Databar, dostosować niestandardowy rozmiar kodu kreskowego oraz
   zmienić wysokość kodu kreskowego za pomocą prostego kodu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

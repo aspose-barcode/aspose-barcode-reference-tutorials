@@ -4,7 +4,7 @@ date: 2026-11-17
 description: C# में Barcode Generator लाइब्रेरी का उपयोग करके बारकोड इमेज बनाएं। चरण‑दर‑चरण
   DataBar stacked omnidirectional कोड्स कैसे जेनरेट करें, यह सीखने के लिए इस गाइड
   का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

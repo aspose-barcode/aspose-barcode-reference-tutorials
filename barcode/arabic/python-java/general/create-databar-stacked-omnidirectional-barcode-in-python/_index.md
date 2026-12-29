@@ -4,7 +4,7 @@ date: 2026-07-30
 description: إنشاء رمز شريطي Databar Stacked Omnidirectional باستخدام بايثون. اتبع
   هذا الدليل خطوة بخطوة لتكوين نسبة العرض إلى الارتفاع، XDimension، وتصدير PNG باستخدام
   مولد رموز شريطية بايثون.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

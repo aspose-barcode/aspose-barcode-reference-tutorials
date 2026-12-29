@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Кодировать не‑ASCII символы в QR‑коде и сохранять изображение QR‑кода
   с помощью простого Python‑строителя. Следуйте пошаговому руководству, используя
   ExtCodetextBuilder и BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

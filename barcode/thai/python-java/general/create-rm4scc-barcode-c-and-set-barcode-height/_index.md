@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-25
 description: สร้างบาร์โค้ด RM4SCC ด้วย C# พร้อมโค้ดขั้นตอนต่อขั้นตอนและเรียนรู้วิธีตั้งความสูงของบาร์โค้ดเพื่อให้ได้ขนาดที่แม่นยำ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

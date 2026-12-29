@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Tanulja meg, hogyan hozhat létre Databar Expanded Stacked vonalkódot,
   és hogyan generálhat vonalkódképet C#‑ban. Ez a lépésről‑lépésre útmutató bemutatja,
   hogyan állíthatja be a sorokat és oszlopokat a BarcodeGenerator segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

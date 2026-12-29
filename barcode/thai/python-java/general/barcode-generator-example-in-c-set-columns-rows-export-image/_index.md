@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: ตัวอย่างการสร้างบาร์โค้ดด้วย C# แสดงวิธีตั้งค่าคอลัมน์ วิธีตั้งค่าแถว
   และการส่งออกภาพบาร์โค้ดอย่างรวดเร็ว ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

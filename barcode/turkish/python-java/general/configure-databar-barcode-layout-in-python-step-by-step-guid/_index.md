@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Python'da Databar barkod düzenini hızlıca yapılandırın. Sütunları, satırları
   ayarlamayı ve barkod oluşturucu kütüphanesiyle görüntüleri kaydetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

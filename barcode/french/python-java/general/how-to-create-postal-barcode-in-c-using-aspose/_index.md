@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Créez un code‑barres postal en C# rapidement. Apprenez la configuration
   du générateur de code‑barres C#, comment définir la taille du code‑barres et comment
   générer une image de code‑barres avec Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Aprenda como definir a largura, como criar barras vazias e como preencher
   as barras ao gerar o código de barras Planet usando o Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

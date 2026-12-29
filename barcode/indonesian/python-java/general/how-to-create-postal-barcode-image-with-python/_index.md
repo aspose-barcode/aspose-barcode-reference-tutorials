@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Buat gambar barcode pos di Python menggunakan Aspose.BarCode. Pelajari
   cara menghasilkan barcode PNG, mengatur dimensi, dan menyematkan data dengan cepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

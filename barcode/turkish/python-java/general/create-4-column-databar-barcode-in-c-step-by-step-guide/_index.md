@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Aspose.BarCode ile C#'ta 4 sütunlu databar barkodu hızlıca oluşturun.
   Bu kısa rehberde sütunları, satırları nasıl yapılandıracağınızı ve PNG görüntülerini
   nasıl kaydedeceğinizi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

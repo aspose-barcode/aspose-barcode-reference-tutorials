@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: เรียนรู้วิธีสร้างบาร์โค้ด Databar แบบหลายทิศทางใน C# ด้วย Aspose.BarCode
   ปรับมิติ X ตั้งอัตราส่วนภาพ และบันทึกภาพเป็นไฟล์ PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Rychle generujte čárový kód v C# pomocí Aspose.BarCode. Naučte se vytvořit
   DataBar čárový kód, přizpůsobit jeho velikost a exportovat obrázek čárového kódu
   během několika kroků.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

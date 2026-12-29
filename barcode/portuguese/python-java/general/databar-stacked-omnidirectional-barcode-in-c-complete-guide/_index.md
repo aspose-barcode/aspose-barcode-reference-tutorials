@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Tutorial de código de barras Databar empilhado omnidirecional em C#.
   Aprenda como gerar Databar, definir a proporção e usar um gerador de código de barras
   C# para resultados perfeitos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

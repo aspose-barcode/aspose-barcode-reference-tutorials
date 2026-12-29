@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Skapa omnidirektionell databar med Python och lär dig hur du skapar streckkodsbild
   i Python med Aspose.BarCode. Följ steg‑för‑steg‑guiden för en komplett lösning.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

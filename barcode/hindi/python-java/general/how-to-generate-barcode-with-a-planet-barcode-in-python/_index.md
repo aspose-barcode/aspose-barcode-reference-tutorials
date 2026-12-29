@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Python में Planet symbology का उपयोग करके बारकोड कैसे बनाएं, सीखें। यह
   चरण‑दर‑चरण गाइड यह भी दिखाता है कि खाली बार के साथ प्लैनेट बारकोड कैसे बनाएं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

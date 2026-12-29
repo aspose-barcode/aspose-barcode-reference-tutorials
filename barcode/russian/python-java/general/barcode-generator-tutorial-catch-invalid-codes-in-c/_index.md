@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Учебник по генерации штрихкодов, показывающий, как создать изображение
   штрихкода, проверить ввод и отловить исключения недействительных штрихкодов в C#
   с Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: สร้างบาร์โค้ด Databar แบบซ้อนกันอย่างรวดเร็วด้วย C#. เรียนรู้การตั้งค่า
   X‑dimension ปรับอัตราส่วนภาพ และบันทึกภาพ PNG ในบทเรียนฉบับเต็มนี้.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

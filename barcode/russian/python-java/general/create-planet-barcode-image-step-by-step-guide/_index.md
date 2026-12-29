@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Быстро создавайте изображение штрихкода планеты. Узнайте, как генерировать
   штрихкод планеты с помощью C# и настраивать заполненные или пустые полосы.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

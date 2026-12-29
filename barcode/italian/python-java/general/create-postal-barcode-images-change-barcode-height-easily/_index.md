@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Crea immagini di codici a barre postali e impara a modificare l'altezza
   del codice a barre in C#. Guida passo‑passo con codice completo e consigli.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Δημιουργήστε κωδικό πλανήτη PNG χρησιμοποιώντας Python σε λίγα λεπτά.
   Αυτός ο οδηγός δείχνει πώς να δημιουργήσετε κωδικό πλανήτη, να ορίσετε διαστάσεις
   και να το αποθηκεύσετε ως PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

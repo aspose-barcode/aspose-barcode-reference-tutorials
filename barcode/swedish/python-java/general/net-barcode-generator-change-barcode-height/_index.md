@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Lär dig hur du genererar streckkodsbilder med en .net‑streckkodsgenerator
   och enkelt ändrar streckkodshöjden för GS1‑Databar Omni‑Directional‑symboler.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Készítsen vonalkód képet C#-ban gyorsan. Ismerje meg a vonalkódgenerátor
   C# használatát, hogyan állítható be a pixelméret, és hogyan változtatható meg a
   DataBar képaránya.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

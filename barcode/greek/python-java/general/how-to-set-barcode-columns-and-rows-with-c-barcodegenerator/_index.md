@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Μάθετε πώς να ορίζετε στήλες barcode σε C# χρησιμοποιώντας το BarcodeGenerator
   και επίσης να ορίζετε γραμμές barcode για τα DataBar Expanded Stacked barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

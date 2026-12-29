@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: C# barkod üreteci örneğiyle barkod görüntülerinin boyutunu nasıl değiştireceğinizi
   öğrenin, çubuk yüksekliğini sadece birkaç satır kodla 30 px'den 60 px'e ayarlayın.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

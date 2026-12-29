@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: สร้างภาพบาร์โค้ดด้วย C# อย่างรวดเร็วโดยใช้ตัวอย่างเครื่องสร้างบาร์โค้ดใน
   C# ที่แสดงวิธีตั้งค่าขนาดและบันทึกเป็นไฟล์ PNG
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

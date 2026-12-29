@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Crie um código de barras databar de 4 colunas em C# rapidamente com Aspose.BarCode.
   Aprenda como configurar colunas, linhas e salvar imagens PNG neste guia conciso.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

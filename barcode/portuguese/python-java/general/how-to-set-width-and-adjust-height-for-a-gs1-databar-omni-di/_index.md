@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Como definir a largura de um código de barras GS1 DataBar Omni‑Directional
   e como alterar a altura usando C#. Siga um guia passo a passo com código completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

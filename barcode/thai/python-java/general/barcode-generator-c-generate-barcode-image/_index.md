@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: บทเรียนการสร้างบาร์โค้ดด้วย C# แสดงวิธีสร้างภาพบาร์โค้ดด้วย Aspose.BarCode
   ตั้งค่าคอลัมน์และแถว และบันทึกไฟล์ PNG สำหรับ DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

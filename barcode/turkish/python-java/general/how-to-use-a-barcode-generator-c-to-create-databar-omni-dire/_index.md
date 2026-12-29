@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode generator C# öğreticisi, sadece birkaç adımda barkod PNG dosyaları
   oluşturmayı, DataBar barkodları yaratmayı ve barkod yüksekliğini ayarlamayı gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

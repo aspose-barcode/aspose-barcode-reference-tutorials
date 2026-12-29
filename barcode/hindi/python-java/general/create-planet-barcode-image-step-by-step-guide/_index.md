@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: तेज़ी से ग्रह बारकोड छवि बनाएं। C# के साथ ग्रह बारकोड कैसे बनाएं और भरे
   हुए या खाली बार को कस्टमाइज़ करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Rychle vytvořte databar stacked čárový kód v C# pomocí Aspose.Barcode
   – naučte se nastavit sloupce, řádky a ukládat obrázky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

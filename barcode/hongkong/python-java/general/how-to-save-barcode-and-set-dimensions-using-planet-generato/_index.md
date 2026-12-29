@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: 學習在使用簡易 Python 產生器建立 Planet 條碼時，如何儲存條碼及設定尺寸。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: C#를 사용하여 데이터바 스택드 바코드를 빠르게 생성하세요. X‑디멘션 설정, 종횡비 조정, PNG 이미지 저장 방법을 이
   완전한 튜토리얼에서 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

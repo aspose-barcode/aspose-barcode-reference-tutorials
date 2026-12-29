@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Δημιουργήστε γραμμωτό κώδικα FCC 11 σε C# χρησιμοποιώντας το Aspose.BarCode.
   Μάθετε βήμα‑βήμα τον κώδικα, ρυθμίστε τις διαστάσεις και δημιουργήστε εικόνες PNG
   για την Australia Post.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Buat gambar barcode di C# dengan panduan langkah demi langkah ini. Pelajari
   cara menghasilkan barcode, mengatur tinggi barcode dalam piksel, dan membuat banyak
   barcode secara efisien.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

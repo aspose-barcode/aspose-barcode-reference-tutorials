@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Lär dig hur du genererar streckkod i Python, ställer in kolumner, ställer
   in rader och sparar bilden med en streckkodsgenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

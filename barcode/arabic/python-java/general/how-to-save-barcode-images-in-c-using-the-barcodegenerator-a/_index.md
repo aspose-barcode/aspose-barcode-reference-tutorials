@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: تعلم كيفية حفظ صور الباركود في C# باستخدام مثال مولد الباركود، وضبط نسبة
   العرض إلى الارتفاع، وإنشاء باركود DataBar بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

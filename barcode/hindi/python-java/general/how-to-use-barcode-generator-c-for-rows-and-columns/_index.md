@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: बारकोड जेनरेटर C# गाइड दिखाता है कि C# में Databar Expanded Stacked बारकोड
   बनाते समय पंक्तियों को कैसे सेट करें और कॉलम को कैसे सेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

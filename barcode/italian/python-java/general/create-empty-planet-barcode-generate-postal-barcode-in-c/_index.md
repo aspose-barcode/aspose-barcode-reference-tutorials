@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Crea un codice a barre Planet vuoto con C# e impara come generare un
   codice a barre postale usando Aspose.BarCode. Codice passo‑passo e consigli inclusi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

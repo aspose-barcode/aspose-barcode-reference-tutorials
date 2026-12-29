@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Skapa poststreckkod i C# och lär dig hur du ställer in bredden och ändrar
   streckkodens höjd för perfekt skanning.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

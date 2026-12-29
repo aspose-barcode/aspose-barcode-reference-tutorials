@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Πώς να ορίσετε στήλες για ένα barcode Databar Expanded Stacked και να
   μάθετε πώς να δημιουργείτε εικόνες barcode, να ορίζετε σειρές και να αποθηκεύετε
   το αρχείο barcode σε C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Szybko utwórz kod kreskowy planet w C# — dowiedz się, jak generować kod
   kreskowy planet z niestandardowymi ustawieniami wysokości przy użyciu Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

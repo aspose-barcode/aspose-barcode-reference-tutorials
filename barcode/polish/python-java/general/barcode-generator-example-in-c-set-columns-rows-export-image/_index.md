@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Przykład generatora kodów kreskowych w C#, pokazujący, jak ustawić kolumny,
   jak ustawić wiersze oraz jak szybko wyeksportować obraz kodu kreskowego. Postępuj
   zgodnie z tym przewodnikiem krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

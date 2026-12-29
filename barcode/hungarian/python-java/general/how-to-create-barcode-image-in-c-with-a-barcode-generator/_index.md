@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Készítsen vonalkód képet C#-ban egy vonalkód-generátor használatával,
   szabályozza a vonalkód pixelméretét, és állítsa be a vonalkód magasságát egyedi
   vonalkódméretekhez.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

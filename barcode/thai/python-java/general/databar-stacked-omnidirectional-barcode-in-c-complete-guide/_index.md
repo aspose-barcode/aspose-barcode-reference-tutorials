@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: บทเรียนการสร้างบาร์โค้ด databar แบบ stacked omnidirectional ด้วย C# เรียนรู้วิธีสร้าง
   databar ตั้งค่าอัตราส่วนภาพ และใช้ตัวสร้างบาร์โค้ด C# เพื่อผลลัพธ์ที่สมบูรณ์แบบ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

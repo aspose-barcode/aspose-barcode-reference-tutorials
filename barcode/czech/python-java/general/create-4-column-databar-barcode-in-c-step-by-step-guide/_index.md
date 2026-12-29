@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Rychle vytvořte 4‑sloupcový databar čárový kód v C# pomocí Aspose.BarCode.
   V tomto stručném průvodci se naučíte, jak nastavit sloupce, řádky a uložit PNG obrázky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

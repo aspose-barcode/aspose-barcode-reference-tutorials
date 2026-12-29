@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Contoh generator barcode dalam C# yang menunjukkan cara mengatur kolom,
   cara mengatur baris, dan mengekspor gambar barcode dengan cepat. Ikuti panduan langkah
   demi langkah ini.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

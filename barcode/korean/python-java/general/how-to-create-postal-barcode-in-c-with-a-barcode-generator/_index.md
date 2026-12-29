@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: BarcodeGenerator를 사용하여 C#에서 우편 바코드를 생성하고, 바 높이를 설정하며, 바코드 이미지를 효율적으로
   저장하는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Készíts planet vonalkódot C#‑ban, és tanuld meg, hogyan állítsd be a
   vonalkód méreteit a tökéletes méretezéshez. Lépésről‑lépésre kódrészlet kitöltött
   és üres sávokkal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

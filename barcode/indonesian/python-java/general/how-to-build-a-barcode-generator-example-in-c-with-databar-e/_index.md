@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: contoh generator barcode dalam C# yang menunjukkan cara menghasilkan
   barcode C# menggunakan Aspose.BarCode untuk tata letak kolom dan baris
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

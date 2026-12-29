@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Vytvořte obrázek poštovního čárového kódu v Pythonu pomocí Aspose.BarCode.
   Naučte se rychle generovat PNG čárového kódu, nastavit rozměry a vložit data.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Tutoriel C# sur le code‑barres Databar empilé omnidirectionnel. Apprenez
   à générer un Databar, à définir le rapport d’aspect et à utiliser un générateur
   de code‑barres C# pour des résultats parfaits.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

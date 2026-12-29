@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Naučte se, jak vytvořit obrázek čárového kódu v C# a upravit jeho výšku,
   šířku a formát pro rychlé generování PNG souborů s čárovým kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

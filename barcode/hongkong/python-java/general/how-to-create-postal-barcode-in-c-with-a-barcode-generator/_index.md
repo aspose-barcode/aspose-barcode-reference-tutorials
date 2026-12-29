@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: 學習如何使用 BarcodeGenerator 在 C# 中建立郵政條碼、設定條碼高度，並有效率地儲存條碼圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

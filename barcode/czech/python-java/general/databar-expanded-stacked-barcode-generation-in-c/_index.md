@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Naučte se, jak vytvořit čárový kód Databar Expanded Stacked a vygenerovat
   jeho obrázek v C#. Tento krok‑za‑krokem průvodce ukazuje, jak nastavit řádky a sloupce
   pomocí BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

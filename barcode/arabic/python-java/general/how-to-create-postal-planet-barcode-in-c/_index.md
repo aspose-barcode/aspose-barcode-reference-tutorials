@@ -3,7 +3,7 @@ category: general
 date: 2026-11-23
 description: إنشاء رمز شريطي بريدي من نوع Planet في C# باستخدام Aspose.BarCode. تعلّم
   كيفية توليد رمز Planet، ضبط البُعد X، وحفظ الأعمدة المملوءة أو الفارغة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

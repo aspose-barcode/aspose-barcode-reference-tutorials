@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: كيفية تعيين الباركود في C# باستخدام مولد الباركود. ضبط عرض وحدة الباركود،
   إنشاء صور الباركود، وتعلم كيفية حفظ ملفات الباركود.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Tanulja meg, hogyan generáljon postai vonalkódot C#‑ban az Aspere.BarCode
   használatával. Ez a lépésről‑lépésre útmutató bemutatja, hogyan lehet vonalkódot
   létrehozni a Planet és az RM4SCC formátumokhoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

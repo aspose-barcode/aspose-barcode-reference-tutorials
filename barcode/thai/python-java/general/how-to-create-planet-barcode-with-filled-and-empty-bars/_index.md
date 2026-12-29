@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: สร้างบาร์โค้ด Planet ใน C# พร้อมบาร์ที่เต็มและว่าง – คู่มือขั้นตอนโดยใช้
   Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

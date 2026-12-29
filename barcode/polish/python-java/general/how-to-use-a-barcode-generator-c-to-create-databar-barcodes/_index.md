@@ -4,7 +4,7 @@ date: 2026-09-07
 description: samouczek generatora kodów kreskowych w C#, który pokazuje, jak generować
   pliki PNG kodów kreskowych oraz tworzyć kody DataBar z konfigurowalnymi wierszami
   i kolumnami
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Dowiedz się, jak tworzyć kod kreskowy RM4SCC w C# oraz jak generować
   kod kreskowy pocztowy o niestandardowej wysokości. Zawiera kod krok po kroku dla
   kodów Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

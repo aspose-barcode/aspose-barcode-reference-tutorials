@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Készítsen vonalkód képet C#‑ban az Aspose.BarCode használatával percek
   alatt. Ez a lépésről‑lépésre bemutatott vonalkód‑generátor példa C#‑ban megmutatja,
   hogyan állítható be az oldalarányok és hogyan menthetők PNG fájlok.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

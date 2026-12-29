@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar memperluas pembuatan barcode bertumpuk di C#. Pelajari cara menghasilkan
   gambar barcode, mengatur kolom dan baris untuk tata letak DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

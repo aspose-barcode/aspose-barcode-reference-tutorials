@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Wie man Barcode in C# mit Aspose.BarCode skaliert. Lernen Sie, Barcode‑C#‑Code
   zu erzeugen, die Größe anzupassen und das Barcode‑Bild effizient zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

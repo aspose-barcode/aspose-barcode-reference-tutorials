@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Vygenerujte poštovní čárový kód v C# pomocí formátu Planet. Tento příklad
   planetárního čárového kódu ukazuje, jak nastavit šířku čárového kódu a uložit jak
   vyplněné, tak prázdné pruhy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

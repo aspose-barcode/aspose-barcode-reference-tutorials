@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 使用 Python 快速创建邮政条码。学习如何使用 RM4SCC 符号从字符串生成条码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

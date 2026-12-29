@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: barcode‑generatorexempel i C# som visar hur du genererar planet‑streckkod
   och skapar streckkodsbild i C#. Följ den här steg‑för‑steg‑guiden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

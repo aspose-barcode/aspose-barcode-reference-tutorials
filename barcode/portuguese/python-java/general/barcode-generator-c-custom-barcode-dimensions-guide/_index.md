@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Tutorial de gerador de código de barras em C# mostrando como definir
   dimensões personalizadas do código de barras, ajustar a altura em pixels do código
   de barras e mudar rapidamente a altura da imagem do código de barras.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

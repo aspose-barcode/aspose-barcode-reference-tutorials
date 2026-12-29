@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Быстро создавайте изображение почтового штрихкода на C#. Узнайте, как
   генерировать штрихкоды Planet и RM4SCC с настраиваемыми стилями полос.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Barcode‑Generator‑Beispiel, das zeigt, wie man einen Planet‑Barcode erstellt
   und die Barcode‑Höhe mit Python einstellt. Folgen Sie der Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

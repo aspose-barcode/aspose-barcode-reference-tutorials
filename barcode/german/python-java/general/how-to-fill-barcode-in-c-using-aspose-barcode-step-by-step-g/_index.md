@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Wie man Barcodes in C# mit Aspose.BarCode füllt. Erfahren Sie, wie Sie
   Post‑Planet‑Barcodes erzeugen, leere Barcode‑Varianten erstellen und die X‑Dimension
   anpassen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

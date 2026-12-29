@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Erstellen Sie einen Postal‑Planet‑Barcode in C# mit Aspose.BarCode. Erfahren
   Sie, wie Sie einen Planet‑Barcode generieren, die X‑Dimension festlegen und gefüllte
   oder leere Balken speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

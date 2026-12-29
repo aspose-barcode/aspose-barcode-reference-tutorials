@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: เรียนรู้วิธีตั้งค่าคอลัมน์และแถวในตัวสร้างบาร์โค้ด C# เพื่อสร้างบาร์โค้ด
   DataBar คู่มือแบบขั้นตอนพร้อมโค้ดเต็ม
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

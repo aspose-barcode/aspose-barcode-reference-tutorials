@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Μάθετε πώς να δημιουργήσετε barcode σε C# χρησιμοποιώντας το Aspose.BarCode.
   Αυτός ο οδηγός βήμα‑βήμα περιλαμβάνει ένα παράδειγμα δημιουργίας barcode και δείχνει
   πώς να προσαρμόσετε το ύψος των γραμμών.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

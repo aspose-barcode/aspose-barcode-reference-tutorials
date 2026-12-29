@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: 바코드 라이브러리의 제품명, 버전, 어셈블리 버전 및 출시 날짜와 같은 정보를 표시하는 방법을 배워보세요. 파이썬 개발자를
   위한 간단 가이드.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

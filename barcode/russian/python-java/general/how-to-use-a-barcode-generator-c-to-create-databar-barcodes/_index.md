@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Учебник по генератору штрихкодов на C#, показывающий, как создавать PNG‑файлы
   штрихкодов и генерировать штрихкоды DataBar с настраиваемыми строками и столбцами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: 了解如何使用 .net 条码生成器生成条码图像，并轻松更改 GS1‑Databar 全向符号的条码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

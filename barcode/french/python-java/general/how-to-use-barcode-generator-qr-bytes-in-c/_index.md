@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Le tutoriel du générateur de code‑barres QR Bytes montre comment encoder
   des données brutes en octets et personnaliser la taille du code QR à l’aide d’Aspose.BarCode
   en C#. Apprenez pas à pas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

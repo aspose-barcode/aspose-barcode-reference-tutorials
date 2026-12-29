@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Erstellen Sie schnell ein Post‑Barcode‑Bild in C#. Erfahren Sie, wie
   Sie Planet‑Barcode und RM4SCC‑Barcodes mit anpassbaren Balkenstilen generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

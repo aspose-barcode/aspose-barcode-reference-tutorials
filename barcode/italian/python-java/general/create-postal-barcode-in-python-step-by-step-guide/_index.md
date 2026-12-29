@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Crea rapidamente un codice a barre postale con Python. Scopri come generare
   un'immagine di codice a barre da una stringa usando la simbologia RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

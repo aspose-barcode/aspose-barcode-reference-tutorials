@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Tutoriel de génération de codes‑barres montrant comment créer un PNG
   de code‑barres, modifier la taille du code‑barres et créer un code‑barres Planet
   en Python avec un code étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

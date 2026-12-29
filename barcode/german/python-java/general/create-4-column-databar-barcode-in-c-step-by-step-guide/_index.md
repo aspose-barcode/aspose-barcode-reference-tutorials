@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Erstellen Sie schnell einen 4‑Spalten‑Databar-Barcode in C# mit Aspose.BarCode.
   Erfahren Sie, wie Sie Spalten, Zeilen konfigurieren und PNG‑Bilder speichern, in
   diesem knappen Leitfaden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

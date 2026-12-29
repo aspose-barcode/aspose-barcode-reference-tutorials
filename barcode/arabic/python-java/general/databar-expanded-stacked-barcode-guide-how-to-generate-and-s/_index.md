@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: دليل شريط البيانات الموسع المتراكم – تعلّم كيفية إنشاء الباركود، ضبط
   الأبعاد، إنشاء شريط بيانات باركود، وتكوين حجم الباركود في بضع خطوات.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

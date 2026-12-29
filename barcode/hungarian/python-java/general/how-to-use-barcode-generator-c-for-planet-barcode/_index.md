@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: A C# vonalkód-generátor útmutató bemutatja, hogyan lehet Planet vonalkódot
   generálni, és néhány sorban PNG formátumban exportálni a vonalkód képét.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

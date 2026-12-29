@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: C#で郵便バーコード画像の作成方法を学びましょう。このガイドでは、Planetバーコードを生成し、カスタム出力のためにバーコードの高さを設定する方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

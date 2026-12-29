@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Pelajari cara menghasilkan barcode pos di C# dan mengontrol tinggi bar,
   dimensi X, serta format gambar menggunakan perpustakaan generator barcode C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

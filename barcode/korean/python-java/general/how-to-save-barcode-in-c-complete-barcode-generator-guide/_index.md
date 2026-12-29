@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: 'C#에서 바코드를 저장하는 방법: 단계별 바코드 생성기 예제. Planet 바코드 생성, 크기 설정 및 PNG 이미지 내보내기를
   배워보세요.'
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

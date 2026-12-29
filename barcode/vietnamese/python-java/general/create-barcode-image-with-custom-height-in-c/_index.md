@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Tạo hình ảnh mã vạch trong C# và tìm hiểu cách điều chỉnh chiều cao bằng
   API BarcodeGenerator. Hướng dẫn từng bước để tùy chỉnh chiều cao mã vạch và thay
   đổi chiều cao các thanh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

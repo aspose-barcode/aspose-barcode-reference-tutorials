@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Crie códigos de barras Databar empilhados rapidamente usando C#. Aprenda
   a definir a dimensão X, ajustar a proporção e salvar imagens PNG neste tutorial
   completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

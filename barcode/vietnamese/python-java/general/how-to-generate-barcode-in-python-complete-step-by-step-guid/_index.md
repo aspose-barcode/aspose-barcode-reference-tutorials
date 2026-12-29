@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Cách tạo mã vạch nhanh chóng bằng Python. Học cách tạo mã vạch từ dữ
   liệu và xuất hình ảnh mã vạch chỉ với một thư viện duy nhất.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

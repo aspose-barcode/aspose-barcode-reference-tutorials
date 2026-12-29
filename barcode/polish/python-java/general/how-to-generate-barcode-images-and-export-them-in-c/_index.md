@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Dowiedz się, jak generować obrazy kodów kreskowych w C# oraz jak eksportować
   pliki kodów kreskowych jako PNG przy użyciu Aspose.BarCode, aby uzyskać szybkie
   i niezawodne wyniki.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: C# のバーコードジェネレータ例です。幅の設定方法、高さの変更方法、バーコード画像の生成方法を示しています。ステップバイステップの手順に従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

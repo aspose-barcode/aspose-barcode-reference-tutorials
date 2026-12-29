@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar erweiterte gestapelte Barcode-Generierung in C#. Erfahren Sie,
   wie Sie ein Barcode‑Bild erzeugen und Spalten sowie Zeilen für DataBar‑Layouts festlegen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

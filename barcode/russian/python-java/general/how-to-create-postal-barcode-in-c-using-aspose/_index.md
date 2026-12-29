@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Быстро создайте почтовый штрих‑код на C#. Узнайте, как настроить генератор
   штрих‑кодов C#, как задать размер штрих‑кода и как сгенерировать изображение штрих‑кода
   с помощью Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Samouczek generatora kodów kreskowych w C# pokazuje, jak wygenerować
   obraz kodu kreskowego przy użyciu Aspose.BarCode, ustawić kolumny i wiersze oraz
   zapisać pliki PNG dla DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

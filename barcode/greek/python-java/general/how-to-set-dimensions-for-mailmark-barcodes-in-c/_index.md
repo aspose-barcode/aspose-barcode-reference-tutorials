@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Μάθετε πώς να ορίζετε διαστάσεις για τους κώδικες γραμμής Mailmark σε
   C# και να τους αποθηκεύετε ως εικόνες PNG. Περιλαμβάνει πλήρες κώδικα, εξηγήσεις
   και συμβουλές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

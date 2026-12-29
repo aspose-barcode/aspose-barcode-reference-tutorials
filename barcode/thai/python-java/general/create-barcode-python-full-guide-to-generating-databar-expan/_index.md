@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: สร้างบาร์โค้ดด้วย Python อย่างรวดเร็วด้วยตัวอย่างเครื่องสร้างบาร์โค้ดแบบขั้นตอนต่อขั้นตอน
   เรียนรู้วิธีสร้าง Databar Expanded Stacked ด้วยไลบรารีบาร์โค้ดของ Python
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

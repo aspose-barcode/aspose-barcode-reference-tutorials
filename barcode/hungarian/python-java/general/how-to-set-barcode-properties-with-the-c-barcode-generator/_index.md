@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Hogyan állítsunk be vonalkódot C#-ban egy vonalkód-generátor segítségével.
   Állítsa be a vonalkód modul szélességét, generáljon vonalkód képeket, és tanulja
   meg, hogyan mentse a vonalkód fájlokat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

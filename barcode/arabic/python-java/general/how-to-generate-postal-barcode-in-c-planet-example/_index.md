@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: إنشاء رمز شريطي بريدي في C# باستخدام تنسيق Planet. يوضح مثال رمز Planet
   هذا كيفية ضبط عرض الرمز الشريطي وحفظ الأعمدة المملوءة والفارغة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

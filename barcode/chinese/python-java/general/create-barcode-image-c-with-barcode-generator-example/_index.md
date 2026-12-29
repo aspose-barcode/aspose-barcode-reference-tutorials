@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-10
 description: 使用条码生成器示例 C# 快速创建条码图像，演示如何设置尺寸并保存为 PNG 文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

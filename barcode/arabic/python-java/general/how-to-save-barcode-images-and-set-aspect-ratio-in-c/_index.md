@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: تعلم كيفية حفظ صور الباركود في C# وكيفية ضبط نسبة العرض إلى الارتفاع
   لباركود DataBar Stacked Omnidirectional مع مثال كامل قابل للتنفيذ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

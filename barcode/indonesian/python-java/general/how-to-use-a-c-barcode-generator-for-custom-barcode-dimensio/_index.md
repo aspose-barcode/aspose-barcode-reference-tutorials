@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Pelajari cara generator barcode C# dapat mengubah ukuran barcode, menyesuaikan
   dimensi, dan menghasilkan beberapa baris pada barcode DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

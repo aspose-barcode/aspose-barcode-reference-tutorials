@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Barcode‑generatorhandledning som visar hur man skapar och genererar en
   Planet‑streckkod med tomma staplar med Python. Följ steg‑för‑steg‑instruktioner.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

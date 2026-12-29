@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Aprenda a salvar PNG usando um exemplo de gerador de código de barras.
   Ajuste a proporção, gere DataBar e exporte a imagem do código de barras passo a
   passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

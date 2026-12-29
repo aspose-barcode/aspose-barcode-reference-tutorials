@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 在 C# 中建立郵政條碼圖像，並學習如何調整條碼高度。一步一步的指南，附完整程式碼與技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

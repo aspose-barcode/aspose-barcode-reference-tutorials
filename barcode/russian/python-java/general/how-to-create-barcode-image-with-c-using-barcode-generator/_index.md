@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Создайте изображение штрихкода в C# быстро. Узнайте, как использовать
   генератор штрихкодов C#, как задать размер пикселя и как изменить соотношение сторон
   для DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Erfahren Sie, wie Sie ein Barcode‑Bild in C# erstellen und seine Höhe,
   Breite sowie das Format anpassen, um Barcode‑PNG‑Dateien schnell zu erzeugen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

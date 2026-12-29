@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Ismerje meg, hogyan menthet vonalkód képeket C#-ban a Barcode Generator
   segítségével, beleértve a planetáris és RM4SCC postai vonalkódokat, valamint a gyakori
   beállításokat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

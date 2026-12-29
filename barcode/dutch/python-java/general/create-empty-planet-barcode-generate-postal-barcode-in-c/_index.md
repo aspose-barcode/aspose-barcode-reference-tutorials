@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Maak een lege planet barcode met C# en leer hoe je een postbarcode genereert
   met Aspose.BarCode. Stap‑voor‑stap code en tips inbegrepen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

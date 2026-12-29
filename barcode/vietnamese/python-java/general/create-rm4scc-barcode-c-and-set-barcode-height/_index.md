@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Tạo mã vạch RM4SCC bằng C# với mã từng bước và học cách thiết lập chiều
   cao mã vạch để đạt kích thước chính xác.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

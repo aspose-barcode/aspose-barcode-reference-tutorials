@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Buat barcode planet kosong dengan C# dan pelajari cara menghasilkan barcode
   pos menggunakan Aspose.BarCode. Kode langkah demi langkah serta tips disertakan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

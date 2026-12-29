@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Cara mengatur lebar barcode GS1 DataBar Omni‑Directional dan cara mengubah
   tinggi menggunakan C#. Ikuti panduan langkah demi langkah dengan kode lengkap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

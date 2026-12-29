@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Μάθετε πώς να αλλάζετε το μέγεθος των εικόνων barcode με ένα παράδειγμα
   γεννήτριας barcode σε C#, προσαρμόζοντας το ύψος των γραμμών από 30 px σε 60 px
   με λίγες μόνο γραμμές κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Tanulja meg, hogyan készítsen postai vonalkódot C#-ban a BarcodeGenerator
   segítségével, állítsa be a vonalmagasságot, és mentse hatékonyan a vonalkód képeket.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Utwórz obraz kodu pocztowego w Pythonie przy użyciu Aspose.BarCode. Dowiedz
   się, jak szybko wygenerować kod kreskowy w formacie PNG, ustawić wymiary i osadzić
   dane.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

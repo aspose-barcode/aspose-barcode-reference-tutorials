@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Узнайте, как задавать размеры штрихкодов Mailmark в C# и сохранять их
   в виде PNG‑изображений. Включает полный код, объяснения и советы.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

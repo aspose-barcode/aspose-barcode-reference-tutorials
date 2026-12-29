@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Maak snel een postbarcode met Python. Leer hoe je een barcode‑afbeelding
   genereert vanuit een string met de RM4SCC-symbologie.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

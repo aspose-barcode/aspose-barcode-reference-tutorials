@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: C# में बारकोड PNG फ़ाइल कैसे बनाएं और उसकी ऊँचाई कैसे समायोजित करें,
   सीखें; इसमें बारकोड इमेज बनाना और बारकोड की ऊँचाई आसानी से बदलना शामिल है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

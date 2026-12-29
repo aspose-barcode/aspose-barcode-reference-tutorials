@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Erstelle Barcode‑PNG schnell mit Python. Erfahre, wie du Databar generierst,
   die Barcode‑Höhe anpasst und die Barcode‑Einstellungen mit Beispieldaten änderst.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

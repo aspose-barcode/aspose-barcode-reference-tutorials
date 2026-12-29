@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: सीखें कि .net बारकोड जेनरेटर के साथ बारकोड छवियाँ कैसे बनाएं और GS1‑Databar
   Omni‑Directional प्रतीकों के लिए बारकोड की ऊँचाई आसानी से कैसे बदलें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

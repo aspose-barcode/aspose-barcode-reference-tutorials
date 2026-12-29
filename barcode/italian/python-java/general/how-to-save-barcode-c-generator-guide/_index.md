@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Come salvare le immagini dei codici a barre in C# usando la classe BarcodeGenerator
   – impara a generare DataBar ed esportare rapidamente l'immagine del codice a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

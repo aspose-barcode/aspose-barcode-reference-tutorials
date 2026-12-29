@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Barcode generator tutorial that shows how to generate barcode PNG, change
   barcode size, and create a Planet barcode in Python with step‑by‑step code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

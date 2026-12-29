@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Pelajari cara menghasilkan kode batang Planet dengan generator kode batang
   C#. Panduan langkah demi langkah mencakup bar kosong, dimensi X, dan ekspor PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

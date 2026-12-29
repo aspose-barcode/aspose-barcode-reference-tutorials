@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Créez rapidement un code‑barres stacked databars en C#. Apprenez à définir
   XDimension, à ajuster le rapport d’aspect et à exporter des images PNG avec un générateur
   de code‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

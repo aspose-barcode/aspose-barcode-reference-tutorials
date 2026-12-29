@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: วิธีสร้างบาร์โค้ดอย่างรวดเร็วด้วย Python. เรียนรู้การสร้างบาร์โค้ดจากข้อมูลและส่งออกภาพบาร์โค้ดด้วยไลบรารีเดียว.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

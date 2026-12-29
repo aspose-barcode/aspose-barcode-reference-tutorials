@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Erstellen Sie ein Barcode‑Bild in C# mit der Barcode‑Generator‑Bibliothek.
   Folgen Sie dieser Anleitung, um Schritt für Schritt zu lernen, wie Sie DataBar‑Stacked‑Omnidirectional‑Codes
   erzeugen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

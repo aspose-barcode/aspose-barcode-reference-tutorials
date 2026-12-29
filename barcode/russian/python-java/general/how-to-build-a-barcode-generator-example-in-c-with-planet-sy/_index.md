@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: пример генератора штрихкодов на C#, показывающий, как генерировать штрихкод
   Planet и создавать изображение штрихкода на C#. Следуйте этому пошаговому руководству.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

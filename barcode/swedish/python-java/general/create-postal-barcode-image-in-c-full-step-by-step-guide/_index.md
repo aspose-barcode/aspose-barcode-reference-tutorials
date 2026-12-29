@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Skapa poststreckkodbild i C# snabbt – lär dig hur du genererar poststreckkod,
   genererar planetstreckkod och hur du ställer in streckkodens höjd.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

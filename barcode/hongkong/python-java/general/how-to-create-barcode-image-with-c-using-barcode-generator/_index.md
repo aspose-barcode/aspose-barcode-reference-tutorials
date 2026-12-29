@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: 快速在 C# 中建立條碼圖片。學習條碼產生器 C# 使用方法、如何設定像素大小，以及如何調整 DataBar 的長寬比。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

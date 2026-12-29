@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Vonalkód-generátor példa, amely bemutatja, hogyan lehet pontos képpontmérettel
   vonalkódot generálni. Tanulja meg a modul szélességét, a vonalmagasságot beállítani,
   és Planet vonalkódokat létrehozni.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

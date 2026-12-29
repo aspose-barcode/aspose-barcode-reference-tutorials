@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: barcode‑afbeelding‑png‑gids voor C#‑ontwikkelaars. Leer hoe je de pixelgrootte
   instelt, een planeetbarcode maakt en snel postbarcode‑afbeeldingen genereert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

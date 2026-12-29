@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Học cách tạo mã QR, tạo hình ảnh mã QR và bật mã hóa ECI trong C#. Hướng
   dẫn từng bước kèm mã nguồn đầy đủ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

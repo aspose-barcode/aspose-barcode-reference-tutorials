@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Tìm hiểu cách tạo mã vạch Databar đa hướng trong C# với Aspose.BarCode.
   Điều chỉnh kích thước X, đặt tỷ lệ khung hình và lưu ảnh PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

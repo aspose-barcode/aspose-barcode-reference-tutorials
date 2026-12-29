@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: बारकोड जेनरेटर उदाहरण जो दिखाता है कि सटीक पिक्सेल आकार के साथ बारकोड
   कैसे बनाएं। मॉड्यूल की चौड़ाई, बार की ऊँचाई सेट करना सीखें और प्लैनेट बारकोड बनाएं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

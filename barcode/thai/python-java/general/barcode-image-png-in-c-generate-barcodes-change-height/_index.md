@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: ภาพบาร์โค้ด PNG ใน C# – เรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์, สร้างบาร์โค้ด
   Planet, และปรับความสูงของบาร์โค้ดด้วยเครื่องสร้างง่าย ๆ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

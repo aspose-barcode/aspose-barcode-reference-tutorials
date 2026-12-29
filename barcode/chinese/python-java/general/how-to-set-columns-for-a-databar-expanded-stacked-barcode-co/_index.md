@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-06
 description: 如何为 Databar Expanded Stacked 条码设置列，并学习如何生成条码图像、设置行以及在 C# 中保存条码文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

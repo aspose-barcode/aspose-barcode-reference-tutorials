@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: このガイドでバーコードPNGをすばやく作成しましょう。Aspose.BarCodeを使用してバーコード画像を生成する方法と、プラネットバーコードの生成方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

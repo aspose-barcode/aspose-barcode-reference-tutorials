@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: 學習 Aspose 條碼產生，透過一步一步的指南自訂條碼尺寸、設定模組寬度，並調整條碼尺寸，以獲得完美結果。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

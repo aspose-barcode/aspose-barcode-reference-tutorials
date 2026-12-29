@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: C# में जल्दी से बारकोड इमेज बनाएं। बारकोड जेनरेटर C# के उपयोग को सीखें,
   पिक्सेल आकार कैसे सेट करें, और DataBar के लिए आस्पेक्ट रेशियो कैसे बदलें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

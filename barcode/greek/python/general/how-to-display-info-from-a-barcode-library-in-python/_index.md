@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Μάθετε πώς να εμφανίζετε πληροφορίες από μια βιβλιοθήκη barcode, συμπεριλαμβανομένου
   του ονόματος προϊόντος, της έκδοσης, της έκδοσης του assembly και της ημερομηνίας
   κυκλοφορίας. Σύντομος οδηγός για προγραμματιστές Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

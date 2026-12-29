@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Esempio di generatore di codici a barre in C# che mostra come impostare
   le colonne, come impostare le righe e come esportare rapidamente l'immagine del
   codice a barre. Segui questa guida passo‑passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

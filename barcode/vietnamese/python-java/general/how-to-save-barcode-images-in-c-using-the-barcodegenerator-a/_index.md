@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Tìm hiểu cách lưu ảnh mã vạch trong C# bằng ví dụ trình tạo mã vạch,
   điều chỉnh tỷ lệ khung hình và nhanh chóng tạo mã DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

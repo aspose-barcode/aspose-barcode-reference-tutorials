@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Samouczek generatora kodów kreskowych w C# pokazuje, jak generować obrazy
   kodów kreskowych o niestandardowych proporcjach przy użyciu biblioteki Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

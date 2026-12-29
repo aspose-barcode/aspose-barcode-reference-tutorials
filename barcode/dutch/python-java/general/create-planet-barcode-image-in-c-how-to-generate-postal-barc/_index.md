@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Maak snel een planet barcode‑afbeelding met C#. Leer hoe je een postbarcode
   genereert en hoe je de barcode‑afbeelding opslaat als PNG met Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

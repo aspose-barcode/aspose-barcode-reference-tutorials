@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-24
 description: Python を使用して空白バー付きの Planet バーコードを作成・生成する方法を示すバーコードジェネレータチュートリアルです。ステップバイステップの手順に従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

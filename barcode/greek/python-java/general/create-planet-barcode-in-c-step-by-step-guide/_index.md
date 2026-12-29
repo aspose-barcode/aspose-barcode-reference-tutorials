@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Δημιουργήστε κωδικό planet σε C# γρήγορα—μάθετε πώς να δημιουργήσετε
   κωδικό planet με προσαρμοσμένες ρυθμίσεις ύψους χρησιμοποιώντας το Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

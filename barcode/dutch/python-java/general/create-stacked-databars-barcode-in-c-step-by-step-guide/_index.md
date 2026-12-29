@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Maak snel een gestapelde databars‑barcode in C#. Leer hoe je XDimension
   instelt, de beeldverhouding aanpast en PNG‑afbeeldingen exporteert met een barcode‑generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: تعلم كيفية إنشاء رمز شريطي بريدي في بايثون باستخدام Aspose.BarCode. يوضح
   مثال مولد الرموز الشريطية هذا كيفية إنشاء الرمز الشريطي وكيفية حفظه كملف PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

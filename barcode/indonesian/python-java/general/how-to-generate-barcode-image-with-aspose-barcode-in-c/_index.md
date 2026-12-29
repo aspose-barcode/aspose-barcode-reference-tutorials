@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Cara menghasilkan gambar barcode menggunakan Aspose.BarCode di C#. Pelajari
   pembuatan DataBar Expanded yang sesuai dengan GS1, mengubah pengkodean, dan menangani
   kesalahan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

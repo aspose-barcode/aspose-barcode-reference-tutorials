@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Erfahren Sie, wie Sie Post‑Barcode in C# mit Aspere.BarCode erzeugen.
   Diese Schritt‑für‑Schritt‑Anleitung zeigt, wie man Barcodes für die Formate Planet
   und RM4SCC generiert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

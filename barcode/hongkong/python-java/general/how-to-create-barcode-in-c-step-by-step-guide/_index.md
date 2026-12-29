@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 如何使用條碼產生器教學在 C# 中建立條碼。學習產生條碼的 C# 程式碼、設定自訂條碼高度，並輕鬆變更條碼高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

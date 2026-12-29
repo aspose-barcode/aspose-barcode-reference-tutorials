@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Hoe een barcode in C# te vullen met Aspose.BarCode. Leer hoe je post‑Planet‑barcodes
   genereert, lege barcode‑varianten maakt en de X‑dimensie aanpast.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

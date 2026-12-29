@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-16
 description: Aspose.BarCode を使用して Planet バーコードを生成する際に、幅の設定方法、空白バーの作成方法、バーの塗りつぶし方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

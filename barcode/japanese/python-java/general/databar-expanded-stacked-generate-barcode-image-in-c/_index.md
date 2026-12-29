@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: Databar拡張スタック型バーコードのC#での生成。バーコード画像の生成方法や、DataBarレイアウトの列と行の設定方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

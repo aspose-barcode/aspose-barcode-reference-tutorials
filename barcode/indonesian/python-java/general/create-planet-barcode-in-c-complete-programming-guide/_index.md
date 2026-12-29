@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Buat barcode planet di C# dan pelajari cara mengatur dimensi barcode
   untuk ukuran yang sempurna. Contoh kode langkah demi langkah dengan bar yang terisi
   dan kosong.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

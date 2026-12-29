@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: เรียนรู้วิธีปรับขนาดภาพบาร์โค้ดด้วยตัวอย่างเครื่องสร้างบาร์โค้ด C# โดยปรับความสูงของบาร์จาก
   30 พิกเซลเป็น 60 พิกเซลเพียงไม่กี่บรรทัดของโค้ด
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

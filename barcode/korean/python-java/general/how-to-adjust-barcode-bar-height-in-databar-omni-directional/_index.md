@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: DataBar Omni‑Directional 바코드 생성기에서 바코드 바 높이를 조정하는 방법을 배웁니다. 단계별 코드에서는
   높이를 30 px와 60 px로 설정하는 것을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

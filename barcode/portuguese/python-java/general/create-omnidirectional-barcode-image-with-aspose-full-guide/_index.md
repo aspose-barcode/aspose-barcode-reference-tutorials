@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Crie imagem de código de barras omnidirecional usando Aspose.BarCode.
   Aprenda como gerar código de barras com Aspose, ajustar a proporção da imagem e
   salvar arquivos PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

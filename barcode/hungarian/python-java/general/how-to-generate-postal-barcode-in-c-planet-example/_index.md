@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Postai vonalkód generálása C#-ban a Planet formátummal. Ez a Planet vonalkód
   példa bemutatja, hogyan állítható be a vonalkód szélessége, és hogyan menthetők
   a kitöltött és üres sávok.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

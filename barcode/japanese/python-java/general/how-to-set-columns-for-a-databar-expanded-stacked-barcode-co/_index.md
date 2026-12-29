@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-06
 description: Databar Expanded Stacked バーコードの列を設定する方法と、バーコード画像の生成、行の設定、C# でバーコードファイルを保存する方法を学ぶ。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

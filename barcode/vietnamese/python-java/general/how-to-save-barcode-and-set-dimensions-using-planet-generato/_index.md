@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Tìm hiểu cách lưu mã vạch và cách đặt kích thước khi tạo mã vạch Planet
   bằng một trình tạo Python đơn giản.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: C# 条形码生成器示例，展示如何设置宽度、如何更改高度以及如何生成条形码图像。请按步骤操作。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

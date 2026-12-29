@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Hướng dẫn tạo mã vạch C# cho thấy cách đặt số hàng và số cột khi tạo
   mã vạch Databar Expanded Stacked bằng C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

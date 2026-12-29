@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Készíts Planet vonalkódot gyorsan C#-ban. Tanuld meg, hogyan generálj
   kitöltött és üres sávokat, állítsd be az X‑dimenziót, és ments PNG képeket – mindezt
   egyetlen útmutatóban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

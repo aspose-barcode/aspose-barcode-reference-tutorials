@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Μάθημα C# για δημιουργία barcode που δείχνει πώς να δημιουργήσετε εικόνα
   barcode, να ορίσετε στήλες, να ορίσετε γραμμές και να δημιουργήσετε barcode Databar
   με λίγες μόνο γραμμές κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

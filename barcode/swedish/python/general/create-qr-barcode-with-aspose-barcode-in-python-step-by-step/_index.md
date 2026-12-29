@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Skapa QR‑streckkod i Python med Aspose.BarCode. Lär dig hur du bygger
   utökad kodtext, justerar utseendet och sparar bilden – allt i en handledning.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

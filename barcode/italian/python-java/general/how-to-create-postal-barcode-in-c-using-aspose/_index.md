@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Crea rapidamente un codice a barre postale in C#. Impara a configurare
   il generatore di codici a barre in C#, come impostare le dimensioni del codice a
   barre e come generare l'immagine del codice a barre con Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

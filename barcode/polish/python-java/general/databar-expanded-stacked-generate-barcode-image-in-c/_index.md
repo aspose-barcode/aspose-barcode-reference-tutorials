@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Databar rozszerzone generowanie kodów kreskowych w układzie stacked w
   C#. Dowiedz się, jak wygenerować obraz kodu kreskowego, ustawić kolumny i wiersze
   dla układów DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

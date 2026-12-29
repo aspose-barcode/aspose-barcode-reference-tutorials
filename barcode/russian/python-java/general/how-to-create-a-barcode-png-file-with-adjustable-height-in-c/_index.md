@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Узнайте, как генерировать PNG‑файл штрих‑кода на C# и регулировать его
   высоту, включая создание изображений штрих‑кода и простое изменение высоты штрих‑кода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

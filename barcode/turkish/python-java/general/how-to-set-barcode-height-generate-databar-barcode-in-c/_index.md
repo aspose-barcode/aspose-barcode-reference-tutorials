@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Aspose.BarCode kullanarak C#'ta barkod yüksekliğini nasıl ayarlayacağınız
   ve DataBar barkodu nasıl oluşturacağınız. Tam kod içeren adım adım bir kılavuzu
   izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

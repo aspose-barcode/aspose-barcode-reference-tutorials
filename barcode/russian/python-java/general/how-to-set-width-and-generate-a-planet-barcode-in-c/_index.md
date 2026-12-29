@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Узнайте, как установить ширину, как создавать пустые полосы и как заполнять
   полосы при генерации штрих‑кода Planet с помощью Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

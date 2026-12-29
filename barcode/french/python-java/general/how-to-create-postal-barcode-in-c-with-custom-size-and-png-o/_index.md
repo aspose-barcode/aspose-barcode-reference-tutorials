@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Apprenez à créer un code‑barres postal en C# à l’aide d’un générateur
   de code‑barres, à personnaliser sa taille et à enregistrer le résultat au format
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

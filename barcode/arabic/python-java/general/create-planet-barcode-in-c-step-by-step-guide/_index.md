@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: أنشئ باركود كوكب في C# بسرعة—تعلم كيفية إنشاء باركود كوكب بإعدادات ارتفاع
   مخصصة باستخدام Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

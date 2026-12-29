@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Barcode generator example showing how to set dimensions and generate
   a DataBar Stacked Omni‑Directional barcode image in C#. Learn barcode encode types
   quickly.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

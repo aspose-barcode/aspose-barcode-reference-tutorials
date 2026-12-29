@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: QR-afbeelding opslaan in C# door de QR-modus in te stellen, de barcode
   aan te passen en een uitgebreide QR-code met UTF‑8‑tekst te maken.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

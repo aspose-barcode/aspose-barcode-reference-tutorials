@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Planéta vonalkód létrehozása C#-ban, megtöltött és üres sávokkal – lépésről
   lépésre útmutató az Aspose.Barcode használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Hoe een barcode te genereren met Aspose.BarCode in Python – leer hoe
   je afmetingen instelt, de vulling wijzigt en PNG-afbeeldingen in enkele minuten
   opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

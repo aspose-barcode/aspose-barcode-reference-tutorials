@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Zakódujte ne‑ASCII znaky do QR kódu a uložte obrázek QR kódu pomocí jednoduchého
   Python builderu. Postupujte podle krok‑za‑krokem průvodce s využitím ExtCodetextBuilder
   a BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

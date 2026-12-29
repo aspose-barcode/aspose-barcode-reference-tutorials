@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Návod na generátor čárových kódů v C#, který ukazuje, jak generovat PNG
   soubory čárových kódů a vytvářet DataBar čárové kódy s nastavitelným počtem řádků
   a sloupců.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

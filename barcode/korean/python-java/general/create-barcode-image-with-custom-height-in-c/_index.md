@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: C#에서 바코드 이미지를 생성하고 BarcodeGenerator API를 사용하여 높이를 조정하는 방법을 배웁니다. 맞춤 바코드
   높이와 바 높이 변경을 위한 단계별 가이드.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Dowiedz się, jak w C# tworzyć kod kreskowy pocztowy przy użyciu BarcodeGenerator,
   ustawiać wysokość pasków i efektywnie zapisywać obrazy kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

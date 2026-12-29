@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Maak snel een postbarcode in C#, leer hoe je barcode‑afbeeldingen opslaat
   en genereer een Planet‑barcode met de Aspose.Barcode‑bibliotheek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

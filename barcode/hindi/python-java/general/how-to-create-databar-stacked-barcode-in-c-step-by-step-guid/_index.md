@@ -4,7 +4,7 @@ date: 2026-10-21
 description: C# का उपयोग करके जल्दी से डेटाबार स्टैक्ड बारकोड बनाएं। इस पूर्ण ट्यूटोरियल
   में X‑डायमेंशन सेट करना, एस्पेक्ट रेशियो समायोजित करना, और PNG इमेजेज़ को सेव करना
   सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

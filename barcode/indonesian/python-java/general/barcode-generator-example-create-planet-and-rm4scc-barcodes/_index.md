@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Contoh generator barcode yang menunjukkan cara membuat barcode Planet
   dan cara mengatur tinggi barcode menggunakan Python. Ikuti panduan langkah demi
   langkah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

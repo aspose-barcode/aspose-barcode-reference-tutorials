@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Tìm hiểu cách tạo mã vạch Code 128 và lưu hình ảnh mã vạch bằng Aspose.BarCode
   trong Python – hướng dẫn từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

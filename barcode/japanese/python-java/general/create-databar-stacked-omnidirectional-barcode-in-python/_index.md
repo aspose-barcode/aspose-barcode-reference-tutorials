@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: PythonでDatabar Stacked Omnidirectionalバーコードを作成します。このステップバイステップガイドに従って、アスペクト比とXDimensionを設定し、Pythonのバーコードジェネレーターを使用してPNGをエクスポートしてください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

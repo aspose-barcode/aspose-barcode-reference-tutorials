@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Crea rapidamente un codice a barre postale in C#. Questo esempio di generatore
   di codici a barre mostra come esportare il codice a barre in formato PNG per i codici
   Planet e RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

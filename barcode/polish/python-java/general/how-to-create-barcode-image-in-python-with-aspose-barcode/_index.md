@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Utwórz obraz kodu kreskowego w Pythonie przy użyciu Aspose.BarCode w
   kilku linijkach – dowiedz się, jak szybko generować kod kreskowy w Pythonie.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

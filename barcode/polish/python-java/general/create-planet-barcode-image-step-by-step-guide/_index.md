@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Szybko utwórz obraz kodu kreskowego planety. Dowiedz się, jak wygenerować
   kod kreskowy planety w C# i dostosować wypełnione lub puste paski.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

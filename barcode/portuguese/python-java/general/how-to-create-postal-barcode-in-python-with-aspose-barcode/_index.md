@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Aprenda a criar código de barras postal em Python usando Aspose.BarCode.
   Este exemplo de gerador de código de barras mostra como gerar o código de barras
   e como salvá‑lo como PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

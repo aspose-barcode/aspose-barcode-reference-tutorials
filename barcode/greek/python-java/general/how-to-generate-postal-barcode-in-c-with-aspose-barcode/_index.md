@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Μάθετε πώς να δημιουργείτε ταχυδρομικό barcode σε C# χρησιμοποιώντας
   το Aspere.BarCode. Αυτός ο οδηγός βήμα‑βήμα δείχνει πώς να δημιουργήσετε barcode
   για τις μορφές Planet και RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Tutorial de código de barras Databar apilado omnidireccional en C#. Aprende
   a generar Databar, establecer la relación de aspecto y usar un generador de códigos
   de barras en C# para obtener resultados perfectos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

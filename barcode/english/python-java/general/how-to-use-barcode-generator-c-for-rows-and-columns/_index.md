@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: barcode generator C# guide shows how to set rows and how to set columns
   when creating Databar Expanded Stacked barcodes in C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

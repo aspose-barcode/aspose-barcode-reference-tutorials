@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Crea il codice a barre planet in C# e impara come impostare le dimensioni
   del codice a barre per una dimensione perfetta. Esempio di codice passo‑passo con
   barre piene e vuote.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

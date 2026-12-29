@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: C#で郵便バーコード画像を素早く作成—郵便バーコードの生成方法、プラネットバーコードの生成方法、バーコードの高さの設定方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

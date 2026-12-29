@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Contoh generator barcode yang menunjukkan cara menghasilkan barcode dengan
   ukuran piksel yang tepat. Pelajari cara mengatur lebar modul, tinggi bar, dan membuat
   barcode Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

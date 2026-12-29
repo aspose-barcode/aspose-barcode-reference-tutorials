@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Exemple de générateur de code-barres montrant comment créer un code-barres
   avec une taille de pixel précise. Apprenez à définir la largeur du module, la hauteur
   des barres et à créer des codes-barres Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

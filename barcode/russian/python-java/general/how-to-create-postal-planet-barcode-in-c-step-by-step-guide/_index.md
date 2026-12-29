@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Узнайте, как создавать изображения штрих‑кодов Postal Planet в C# с заполненными
   и пустыми полосами. Следуйте этому полному примеру, используя BarcodeGenerator и
   настройки X‑размера.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

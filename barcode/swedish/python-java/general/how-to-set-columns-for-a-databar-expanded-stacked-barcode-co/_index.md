@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Hur man ställer in kolumner för en Databar Expanded Stacked‑streckkod
   och lär sig hur man genererar streckkodsbilder, ställer in rader och sparar streckkodsfilen
   i C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

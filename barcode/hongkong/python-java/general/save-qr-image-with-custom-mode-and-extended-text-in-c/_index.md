@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: 在 C# 中透過設定 QR 模式、客製化條碼，並以 UTF‑8 文字建立擴充 QR 代碼，以儲存 QR 圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

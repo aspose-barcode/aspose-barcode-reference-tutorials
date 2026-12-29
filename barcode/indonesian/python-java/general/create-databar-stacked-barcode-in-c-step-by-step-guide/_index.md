@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Buat barcode databar bertumpuk dalam C# dengan cepat. Pelajari cara mengatur
   dimensi X, menyesuaikan rasio aspek, dan mengekspor file PNG menggunakan generator
   DataBar Stacked Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

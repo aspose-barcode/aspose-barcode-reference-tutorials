@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: تعلم كيفية إنشاء باركود بريدي في بايثون باستخدام تنسيق RM4SCC. يغطي هذا
   الدرس بعد X، ارتفاع الخط، وحفظ الصورة بصيغة PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

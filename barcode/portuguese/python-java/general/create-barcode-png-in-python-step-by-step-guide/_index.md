@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Crie PNG de código de barras rapidamente com este guia. Aprenda como
   gerar imagem de código de barras usando Aspose.BarCode e gerar código de barras
   planetário.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

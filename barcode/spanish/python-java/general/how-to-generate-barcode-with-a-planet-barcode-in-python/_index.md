@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Aprende a generar códigos de barras en Python usando la simbología Planet.
   Esta guía paso a paso también muestra cómo crear códigos de barras Planet con barras
   vacías.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

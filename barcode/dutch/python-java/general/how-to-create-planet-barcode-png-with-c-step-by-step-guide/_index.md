@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Maak snel een planet barcode PNG in C#. Leer hoe je planet barcode‑afbeeldingen
   kunt genereren met Aspose.BarCode met gevulde en lege strepen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

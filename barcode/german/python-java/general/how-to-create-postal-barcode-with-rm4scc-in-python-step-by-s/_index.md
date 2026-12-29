@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Erfahren Sie, wie Sie in Python einen Post‑Barcode im RM4SCC‑Format erstellen.
   Dieses Tutorial behandelt die X‑Dimension, die Balkenhöhe und das Speichern des
   Bildes als PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

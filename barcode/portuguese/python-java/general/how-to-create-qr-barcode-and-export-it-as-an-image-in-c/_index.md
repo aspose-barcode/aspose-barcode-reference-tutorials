@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Aprenda a criar código de barras QR, gerar imagem de código QR e habilitar
   a codificação ECI em C#. Guia passo a passo com código‑fonte completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Naučte se, jak generovat čárový kód Code 128 a uložit jeho obrázek pomocí
   Aspose.BarCode v Pythonu – krok za krokem průvodce.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

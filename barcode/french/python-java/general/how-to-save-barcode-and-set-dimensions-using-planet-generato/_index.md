@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Apprenez comment enregistrer le code‑barres et comment définir les dimensions
   lors de la création d’un code‑barres Planet avec un générateur Python simple.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

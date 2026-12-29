@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-10
 description: C# のバーコードジェネレータ例を使って、サイズを設定し PNG ファイルとして保存する方法を示す、バーコード画像を素早く作成する方法。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

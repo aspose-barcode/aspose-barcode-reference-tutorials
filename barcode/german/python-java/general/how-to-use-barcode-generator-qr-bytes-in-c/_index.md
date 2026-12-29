@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Der Barcode‑Generator‑QR‑Bytes‑Tutorial zeigt, wie man Rohbyte‑Daten
   kodiert und die QR‑Code‑Größe mit Aspose.BarCode in C# anpasst. Lernen Sie Schritt
   für Schritt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

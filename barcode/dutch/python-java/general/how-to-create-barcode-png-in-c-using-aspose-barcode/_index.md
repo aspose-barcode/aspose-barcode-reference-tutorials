@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: Maak snel een barcode‑PNG in C# – een stapsgewijze handleiding die laat
   zien hoe je een Planet‑barcode genereert, de grootte aanpast en de afbeelding opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

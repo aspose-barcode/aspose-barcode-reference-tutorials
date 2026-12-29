@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Cómo redimensionar códigos de barras en C# usando Aspose.BarCode. Aprende
   a generar código de barras en C#, personalizar el tamaño y exportar la imagen del
   código de barras de manera eficiente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

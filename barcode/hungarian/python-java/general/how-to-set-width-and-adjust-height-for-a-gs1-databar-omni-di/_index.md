@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Hogyan állítsuk be egy GS1 DataBar Omni‑Directional vonalkód szélességét,
   és hogyan változtassuk meg a magasságát C#‑ban. Kövess egy lépésről‑lépésre útmutatót
   teljes kóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-19
 description: C# में Aspere.BarCode का उपयोग करके पोस्टल बारकोड कैसे बनाएं, सीखें।
   यह चरण‑दर‑चरण गाइड Planet और RM4SCC फ़ॉर्मेट के लिए बारकोड बनाने का तरीका दिखाता
   है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Πώς να αποθηκεύσετε εικόνες barcode σε C# χρησιμοποιώντας την κλάση BarcodeGenerator
   – μάθετε να δημιουργείτε DataBar και να εξάγετε γρήγορα την εικόνα του barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

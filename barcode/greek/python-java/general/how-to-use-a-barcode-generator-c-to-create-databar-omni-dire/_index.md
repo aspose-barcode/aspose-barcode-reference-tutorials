@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Ο οδηγός δημιουργίας barcode σε C# δείχνει πώς να δημιουργείτε αρχεία
   PNG barcode, να δημιουργείτε barcode DataBar και να ρυθμίζετε το ύψος του barcode
   σε λίγα μόνο βήματα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

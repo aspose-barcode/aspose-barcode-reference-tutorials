@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Create barcode image with a C# barcode generator and learn to generate
   multiple barcodes with custom aspect ratios in minutes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

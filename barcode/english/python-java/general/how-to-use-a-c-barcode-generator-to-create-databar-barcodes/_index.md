@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Learn how to set columns and rows in a C# barcode generator to create
   DataBar barcodes. Step‑by‑step guide with complete code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

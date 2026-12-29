@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: C# में BarcodeGenerator क्लास का उपयोग करके बारकोड इमेज कैसे सहेजें –
   DataBar जेनरेट करना और बारकोड इमेज को जल्दी एक्सपोर्ट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 製品名を表示し、Python の barcode ライブラリでバージョン取得方法、バージョン番号の表示、リリース日を数分で学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

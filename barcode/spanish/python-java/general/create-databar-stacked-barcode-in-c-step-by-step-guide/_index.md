@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Crea rápidamente un código de barras DataBar apilado en C#. Aprende a
   establecer la dimensión X, ajustar la relación de aspecto y exportar archivos PNG
   usando el generador DataBar Stacked Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

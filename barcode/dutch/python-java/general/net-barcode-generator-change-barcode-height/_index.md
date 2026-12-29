@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Leer hoe u barcode‑afbeeldingen kunt genereren met een .net barcode‑generator
   en eenvoudig de barcodehoogte kunt aanpassen voor GS1‑Databar Omni‑Directional‑symbolen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

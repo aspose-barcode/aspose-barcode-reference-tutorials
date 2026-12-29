@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: تعلم كيفية إنشاء الباركود في C# باستخدام Aspose.BarCode. يتضمن هذا الدليل
   خطوة بخطوة مثالًا لمولد الباركود ويظهر كيفية تعديل ارتفاع الخط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

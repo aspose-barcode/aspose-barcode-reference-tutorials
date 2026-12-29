@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Erstellen Sie schnell einen Post‑Barcode in C#. Erfahren Sie, wie Sie
   den Barcode‑Generator in C# einrichten, die Barcode‑Größe festlegen und ein Barcode‑Bild
   mit Aspose generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Быстро настройте макет штрихкода Databar в Python. Узнайте, как задать
   столбцы, строки и сохранять изображения с помощью библиотеки генератора штрихкодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

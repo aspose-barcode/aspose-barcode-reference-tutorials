@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: 學習如何在 C# 中建立 rm4scc 條碼，以及如何以自訂高度產生郵政條碼。包括 Planet 條碼的逐步程式碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

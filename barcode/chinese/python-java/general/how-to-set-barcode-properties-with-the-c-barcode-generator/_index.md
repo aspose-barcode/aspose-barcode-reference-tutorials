@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-10
 description: 如何在 C# 中使用条码生成器设置条码。调整条码模块宽度，生成条码图像，并学习如何保存条码文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

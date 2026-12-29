@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: C# में जल्दी से पोस्टल बारकोड बनाएं। यह बारकोड जेनरेटर उदाहरण दिखाता
   है कि कैसे प्लैनेट और RM4SCC बारकोड के लिए बारकोड PNG फ़ॉर्मेट निर्यात किया जाए।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

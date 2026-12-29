@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: تعلم كيفية إنشاء صور الباركود في C# وكيفية تصدير ملفات الباركود بصيغة
   PNG باستخدام Aspose.BarCode للحصول على نتائج سريعة وموثوقة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

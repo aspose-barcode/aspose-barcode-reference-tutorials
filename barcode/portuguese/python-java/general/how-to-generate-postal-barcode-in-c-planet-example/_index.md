@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Gere código de barras postal em C# usando o formato Planet. Este exemplo
   de código de barras Planet mostra como definir a largura do código de barras e salvar
   tanto as barras preenchidas quanto as vazias.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

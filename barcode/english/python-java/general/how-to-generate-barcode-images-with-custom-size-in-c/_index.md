@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: How to generate barcode quickly and learn how to change barcode size
   while exporting the barcode image as PNG using Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Scopri come impostare colonne e righe in un generatore di codici a barre
   C# per creare codici a barre DataBar. Guida passo‑passo con codice completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

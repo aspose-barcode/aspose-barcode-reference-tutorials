@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Naučte se, jak v C# generovat poštovní čárový kód a ovládat výšku čáry,
   X‑rozměr a formát obrázku pomocí knihovny generátoru čárových kódů pro C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Hozzon létre 4 oszlopos databar vonalkódot C#‑ban gyorsan az Aspose.BarCode
   segítségével. Tanulja meg, hogyan állíthatja be az oszlopokat, sorokat, és menthet
   PNG képeket ebben a tömör útmutatóban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

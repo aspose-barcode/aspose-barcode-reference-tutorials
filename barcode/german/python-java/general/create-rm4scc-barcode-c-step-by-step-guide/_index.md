@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Erstellen Sie einen RM4SCC-Barcode in C# mit einem vollständigen Codebeispiel
   und lernen Sie, wie Sie einen Planet-Barcode mit derselben Bibliothek generieren.
   Enthält Optionen für automatische und feste Höhe.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

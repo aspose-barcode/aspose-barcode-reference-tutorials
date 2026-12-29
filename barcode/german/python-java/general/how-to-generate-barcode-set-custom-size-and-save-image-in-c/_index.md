@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Erfahren Sie, wie Sie in C# Barcodes erzeugen, die Barcode‑Größe anpassen
   und das Barcode‑Bild als PNG mit Aspose.BarCode speichern. Vollständige Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

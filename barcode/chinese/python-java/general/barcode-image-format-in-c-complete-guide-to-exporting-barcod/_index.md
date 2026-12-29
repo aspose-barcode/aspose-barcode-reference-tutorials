@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: 针对 C# 开发者的条码图像格式教程——学习如何使用自定义条码尺寸导出条码，并在几步内控制条码像素高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

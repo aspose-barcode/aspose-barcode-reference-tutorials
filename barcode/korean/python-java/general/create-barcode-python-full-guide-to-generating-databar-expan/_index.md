@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: 단계별 바코드 생성기 예제로 파이썬에서 빠르게 바코드를 만들고, 파이썬 바코드 라이브러리를 사용해 Databar Expanded
   Stacked을 생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

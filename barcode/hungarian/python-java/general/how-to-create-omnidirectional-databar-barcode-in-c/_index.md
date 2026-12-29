@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Tanulja meg, hogyan hozhat létre mindenirányú Databar vonalkódot C#-ban
   az Aspose.BarCode segítségével. Állítsa be az X-dimenziót, határozza meg a képarányt,
   és mentse PNG képekként.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: BarcodeGenerator kullanarak C#'te posta barkodu oluşturmayı, çubuk yüksekliğini
   ayarlamayı ve barkod görüntülerini verimli bir şekilde kaydetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

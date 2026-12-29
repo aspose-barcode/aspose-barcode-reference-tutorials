@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-16
 description: C#에서 우편 바코드를 생성하고, 완벽한 스캔을 위해 너비를 설정하고 바코드 높이를 조절하는 방법을 배우세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

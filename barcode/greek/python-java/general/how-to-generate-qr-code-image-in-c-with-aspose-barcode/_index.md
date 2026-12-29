@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Μάθετε πώς να δημιουργήσετε εικόνα QR code και να την εξάγετε ως PNG
   σε C#. Αυτός ο οδηγός δείχνει επίσης πώς να ρυθμίσετε τις ρυθμίσεις του QR barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

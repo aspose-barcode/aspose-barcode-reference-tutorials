@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C#에서 Mailmark 바코드의 크기를 설정하고 PNG 이미지로 저장하는 방법을 배웁니다. 전체 코드, 설명 및 팁이 포함되어
   있습니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

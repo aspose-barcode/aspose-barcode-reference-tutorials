@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Naučte se, jak nastavit sloupce a řádky v generátoru čárových kódů v
   C# pro vytvoření DataBar čárových kódů. Podrobný návod krok za krokem s kompletním
   kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

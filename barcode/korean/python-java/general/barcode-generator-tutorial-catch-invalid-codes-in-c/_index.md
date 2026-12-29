@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Aspose.BarCode를 사용한 C#에서 바코드 이미지를 생성하고, 입력을 검증하며, 잘못된 바코드 예외를 처리하는 바코드
   생성기 튜토리얼.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

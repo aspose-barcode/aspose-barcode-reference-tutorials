@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Hiển thị tên sản phẩm trong Python khi in ngày phát hành và truy xuất
   chi tiết phiên bản từ thư viện barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

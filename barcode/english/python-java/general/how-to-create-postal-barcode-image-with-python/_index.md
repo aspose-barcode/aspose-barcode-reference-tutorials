@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Create postal barcode image in Python using Aspose.BarCode. Learn how
   to generate barcode PNG, set dimensions, and embed data quickly.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

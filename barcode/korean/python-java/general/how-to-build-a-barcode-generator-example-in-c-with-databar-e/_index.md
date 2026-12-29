@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: C#에서 Aspose.BarCode를 사용하여 열 및 행 레이아웃용 바코드를 생성하는 방법을 보여주는 바코드 생성기 예제.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Lär dig hur du skapar QR‑streckkod, genererar QR‑kodbild och aktiverar
   ECI‑kodning i C#. Steg‑för‑steg‑guide med fullständig källkod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

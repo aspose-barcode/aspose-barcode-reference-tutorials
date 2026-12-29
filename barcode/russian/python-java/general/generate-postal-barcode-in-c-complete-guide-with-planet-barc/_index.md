@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Создайте почтовый штрих‑код с помощью генератора штрих‑кодов на C#. Узнайте,
   как создать штрих‑код Planet и сохранить изображение штрих‑кода всего в несколько
   строк кода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

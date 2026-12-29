@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Быстро создавайте штрих‑код DataBar Stacked в C#. Узнайте, как задать
   размер X, отрегулировать соотношение сторон и экспортировать PNG‑файлы с помощью
   генератора DataBar Stacked Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

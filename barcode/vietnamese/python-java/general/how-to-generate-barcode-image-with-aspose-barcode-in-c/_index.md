@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Cách tạo hình ảnh mã vạch bằng Aspose.BarCode trong C#. Tìm hiểu cách
   tạo DataBar Expanded tuân thủ GS1, chuyển đổi mã hoá và xử lý lỗi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

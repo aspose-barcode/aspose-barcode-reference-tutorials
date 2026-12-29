@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: วิธีตั้งค่า barcode ใน C# ด้วย Barcode Generator ปรับความกว้างของโมดูล
   barcode สร้างภาพ barcode และเรียนรู้วิธีบันทึกไฟล์ barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

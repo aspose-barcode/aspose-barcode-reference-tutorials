@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Jak rychle vygenerovat čárový kód a naučit se, jak změnit velikost čárového
   kódu při exportu obrázku čárového kódu jako PNG pomocí Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

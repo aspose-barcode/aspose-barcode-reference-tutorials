@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Barcode‑generatorvoorbeeld in C# dat laat zien hoe je de breedte instelt,
   hoe je de hoogte wijzigt en hoe je een barcode‑afbeelding genereert. Volg stap‑voor‑stap
   instructies.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Δημιουργήστε γρήγορα PNG barcode με αυτόν τον οδηγό. Μάθετε πώς να δημιουργήσετε
   εικόνα barcode χρησιμοποιώντας το Aspose.BarCode και να δημιουργήσετε κώδικα planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

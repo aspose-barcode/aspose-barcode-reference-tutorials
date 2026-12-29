@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: C#‑tutorial för streckkodsgenerator som visar hur du genererar streckkod‑PNG‑filer
   och skapar DataBar‑streckkoder med anpassningsbara rader och kolumner
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: ExtCodetextBuilder का उपयोग करके Python में विस्तारित कोडटेक्स्ट बनाना
   सीखें। इसमें साधारण और ECI‑एन्कोडेड डेटा, चरण‑दर‑चरण कोड और सर्वोत्तम अभ्यास टिप्स
   शामिल हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

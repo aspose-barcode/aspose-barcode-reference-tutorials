@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Apprenez à générer des images de codes-barres avec un générateur de codes-barres
   .net et à modifier facilement la hauteur du code-barres pour les symboles GS1‑Databar
   omnidirectionnels.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

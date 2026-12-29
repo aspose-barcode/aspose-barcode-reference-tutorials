@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Generálj gyorsan vonalkódot C#-ban az Aspose.BarCode segítségével. Tanulj
   meg DataBar vonalkódot létrehozni, testre szabni a vonalkód méretét, és néhány lépésben
   exportálni a vonalkód képét.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: C#で郵便バーコードを素早く作成。バーコードジェネレータのC#設定、バーコードサイズの設定方法、そしてAsposeを使用したバーコード画像の生成方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

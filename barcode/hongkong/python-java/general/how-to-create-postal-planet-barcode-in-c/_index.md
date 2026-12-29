@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-23
 description: 使用 C# 及 Aspose.BarCode 建立郵政 Planet 條碼。了解如何產生 Planet 條碼、設定 X 尺寸，並儲存實條或空條。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

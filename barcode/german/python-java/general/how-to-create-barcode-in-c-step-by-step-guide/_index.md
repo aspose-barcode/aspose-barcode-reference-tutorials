@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Wie man in C# einen Barcode mit einem Barcode‑Generator‑Tutorial erstellt.
   Lernen Sie, Barcode‑C#‑Code zu generieren, benutzerdefinierte Barcode‑Höhe festzulegen
   und die Barcode‑Höhe einfach zu ändern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

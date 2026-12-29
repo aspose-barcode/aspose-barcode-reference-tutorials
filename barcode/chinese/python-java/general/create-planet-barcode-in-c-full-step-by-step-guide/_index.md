@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: 使用 C# 快速创建 Planet 条码。学习如何生成实心和空白条、设置 X 维度并保存 PNG 图像——全部在一个教程中。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

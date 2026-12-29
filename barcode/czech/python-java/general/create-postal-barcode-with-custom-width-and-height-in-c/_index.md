@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Vytvořte poštovní čárový kód v C# a naučte se nastavit šířku a změnit
   výšku čárového kódu pro dokonalé skenování.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Aspose.BarCode का उपयोग करके C# में मिनटों में बारकोड इमेज बनाएं। यह
   चरण‑दर‑चरण बारकोड जेनरेटर उदाहरण C# दिखाता है कि कैसे एस्पेक्ट रेशियो सेट करें और
   PNG फ़ाइलें सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

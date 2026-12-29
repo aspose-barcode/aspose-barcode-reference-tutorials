@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Aspose.BarCode를 사용하여 Planet 바코드를 생성할 때 너비를 설정하는 방법, 빈 바를 만드는 방법, 바를 채우는
   방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

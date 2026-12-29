@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: C#'ta hızlıca gezegen barkodu oluşturun—Aspose.Barcode kullanarak özelleştirilmiş
   yükseklik ayarlarıyla gezegen barkodu nasıl oluşturulur öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

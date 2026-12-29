@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Gere código de barras postal usando um gerador de códigos de barras em
   C#. Aprenda como criar o código de barras Planet e salvar a imagem do código de
   barras em apenas algumas linhas de código.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

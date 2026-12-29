@@ -4,7 +4,7 @@ date: 2026-09-07
 description: C#'ta hızlı bir şekilde gezegen barkod PNG'si oluşturun. Dolu ve boş
   çubuklarla Aspose.BarCode kullanarak gezegen barkod görüntülerini nasıl oluşturacağınızı
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

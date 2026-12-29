@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Készítsen vonalkód képet Pythonban az Aspose.BarCode segítségével néhány
   sorban – tanulja meg, hogyan generáljon vonalkódot gyorsan Pythonban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

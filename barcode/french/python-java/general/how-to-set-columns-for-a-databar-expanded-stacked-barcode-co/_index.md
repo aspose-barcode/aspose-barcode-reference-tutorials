@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Comment définir les colonnes pour un code‑barres Databar Expanded Stacked
   et apprendre à générer des images de code‑barres, définir les lignes et enregistrer
   le fichier de code‑barres en C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

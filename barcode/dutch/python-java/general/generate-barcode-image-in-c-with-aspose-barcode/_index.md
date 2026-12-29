@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Genereer barcode‑afbeelding in C# met Aspose.BarCode. Leer hoe je Databar
   genereert, de aangepaste barcode‑grootte aanpast en de barcode‑hoogte wijzigt met
   eenvoudige code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

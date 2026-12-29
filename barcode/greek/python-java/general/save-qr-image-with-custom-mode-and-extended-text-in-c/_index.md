@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Αποθήκευση εικόνας QR σε C# ορίζοντας τη λειτουργία QR, προσαρμόζοντας
   το barcode και δημιουργώντας έναν επεκταμένο κώδικα QR με κείμενο UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

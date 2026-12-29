@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Παράδειγμα γεννήτριας barcode σε C# που δείχνει πώς να ορίσετε το πλάτος,
   πώς να αλλάξετε το ύψος και πώς να δημιουργήσετε εικόνα barcode. Ακολουθήστε οδηγίες
   βήμα‑προς‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

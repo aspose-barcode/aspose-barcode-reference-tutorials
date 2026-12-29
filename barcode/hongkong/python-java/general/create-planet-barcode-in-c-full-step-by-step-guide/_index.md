@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: 使用 C# 快速建立 Planet 條碼。學習如何產生實心與空心條、設定 X 軸尺寸，並儲存 PNG 圖片——一次教學搞掂。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

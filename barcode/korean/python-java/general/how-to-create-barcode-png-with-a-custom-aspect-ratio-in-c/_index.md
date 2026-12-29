@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: C#에서 바코드 PNG를 생성하고, 스택형 DataBar 전방향 바코드의 종횡비를 15로 설정하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

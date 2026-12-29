@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Δημιουργήστε εικόνα barcode με Python και Aspose.BarCode σε λίγες γραμμές
   – μάθετε πώς να δημιουργείτε barcode με Python γρήγορα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

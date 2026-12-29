@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: สร้างภาพบาร์โค้ดไปรษณีย์ด้วย C# และเรียนรู้วิธีปรับความสูงของบาร์โค้ดด้วยตัวอย่างเครื่องสร้างบาร์โค้ดสั้น
   ๆ ในบทเรียน C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

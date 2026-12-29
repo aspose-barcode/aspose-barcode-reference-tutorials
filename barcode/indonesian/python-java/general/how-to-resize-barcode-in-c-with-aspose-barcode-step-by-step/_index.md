@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Cara mengubah ukuran barcode di C# menggunakan Aspose.BarCode. Pelajari
   cara menghasilkan kode barcode C#, menyesuaikan ukuran, dan mengekspor gambar barcode
   secara efisien.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

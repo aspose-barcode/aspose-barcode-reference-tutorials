@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Lär dig Aspose streckkodsgenerering med en steg‑för‑steg‑guide för att
   anpassa streckkodens storlek, ställa in modulbredd och justera streckkodens dimensioner
   för perfekta resultat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

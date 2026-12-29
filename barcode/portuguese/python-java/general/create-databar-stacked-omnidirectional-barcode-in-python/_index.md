@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Crie um código de barras Databar Stacked Omnidirectional em Python. Siga
   este guia passo a passo para configurar a proporção, XDimension e exportar PNG usando
   um gerador de códigos de barras em Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Erstellen Sie einen leeren Planet‑Barcode mit C# und lernen Sie, wie
   Sie einen Post‑Barcode mit Aspose.BarCode generieren. Schritt‑für‑Schritt‑Code und
   Tipps inklusive.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

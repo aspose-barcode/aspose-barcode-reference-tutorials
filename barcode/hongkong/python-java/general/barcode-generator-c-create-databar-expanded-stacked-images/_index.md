@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 條碼產生器 C# 教學，示範如何產生條碼圖像、設定欄位、設定列數，以及僅用幾行程式碼建立 Databar 條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

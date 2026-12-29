@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Lär dig hur du visar information från ett streckkodsbibliotek, inklusive
   produktnamn, version, sammansättningsversion och releasedatum. Snabb guide för Python‑utvecklare.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

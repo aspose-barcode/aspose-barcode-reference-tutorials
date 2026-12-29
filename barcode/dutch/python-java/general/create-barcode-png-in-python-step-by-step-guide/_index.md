@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Maak snel een barcode‑PNG met deze gids. Leer hoe je een barcode‑afbeelding
   genereert met Aspose.BarCode en een planet barcode maakt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

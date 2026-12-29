@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: ตัวอย่างเครื่องสร้างบาร์โค้ดที่แสดงวิธีตั้งค่าขนาดและสร้างภาพบาร์โค้ด
   DataBar Stacked Omni‑Directional ด้วย C# เรียนรู้ประเภทการเข้ารหัสบาร์โค้ดอย่างรวดเร็ว.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

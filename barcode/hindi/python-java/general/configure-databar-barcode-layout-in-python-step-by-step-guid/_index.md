@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Python में Databar बारकोड लेआउट को जल्दी कॉन्फ़िगर करें। कॉलम, पंक्तियों
   को सेट करना और बारकोड जेनरेटर लाइब्रेरी से छवियों को सहेजना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

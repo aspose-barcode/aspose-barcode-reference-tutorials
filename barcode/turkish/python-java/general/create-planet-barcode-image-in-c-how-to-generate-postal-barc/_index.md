@@ -4,7 +4,7 @@ date: 2026-07-15
 description: C# ile hızlı bir şekilde gezegen barkod görüntüsü oluşturun. Posta barkodu
   oluşturmayı ve Aspose.BarCode kullanarak barkod görüntüsünü PNG olarak kaydetmeyi
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

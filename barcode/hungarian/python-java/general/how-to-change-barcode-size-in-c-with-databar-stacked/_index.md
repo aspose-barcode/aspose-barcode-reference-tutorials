@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Hogyan változtassuk meg a vonalkód méretét C#-ban a DataBar Stacked Omni‑Directional
   generátor használatával. Tanulja meg beállítani az X‑dimenziót és az arányt a PNG
   kimenethez.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

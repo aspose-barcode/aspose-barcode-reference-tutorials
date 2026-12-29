@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: C#でプラネットバーコードを作成し、完璧なサイズ調整のためのバーコード寸法設定方法を学びます。塗りつぶしバーと空白バーを含むステップバイステップのコード例。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

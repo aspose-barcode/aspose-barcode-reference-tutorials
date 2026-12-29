@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Barcode Generator kütüphanesini kullanarak C#'de barkod resmi oluşturun.
   DataBar yığılmış çok yönlü kodları adım adım nasıl oluşturacağınızı öğrenmek için
   bu kılavuzu izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

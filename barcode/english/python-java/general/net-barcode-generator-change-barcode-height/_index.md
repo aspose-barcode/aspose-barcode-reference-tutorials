@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Learn how to generate barcode images with a .net barcode generator and
   easily change barcode height for GS1‑Databar Omni‑Directional symbols.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

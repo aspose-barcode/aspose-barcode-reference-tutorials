@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: C#でバーコード画像を素早く作成する。バーコードジェネレーターC#の使い方、ピクセルサイズの設定方法、DataBarのアスペクト比の変更方法を学ぶ。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-23
 description: Aspose.BarCode के साथ C# में पोस्टल प्लैनेट बारकोड बनाएं। जानें कैसे
   प्लैनेट बारकोड जेनरेट करें, X‑डायमेंशन सेट करें, और भरे हुए या खाली बार को सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

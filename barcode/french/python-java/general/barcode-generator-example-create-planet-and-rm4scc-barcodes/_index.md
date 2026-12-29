@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Exemple de générateur de code‑barres montrant comment créer un code‑barres
   Planet et comment définir la hauteur du code‑barres avec Python. Suivez le guide
   étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

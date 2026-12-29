@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: C#でDatabar Expanded Stackedバーコードを作成し、バーコード画像を生成する方法を学びます。このステップバイステップガイドでは、BarcodeGeneratorを使用して行と列を設定する方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

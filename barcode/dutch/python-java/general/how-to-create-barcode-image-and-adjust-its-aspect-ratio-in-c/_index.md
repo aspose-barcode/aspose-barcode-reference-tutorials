@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Leer hoe je een barcode‑afbeelding maakt in C# en ontdek hoe je de aspectverhouding
   kunt aanpassen voor DataBar‑gestapelde omnidirectionele barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

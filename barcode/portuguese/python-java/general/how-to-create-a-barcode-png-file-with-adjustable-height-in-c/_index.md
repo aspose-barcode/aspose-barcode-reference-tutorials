@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Aprenda como gerar um arquivo PNG de código de barras em C# e ajustar
   sua altura, abordando como gerar imagens de código de barras e mudar a altura do
   código de barras facilmente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

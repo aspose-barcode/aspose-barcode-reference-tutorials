@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Naučte se, jak generovat obrázky čárových kódů pomocí .net generátoru
   čárových kódů a snadno měnit výšku čárového kódu pro symboly GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

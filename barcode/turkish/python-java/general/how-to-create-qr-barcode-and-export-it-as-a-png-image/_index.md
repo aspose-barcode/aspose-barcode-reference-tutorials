@@ -4,7 +4,7 @@ date: 2026-11-30
 description: C#'ta QR barkod oluşturun ve PNG görüntüsü olarak kaydedin. QR nasıl
   oluşturulur, mikro QR nasıl oluşturulur ve Aspose.BarCode ile QR görüntüsü nasıl
   oluşturulur öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

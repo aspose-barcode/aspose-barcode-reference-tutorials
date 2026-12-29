@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: Skapa streckkod‑PNG i C# snabbt – en steg‑för‑steg‑guide som visar hur
   du genererar en Planet‑streckkod, anpassar dess storlek och sparar bilden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

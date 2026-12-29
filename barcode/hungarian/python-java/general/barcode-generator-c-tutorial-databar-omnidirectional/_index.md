@@ -4,7 +4,7 @@ date: 2026-11-14
 description: C#-os vonalkódgenerátor oktatóanyag, amely bemutatja, hogyan lehet DataBar
   Omnidirectional vonalkódokat létrehozni, beállítani az X‑dimenziót, és pixelben
   módosítani a vonalmagasságot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

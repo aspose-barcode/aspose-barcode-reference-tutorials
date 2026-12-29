@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Lär dig hur du sparar streckkodsbilder i C# med Barcode Generator, inklusive
   planetära och RM4SCC‑poststreckkoder samt vanliga alternativ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

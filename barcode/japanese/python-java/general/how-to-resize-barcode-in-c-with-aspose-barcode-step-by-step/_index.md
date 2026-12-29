@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: Aspose.BarCode を使用した C# でのバーコードのサイズ変更方法。バーコード生成の C# コードを学び、サイズをカスタマイズし、バーコード画像を効率的にエクスポートする。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

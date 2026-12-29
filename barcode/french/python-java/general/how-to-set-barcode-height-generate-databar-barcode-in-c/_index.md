@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Comment définir la hauteur du code‑barres et générer un code‑barres DataBar
   en C# avec Aspose.BarCode. Suivez un guide étape par étape avec le code complet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Exempel på streckkodsgenerator som visar hur man ändrar höjd, skapar
   DataBar Omni‑Directional och justerar streckkodens dimensioner för C#‑bildutmatning.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

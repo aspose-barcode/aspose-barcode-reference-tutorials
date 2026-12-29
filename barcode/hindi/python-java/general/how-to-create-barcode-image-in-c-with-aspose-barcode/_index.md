@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C# में बारकोड इमेज बनाना सीखें—बारकोड जेनरेट करें, कॉलम सेट करें, रो
   सेट करें, और Aspose.BarCode का उपयोग करके PNG फ़ाइलें सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: เรียนรู้วิธีบันทึกไฟล์ PNG ด้วยตัวอย่างเครื่องสร้างบาร์โค้ด ปรับอัตราส่วนภาพ
   สร้าง DataBar และส่งออกภาพบาร์โค้ดแบบทีละขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

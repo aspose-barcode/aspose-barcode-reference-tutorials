@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: barcode generator C#‑guide visar hur man genererar en Planet‑streckkod
   och exporterar streckkodsbilden som PNG på bara några rader.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

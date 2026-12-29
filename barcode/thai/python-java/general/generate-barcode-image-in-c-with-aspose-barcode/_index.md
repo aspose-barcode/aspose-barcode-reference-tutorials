@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: สร้างภาพบาร์โค้ดใน C# ด้วย Aspose.BarCode เรียนรู้วิธีสร้าง Databar ปรับขนาดบาร์โค้ดที่กำหนดเอง
   และเปลี่ยนความสูงของบาร์โค้ดด้วยโค้ดง่าย ๆ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

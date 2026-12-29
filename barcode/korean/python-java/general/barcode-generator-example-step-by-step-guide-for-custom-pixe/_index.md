@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: 정확한 픽셀 크기로 바코드를 생성하는 방법을 보여주는 바코드 생성기 예제입니다. 모듈 폭, 바 높이를 설정하고 Planet
   바코드를 만드는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

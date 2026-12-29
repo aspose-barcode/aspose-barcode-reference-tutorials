@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Lär dig hur du genererar streckkod i C#, anpassar streckkodens storlek
   och sparar streckkodsbilden som PNG med Aspose.BarCode. Komplett steg‑för‑steg‑guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

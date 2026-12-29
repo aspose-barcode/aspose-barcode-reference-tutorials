@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-18
 description: 学习如何使用条码生成器示例保存 PNG。调整宽高比，生成 DataBar，并一步步导出条码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

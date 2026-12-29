@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Dowiedz się, jak tworzyć obrazy kodów kreskowych Postal Planet w C# z
   wypełnionymi i pustymi kreskami. Skorzystaj z tego pełnego przykładu, używając BarcodeGenerator
   i ustawień wymiaru X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

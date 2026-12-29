@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Naučte se, jak vytvořit čárový kód s textem a generovat planetový čárový
   kód v Pythonu – krok za krokem průvodce pro výstup ve vysokém rozlišení PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

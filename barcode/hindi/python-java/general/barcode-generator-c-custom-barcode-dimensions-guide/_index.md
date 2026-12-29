@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: बारकोड जेनरेटर C# ट्यूटोरियल जो दिखाता है कि कैसे कस्टम बारकोड आयाम सेट
   करें, बारकोड पिक्सेल ऊँचाई समायोजित करें, और बारकोड इमेज की ऊँचाई जल्दी बदलें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

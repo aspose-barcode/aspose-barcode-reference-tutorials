@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Zobrazte název produktu v Pythonu při výpisu data vydání a získávání
   podrobností o verzi z knihovny barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

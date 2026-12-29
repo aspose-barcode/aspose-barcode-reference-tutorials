@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Создайте штрих‑код RM4SCC на C# быстро; узнайте, как задать высоту штрих‑кода
   и сгенерировать штрих‑код Planet с пользовательскими размерами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

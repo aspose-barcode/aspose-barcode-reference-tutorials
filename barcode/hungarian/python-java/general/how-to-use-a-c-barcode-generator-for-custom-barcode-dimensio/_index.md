@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Ismerje meg, hogyan tud egy C# vonalkód-generátor megváltoztatni a vonalkód
   méretét, módosítani a dimenziókat, és több soros DataBar Expanded Stacked vonalkódot
   generálni.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Készítsen RM4SCC vonalkódot C#-ban gyorsan; tanulja meg beállítani a
   vonalkód magasságát, és generáljon Planet vonalkódot egyedi méretekkel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

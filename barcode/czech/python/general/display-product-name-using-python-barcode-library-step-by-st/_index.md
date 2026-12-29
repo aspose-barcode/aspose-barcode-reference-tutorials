@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Zobrazit název produktu a naučit se, jak získat verzi, vypsat číslo verze
   a zobrazit datum vydání pomocí knihovny barcode v Pythonu během několika minut.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

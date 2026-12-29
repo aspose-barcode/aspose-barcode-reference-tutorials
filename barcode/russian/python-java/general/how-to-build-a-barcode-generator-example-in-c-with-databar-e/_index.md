@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: пример генератора штрихкодов на C#, показывающий, как генерировать штрихкоды
   в C# с использованием Aspose.BarCode для колонных и строковых макетов
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

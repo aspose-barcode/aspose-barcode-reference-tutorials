@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: 바코드 생성기 튜토리얼을 통해 C#에서 바코드를 만드는 방법. C# 코드를 사용해 바코드를 생성하고, 사용자 지정 바코드 높이를
   설정하며, 바코드 높이를 쉽게 변경하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

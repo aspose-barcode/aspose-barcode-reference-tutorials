@@ -4,7 +4,7 @@ date: 2026-09-29
 description: सी# में डेटाबार एक्सपैंडेड स्टैक्ड बारकोड बनाना और बारकोड इमेज जेनरेट
   करना सीखें। यह चरण‑दर‑चरण गाइड दिखाता है कि कैसे BarcodeGenerator का उपयोग करके
   पंक्तियों और स्तंभों को सेट किया जाए।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Java를 사용하여 Planet 심볼리지를 위한 바코드 이미지를 생성합니다. 사용자 정의 바코드 크기와 빈 바를 활용해 플래닛
   바코드를 만드는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

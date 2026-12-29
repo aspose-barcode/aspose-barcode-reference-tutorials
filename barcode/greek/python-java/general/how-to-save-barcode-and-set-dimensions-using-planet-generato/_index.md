@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Μάθετε πώς να αποθηκεύετε το barcode και πώς να ορίζετε διαστάσεις όταν
   δημιουργείτε ένα barcode Planet με μια απλή γεννήτρια Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

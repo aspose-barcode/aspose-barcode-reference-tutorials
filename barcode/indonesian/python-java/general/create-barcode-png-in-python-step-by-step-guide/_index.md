@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Buat PNG barcode dengan cepat menggunakan panduan ini. Pelajari cara
   menghasilkan gambar barcode menggunakan Aspose.BarCode dan buat barcode planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

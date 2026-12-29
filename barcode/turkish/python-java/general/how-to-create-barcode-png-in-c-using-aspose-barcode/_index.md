@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: C#'ta hızlı bir şekilde barkod PNG oluşturun – Planet barkodu oluşturmayı,
   boyutunu özelleştirmeyi ve görüntüyü kaydetmeyi gösteren adım adım bir rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

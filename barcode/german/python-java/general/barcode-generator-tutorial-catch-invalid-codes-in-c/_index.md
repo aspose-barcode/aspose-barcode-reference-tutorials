@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode-Generator‑Tutorial, das zeigt, wie man ein Barcode‑Bild erzeugt,
   Eingaben validiert und ungültige Barcode‑Ausnahmen in C# mit Aspose.BarCode abfängt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

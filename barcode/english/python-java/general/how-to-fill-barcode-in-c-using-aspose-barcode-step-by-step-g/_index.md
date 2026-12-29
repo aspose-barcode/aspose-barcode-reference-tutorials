@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: How to fill barcode in C# with Aspose.BarCode. Learn to generate postal
   Planet barcodes, create empty barcode variants, and customize X‑dimension.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

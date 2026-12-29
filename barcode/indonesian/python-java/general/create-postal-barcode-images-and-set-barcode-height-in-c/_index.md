@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Buat gambar barcode pos di C# dan pelajari cara mengubah tinggi barcode
   dengan contoh generator barcode yang ringkas dalam tutorial C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

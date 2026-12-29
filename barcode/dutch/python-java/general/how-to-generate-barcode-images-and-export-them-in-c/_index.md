@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Leer hoe je barcode‑afbeeldingen genereert in C# en hoe je barcode‑bestanden
   exporteert als PNG met Aspose.BarCode voor snelle, betrouwbare resultaten.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

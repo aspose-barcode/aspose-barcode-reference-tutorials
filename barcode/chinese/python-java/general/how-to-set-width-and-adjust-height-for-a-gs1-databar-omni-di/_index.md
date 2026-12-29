@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: 如何使用 C# 设置 GS1 DataBar Omni‑Directional 条码的宽度以及更改高度。请按照一步一步的指南，查看完整代码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

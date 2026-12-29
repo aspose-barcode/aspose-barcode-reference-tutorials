@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Barcode‑Generator‑Beispiel in C#, das zeigt, wie man Spalten festlegt,
   wie man Zeilen festlegt und das Barcode‑Bild schnell exportiert. Folgen Sie dieser
   Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

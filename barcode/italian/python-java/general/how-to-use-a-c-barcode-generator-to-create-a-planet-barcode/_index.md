@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Scopri come generare un codice a barre Planet con un generatore di codici
   a barre C#. La guida passo passo copre le barre vuote, la dimensione X e l'esportazione
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: كيفية ضبط معلمات الباركود في C# وإنشاء صور الباركود. تعلم خطوة بخطوة
   إنشاء باركود Databar وحفظ ملفات PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

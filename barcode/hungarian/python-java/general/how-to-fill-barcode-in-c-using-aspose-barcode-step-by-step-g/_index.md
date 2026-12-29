@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Hogyan töltsünk ki vonalkódot C#-ban az Aspose.BarCode segítségével.
   Tanulja meg, hogyan generáljon postai Planet vonalkódokat, hozzon létre üres vonalkód
   változatokat, és testre szabja az X‑dimenziót.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

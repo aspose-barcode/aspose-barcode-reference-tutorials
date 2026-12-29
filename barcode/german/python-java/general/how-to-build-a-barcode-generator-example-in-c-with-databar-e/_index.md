@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Barcode-Generator‑Beispiel in C#, das zeigt, wie man mit Aspose.BarCode
   Barcodes in C# für Spalten‑ und Zeilenlayouts erzeugt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

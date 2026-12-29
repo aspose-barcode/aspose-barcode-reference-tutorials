@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Tạo hình ảnh mã vạch bưu chính và học cách thay đổi chiều cao mã vạch
   trong C#. Hướng dẫn từng bước kèm mã nguồn đầy đủ và các mẹo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

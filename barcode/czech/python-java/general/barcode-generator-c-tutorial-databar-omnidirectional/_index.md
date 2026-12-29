@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Návod na generátor čárových kódů v C#, který ukazuje, jak vytvořit DataBar
   Omnidirectional čárové kódy, nastavit X‑rozměr a upravit výšku čáry v pixelech.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

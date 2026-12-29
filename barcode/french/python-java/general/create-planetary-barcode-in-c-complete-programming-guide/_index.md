@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Créez rapidement un code‑barres planétaire avec C#. Apprenez à générer
   un code‑barres planétaire, à définir une hauteur de code‑barres personnalisée et
   à exporter l’image du code‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

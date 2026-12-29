@@ -4,7 +4,7 @@ date: 2026-09-19
 description: barcodegenerator‑voorbeeld dat laat zien hoe de hoogte aan te passen,
   DataBar Omni‑Directional te maken en de afmetingen van de barcode te wijzigen voor
   C#‑afbeeldingsoutput
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

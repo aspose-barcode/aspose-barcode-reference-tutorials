@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Pelajari cara membuat barcode pos di C# menggunakan BarcodeGenerator,
   mengatur tinggi bar, dan menyimpan gambar barcode secara efisien.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

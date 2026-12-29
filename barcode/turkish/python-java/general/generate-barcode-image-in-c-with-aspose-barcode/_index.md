@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Aspose.BarCode kullanarak C#'ta barkod resmi oluşturun. Databar oluşturmayı,
   özel barkod boyutunu ayarlamayı ve basit kodla barkod yüksekliğini değiştirmeyi
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Aspose.BarCode kullanarak barkodu hızlı bir şekilde nasıl oluşturacağınızı
   ve barkod görüntüsünü PNG olarak dışa aktarırken barkod boyutunu nasıl değiştireceğinizi
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

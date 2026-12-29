@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Apprenez à créer des images de codes‑barres Postal Planet en C# avec
   des barres remplies et vides. Suivez cet exemple complet utilisant BarcodeGenerator
   et les paramètres de dimension X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

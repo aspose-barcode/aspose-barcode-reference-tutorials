@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Crea un PNG de código de barras usando Aspose.Barcode en Python. Aprende
   a generar un código de barras a partir de datos, establecer sus dimensiones y guardar
   la imagen del código de barras en minutos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

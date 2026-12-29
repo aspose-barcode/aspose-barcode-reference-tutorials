@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Vytvořte QR kód v Pythonu pomocí Aspose.BarCode. Naučte se, jak vytvořit
   rozšířený kódový text, upravit vzhled a uložit obrázek – vše v jednom tutoriálu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

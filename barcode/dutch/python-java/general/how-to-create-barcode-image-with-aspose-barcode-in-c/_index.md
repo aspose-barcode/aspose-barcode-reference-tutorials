@@ -4,7 +4,7 @@ date: 2026-09-13
 description: Maak een barcode‑afbeelding met Aspose.Barcode in C#. Leer hoe je een
   barcode‑PNG genereert, aangepaste barcode‑afmetingen instelt en barcode‑bestanden
   efficiënt opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

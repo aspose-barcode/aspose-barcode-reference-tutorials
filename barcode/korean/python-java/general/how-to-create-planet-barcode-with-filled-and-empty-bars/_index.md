@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: C#에서 채워진 바와 비어 있는 바가 모두 포함된 플래닛 바코드 만들기 – Aspose.Barcode를 사용한 단계별 가이드
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Erfahren Sie, wie Sie PNG mit einem Barcode‑Generator‑Beispiel speichern.
   Passen Sie das Seitenverhältnis an, erzeugen Sie DataBar und exportieren Sie das
   Barcode‑Bild Schritt für Schritt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Tìm hiểu cách hiển thị thông tin từ thư viện mã vạch, bao gồm tên sản
   phẩm, phiên bản, phiên bản assembly và ngày phát hành. Hướng dẫn nhanh cho các nhà
   phát triển Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

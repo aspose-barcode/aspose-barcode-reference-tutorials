@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Erstellen Sie schnell einen omnidirektionalen Barcode in C# mit Aspose.BarCode
   – lernen Sie, wie Sie einen Barcode in C# mit einstellbarer Balkenhöhe und X‑Dimension
   generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

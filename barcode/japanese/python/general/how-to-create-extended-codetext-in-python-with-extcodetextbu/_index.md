@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: ExtCodetextBuilder を使用して Python で拡張コードテキストを作成する方法を学びましょう。プレーンデータと ECI
   エンコードデータを含み、ステップバイステップのコードとベストプラクティスのヒントが提供されます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

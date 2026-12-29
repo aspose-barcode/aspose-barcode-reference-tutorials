@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Leer hoe je barcodekolommen instelt in C# met BarcodeGenerator en ook
   barcode‑rijen instelt voor DataBar Expanded Stacked‑barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

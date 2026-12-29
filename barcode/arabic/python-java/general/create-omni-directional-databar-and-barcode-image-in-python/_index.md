@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: أنشئ شريط بيانات متعدد الاتجاهات باستخدام بايثون وتعلم كيفية إنشاء صورة
   باركود بايثون باستخدام Aspose.BarCode. اتبع الدليل خطوة بخطوة للحصول على حل كامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

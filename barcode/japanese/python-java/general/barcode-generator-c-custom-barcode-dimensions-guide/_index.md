@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: カスタムバーコード寸法の設定方法、バーコードのピクセル高さの調整、バーコード画像の高さを素早く変更する方法を示す C# バーコードジェネレータチュートリアル。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

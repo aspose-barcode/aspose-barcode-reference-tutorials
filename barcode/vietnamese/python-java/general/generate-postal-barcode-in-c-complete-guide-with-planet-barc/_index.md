@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Tạo mã vạch bưu chính bằng trình tạo mã vạch C#. Tìm hiểu cách tạo mã
   vạch Planet và lưu hình ảnh mã vạch chỉ trong vài dòng mã.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

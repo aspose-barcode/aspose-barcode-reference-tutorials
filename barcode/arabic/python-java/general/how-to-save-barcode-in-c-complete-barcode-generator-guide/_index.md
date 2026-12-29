@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: كيفية حفظ الباركود في C# مع مثال مولد باركود خطوة بخطوة. تعلم إنشاء باركودات
   Planet، وضبط الأبعاد، وتصدير صور PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

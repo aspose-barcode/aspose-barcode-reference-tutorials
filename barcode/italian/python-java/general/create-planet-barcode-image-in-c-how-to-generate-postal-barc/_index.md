@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Crea rapidamente un'immagine di codice a barre Planet con C#. Scopri
   come generare un codice a barre postale e come salvare l'immagine del codice a barre
   in formato PNG usando Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

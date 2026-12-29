@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: สร้างภาพบาร์โค้ด Planet อย่างรวดเร็วด้วย C# เรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์และวิธีบันทึกภาพบาร์โค้ดเป็น
   PNG ด้วย Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

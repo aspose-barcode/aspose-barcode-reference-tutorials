@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Δημιουργήστε εικόνα ταχυδρομικού barcode σε C# γρήγορα. Μάθετε πώς να
   δημιουργείτε ταχυδρομικό barcode, να ορίζετε τις διαστάσεις του barcode και να δημιουργείτε
   ένα Planet barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

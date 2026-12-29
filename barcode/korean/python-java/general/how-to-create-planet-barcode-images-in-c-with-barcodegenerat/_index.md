@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: C#에서 플래닛 바코드를 빠르게 만드는 방법을 배워보세요. 이 가이드는 채워진 플래닛 바코드와 빈 플래닛 바코드, X‑디멘션
   설정, 이미지 내보내기를 다룹니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

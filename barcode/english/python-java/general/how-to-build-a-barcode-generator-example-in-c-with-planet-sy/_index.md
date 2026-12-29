@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: barcode generator example in C# that shows you how to generate planet
   barcode and create barcode image c#. Follow this step‑by‑step guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

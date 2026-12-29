@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: 了解如何在 DataBar Omni‑Directional 條碼產生器中調整條碼條的高度。逐步程式碼示範將高度設定為 30 像素和 60
   像素。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

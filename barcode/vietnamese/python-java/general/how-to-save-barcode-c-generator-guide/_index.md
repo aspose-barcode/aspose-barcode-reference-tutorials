@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Cách lưu hình ảnh mã vạch trong C# bằng lớp BarcodeGenerator – học cách
   tạo DataBar và xuất hình ảnh mã vạch nhanh chóng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

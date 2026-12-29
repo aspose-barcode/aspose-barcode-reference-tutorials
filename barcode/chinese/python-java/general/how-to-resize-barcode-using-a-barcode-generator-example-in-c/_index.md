@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: 学习如何使用 C# 条码生成器示例调整条码图像大小，仅用几行代码即可将条码高度从 30 像素改为 60 像素。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

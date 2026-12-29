@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Учебник по генерации штрихкодов, показывающий, как создать и сгенерировать
   штрихкод Planet с пустыми полосами с помощью Python. Следуйте пошаговым инструкциям.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

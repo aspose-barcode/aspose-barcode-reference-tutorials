@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Aspose.BarCode का उपयोग करके Python में पोस्टल बारकोड बनाना सीखें। यह
   बारकोड जेनरेटर उदाहरण दिखाता है कि बारकोड कैसे जेनरेट करें और बारकोड को PNG के रूप
   में कैसे सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

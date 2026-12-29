@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Rychle vytvořte obrázek čárového kódu v C# pomocí příkladu generátoru
   čárových kódů v C#, který ukazuje, jak nastavit rozměry a uložit soubory PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

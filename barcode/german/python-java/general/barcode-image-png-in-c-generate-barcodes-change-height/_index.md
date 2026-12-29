@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Barcode‑Bild PNG in C# – lernen Sie, wie Sie Post‑Barcodes erzeugen,
   einen Planet‑Barcode erstellen und die Barcode‑Höhe mit einem einfachen Generator
   ändern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

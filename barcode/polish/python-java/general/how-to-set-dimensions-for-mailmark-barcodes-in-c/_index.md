@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Dowiedz się, jak ustawiać wymiary kodów kreskowych Mailmark w C# i zapisywać
   je jako obrazy PNG. Zawiera pełny kod, wyjaśnienia i wskazówki.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

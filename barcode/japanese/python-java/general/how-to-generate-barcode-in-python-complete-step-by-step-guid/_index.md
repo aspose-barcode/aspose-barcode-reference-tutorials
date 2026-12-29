@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: Python を使ってバーコードを素早く生成する方法。データからバーコードを作成し、単一のライブラリでバーコード画像をエクスポートする方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: A C#-os vonalkódgenerátor oktatóanyag bemutatja, hogyan lehet vonalkód
   PNG fájlokat generálni, DataBar vonalkódokat létrehozni, és a vonalkód magasságát
   néhány lépésben beállítani.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

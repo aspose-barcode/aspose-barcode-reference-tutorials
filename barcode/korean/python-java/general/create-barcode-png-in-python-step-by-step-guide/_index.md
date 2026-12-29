@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: 이 가이드를 통해 바코드 PNG를 빠르게 만들 수 있습니다. Aspose.BarCode를 사용하여 바코드 이미지를 생성하고
   플래닛 바코드를 만드는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

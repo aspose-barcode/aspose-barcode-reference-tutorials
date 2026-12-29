@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Twórz obrazy kodów kreskowych pocztowych w C# i dowiedz się, jak zmienić
   wysokość kodu kreskowego przy użyciu zwięzłego przykładu generatora kodów kreskowych
   w tutorialu C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

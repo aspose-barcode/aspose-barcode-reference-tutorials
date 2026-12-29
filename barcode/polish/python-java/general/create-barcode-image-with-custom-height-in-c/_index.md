@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Utwórz obraz kodu kreskowego w C# i dowiedz się, jak dostosować wysokość
   za pomocą API BarcodeGenerator. Przewodnik krok po kroku, jak ustawić własną wysokość
   kodu kreskowego i zmienić wysokość pasków.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

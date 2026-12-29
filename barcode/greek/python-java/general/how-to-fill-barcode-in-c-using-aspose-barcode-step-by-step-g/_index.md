@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Πώς να συμπληρώσετε barcode σε C# με το Aspose.BarCode. Μάθετε να δημιουργείτε
   ταχυδρομικούς κωδικούς Planet, να δημιουργείτε κενές παραλλαγές barcode και να προσαρμόζετε
   τη διάσταση X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

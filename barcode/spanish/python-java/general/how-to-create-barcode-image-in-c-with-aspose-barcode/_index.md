@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Aprenda cómo crear una imagen de código de barras en C# — genere un código
   de barras, establezca columnas, establezca filas y guarde archivos PNG usando Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

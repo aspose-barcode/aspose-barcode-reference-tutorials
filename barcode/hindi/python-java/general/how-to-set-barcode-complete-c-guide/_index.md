@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: C# में बारकोड पैरामीटर कैसे सेट करें और बारकोड इमेज जनरेट करें। चरण‑बद्ध
   तरीके से सीखें कि डेटाबार बारकोड बनाएं और PNG फ़ाइलें सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

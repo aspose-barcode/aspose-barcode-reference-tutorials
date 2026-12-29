@@ -4,7 +4,7 @@ date: 2026-09-29
 description: C#'ta Databar Expanded Stacked barkod oluşturmayı ve barkod görüntüsü
   üretmeyi öğrenin. Bu adım adım kılavuz, BarcodeGenerator kullanarak satır ve sütunların
   nasıl ayarlanacağını gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

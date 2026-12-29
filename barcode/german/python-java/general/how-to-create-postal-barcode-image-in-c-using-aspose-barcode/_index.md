@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Erstellen Sie ein Post-Barcode‑Bild in C# mit Aspose.BarCode. Lernen
   Sie, Planet‑ und RM4SCC‑Barcodes zu erzeugen, gefüllte Striche anzupassen und PNG‑Dateien
   zu speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

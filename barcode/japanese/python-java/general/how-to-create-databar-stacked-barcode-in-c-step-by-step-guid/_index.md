@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: C# を使用してデータバー スタック型バーコードを迅速に作成します。この完全なチュートリアルで、X 次元の設定、アスペクト比の調整、PNG
   画像の保存方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

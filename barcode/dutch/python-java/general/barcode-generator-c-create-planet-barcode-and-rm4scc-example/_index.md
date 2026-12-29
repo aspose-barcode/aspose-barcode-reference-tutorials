@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Barcodegenerator C#‑tutorial die laat zien hoe je een Planet‑barcode
   maakt met Aspose.BarCode, de X‑dimensie instelt en opslaat als PNG‑afbeeldingen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Cách lưu mã vạch trong C# với ví dụ tạo mã vạch từng bước. Tìm hiểu cách
   tạo mã vạch Planet, đặt kích thước và xuất ảnh PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Jak zapisać kod kreskowy w C# z przykładem generatora kodów kreskowych
   krok po kroku. Dowiedz się, jak generować kody kreskowe Planet, ustawiać wymiary
   i eksportować obrazy PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

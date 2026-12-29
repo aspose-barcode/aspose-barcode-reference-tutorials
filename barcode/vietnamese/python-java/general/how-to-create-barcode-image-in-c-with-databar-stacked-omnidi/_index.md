@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Tạo hình ảnh mã vạch trong C# bằng thư viện Barcode Generator. Hãy làm
   theo hướng dẫn này để học cách tạo mã DataBar stacked omnidirectional từng bước
   một.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

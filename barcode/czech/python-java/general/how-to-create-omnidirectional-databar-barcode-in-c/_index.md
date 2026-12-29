@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Naučte se, jak vytvořit všesměrový Databar čárový kód v C# s Aspose.BarCode.
   Nastavte X‑rozměr, poměr stran a uložte PNG obrázky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

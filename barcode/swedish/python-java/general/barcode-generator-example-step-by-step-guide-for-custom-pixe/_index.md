@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Exempel på streckkodsgenerator som visar hur man genererar streckkod
   med exakt pixelförstorlek. Lär dig att ställa in modulbredd, stapelhöjd och skapa
   Planet‑streckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

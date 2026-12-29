@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: 如何在 C# 中設定條碼參數並產生條碼圖像。一步一步學習建立 Databar 條碼並儲存為 PNG 檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

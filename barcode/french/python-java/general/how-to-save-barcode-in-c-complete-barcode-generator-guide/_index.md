@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Comment enregistrer un code‑barres en C# avec un exemple de générateur
   de code‑barres étape par étape. Apprenez à générer des codes‑barres Planet, à définir
   les dimensions et à exporter des images PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

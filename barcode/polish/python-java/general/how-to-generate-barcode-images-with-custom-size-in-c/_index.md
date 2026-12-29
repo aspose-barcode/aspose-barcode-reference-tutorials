@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Jak szybko generować kod kreskowy i dowiedzieć się, jak zmienić rozmiar
   kodu kreskowego podczas eksportowania obrazu kodu kreskowego jako PNG przy użyciu
   Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

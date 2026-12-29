@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Készítsen planet barcode PNG-t C#-ban gyorsan. Tanulja meg, hogyan generáljon
   planet barcode képeket az Aspose.BarCode segítségével, kitöltött és üres sávokkal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Rychle vytvořte obrázek poštovního čárového kódu v C#. Naučte se, jak
   generovat poštovní čárový kód, nastavit rozměry čárového kódu a vytvořit Planet
   čárový kód.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

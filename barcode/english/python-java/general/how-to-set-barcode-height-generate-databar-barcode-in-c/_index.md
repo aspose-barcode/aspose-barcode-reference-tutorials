@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: How to set barcode height and generate a DataBar barcode in C# using
   Aspose.BarCode. Follow a step‑by‑step guide with complete code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

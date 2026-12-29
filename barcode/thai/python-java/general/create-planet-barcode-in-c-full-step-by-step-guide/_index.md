@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: สร้างบาร์โค้ด Planet อย่างรวดเร็วด้วย C# เรียนรู้วิธีสร้างบาร์ที่เต็มและว่าง
   ตั้งค่า X‑dimension และบันทึกภาพ PNG – ทั้งหมดในบทเรียนเดียว
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

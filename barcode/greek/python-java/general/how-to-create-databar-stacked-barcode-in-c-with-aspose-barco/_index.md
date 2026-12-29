@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Δημιουργήστε στοίβαξη databar barcode σε C# γρήγορα με το Aspose.Barcode
   – μάθετε πώς να ορίζετε στήλες, γραμμές και να αποθηκεύετε εικόνες.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

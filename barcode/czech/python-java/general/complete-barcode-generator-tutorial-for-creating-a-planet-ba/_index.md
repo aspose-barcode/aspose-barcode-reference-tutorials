@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Návod na generátor čárových kódů, který ukazuje, jak vytvořit a vygenerovat
   Planet čárový kód s prázdnými pruhy v Pythonu. Postupujte podle instrukcí krok po
   kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

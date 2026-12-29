@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Cách tạo mã vạch trong C# bằng Aspose.BarCode. Học cách tạo hình ảnh
   mã vạch C# từng bước, tắt thành phần 2‑D và lưu dưới dạng tệp PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

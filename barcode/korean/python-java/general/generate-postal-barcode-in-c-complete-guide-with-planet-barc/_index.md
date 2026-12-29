@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: C# 바코드 생성기를 사용하여 우편 바코드를 생성합니다. 몇 줄의 코드만으로 Planet 바코드를 만들고 바코드 이미지를 저장하는
   방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

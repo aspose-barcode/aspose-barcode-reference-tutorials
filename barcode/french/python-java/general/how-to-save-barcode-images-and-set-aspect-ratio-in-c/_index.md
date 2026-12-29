@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Apprenez à enregistrer des images de codes‑barres en C# et à définir
   le rapport d’aspect des codes‑barres DataBar Stacked Omnidirectional avec un exemple
   complet et exécutable.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

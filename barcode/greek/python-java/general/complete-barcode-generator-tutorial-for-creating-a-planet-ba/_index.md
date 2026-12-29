@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Εκπαιδευτικό πρόγραμμα δημιουργίας barcode που δείχνει πώς να δημιουργήσετε
   και να παράγετε ένα barcode Planet με κενές γραμμές χρησιμοποιώντας Python. Ακολουθήστε
   οδηγίες βήμα‑προς‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

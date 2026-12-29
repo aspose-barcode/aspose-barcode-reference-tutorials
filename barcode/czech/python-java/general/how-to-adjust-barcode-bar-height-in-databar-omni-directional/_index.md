@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Naučte se, jak upravit výšku čáry čárového kódu v generátoru DataBar
   Omni‑Directional. Krok za krokem ukazuje kód nastavení výšek na 30 px a 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

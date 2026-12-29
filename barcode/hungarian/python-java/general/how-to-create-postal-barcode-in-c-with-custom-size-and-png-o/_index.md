@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Tanulja meg, hogyan hozhat létre postai vonalkódot C#-ban egy vonalkód-generátor
   segítségével, testreszabhatja a méretét, és elmentheti az eredményt PNG képként.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

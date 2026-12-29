@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: เรียนรู้วิธีตั้งขนาดของบาร์โค้ด Mailmark ใน C# และบันทึกเป็นไฟล์ PNG
   พร้อมโค้ดเต็ม คำอธิบาย และเคล็ดลับ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

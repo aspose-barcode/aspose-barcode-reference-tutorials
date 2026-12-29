@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Học cách tạo mã vạch bưu chính trong C# bằng Aspere.BarCode. Hướng dẫn
   từng bước này chỉ ra cách tạo mã vạch cho các định dạng Planet và RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Barcode-Generator‑C#‑Tutorial, das zeigt, wie man Barcode‑PNG‑Dateien
   erzeugt und DataBar‑Barcodes mit anpassbaren Zeilen und Spalten erstellt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

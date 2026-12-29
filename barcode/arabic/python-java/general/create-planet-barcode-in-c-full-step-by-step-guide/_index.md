@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: أنشئ باركود Planet بسرعة باستخدام C#. تعلم كيفية إنشاء الأشرطة المملوءة
   والفارغة، ضبط البُعد X، وحفظ صور PNG – كل ذلك في دليل واحد.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

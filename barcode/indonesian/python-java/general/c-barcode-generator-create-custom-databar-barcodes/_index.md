@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Tutorial generator barcode C# menunjukkan cara menghasilkan barcode DataBar
   Expanded Stacked, menyesuaikan ukuran barcode, dan mengonfigurasi baris serta kolom.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

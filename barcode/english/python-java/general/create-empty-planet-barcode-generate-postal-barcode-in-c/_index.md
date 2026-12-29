@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Create empty planet barcode with C# and learn how to generate postal
   barcode using Aspose.BarCode. Step‑by‑step code and tips included.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: إنشاء صورة باركود في C# باستخدام هذا الدليل خطوة بخطوة. تعلّم كيفية توليد
   الباركود، وضبط ارتفاع الباركود بالبكسل، وإنشاء عدة باركودات بكفاءة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

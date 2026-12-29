@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Scopri come impostare le dimensioni dei codici a barre Mailmark in C#
   e salvarli come immagini PNG. Include codice completo, spiegazioni e consigli.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

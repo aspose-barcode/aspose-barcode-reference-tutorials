@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Barcode-generator C#-tutorial laat zien hoe je een barcode‑afbeelding
   genereert met Aspose.BarCode, kolommen en rijen instelt en PNG‑bestanden opslaat
   voor DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

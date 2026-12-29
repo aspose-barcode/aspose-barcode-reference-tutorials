@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Aprenda como criar imagem de código de barras postal em C#. Este guia
   mostra como gerar código de barras planetário e definir a altura do código de barras
   para saída personalizada.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

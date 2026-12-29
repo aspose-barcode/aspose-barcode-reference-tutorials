@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Hur man snabbt genererar streckkod i C#. Lär dig att skapa en tom streckkod
   och anpassa streckbredden för tydliga poststreckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

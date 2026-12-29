@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: 条码生成器 C# 教程，展示如何生成条码 PNG 文件并创建可自定义行列的 DataBar 条码
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

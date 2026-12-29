@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Tạo mã vạch FCC 11 bằng C# sử dụng Aspose.BarCode. Học cách viết mã từng
   bước, cấu hình kích thước và tạo hình ảnh PNG cho Australia Post.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

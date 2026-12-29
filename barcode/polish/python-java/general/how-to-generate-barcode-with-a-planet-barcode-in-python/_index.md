@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Dowiedz się, jak generować kod kreskowy w Pythonie przy użyciu symboliki
   Planet. Ten przewodnik krok po kroku pokazuje również, jak stworzyć kod kreskowy
   Planet z pustymi paskami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

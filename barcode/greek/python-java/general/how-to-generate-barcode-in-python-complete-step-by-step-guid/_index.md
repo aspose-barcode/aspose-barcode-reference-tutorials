@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Πώς να δημιουργήσετε γρήγορα barcode χρησιμοποιώντας Python. Μάθετε πώς
   να δημιουργήσετε barcode από δεδομένα και να εξάγετε την εικόνα του barcode με μία
   μόνο βιβλιοθήκη.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Εκπαίδευση δημιουργού barcode σε C# που δείχνει πώς να δημιουργήσετε
   αρχεία PNG barcode και να δημιουργήσετε DataBar barcode με προσαρμόσιμες σειρές
   και στήλες.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

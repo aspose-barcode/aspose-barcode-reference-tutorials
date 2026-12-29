@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: تعلم كيفية حفظ PNG باستخدام مثال مولد الباركود. اضبط نسبة العرض إلى الارتفاع،
   أنشئ DataBar، وصدر صورة الباركود خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

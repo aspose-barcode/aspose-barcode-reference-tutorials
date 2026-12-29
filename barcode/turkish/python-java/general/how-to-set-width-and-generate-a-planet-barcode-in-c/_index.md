@@ -4,7 +4,7 @@ date: 2026-09-16
 description: Aspose.BarCode kullanarak Planet barkodu oluştururken genişliği nasıl
   ayarlayacağınızı, boş çubukları nasıl oluşturacağınızı ve çubukları nasıl dolduracağınızı
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

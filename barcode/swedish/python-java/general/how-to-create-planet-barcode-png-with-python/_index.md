@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Skapa planetbarcode PNG med Python på några minuter. Den här guiden visar
   hur du genererar planetbarcode, ställer in dimensioner och sparar som PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

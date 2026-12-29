@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Buat gambar barcode di C# menggunakan BarCodeGenerator. Pelajari cara
   menghasilkan DataBar, mengontrol ukuran gambar barcode, dan membuat banyak barcode
   secara efisien.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

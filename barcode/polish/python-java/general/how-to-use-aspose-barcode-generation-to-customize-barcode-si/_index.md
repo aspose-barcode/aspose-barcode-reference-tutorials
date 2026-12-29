@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Poznaj generowanie kodów kreskowych Aspose dzięki szczegółowemu przewodnikowi
   krok po kroku, aby dostosować rozmiar kodu, ustawić szerokość modułu i regulować
   wymiary kodu kreskowego dla perfekcyjnych rezultatów.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

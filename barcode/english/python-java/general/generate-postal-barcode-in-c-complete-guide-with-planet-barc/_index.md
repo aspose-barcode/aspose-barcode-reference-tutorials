@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Generate postal barcode using a C# barcode generator. Learn how to create
   Planet barcode and barcode save image in just a few lines of code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

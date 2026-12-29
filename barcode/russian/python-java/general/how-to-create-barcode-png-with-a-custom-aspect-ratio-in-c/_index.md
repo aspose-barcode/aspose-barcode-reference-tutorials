@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Создайте PNG‑штрих‑код в C# и узнайте, как задать соотношение сторон
   15 для многослойных DataBar всенаправленных штрих‑кодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

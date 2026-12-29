@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Leer hoe u de balkhoogte van de barcode kunt aanpassen in een DataBar
   Omni‑Directional barcodegenerator. Stapsgewijze code toont het instellen van hoogtes
   op 30 px en 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

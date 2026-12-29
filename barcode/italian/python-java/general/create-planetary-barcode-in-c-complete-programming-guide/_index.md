@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Crea rapidamente un codice a barre planetario con C#. Scopri come generare
   il codice a barre del pianeta, impostare un'altezza personalizzata del codice a
   barre ed esportare l'immagine del codice a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-15
 description: A Databar kibővítette a rétegezett vonalkód generálást C#-ban. Tanulja
   meg, hogyan generáljon vonalkód képet, és állítson be oszlopokat és sorokat a DataBar
   elrendezésekhez.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

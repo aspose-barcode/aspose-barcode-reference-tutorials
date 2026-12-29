@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: C#에서 우편 바코드 이미지를 빠르게 생성하세요. 우편 바코드 생성 방법, 바코드 크기 설정, 그리고 Planet 바코드 생성
   방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

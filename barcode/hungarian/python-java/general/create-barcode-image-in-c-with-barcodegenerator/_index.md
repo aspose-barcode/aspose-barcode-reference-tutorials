@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Készítsen vonalkód képet C#-ban a BarCodeGenerator használatával. Tanulja
   meg, hogyan generáljon DataBar-t, szabályozza a vonalkód kép méretét, és hatékonyan
   hozzon létre több vonalkódot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

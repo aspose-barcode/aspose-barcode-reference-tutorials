@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: C# 開発者向けバーコード画像フォーマットチュートリアル – カスタムバーコード寸法でバーコードをエクスポートし、数ステップでバーコードのピクセル高さを制御する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: 바코드 생성기 예제를 활용해 C#에서 바코드 이미지를 저장하는 방법을 배우고, 종횡비를 조정하며 DataBar 바코드를 빠르게
   생성하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: BarcodeGenerator を使用して C# で郵便バーコードを作成し、バーの高さを設定し、バーコード画像を効率的に保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Guía de código de barras apilado expandido Databar – aprende cómo generar
   el código de barras, establecer dimensiones, crear un código de barras Databar y
   configurar el tamaño del código de barras en unos pocos pasos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

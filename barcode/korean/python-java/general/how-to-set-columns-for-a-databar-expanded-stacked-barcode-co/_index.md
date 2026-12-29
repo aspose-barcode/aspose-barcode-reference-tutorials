@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: Databar Expanded Stacked 바코드의 열을 설정하는 방법과 바코드 이미지를 생성하고, 행을 설정하며, C#에서
   바코드 파일을 저장하는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

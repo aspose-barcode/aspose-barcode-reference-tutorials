@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Skapa poststreckkod i C# snabbt. Lär dig hur du konfigurerar barcode‑generatorn
   i C#, hur du ställer in streckkodens storlek och hur du genererar en streckkodsbild
   med Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

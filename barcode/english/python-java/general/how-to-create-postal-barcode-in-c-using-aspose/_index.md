@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Create postal barcode in C# quickly. Learn barcode generator C# setup,
   how to set barcode size, and how to generate barcode image with Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

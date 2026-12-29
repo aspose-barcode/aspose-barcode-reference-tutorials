@@ -4,7 +4,7 @@ date: 2026-08-22
 description: FCC 11 vonalkód létrehozása C#-ban az Aspose.BarCode használatával. Tanulja
   meg lépésről‑lépésre a kódot, állítsa be a méreteket, és generáljon PNG képeket
   az Australia Post számára.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

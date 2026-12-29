@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Hur man ställer in en streckkod i C# med en streckkodsgenerator. Justera
   modulbredden för streckkoden, generera streckkodsbilder och lär dig hur du sparar
   streckkodsfiler.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

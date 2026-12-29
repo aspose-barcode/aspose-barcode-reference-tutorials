@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: مثال مولد الباركود بلغة C# يوضح لك كيفية إنشاء باركود كوكب وإنشاء صورة
   الباركود باستخدام C#. اتبع هذا الدليل خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

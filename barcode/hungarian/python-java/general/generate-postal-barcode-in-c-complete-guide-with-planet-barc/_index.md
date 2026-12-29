@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Generáljon postai vonalkódot C# vonalkód-generátorral. Tanulja meg, hogyan
   hozhat létre Planet vonalkódot, és hogyan mentheti el a vonalkód képét néhány sor
   kóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

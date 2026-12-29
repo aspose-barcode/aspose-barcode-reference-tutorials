@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 如何使用 Python 快速產生條碼。學習從資料建立條碼，並使用單一函式庫匯出條碼圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

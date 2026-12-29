@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: C#でバーコードPNGを作成し、スタック型DataBar全方向バーコードのアスペクト比を15に設定する方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

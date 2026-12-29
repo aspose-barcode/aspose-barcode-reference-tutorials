@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Maak snel een planet barcode in C#—leer hoe je een planet barcode genereert
   met aangepaste hoogte‑instellingen met behulp van Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Tạo mã vạch hành tinh nhanh chóng với C#. Tìm hiểu cách tạo mã vạch hành
   tinh, đặt chiều cao mã vạch tùy chỉnh và xuất hình ảnh mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

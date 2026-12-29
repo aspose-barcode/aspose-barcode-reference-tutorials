@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: إنشاء باركود RM4SCC بلغة C# مع كود خطوة بخطوة وتعلم كيفية ضبط ارتفاع
   الباركود للحصول على حجم دقيق.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

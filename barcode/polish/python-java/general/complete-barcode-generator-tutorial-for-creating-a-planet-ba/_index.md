@@ -4,7 +4,7 @@ date: 2026-10-24
 description: samouczek generatora kodów kreskowych, który pokazuje, jak stworzyć i
   wygenerować kod Planet z pustymi paskami przy użyciu Pythona. Postępuj zgodnie z
   instrukcjami krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

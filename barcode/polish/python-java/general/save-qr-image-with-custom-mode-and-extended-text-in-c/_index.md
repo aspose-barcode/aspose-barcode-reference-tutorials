@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Zapisz obraz QR w C#, ustawiając tryb QR, dostosowując kod kreskowy i
   tworząc rozszerzony kod QR z tekstem w UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

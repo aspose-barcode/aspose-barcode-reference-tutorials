@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Erstellen Sie schnell einen Post‑Barcode mit Python. Lernen Sie, wie
   Sie ein Barcode‑Bild aus einem String mit der RM4SCC‑Symbologie erzeugen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

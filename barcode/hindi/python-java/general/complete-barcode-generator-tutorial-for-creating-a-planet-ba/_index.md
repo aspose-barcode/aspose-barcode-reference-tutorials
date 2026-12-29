@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: बारकोड जेनरेटर ट्यूटोरियल जो दिखाता है कि पाइथन का उपयोग करके खाली बार
   वाले प्लैनेट बारकोड को कैसे बनाएं और जनरेट करें। चरण‑दर‑चरण निर्देशों का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

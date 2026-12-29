@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Πώς να δημιουργήσετε barcode σε C# με ένα tutorial γεννήτριας barcode.
   Μάθετε να δημιουργείτε κώδικα barcode σε C#, να ορίζετε προσαρμοσμένο ύψος barcode
   και να αλλάζετε το ύψος του barcode εύκολα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

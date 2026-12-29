@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Crie código de barras Databar empilhado em C# rapidamente usando Aspose.Barcode
   – aprenda a definir colunas, linhas e salvar imagens.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

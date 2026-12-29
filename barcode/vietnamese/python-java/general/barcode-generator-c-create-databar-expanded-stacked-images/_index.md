@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Hướng dẫn Barcode Generator C# cho thấy cách tạo ảnh mã vạch, thiết lập
   cột, thiết lập hàng và tạo mã vạch Databar chỉ trong vài dòng mã.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

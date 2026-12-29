@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Tutoriel C# sur le générateur de codes-barres montrant comment créer
   un code-barres Planet avec Aspose.BarCode, définir la dimension X et enregistrer
   en images PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

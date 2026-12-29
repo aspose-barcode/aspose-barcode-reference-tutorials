@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Создайте планетарный штрих‑код на C# и узнайте, как задать размеры штрих‑кода
   для идеального масштабирования. Пошаговый пример кода с заполненными и пустыми полосами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Dowiedz się, jak szybko tworzyć kod kreskowy Planet w C#. Ten przewodnik
   obejmuje wypełnione i puste kody kreskowe Planet, ustawienia wymiaru X oraz eksport
   obrazu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

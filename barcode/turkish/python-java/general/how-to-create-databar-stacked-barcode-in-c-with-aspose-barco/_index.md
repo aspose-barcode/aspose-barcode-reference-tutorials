@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Aspose.Barcode kullanarak C#'ta databar yığılmış barkodu hızlıca oluşturun
   – sütunları, satırları ayarlamayı ve görüntüleri kaydetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

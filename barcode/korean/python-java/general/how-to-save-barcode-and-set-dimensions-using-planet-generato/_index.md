@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: 간단한 파이썬 생성기를 사용하여 Planet 바코드를 만들 때 바코드를 저장하는 방법과 치수를 설정하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

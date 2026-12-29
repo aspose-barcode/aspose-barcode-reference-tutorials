@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: C#에서 열과 행을 설정하고 바코드 이미지를 빠르게 내보내는 방법을 보여주는 바코드 생성기 예제. 이 단계별 가이드를 따라하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

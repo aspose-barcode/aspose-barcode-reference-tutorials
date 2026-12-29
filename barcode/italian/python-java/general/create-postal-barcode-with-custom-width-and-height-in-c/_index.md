@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Crea un codice a barre postale in C# e impara come impostare la larghezza
   e cambiare l'altezza del codice a barre per una scansione perfetta.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

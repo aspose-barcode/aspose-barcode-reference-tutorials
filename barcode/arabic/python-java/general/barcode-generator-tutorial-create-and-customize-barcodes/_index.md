@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: دروس مولد الباركود التي توضح كيفية تخصيص مظهر الباركود وتصدير صور الباركود.
   تعلم كيفية إنشاء باركود من النص باستخدام Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-18
 description: 使用 Java 產生行星符號的條碼圖像。學習如何使用自訂條碼尺寸和空白條製作行星條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

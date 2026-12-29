@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: أنشئ شيفرة شريطية Databar مكدسة بسرعة باستخدام C#. تعلّم ضبط بُعد X،
   وضبط نسبة العرض إلى الارتفاع، وحفظ صور PNG في هذا الدرس الشامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

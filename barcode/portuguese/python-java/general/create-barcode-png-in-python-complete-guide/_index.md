@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Crie PNG de código de barras rapidamente com Python. Aprenda como gerar
   databar, ajustar a altura do código de barras e alterar as configurações do código
   de barras usando dados de exemplo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

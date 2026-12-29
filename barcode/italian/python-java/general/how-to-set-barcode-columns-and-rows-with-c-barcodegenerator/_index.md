@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Scopri come impostare le colonne del codice a barre in C# usando BarcodeGenerator
   e anche impostare le righe per i codici a barre DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

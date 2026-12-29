@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Erstellen Sie schnell planetare Barcodes mit C#. Erfahren Sie, wie Sie
   einen Planeten‑Barcode generieren, die Barcode‑Höhe individuell festlegen und das
   Barcode‑Bild exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

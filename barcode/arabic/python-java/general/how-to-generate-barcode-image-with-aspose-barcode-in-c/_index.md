@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: كيفية إنشاء صورة الباركود باستخدام Aspose.BarCode في C#. تعلم إنشاء DataBar
   Expanded المتوافق مع GS1، وتبديل الترميز، ومعالجة الأخطاء.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

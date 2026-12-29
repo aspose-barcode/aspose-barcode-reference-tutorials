@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Ví dụ tạo mã vạch bằng C# cho thấy cách tạo mã vạch C# sử dụng Aspose.BarCode
   cho bố cục cột và hàng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

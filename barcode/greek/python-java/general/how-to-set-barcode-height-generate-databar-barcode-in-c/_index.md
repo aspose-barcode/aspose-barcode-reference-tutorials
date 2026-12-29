@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Πώς να ορίσετε το ύψος του barcode και να δημιουργήσετε ένα DataBar barcode
   σε C# χρησιμοποιώντας το Aspose.BarCode. Ακολουθήστε έναν οδηγό βήμα προς βήμα με
   πλήρη κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

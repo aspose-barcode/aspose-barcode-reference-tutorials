@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Skapa planetstreckkodsbild snabbt med C#. Lär dig hur du genererar poststreckkod
   och hur du sparar streckkodsbilden som PNG med Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

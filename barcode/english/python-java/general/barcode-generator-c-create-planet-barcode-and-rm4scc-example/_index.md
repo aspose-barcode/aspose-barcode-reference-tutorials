@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Barcode generator C# tutorial showing how to create Planet barcode with
   Aspose.BarCode, set X‑dimension, and save as PNG images.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Maak een barcode‑PNG in C# en leer hoe je de beeldverhouding van DataBar‑afbeeldingen
   kunt aanpassen. Volg dit volledige voorbeeld met code en tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

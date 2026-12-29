@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Erstelle ein Barcode‑Bild in C# mit dieser Schritt‑für‑Schritt‑Anleitung.
   Erfahre, wie du Barcodes generierst, die Barcode‑Höhe in Pixeln anpasst und mehrere
   Barcodes effizient erstellst.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

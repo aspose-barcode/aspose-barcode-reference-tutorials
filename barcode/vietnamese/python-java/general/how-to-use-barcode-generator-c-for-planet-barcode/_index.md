@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Hướng dẫn tạo mã vạch C# cho thấy cách tạo mã vạch Planet và xuất hình
   ảnh mã vạch dưới dạng PNG chỉ trong vài dòng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

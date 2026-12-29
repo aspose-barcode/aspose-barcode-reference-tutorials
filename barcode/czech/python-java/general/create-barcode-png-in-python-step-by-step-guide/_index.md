@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Rychle vytvořte PNG čárový kód s tímto návodem. Naučte se, jak generovat
   obrázek čárového kódu pomocí Aspose.BarCode a vytvořit planetární čárový kód.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

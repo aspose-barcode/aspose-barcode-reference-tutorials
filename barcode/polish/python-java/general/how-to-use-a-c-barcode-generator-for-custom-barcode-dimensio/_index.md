@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Dowiedz się, jak generator kodów kreskowych w C# może zmienić rozmiar
   kodu, dostosować wymiary i generować wiele wierszy w kodzie DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

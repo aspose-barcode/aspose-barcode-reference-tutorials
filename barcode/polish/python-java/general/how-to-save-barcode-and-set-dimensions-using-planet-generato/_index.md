@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Dowiedz się, jak zapisać kod kreskowy i jak ustawić wymiary przy tworzeniu
   kodu Planet za pomocą prostego generatora w Pythonie.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

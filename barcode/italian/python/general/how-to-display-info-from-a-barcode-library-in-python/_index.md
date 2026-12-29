@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Scopri come visualizzare le informazioni da una libreria di codici a
   barre, inclusi nome del prodotto, versione, versione dell'assembly e data di rilascio.
   Guida rapida per sviluppatori Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

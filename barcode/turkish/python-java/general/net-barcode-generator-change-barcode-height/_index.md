@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Bir .net barkod üreteci ile barkod görüntüleri oluşturmayı öğrenin ve
   GS1‑Databar Omni‑Directional sembolleri için barkod yüksekliğini kolayca değiştirin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

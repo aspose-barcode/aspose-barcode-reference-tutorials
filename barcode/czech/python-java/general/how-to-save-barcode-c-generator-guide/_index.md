@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Jak uložit obrázky čárových kódů v C# pomocí třídy BarcodeGenerator –
   naučte se rychle generovat DataBar a exportovat obrázek čárového kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

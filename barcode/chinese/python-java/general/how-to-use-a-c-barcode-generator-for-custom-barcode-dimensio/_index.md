@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 了解 C# 条码生成器如何更改条码尺寸、调整尺寸，并在 DataBar Expanded Stacked 条码中生成多行。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

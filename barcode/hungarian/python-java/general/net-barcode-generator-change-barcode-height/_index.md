@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Tanulja meg, hogyan generáljon vonalkódképeket egy .net vonalkódgenerátorral,
   és könnyedén változtassa meg a vonalkód magasságát a GS1‑Databar Omni‑Directional
   szimbólumokhoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

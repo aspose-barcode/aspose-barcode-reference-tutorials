@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Leer Aspose barcode‑generatie met een stapsgewijze handleiding om de
   barcodegrootte aan te passen, de modulebreedte in te stellen en de barcodeafmetingen
   te optimaliseren voor perfecte resultaten.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

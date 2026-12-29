@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Naučte se rychle vytvářet planetové čárové kódy v C#. Tento průvodce
   zahrnuje plné i prázdné planetové čárové kódy, nastavení X‑rozměru a export obrázku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Crea un código de barras planetario vacío con C# y aprende cómo generar
   un código de barras postal usando Aspose.BarCode. Código paso a paso y consejos
   incluidos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

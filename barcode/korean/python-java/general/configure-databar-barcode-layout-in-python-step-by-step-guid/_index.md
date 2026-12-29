@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Python에서 Databar 바코드 레이아웃을 빠르게 구성하세요. 열과 행을 설정하고 바코드 생성기 라이브러리로 이미지를
   저장하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

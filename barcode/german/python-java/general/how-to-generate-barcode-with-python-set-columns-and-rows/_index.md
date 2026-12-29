@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Lernen Sie, wie Sie in Python Barcodes generieren, Spalten festlegen,
   Zeilen festlegen und das Bild mit einem Barcode‑Generator speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

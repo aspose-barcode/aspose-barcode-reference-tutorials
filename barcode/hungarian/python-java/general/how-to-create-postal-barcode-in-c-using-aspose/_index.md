@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Gyorsan hozzon létre postai vonalkódot C#-ban. Ismerje meg a vonalkód-generátor
   C# beállítását, hogyan állíthatja be a vonalkód méretét, és hogyan generálhat vonalkód
   képet az Aspose segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

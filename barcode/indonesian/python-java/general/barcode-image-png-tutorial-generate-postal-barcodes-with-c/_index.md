@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Panduan gambar barcode PNG untuk pengembang C#. Pelajari cara mengatur
   ukuran piksel, membuat barcode planet, dan menghasilkan gambar barcode pos dengan
   cepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Der Barcode‑Generator‑C#‑Leitfaden zeigt, wie man einen Planet‑Barcode
   erzeugt und das Barcode‑Bild als PNG in nur wenigen Zeilen exportiert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

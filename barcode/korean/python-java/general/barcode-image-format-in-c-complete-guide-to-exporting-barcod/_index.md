@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: C# 개발자를 위한 바코드 이미지 포맷 튜토리얼 – 몇 단계만으로 맞춤 바코드 크기로 바코드를 내보내고 바코드 픽셀 높이를
   제어하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

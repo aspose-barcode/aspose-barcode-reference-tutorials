@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: إنشاء صورة باركود في C# بسرعة. تعلم كيفية استخدام مولد الباركود في C#،
   وكيفية ضبط حجم البكسل، وكيفية تغيير نسبة العرض إلى الارتفاع لـ DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

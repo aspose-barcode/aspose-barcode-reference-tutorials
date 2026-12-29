@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutoriál generátoru čárových kódů ukazující, jak vygenerovat obrázek
   čárového kódu, validovat vstup a zachytit výjimky neplatného čárového kódu v C#
   s Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

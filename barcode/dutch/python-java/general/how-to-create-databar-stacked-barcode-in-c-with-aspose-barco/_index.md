@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Maak snel een gestapelde databarcode in C# met Aspose.Barcode – leer
   kolommen en rijen in te stellen en afbeeldingen op te slaan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

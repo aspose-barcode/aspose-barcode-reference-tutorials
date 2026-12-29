@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Comment générer rapidement un code‑barres avec Python. Apprenez à créer
   un code‑barres à partir de données et à exporter l’image du code‑barres avec une
   seule bibliothèque.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

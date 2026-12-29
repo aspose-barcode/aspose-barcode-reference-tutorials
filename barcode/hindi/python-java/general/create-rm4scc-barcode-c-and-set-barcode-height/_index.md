@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: स्टेप‑बाय‑स्टेप कोड के साथ C# में RM4SCC बारकोड बनाएं और सटीक आकार के
   लिए बारकोड की ऊँचाई सेट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

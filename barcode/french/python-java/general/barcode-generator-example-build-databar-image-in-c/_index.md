@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Exemple de générateur de codes‑barres montrant comment définir les dimensions
   et générer une image de code‑barres DataBar Stacked Omni‑Directional en C#. Apprenez
   rapidement les types d’encodage de codes‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

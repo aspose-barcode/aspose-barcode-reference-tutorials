@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Как создать изображение штрих‑кода с помощью Aspose.BarCode в C#. Узнайте,
   как генерировать DataBar Expanded, соответствующий GS1, переключать кодирование
   и обрабатывать ошибки.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

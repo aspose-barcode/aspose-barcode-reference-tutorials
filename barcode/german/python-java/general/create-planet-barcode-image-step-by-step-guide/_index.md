@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Erstelle schnell ein Planet-Barcode-Bild. Erfahre, wie du einen Planet-Barcode
   mit C# generierst und gefüllte oder leere Balken anpasst.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

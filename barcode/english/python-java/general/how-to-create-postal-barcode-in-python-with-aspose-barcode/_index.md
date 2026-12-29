@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Learn how to create postal barcode in Python using Aspose.BarCode. This
   barcode generator example shows how to generate barcode and how to save barcode
   as PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

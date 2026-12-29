@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: أنشئ صورة باركود PNG بسرعة باستخدام هذا الدليل. تعلّم كيفية إنشاء صورة
   باركود باستخدام Aspose.BarCode وإنشاء باركود كوكب.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-14
 description: C# ile Aspose.BarCode kullanarak barkodu nasıl doldurulur. Posta Planet
   barkodlarını oluşturmayı, boş barkod varyantları yaratmayı ve X‑boyutunu özelleştirmeyi
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

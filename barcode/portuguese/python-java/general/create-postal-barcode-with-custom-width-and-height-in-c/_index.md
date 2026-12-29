@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Crie código de barras postal em C# e aprenda como definir a largura e
   alterar a altura do código de barras para uma leitura perfeita.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Készíts postai vonalkódot C#-ban, és tanuld meg, hogyan állítsd be a
   szélességet, valamint módosítsd a vonalkód magasságát a tökéletes beolvasás érdekében.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

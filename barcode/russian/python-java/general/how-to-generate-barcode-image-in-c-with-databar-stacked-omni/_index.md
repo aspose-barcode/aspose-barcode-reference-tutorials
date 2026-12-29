@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Узнайте, как генерировать изображение штрих‑кода в C# с использованием
   формата DataBar Stacked Omni‑Directional. Пошаговое руководство охватывает настройки
   соотношения сторон и экспорт в PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

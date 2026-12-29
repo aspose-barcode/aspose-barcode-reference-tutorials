@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C# 바코드 생성기가 바코드 크기를 변경하고, 치수를 조정하며, DataBar Expanded Stacked 바코드에서 여러
   행을 생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

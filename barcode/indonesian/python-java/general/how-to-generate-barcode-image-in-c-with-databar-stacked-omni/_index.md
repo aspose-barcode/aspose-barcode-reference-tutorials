@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Pelajari cara menghasilkan gambar barcode di C# menggunakan format DataBar
   Stacked Omni‑Directional. Panduan langkah demi langkah mencakup pengaturan rasio
   aspek dan ekspor PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

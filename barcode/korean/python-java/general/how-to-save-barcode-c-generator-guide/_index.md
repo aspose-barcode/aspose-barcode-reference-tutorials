@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: BarcodeGenerator 클래스를 사용하여 C#에서 바코드 이미지를 저장하는 방법 – DataBar를 생성하고 바코드
   이미지를 빠르게 내보내는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

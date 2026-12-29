@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: DataBar Omni‑Directional バーコードジェネレータでバーコードのバー高さを調整する方法を学びましょう。ステップバイステップのコードで高さを30 pxと60 pxに設定する方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

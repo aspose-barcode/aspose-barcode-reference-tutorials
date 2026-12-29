@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Buat gambar barcode dengan generator barcode C# dan pelajari cara menghasilkan
   banyak barcode dengan rasio aspek khusus dalam hitungan menit.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

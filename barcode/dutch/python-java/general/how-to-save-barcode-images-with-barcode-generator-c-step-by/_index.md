@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Leer hoe je barcode‑afbeeldingen kunt opslaan in C# met Barcode Generator,
   inclusief planetair en RM4SCC postbarcodes en de gebruikelijke opties.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

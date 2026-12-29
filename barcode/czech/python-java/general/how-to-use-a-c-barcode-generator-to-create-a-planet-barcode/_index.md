@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Naučte se, jak vytvořit Planet čárový kód pomocí generátoru čárových
   kódů v C#. Průvodce krok za krokem zahrnuje prázdné čáry, X‑rozměr a export do PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

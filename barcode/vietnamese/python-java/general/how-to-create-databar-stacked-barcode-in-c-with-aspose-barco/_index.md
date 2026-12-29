@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Tạo mã vạch databar xếp chồng trong C# nhanh chóng bằng Aspose.Barcode
   – học cách thiết lập cột, hàng và lưu hình ảnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

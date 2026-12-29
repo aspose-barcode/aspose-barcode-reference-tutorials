@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: เรียนรู้วิธีปรับความสูงของบาร์โค้ดในเครื่องสร้างบาร์โค้ด DataBar Omni‑Directional
   โค้ดทีละขั้นตอนแสดงการตั้งค่าความสูงเป็น 30 px และ 60 px
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

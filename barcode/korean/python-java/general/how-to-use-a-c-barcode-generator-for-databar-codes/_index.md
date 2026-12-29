@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: C# 바코드 생성기 튜토리얼은 Aspose.BarCode 라이브러리를 사용하여 사용자 지정 종횡비로 바코드 이미지를 생성하는
   방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Vytvořte obrázky poštovních čárových kódů a naučte se, jak změnit výšku
   čárového kódu v C#. Podrobný návod krok za krokem s kompletním kódem a tipy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

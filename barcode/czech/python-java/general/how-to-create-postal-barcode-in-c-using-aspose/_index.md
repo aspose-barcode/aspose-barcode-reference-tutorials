@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Rychle vytvořte poštovní čárový kód v C#. Naučte se nastavení generátoru
   čárových kódů v C#, jak nastavit velikost čárového kódu a jak vygenerovat obrázek
   čárového kódu pomocí Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

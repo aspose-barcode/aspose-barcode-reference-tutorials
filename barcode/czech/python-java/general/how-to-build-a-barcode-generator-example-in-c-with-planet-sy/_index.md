@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Příklad generátoru čárových kódů v C#, který ukazuje, jak vygenerovat
   planetový čárový kód a vytvořit obrázek čárového kódu v C#. Postupujte podle tohoto
   krok‑za‑krokem průvodce.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

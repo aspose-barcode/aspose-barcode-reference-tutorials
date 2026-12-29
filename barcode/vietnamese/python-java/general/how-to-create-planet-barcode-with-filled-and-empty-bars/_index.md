@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Tạo mã vạch planet trong C# với cả thanh đầy và thanh trống – hướng dẫn
   từng bước sử dụng Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

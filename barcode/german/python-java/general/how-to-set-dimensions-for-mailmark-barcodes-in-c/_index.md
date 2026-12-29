@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Erfahren Sie, wie Sie die Abmessungen von Mailmark‑Barcodes in C# festlegen
   und sie als PNG‑Bilder speichern. Enthält vollständigen Code, Erklärungen und Tipps.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

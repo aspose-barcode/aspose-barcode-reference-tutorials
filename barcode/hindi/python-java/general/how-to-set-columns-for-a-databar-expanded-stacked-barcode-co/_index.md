@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: Databar Expanded Stacked बारकोड के लिए कॉलम कैसे सेट करें और बारकोड इमेजेज़
   बनाना, पंक्तियों को सेट करना, तथा C# में बारकोड फ़ाइल को सहेजना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

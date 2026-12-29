@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Aspose.BarCode kullanarak çok yönlü barkod resmi oluşturun. Aspose ile
   barkod oluşturmayı, en‑boy oranını ayarlamayı ve PNG dosyalarını kaydetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

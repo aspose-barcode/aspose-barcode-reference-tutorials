@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 如何使用 Python 快速生成条形码。学习从数据创建条形码并使用单一库导出条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Erstelle ein Barcode‑Bild in C# und lerne, wie du die Höhe mit der BarcodeGenerator‑API
   anpassen kannst. Schritt‑für‑Schritt‑Anleitung zur benutzerdefinierten Barcode‑Höhe
   und zum Ändern der Balkenhöhe.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

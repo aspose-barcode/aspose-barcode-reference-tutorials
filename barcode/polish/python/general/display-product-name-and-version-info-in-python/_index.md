@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Wyświetl nazwę produktu w Pythonie, drukując datę wydania i pobierając
   szczegóły wersji z biblioteki barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

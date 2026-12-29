@@ -4,7 +4,7 @@ date: 2026-08-06
 description: C# में जल्दी से डेटाबार स्टैक्ड बारकोड बनाएं। X डाइमेंशन सेट करना, एस्पेक्ट
   रेशियो समायोजित करना, और DataBar Stacked Omnidirectional जेनरेटर का उपयोग करके PNG
   फ़ाइलें निर्यात करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

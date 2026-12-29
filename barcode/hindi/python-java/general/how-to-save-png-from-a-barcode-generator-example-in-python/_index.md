@@ -4,7 +4,7 @@ date: 2026-10-18
 description: बारकोड जेनरेटर उदाहरण का उपयोग करके PNG को कैसे सहेजें, सीखें। एस्पेक्ट
   रेशियो समायोजित करें, DataBar जनरेट करें, और चरण‑बद्ध तरीके से बारकोड इमेज निर्यात
   करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

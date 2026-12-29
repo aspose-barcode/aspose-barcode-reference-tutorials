@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: ステップバイステップのバーコードジェネレーター例で、Pythonでバーコードをすばやく作成しましょう。Pythonのバーコードライブラリを使用して、Databar
   Expanded Stacked を生成する方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

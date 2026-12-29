@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Создайте планетарный штрих‑код на C# быстро — узнайте, как генерировать
   планетарный штрих‑код с пользовательскими настройками высоты, используя Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

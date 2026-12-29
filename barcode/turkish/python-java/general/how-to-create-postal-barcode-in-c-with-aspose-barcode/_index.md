@@ -4,7 +4,7 @@ date: 2026-12-19
 description: C#'ta posta barkodunu hızlı bir şekilde oluşturun, barkod görüntülerini
   nasıl kaydedeceğinizi öğrenin ve Aspose.Barcode kütüphanesini kullanarak bir Planet
   barkodu oluşturun.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

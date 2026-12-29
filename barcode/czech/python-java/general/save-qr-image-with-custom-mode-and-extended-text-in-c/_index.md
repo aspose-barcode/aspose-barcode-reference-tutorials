@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Uložte QR obrázek v C# nastavením QR režimu, úpravou čárového kódu a
   vytvořením rozšířeného QR kódu s textem v UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

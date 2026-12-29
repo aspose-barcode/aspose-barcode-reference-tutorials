@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Készítsen vonalkód képet C#‑ban a Barcode Generator könyvtár használatával.
   Kövesse ezt az útmutatót, hogy lépésről lépésre megtanulja, hogyan generáljon DataBar
   stacked omnidirectional kódokat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Szybko utwórz kod kreskowy DataBar Stacked w C#. Dowiedz się, jak ustawić
   wymiar X, dostosować proporcje i eksportować pliki PNG przy użyciu generatora DataBar
   Stacked Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

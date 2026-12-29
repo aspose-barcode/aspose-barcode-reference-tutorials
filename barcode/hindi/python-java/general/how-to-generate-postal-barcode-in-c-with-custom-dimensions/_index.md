@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C# में पोस्टल बारकोड कैसे जनरेट करें और बार की ऊँचाई, X डाइमेंशन और इमेज
   फ़ॉर्मेट को बारकोड जेनरेटर C# लाइब्रेरी का उपयोग करके नियंत्रित करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

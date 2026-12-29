@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Dowiedz się, jak tworzyć kod kreskowy RM4SCC i generować kod kreskowy
   Planet z automatyczną lub stałą wysokością przy użyciu Aspose.BarCode dla .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

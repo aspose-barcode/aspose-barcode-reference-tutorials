@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: 學習如何在 C# 中建立 Databar Expanded Stacked 條碼並產生條碼圖像。本分步指南示範如何使用 BarcodeGenerator
   設定列與欄。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

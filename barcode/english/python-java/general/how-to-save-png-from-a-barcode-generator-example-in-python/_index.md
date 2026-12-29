@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Learn how to save PNG using a barcode generator example. Adjust aspect
   ratio, generate DataBar, and export barcode image step‑by‑step.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

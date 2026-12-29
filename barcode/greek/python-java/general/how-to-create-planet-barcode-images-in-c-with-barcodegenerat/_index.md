@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Μάθετε πώς να δημιουργήσετε κωδικό Planet σε C# γρήγορα. Αυτός ο οδηγός
   καλύπτει γεμιστούς και άδειους κωδικούς Planet, ρυθμίσεις διάστασης X και εξαγωγή
   εικόνας.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

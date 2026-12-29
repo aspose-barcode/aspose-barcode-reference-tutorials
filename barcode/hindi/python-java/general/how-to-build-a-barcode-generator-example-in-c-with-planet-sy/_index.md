@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C# में बारकोड जेनरेटर का उदाहरण जो आपको दिखाता है कि कैसे प्लैनेट बारकोड
   जेनरेट करें और बारकोड इमेज बनाएं। इस चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

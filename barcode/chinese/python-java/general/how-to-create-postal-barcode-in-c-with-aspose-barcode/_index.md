@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 使用 C# 快速创建邮政条码，学习如何保存条码图像，并使用 Aspose.Barcode 库生成 Planet 条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

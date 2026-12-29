@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Rychle vytvořte všesměrový čárový kód v C# pomocí Aspose.BarCode – naučte
   se generovat čárový kód v C# s nastavitelnou výškou čáry a X‑rozměrem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Készítsen gyorsan rétegezett databar vonalkódot C#-ban az Aspose.Barcode
   segítségével – tanulja meg beállítani az oszlopokat, sorokat, és menteni a képeket.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

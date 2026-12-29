@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Δημιουργήστε πολυκατευθυντικό barcode σε C# γρήγορα με το Aspose.BarCode
   – μάθετε πώς να δημιουργείτε barcode σε C# με ρυθμιζόμενο ύψος γραμμής και διάσταση
   X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

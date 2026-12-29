@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-12
 description: 如何在 C# 中使用 Aspose.BarCode 设置条形码高度并生成 DataBar 条码。请按照一步一步的指南查看完整代码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

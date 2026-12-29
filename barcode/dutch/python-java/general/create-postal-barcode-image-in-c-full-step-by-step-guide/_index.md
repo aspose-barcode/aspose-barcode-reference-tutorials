@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Maak snel een postbarcode‑afbeelding in C#—leer hoe je een postbarcode
   genereert, een planetbarcode maakt en hoe je de barcodehoogte instelt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

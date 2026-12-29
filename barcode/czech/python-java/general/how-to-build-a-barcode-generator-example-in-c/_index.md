@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Příklad generátoru čárových kódů ukazující, jak změnit výšku, vytvořit
   DataBar Omni‑Directional a upravit rozměry čárového kódu pro výstup obrázku v C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

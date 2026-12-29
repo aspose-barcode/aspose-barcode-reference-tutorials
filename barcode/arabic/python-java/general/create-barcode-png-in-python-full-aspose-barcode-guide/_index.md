@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: إنشاء صورة باركود بصيغة PNG باستخدام Aspose.Barcode في بايثون. تعلم كيفية
   توليد باركود من البيانات، وتحديد الأبعاد، وحفظ صورة الباركود في دقائق.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

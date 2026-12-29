@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Barcode‑generator C#‑handledning som visar hur man ställer in anpassade
   streckkodsdimensioner, justerar streckkodens pixelhöjd och snabbt ändrar streckkodens
   bildhöjd.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

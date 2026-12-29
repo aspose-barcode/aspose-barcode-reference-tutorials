@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: How to change barcode height in C# quickly. Learn barcode generator C#
   usage, save barcode image PNG, and adjust bar height step‑by‑step.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

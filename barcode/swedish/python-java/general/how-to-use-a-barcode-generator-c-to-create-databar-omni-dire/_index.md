@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode‑generator C#‑handledning visar hur man genererar streckkod‑PNG‑filer,
   skapar DataBar‑streckkoder och justerar streckkodens höjd på bara några steg.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

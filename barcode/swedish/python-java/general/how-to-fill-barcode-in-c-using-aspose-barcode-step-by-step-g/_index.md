@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Hur man fyller i streckkod i C# med Aspose.BarCode. Lär dig att generera
   post‑Planet‑streckkoder, skapa tomma streckkodsvarianter och anpassa X‑dimensionen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

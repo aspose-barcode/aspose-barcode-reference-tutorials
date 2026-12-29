@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Buat barcode RM4SCC dengan C# lengkap dengan contoh kode penuh dan pelajari
   cara menghasilkan barcode Planet menggunakan pustaka yang sama. Termasuk opsi tinggi
   otomatis dan tinggi tetap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

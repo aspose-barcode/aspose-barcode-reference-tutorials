@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: 使用条形码生成器在 C# 中创建条形码图像，控制条形码像素大小并调整条形码高度，以实现自定义条形码尺寸。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

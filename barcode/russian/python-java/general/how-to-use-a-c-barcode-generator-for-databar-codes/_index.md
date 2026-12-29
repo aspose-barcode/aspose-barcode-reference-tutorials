@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Учебник по генерации штрихкодов на C# показывает, как создавать изображения
   штрихкодов с пользовательскими соотношениями сторон, используя библиотеку Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Tạo mã vạch databar xếp chồng nhanh chóng trong C#. Học cách đặt kích
   thước X, điều chỉnh tỷ lệ khung hình và xuất tệp PNG bằng trình tạo DataBar Stacked
   Omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

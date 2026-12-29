@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: 使用 C# 建立 Planet 條碼，了解如何設定條碼尺寸以達到完美大小。逐步程式碼範例，示範實心與空白條。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

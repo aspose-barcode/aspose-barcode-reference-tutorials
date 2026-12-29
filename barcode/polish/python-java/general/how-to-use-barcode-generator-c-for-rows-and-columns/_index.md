@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Poradnik generatora kodów kreskowych w C# pokazuje, jak ustawiać wiersze
   i kolumny przy tworzeniu kodów Databar Expanded Stacked w C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

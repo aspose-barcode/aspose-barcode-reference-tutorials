@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Learn how to resize barcode images with a C# barcode generator example,
   adjusting bar height from 30 px to 60 px in just a few lines of code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

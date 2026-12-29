@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Το σεμινάριο δημιουργίας barcode σε C# δείχνει πώς να δημιουργήσετε εικόνα
   barcode με το Aspose.BarCode, να ορίσετε στήλες και γραμμές και να αποθηκεύσετε
   αρχεία PNG για το DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

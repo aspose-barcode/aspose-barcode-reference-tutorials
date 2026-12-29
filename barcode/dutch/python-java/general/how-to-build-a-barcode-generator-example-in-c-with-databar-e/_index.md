@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: barcodegenerator‑voorbeeld in C# dat laat zien hoe je een barcode genereert
   in C# met Aspose.BarCode voor kolom‑ en rij‑indelingen
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

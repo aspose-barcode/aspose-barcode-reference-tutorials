@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Utwórz rozszerzony kod kreskowy Databar w języku Java przy użyciu Aspose.BarCode.
   Dowiedz się, jak generować Databar, ustawiać wiersze i eksportować obraz kodu kreskowego
   jako PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

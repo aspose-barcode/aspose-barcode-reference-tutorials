@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Tạo mã vạch Databar Stacked Omnidirectional bằng Python. Thực hiện theo
   hướng dẫn từng bước này để cấu hình tỷ lệ khung hình, XDimension và xuất PNG bằng
   trình tạo mã vạch Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

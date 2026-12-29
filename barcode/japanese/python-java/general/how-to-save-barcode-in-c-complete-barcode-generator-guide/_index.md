@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: ステップバイステップのバーコードジェネレーター例を使って、C#でバーコードを保存する方法。Planetバーコードの生成、サイズ設定、PNG画像へのエクスポートを学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

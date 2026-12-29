@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: تعلم كيفية ضبط أبعاد باركودات Mailmark في C# وحفظها كصور PNG. يتضمن الشيفرة
   الكاملة، الشروحات، والنصائح.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

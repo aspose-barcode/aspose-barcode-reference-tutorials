@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: BarcodeGenerator를 사용하여 C#에서 바코드 열을 설정하는 방법과 DataBar Expanded Stacked
   바코드의 행을 설정하는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

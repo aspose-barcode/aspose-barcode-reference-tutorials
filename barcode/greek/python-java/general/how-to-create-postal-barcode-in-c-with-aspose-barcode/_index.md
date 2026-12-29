@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Δημιουργήστε ταχυδρομικό barcode σε C# γρήγορα, μάθετε πώς να αποθηκεύετε
   εικόνες barcode και να δημιουργείτε ένα Planet barcode χρησιμοποιώντας τη βιβλιοθήκη
   Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

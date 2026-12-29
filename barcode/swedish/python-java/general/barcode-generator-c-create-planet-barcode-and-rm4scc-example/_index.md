@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Barcode‑generator C#‑handledning som visar hur man skapar Planet‑streckkod
   med Aspose.BarCode, ställer in X‑dimension och sparar som PNG‑bilder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

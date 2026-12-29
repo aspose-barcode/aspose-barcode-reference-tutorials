@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Python kullanarak boş çubuklu bir Planet barkodu oluşturmayı ve üretmeyi
   gösteren barkod oluşturucu öğreticisi. Adım adım talimatları izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

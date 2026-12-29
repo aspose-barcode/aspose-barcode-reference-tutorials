@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Erfahren Sie, wie Sie Barcode‑Bilder in C# mit einem Barcode‑Generator‑Beispiel
   speichern, das Seitenverhältnis anpassen und DataBar‑Barcodes schnell erstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

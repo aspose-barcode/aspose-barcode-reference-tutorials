@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Scopri come impostare l'altezza del codice a barre con un generatore
   di codici a barre C# e generare immagini di codici a barre Planet. Guida completa
   passo‑passo con codice completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

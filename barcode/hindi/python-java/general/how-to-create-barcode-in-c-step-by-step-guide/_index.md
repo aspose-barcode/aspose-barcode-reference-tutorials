@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C# में बारकोड बनाने के लिए बारकोड जेनरेटर ट्यूटोरियल। C# कोड से बारकोड
   जेनरेट करना सीखें, कस्टम बारकोड ऊँचाई सेट करें, और आसानी से बारकोड की ऊँचाई बदलें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

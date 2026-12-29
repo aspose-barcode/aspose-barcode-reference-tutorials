@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Barcode Generator C# tutorial that shows how to generate barcode image,
   set columns, set rows, and create Databar barcode in just a few lines of code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

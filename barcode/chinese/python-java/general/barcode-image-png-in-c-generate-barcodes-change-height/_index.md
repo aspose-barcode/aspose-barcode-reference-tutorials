@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: 在 C# 中生成 PNG 条形码图像——学习如何生成邮政条形码、创建 Planet 条形码，并使用简易生成器更改条形码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

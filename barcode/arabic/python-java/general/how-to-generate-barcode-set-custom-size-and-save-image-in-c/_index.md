@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: تعلم كيفية إنشاء الباركود في C#، وتخصيص حجم الباركود، وحفظ صورة الباركود
   كملف PNG باستخدام Aspose.BarCode. دليل كامل خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

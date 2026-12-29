@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Tutorial generator barcode C# menunjukkan cara menghasilkan gambar barcode
   dengan rasio aspek khusus menggunakan pustaka Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: Pythonで全方向データバーを作成し、Aspose.BarCode を使用して Python のバーコード画像の作成方法を学びましょう。完全なソリューションのためのステップバイステップガイドをご確認ください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

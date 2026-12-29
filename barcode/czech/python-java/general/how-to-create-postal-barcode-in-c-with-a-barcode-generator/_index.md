@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Naučte se, jak vytvořit poštovní čárový kód v C# pomocí BarcodeGenerator,
   nastavit výšku čáry a efektivně ukládat obrázky čárových kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

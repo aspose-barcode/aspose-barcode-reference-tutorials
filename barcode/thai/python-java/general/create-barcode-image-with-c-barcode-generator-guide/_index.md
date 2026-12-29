@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: สร้างภาพบาร์โค้ดด้วยเครื่องสร้างบาร์โค้ด C# และเรียนรู้การสร้างบาร์โค้ดหลายรายการด้วยอัตราส่วนที่กำหนดเองภายในไม่กี่นาที
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

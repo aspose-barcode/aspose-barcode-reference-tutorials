@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Erstelle ein Barcode‑Bild in C# mit einem Barcode‑Generator, steuere
   die Pixelgröße des Barcodes und passe die Barcode‑Höhe für benutzerdefinierte Barcode‑Abmessungen
   an.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

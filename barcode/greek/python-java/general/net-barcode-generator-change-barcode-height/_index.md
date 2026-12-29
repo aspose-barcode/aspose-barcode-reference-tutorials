@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Μάθετε πώς να δημιουργείτε εικόνες barcode με έναν .net γεννήτρια barcode
   και να αλλάζετε εύκολα το ύψος του barcode για σύμβολα GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

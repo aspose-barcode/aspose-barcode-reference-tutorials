@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: تعلم كيفية إنشاء صور باركود بريدية كوكبية في C# مع أشرطة مملوءة وفارغة.
   اتبع هذا المثال الكامل باستخدام BarcodeGenerator وإعدادات البُعد X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

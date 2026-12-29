@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Vygenerujte obrázek čárového kódu pro planetární symboliku pomocí Javy.
   Naučte se vytvořit planetární čárový kód s vlastními rozměry čárového kódu a prázdnými
   pruhy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

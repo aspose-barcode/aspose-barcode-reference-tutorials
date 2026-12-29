@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: C#でPlanet形式を使用して郵便バーコードを生成します。このPlanetバーコードの例では、バーコードの幅を設定し、塗りつぶされたバーと空白のバーの両方を保存する方法を示しています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

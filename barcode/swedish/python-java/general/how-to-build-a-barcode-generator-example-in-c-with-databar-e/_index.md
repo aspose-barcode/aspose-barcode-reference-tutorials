@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Exempel på streckkodsgenerator i C# som visar hur man genererar streckkod
   i C# med Aspose.BarCode för kolumn‑ och radlayouter.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

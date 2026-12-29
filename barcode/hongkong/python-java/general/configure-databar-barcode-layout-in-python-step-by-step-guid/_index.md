@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 快速在 Python 中配置 Databar 條碼佈局。學習設定欄位、列，並使用條碼產生器函式庫儲存圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

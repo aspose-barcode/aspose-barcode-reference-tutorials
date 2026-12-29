@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Hogyan készítsünk vonalkódot C#-ban egy vonalkód-generátor útmutatóval.
   Tanulja meg, hogyan generáljon vonalkódot C# kóddal, állítson be egyedi vonalkódmagasságot,
   és könnyedén változtassa meg a vonalkód magasságát.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

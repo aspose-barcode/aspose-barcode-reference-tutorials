@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Pelajari cara menyimpan gambar barcode di C# dan cara mengatur rasio
   aspek untuk barcode DataBar Stacked Omnidirectional dengan contoh lengkap yang dapat
   dijalankan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Cách tạo mã vạch trong C# với Aspose.BarCode. Học cách tạo mã vạch bưu
   chính Planet, tạo các biến thể mã vạch trống và tùy chỉnh kích thước X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

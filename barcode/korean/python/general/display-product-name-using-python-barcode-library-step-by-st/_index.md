@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: 제품 이름을 표시하고, Python의 barcode 라이브러리를 사용하여 버전을 가져오는 방법, 버전 번호를 출력하는 방법,
   그리고 출시 날짜를 확인하는 방법을 몇 분 안에 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

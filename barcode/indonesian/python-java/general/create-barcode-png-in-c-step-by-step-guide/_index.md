@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Buat PNG barcode dalam C# dan pelajari cara mengubah rasio aspek untuk
   gambar DataBar. Ikuti contoh lengkap ini dengan kode dan tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

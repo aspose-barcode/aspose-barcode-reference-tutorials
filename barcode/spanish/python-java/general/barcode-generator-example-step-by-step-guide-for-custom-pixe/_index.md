@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Ejemplo de generador de códigos de barras que muestra cómo generar códigos
   de barras con un tamaño de píxel preciso. Aprende a establecer el ancho del módulo,
   la altura de la barra y crear códigos de barras Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

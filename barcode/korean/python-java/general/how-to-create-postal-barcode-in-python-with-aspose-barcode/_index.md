@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Aspose.BarCode를 사용하여 Python에서 우편 바코드를 만드는 방법을 배웁니다. 이 바코드 생성기 예제는 바코드를
   생성하는 방법과 바코드를 PNG로 저장하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

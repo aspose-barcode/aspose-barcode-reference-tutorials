@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Jak ustawić kolumny dla kodu kreskowego Databar Expanded Stacked oraz
   dowiedzieć się, jak generować obrazy kodów kreskowych, ustawiać wiersze i zapisywać
   plik kodu kreskowego w C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

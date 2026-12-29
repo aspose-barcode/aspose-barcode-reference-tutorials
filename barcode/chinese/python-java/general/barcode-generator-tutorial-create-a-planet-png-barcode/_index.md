@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 条形码生成器教程，展示如何生成条形码 PNG、修改条形码尺寸，以及在 Python 中创建 Planet 条形码，提供逐步代码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

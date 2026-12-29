@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: databar 확장 스택형 바코드 가이드 – 바코드 생성 방법, 치수 설정, databar 바코드 만들기, 그리고 몇 단계만으로
   바코드 크기 구성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

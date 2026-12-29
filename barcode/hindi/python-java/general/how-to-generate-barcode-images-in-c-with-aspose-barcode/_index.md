@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: C# में जल्दी बारकोड कैसे जेनरेट करें। खाली बारकोड बनाना सीखें और स्पष्ट
   पोस्टल बारकोड के लिए बार की चौड़ाई को कस्टमाइज़ करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

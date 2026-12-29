@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Pelajari cara membuat barcode rm4scc di C# dan cara menghasilkan barcode
   pos dengan tinggi khusus. Termasuk kode langkah‑demi‑langkah untuk barcode Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

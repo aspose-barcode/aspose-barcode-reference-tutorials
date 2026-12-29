@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 如何使用 BarcodeGenerator 类在 C# 中保存条形码图像——快速学习生成 DataBar 并导出条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

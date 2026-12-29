@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Skapa en streckkodbild i C# med en streckkodsgenerator, kontrollera streckkodens
   pixelförstorning och justera streckkodens höjd för anpassade streckkodsdimensioner.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

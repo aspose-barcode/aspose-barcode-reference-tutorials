@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Apprenez à afficher les informations d’une bibliothèque de codes‑barres,
   y compris le nom du produit, la version, la version de l’assembly et la date de
   sortie. Guide rapide pour les développeurs Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

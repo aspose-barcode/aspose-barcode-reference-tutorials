@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Cách tạo mã vạch trong C# nhanh chóng. Học cách tạo mã vạch trống và
   tùy chỉnh độ rộng thanh để có mã vạch bưu chính rõ ràng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Como gerar código de barras em C# rapidamente. Aprenda a criar um código
   de barras vazio e a personalizar a largura das barras para códigos postais claros.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

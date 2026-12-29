@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Hur man snabbt genererar streckkod med Python. Lär dig att skapa streckkod
   från data och exportera streckkodsbild med ett enda bibliotek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Πώς να αποθηκεύσετε barcode σε C# με ένα βήμα‑βήμα παράδειγμα δημιουργίας
   barcode. Μάθετε να δημιουργείτε Planet barcode, να ορίζετε διαστάσεις και να εξάγετε
   εικόνες PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

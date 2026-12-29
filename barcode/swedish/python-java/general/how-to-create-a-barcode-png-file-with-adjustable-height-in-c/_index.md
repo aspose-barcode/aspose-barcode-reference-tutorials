@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Lär dig hur du genererar en streckkod‑PNG‑fil i C# och justerar dess
   höjd, med fokus på hur du skapar streckkodsbilder och enkelt ändrar streckkodens
   höjd.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

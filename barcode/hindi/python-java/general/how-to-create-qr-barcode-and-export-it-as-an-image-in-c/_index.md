@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C# में QR बारकोड बनाना, QR कोड इमेज जेनरेट करना, और ECI एन्कोडिंग सक्षम
   करना सीखें। पूर्ण स्रोत कोड के साथ चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

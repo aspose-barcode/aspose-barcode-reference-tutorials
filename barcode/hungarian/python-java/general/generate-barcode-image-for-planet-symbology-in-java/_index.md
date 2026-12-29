@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Generáljon vonalkód képet a Planet szimbólumrendszerhez Java használatával.
   Tanulja meg, hogyan hozhat létre planet vonalkódot egyedi vonalkód méretekkel és
   üres vonalakkal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

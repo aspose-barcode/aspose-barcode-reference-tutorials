@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-06
 description: 快速在 C# 中建立 DataBar 堆疊條碼。學習設定 X 尺寸、調整長寬比，並使用 DataBar 堆疊全向產生器匯出 PNG 檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

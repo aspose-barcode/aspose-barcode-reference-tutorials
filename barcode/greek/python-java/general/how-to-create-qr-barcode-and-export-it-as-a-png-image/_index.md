@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Δημιουργήστε κωδικό QR σε C# και αποθηκεύστε τον ως εικόνα PNG. Μάθετε
   πώς να δημιουργείτε QR, μικρό QR και να δημιουργείτε εικόνα QR με το Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

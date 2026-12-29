@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Aprenda como criar códigos de barras em C# usando Aspose.BarCode. Este
   guia passo a passo inclui um exemplo de gerador de código de barras e mostra como
   ajustar a altura das barras.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Tutoriál generátoru čárových kódů v C#, který ukazuje, jak vygenerovat
   obrázek čárového kódu, nastavit sloupce, nastavit řádky a vytvořit čárový kód Databar
   během několika řádků kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

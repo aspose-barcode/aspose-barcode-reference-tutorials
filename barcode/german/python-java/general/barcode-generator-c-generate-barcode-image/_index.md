@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Das Barcode‑Generator‑C#‑Tutorial zeigt, wie man ein Barcode‑Bild mit
   Aspose.BarCode erzeugt, Spalten und Zeilen festlegt und PNG‑Dateien für DataBar Expanded Stacked
   speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

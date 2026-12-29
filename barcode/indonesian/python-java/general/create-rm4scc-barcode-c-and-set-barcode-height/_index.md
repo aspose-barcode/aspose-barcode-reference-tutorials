@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Buat barcode RM4SCC C# dengan kode langkah demi langkah dan pelajari
   cara mengatur tinggi barcode untuk ukuran yang tepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

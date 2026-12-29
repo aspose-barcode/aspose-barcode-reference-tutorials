@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Kódolj nem ASCII karaktereket egy QR-kódban, és mentsd el a QR-kód képet
   egy egyszerű Python építővel. Kövesd a lépésről‑lépésre útmutatót az ExtCodetextBuilder
   és a BarcodeGenerator használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

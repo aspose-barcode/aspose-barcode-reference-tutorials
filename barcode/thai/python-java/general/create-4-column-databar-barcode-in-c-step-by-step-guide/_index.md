@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: สร้างบาร์โค้ด databar 4 คอลัมน์ใน C# อย่างรวดเร็วด้วย Aspose.BarCode.
   เรียนรู้วิธีตั้งค่าคอลัมน์, แถว, และบันทึกภาพ PNG ในคู่มือสั้นนี้.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

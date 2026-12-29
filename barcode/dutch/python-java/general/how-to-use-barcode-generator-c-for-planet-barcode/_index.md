@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: De barcodegenerator C#-handleiding laat zien hoe je een Planet-barcode
   genereert en de barcode-afbeelding als PNG exporteert in slechts een paar regels.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

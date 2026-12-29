@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: เรียนรู้วิธีสร้างภาพบาร์โค้ดด้วย C# และค้นพบวิธีปรับอัตราส่วนภาพสำหรับบาร์โค้ด
   DataBar แบบซ้อนหลายทิศทาง
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

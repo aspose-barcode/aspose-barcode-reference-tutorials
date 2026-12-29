@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Tutorial C# per generatore di codici a barre che mostra come generare
   un'immagine di codice a barre, impostare le colonne, impostare le righe e creare
   un codice a barre Databar in poche righe di codice.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

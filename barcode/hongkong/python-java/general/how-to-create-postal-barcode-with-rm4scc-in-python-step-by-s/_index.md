@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 學習如何在 Python 中使用 RM4SCC 格式建立郵政條碼。本教學涵蓋 X 尺寸、條碼高度，以及將圖像儲存為 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

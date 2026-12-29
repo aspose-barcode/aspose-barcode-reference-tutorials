@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: PythonでRM4SCC形式の郵便バーコードの作成方法を学びましょう。このチュートリアルでは、X寸法、バーの高さ、PNG形式での画像保存について解説します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

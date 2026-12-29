@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Aspose.BarCode for C# を使用してバーコードを素早く生成する方法。Asposeでバーコードを作成し、アスペクト比を調整し、数分で
   PNG として保存する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

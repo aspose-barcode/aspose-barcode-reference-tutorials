@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Vytvářejte obrázky poštovních čárových kódů v C# a naučte se, jak změnit
   výšku čárového kódu pomocí stručného příkladu generátoru čárových kódů v C# tutoriálu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

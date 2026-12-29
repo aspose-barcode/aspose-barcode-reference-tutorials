@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Δημιουργήστε γρήγορα το Planet barcode με C#. Μάθετε πώς να δημιουργείτε
   γεμιστές και κενές γραμμές, να ορίζετε τη διάσταση X και να αποθηκεύετε εικόνες
   PNG – όλα σε ένα σεμινάριο.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

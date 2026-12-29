@@ -4,7 +4,7 @@ date: 2026-09-29
 description: C# kullanarak bir GS1 DataBar Omni‑Directional barkodunun genişliğini
   nasıl ayarlayacağınız ve yüksekliğini nasıl değiştireceğiniz. Tam kodlu adım adım
   rehberi izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

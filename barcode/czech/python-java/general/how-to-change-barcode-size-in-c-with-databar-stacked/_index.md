@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Jak změnit velikost čárového kódu v C# pomocí generátoru DataBar Stacked
   Omni‑Directional. Naučte se nastavit X‑rozměr a poměr stran pro výstup PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

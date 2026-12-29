@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: C#를 사용하여 GS1 DataBar Omni‑Directional 바코드의 너비를 설정하고 높이를 변경하는 방법. 전체 코드를
   포함한 단계별 가이드를 따라 보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

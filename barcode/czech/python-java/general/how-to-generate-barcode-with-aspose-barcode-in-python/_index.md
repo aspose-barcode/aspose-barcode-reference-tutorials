@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Jak generovat čárový kód pomocí Aspose.BarCode v Pythonu – naučte se
   nastavit rozměry, změnit výplň a během několika minut uložit PNG obrázky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: C#でバーコードを作成する方法：バーコードジェネレーターのチュートリアル。C#コードでバーコードを生成し、カスタムのバーコード高さを設定し、バーコードの高さを簡単に変更する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Hogyan generáljunk gyorsan vonalkódot az Aspose.BarCode for C# segítségével.
   Tanulja meg, hogyan hozhat létre vonalkódot az Aspose-szal, állítsa be a képarányokat,
   és mentse el a PNG fájlokat percek alatt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

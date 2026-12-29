@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Barkod oluşturucu öğreticisi, barkod PNG'si nasıl oluşturulur, barkod
   boyutu nasıl değiştirilir ve Python'da adım adım kodla Planet barkodu nasıl oluşturulur
   gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

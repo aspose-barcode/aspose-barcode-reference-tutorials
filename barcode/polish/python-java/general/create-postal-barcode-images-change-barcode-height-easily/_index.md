@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Twórz obrazy kodów kreskowych pocztowych i dowiedz się, jak zmienić wysokość
   kodu kreskowego w C#. Przewodnik krok po kroku z pełnym kodem i wskazówkami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

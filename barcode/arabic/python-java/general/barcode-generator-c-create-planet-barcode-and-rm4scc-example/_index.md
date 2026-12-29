@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: دروس توليد الباركود بلغة C# توضح كيفية إنشاء باركود Planet باستخدام Aspose.BarCode،
   وتعيين البُعد X، وحفظه كصور PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

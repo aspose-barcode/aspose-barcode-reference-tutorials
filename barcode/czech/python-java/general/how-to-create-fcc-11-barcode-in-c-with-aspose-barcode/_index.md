@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Vytvořte čárový kód FCC 11 v C# pomocí Aspose.BarCode. Naučte se krok
   za krokem kód, nastavte rozměry a generujte PNG obrázky pro Australia Post.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: เรียนรู้วิธีสร้างบาร์โค้ดด้วย Python ตั้งค่าคอลัมน์ ตั้งค่าแถว และบันทึกภาพโดยใช้เครื่องสร้างบาร์โค้ด
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

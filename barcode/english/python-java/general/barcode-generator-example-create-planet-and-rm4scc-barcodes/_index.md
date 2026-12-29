@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Barcode generator example that shows how to create Planet barcode and
   how to set barcode height using Python. Follow the step‑by‑step guide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

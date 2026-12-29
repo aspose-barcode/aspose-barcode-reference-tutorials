@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Hur man ställer in streckkodparametrar i C# och genererar streckkodsbilder.
   Lär dig steg för steg att skapa Databar‑streckkod och spara PNG‑filer.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

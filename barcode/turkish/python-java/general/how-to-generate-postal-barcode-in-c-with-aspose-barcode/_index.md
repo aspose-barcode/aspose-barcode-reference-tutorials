@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: C# kullanarak Aspere.BarCode ile posta barkodu oluşturmayı öğrenin. Bu
   adım adım rehber, Planet ve RM4SCC formatları için barkod oluşturmayı gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

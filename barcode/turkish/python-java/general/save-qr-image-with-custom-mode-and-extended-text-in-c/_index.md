@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: QR modunu ayarlayarak, barkodu özelleştirerek ve UTF‑8 metinle genişletilmiş
   bir QR kodu oluşturarak C#'ta QR görüntüsünü kaydedin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Pelajari cara membuat gambar barcode, mengubah ukuran barcode, dan menghasilkan
   barcode pos menggunakan Aspose.Barcode. Termasuk pengaturan lebar modul barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

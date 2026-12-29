@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Создайте PNG‑изображение штрих‑кода на C# быстро — пошаговое руководство,
   показывающее, как сгенерировать штрих‑код Planet, настроить его размер и сохранить
   изображение.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

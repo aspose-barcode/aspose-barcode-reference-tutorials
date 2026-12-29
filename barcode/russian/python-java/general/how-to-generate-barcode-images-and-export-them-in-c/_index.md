@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Узнайте, как генерировать изображения штрихкодов в C# и как экспортировать
   файлы штрихкодов в PNG с помощью Aspose.BarCode для быстрых и надёжных результатов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

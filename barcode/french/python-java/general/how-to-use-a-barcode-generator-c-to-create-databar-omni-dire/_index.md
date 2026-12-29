@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Le tutoriel du générateur de codes‑barres C# montre comment générer des
   fichiers PNG de codes‑barres, créer des codes‑barres DataBar et ajuster la hauteur
   du code‑barres en quelques étapes seulement.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

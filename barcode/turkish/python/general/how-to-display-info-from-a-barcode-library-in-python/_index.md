@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Bir barkod kütüphanesinden ürün adı, sürüm, derleme sürümü ve yayın tarihi
   dahil olmak üzere bilgileri nasıl görüntüleyeceğinizi öğrenin. Python geliştiricileri
   için hızlı rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: C# में बारकोड की ऊँचाई जल्दी कैसे बदलें। बारकोड जेनरेटर C# के उपयोग को
   सीखें, बारकोड इमेज PNG के रूप में सहेजें, और बार की ऊँचाई चरण‑दर‑चरण समायोजित करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Buat barcode databar stacked di C# dengan cepat menggunakan Aspose.Barcode
   – pelajari cara mengatur kolom, baris, dan menyimpan gambar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

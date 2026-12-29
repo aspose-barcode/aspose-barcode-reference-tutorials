@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: كيفية إنشاء الباركود في C# باستخدام Aspose.BarCode. تعلم كيفية إنشاء
   صورة باركود في C# خطوة بخطوة، وتعطيل المكوّن ثنائي الأبعاد، وحفظ ملفات PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Leer hoe je een Planet‑barcode genereert met een C#‑barcodegenerator.
   Stapsgewijze handleiding behandelt lege staven, X‑dimensie en PNG‑export.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

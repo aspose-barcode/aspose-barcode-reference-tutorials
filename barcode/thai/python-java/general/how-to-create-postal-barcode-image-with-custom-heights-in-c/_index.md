@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: เรียนรู้วิธีสร้างภาพบาร์โค้ดไปรษณีย์ใน C# คู่มือนี้จะแสดงวิธีสร้างบาร์โค้ด
   Planet และตั้งความสูงของบาร์โค้ดสำหรับผลลัพธ์ที่กำหนดเอง
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

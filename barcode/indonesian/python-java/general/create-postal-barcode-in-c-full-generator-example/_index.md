@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Buat kode pos barcode dalam C# dengan cepat. Contoh generator barcode
   ini menunjukkan cara mengekspor format PNG barcode untuk barcode Planet dan RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

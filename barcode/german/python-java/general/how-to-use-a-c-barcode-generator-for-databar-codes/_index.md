@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Das C#‑Barcode‑Generator‑Tutorial zeigt, wie man Barcode‑Bilder mit benutzerdefinierten
   Seitenverhältnissen mithilfe der Aspose.BarCode‑Bibliothek erzeugt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

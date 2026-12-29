@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Μάθετε πώς να δημιουργήσετε γραμμωτό κώδικα RM4SCC και να δημιουργήσετε
   γραμμωτό κώδικα Planet με αυτόματο ή σταθερό ύψος, χρησιμοποιώντας το Aspose.BarCode
   για .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

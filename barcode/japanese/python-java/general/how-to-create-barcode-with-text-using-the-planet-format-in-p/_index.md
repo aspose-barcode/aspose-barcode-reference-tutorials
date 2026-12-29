@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: テキスト付きバーコードの作成方法と、Pythonでプラネットバーコードを生成する方法を学びましょう—高解像度PNG出力のためのステップバイステップガイド。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

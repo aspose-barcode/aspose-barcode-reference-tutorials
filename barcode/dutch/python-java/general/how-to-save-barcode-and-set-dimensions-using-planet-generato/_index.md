@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Leer hoe je een barcode opslaat en hoe je afmetingen instelt bij het
   maken van een Planet‑barcode met een eenvoudige Python‑generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

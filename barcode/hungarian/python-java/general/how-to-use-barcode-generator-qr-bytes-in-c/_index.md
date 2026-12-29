@@ -4,7 +4,7 @@ date: 2026-11-30
 description: A vonalkódgenerátor QR bájtok tutorial bemutatja, hogyan kódolhatók nyers
   bájtadatok, és hogyan testreszabható a QR-kód mérete az Aspose.BarCode C# használatával.
   Tanulja meg lépésről‑lépésre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-15
 description: C# में बारकोड जेनरेटर का उदाहरण, जिसमें कॉलम सेट करना, पंक्तियाँ सेट
   करना और बारकोड छवि को जल्दी निर्यात करना दिखाया गया है। इस चरण‑दर‑चरण गाइड का पालन
   करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

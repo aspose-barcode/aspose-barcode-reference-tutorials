@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: 條碼產生器 C# 指南說明在 C# 中建立 Databar Expanded Stacked 條碼時，如何設定行與欄。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

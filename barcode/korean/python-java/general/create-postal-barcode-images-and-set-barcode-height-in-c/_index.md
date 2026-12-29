@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: C#로 우편 바코드 이미지를 생성하고, 간결한 바코드 생성기 예제 C# 튜토리얼을 통해 바코드 높이 변경 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Erstellen Sie schnell einen gestapelten Databar-Barcode in C# mit Aspose.Barcode
   – lernen Sie, Spalten, Zeilen festzulegen und Bilder zu speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

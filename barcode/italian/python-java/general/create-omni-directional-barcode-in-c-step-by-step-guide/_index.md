@@ -4,7 +4,7 @@ date: 2026-07-15
 description: crea un codice a barre omnidirezionale in C# rapidamente con Aspose.BarCode
   – scopri come generare un codice a barre in C# con altezza della barra e dimensione
   X regolabili.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Lär dig hur du skapar en streckkod med text och genererar planet‑streckkod
   i Python — steg‑för‑steg‑guide för högupplöst PNG‑utdata.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

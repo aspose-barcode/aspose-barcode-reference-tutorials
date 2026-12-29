@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Pelajari cara menghasilkan barcode di Python, mengatur kolom, mengatur
   baris, dan menyimpan gambar menggunakan generator barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Узнайте, как генерировать изображения штрих‑кодов с помощью .NET‑генератора
   штрих‑кодов и легко менять высоту штрих‑кода для символов GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Utwórz obraz kodu kreskowego za pomocą generatora kodów kreskowych w
   C# i naucz się generować wiele kodów kreskowych o niestandardowych proporcjach w
   ciągu kilku minut.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

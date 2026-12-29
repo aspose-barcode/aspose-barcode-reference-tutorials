@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Barcode‑Generator‑Tutorial, das zeigt, wie man das Aussehen von Barcodes
   anpasst und Barcode‑Bilder exportiert. Lernen Sie, wie man mit Aspose Barcodes aus
   Text generiert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

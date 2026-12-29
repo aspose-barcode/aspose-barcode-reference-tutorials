@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: .NETのバーコードジェネレータでバーコード画像を生成する方法と、GS1‑Databar Omni‑Directionalシンボルのバーコード高さを簡単に変更する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutorial de gerador de código de barras que mostra como personalizar
   a aparência do código de barras e exportar imagens de códigos de barras. Aprenda
   a gerar código de barras a partir de texto com Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

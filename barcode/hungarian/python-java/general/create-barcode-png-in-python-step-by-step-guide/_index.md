@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Készítsen barcode PNG-t gyorsan ezzel az útmutatóval. Tanulja meg, hogyan
   generáljon vonalkód képet az Aspose.BarCode használatával, és hozza létre a planet
   vonalkódot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

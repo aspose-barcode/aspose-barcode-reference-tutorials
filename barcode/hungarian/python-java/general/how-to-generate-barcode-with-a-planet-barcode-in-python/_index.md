@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Tanulja meg, hogyan generáljon vonalkódot Pythonban a Planet szimbólumkészlet
   használatával. Ez a lépésről‑lépésre útmutató azt is bemutatja, hogyan készíthet
   Planet vonalkódot üres sávokkal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

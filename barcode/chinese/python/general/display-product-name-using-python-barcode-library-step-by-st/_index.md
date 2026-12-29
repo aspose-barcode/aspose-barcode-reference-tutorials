@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 显示产品名称，学习如何获取版本、打印版本号，并在几分钟内使用 Python 的 barcode 库显示发布日期。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: เรียนรู้วิธีสร้างภาพบาร์โค้ดด้วยเครื่องสร้างบาร์โค้ด .net และเปลี่ยนความสูงของบาร์โค้ดได้อย่างง่ายดายสำหรับสัญลักษณ์
   GS1‑Databar Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

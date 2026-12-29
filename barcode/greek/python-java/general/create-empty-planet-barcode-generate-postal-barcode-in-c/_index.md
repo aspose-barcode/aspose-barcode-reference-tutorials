@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Δημιουργήστε κενό barcode πλανήτη με C# και μάθετε πώς να δημιουργήσετε
   ταχυδρομικό barcode χρησιμοποιώντας το Aspose.BarCode. Περιλαμβάνονται κώδικας βήμα‑βήμα
   και συμβουλές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

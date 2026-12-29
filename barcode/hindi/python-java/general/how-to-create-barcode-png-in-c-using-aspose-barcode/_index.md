@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: C# में जल्दी से बारकोड PNG बनाएं – एक चरण‑दर‑चरण गाइड जो दिखाता है कि
   कैसे एक प्लैनेट बारकोड जेनरेट करें, उसका आकार कस्टमाइज़ करें, और इमेज को सेव करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

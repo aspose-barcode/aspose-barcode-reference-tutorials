@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Lär dig hur du genererar streckkod i Python med Planet‑symbologi. Denna
   steg‑för‑steg‑guide visar också hur du skapar en Planet‑streckkod med tomma streck.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

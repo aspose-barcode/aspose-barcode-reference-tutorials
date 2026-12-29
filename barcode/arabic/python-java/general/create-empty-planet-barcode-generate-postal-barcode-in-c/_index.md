@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: إنشاء باركود كوكب فارغ باستخدام C# وتعلم كيفية توليد باركود بريدي باستخدام
   Aspose.BarCode. يتضمن كودًا خطوة بخطوة ونصائح.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

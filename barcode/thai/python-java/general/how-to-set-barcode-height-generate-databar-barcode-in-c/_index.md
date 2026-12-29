@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: วิธีตั้งความสูงของบาร์โค้ดและสร้างบาร์โค้ด DataBar ด้วย C# โดยใช้ Aspose.BarCode.
   ทำตามคู่มือขั้นตอนต่อขั้นตอนพร้อมโค้ดเต็ม.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

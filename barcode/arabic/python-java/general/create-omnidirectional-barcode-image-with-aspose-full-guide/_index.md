@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: إنشاء صورة باركود متعددة الاتجاهات باستخدام Aspose.BarCode. تعلم كيفية
   إنشاء باركود باستخدام Aspose، وضبط نسبة العرض إلى الارتفاع، وحفظ ملفات PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

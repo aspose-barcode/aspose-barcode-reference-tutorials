@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: เข้ารหัสอักขระที่ไม่ใช่ ASCII ใน QR code และบันทึกภาพ QR code ด้วยตัวสร้าง
   Python อย่างง่าย ตามคู่มือขั้นตอนโดยใช้ ExtCodetextBuilder และ BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

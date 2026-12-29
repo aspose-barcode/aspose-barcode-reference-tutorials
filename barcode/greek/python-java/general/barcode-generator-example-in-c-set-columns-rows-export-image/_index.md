@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Παράδειγμα γεννήτριας barcode σε C# που δείχνει πώς να ορίσετε στήλες,
   πώς να ορίσετε γραμμές και πώς να εξάγετε γρήγορα την εικόνα του barcode. Ακολουθήστε
   αυτόν τον οδηγό βήμα‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

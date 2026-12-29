@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Tutorial generator barcode C# yang menunjukkan cara membuat barcode DataBar
   Omnidirectional, mengatur dimensi X, dan menyesuaikan tinggi bar dalam piksel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

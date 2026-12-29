@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Exemplo de gerador de código de barras em C# mostrando como definir a
   largura, como alterar a altura e como gerar a imagem do código de barras. Siga as
   instruções passo a passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

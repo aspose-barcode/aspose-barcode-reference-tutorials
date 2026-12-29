@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Hoe je een barcode opslaat in C# met een stapsgewijs barcodegenerator‑voorbeeld.
   Leer Planet‑barcodes te genereren, afmetingen in te stellen en PNG‑afbeeldingen
   te exporteren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

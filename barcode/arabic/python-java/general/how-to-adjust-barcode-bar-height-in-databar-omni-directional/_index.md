@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: تعلم كيفية ضبط ارتفاع خطوط الباركود في مولد باركود DataBar Omni‑Directional.
   يوضح الكود خطوة بخطوة ضبط الارتفاعات إلى 30 بكسل و60 بكسل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

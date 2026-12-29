@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Dowiedz się, jak tworzyć obraz kodu kreskowego w C# i odkryj, jak dostosować
   współczynnik proporcji dla składanych, wielokierunkowych kodów DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

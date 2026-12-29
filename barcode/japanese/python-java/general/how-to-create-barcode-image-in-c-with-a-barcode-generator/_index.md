@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: バーコードジェネレーターを使用してC#でバーコード画像を作成し、バーコードのピクセルサイズを制御し、カスタムバーコード寸法に合わせてバーコードの高さを調整します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

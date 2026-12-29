@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: 使用 Barcode Generator 函式庫於 C# 建立條碼圖像。請依照本指南逐步學習如何產生 DataBar 堆疊全方向碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

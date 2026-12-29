@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Crear código de barras planetario postal en C# con Aspose.BarCode. Aprende
   cómo generar el código de barras planetario, establecer la dimensión X y guardar
   barras llenas o vacías.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

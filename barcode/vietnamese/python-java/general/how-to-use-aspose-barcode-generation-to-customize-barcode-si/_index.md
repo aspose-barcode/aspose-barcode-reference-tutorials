@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Tìm hiểu cách tạo mã vạch Aspose với hướng dẫn chi tiết từng bước để
   tùy chỉnh kích thước mã vạch, đặt độ rộng mô-đun và điều chỉnh kích thước mã vạch
   nhằm đạt kết quả hoàn hảo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

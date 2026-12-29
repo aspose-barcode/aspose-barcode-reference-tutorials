@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Aprenda a criar imagem de código de barras, alterar o tamanho do código
   de barras e gerar código de barras postal usando Aspose.Barcode. Inclui configurações
   de largura do módulo do código de barras.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

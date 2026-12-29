@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Vytvořte obrázek poštovního čárového kódu v C# s Aspose.BarCode. Naučte
   se generovat čárové kódy Planet a RM4SCC, přizpůsobit vyplněné pruhy a uložit soubory
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

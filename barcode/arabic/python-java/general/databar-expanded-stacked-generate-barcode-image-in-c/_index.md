@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: توسيع توليد الباركود المتراكم في C# باستخدام Databar. تعلّم كيفية إنشاء
   صورة الباركود، وتحديد الأعمدة والصفوف لتصاميم DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

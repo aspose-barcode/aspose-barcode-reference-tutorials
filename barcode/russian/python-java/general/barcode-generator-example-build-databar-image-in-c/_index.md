@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Пример генератора штрихкодов, показывающий, как задать размеры и создать
   изображение штрихкода DataBar Stacked Omni‑Directional на C#. Быстро изучайте типы
   кодирования штрихкодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

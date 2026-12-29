@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Configure Databar barcode layout in Python quickly. Learn to set columns,
   rows, and save images with the barcode generator library.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

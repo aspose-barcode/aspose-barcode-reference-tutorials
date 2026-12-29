@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: C# 画像出力用に、バーコードの高さを変更し、DataBar Omni‑Directional を作成し、バーコードの寸法を調整する方法を示すバーコードジェネレータの例。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-27
 description: databar expanded stacked barcode guide – leer hoe je een barcode genereert,
   afmetingen instelt, een databar‑barcode maakt en de barcodegrootte configureert
   in een paar stappen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

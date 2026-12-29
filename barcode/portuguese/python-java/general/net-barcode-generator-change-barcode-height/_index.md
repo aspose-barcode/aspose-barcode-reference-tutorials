@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Aprenda a gerar imagens de código de barras com um gerador de códigos
   de barras .net e altere facilmente a altura do código de barras para símbolos GS1‑Databar
   Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

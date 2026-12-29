@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-12
 description: C#でバーコードを素早く生成する方法。空のバーコードを作成し、バー幅をカスタマイズして鮮明な郵便バーコードを作る方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

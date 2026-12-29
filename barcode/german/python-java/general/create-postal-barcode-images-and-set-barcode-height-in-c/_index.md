@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Erstellen Sie Post‑Barcode‑Bilder in C# und lernen Sie, wie Sie die Barcode‑Höhe
   mit einem knappen Barcode‑Generator‑Beispiel in einem C#‑Tutorial ändern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

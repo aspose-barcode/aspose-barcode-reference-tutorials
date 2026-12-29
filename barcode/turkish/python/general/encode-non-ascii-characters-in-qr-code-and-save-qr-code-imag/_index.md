@@ -4,7 +4,7 @@ date: 2026-09-10
 description: QR kodunda ASCII dışı karakterleri kodlayın ve basit bir Python oluşturucu
   ile QR kodu görüntüsünü kaydedin. ExtCodetextBuilder ve BarcodeGenerator kullanarak
   adım adım bir kılavuzu izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Impara a generare codici a barre in Python, impostare le colonne, impostare
   le righe e salvare l'immagine con un generatore di codici a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

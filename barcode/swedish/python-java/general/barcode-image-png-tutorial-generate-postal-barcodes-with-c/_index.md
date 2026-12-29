@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: barcode‑bild png‑guide för C#‑utvecklare. Lär dig hur du ställer in pixelförstorlek,
   skapar planetbarcode och snabbt genererar poststreckkodsbilder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

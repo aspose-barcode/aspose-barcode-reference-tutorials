@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: barcode generator C# rehberi, C#'ta Databar Expanded Stacked barkodları
   oluştururken satırların ve sütunların nasıl ayarlanacağını gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

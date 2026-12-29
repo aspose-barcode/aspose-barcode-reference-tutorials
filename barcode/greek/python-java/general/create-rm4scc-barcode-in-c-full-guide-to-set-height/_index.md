@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Δημιουργήστε γραμμωτό κώδικα RM4SCC σε C# γρήγορα· μάθετε πώς να ορίσετε
   το ύψος του κώδικα και επίσης δημιουργήστε γραμμωτό κώδικα Planet με προσαρμοσμένες
   διαστάσεις.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

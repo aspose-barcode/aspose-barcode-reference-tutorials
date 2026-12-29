@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Készíts gyorsan Databar rétegezett vonalkódot C#-ban. Tanulj meg X‑dimenziót
   beállítani, az arányt módosítani, és PNG képeket menteni ebben a teljes útmutatóban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

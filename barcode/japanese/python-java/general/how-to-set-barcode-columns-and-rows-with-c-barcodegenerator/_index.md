@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-16
 description: BarcodeGenerator を使用して C# でバーコードの列を設定する方法と、DataBar Expanded Stacked バーコードの行を設定する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

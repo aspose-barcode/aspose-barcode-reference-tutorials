@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutoriel du générateur de code‑barres montrant comment générer une image
   de code‑barres, valider l’entrée et intercepter les exceptions de code‑barres invalides
   en C# avec Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

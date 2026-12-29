@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: Aspose 바코드 생성에 대해 단계별 가이드를 통해 바코드 크기 맞춤, 모듈 폭 설정, 바코드 치수 조정을 배워 완벽한 결과를
   얻으세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

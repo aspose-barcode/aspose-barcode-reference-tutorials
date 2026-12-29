@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: كيفية إنشاء الباركود بسرعة باستخدام بايثون. تعلم كيفية إنشاء باركود من
   البيانات وتصدير صورة الباركود باستخدام مكتبة واحدة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

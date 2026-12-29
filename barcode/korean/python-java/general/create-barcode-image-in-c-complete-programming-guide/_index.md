@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: 이 단계별 가이드를 통해 C#에서 바코드 이미지를 생성하세요. 바코드 생성 방법, 바코드 높이 픽셀 조정, 그리고 여러 바코드를
   효율적으로 만드는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

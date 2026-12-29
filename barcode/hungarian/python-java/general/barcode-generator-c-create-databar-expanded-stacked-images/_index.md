@@ -4,7 +4,7 @@ date: 2026-07-24
 description: C# vonalkód-generátor oktatóanyag, amely megmutatja, hogyan lehet vonalkód
   képet generálni, oszlopokat és sorokat beállítani, valamint néhány kódsorral Databar
   vonalkódot létrehozni.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

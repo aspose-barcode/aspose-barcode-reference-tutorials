@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Aspose.BarCode का उपयोग करके C# में बारकोड कैसे जेनरेट करें। चरण‑दर‑चरण
   C# में बारकोड इमेज बनाना सीखें, 2‑D कॉम्पोनेन्ट को डिसेबल करें, और PNG फ़ाइलें सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

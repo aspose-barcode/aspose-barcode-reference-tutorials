@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Learn how to create barcode image in C# and discover how to adjust aspect
   ratio for DataBar stacked omni‑directional barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

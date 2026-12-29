@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: تعلم كيفية ضبط العرض، وكيفية إنشاء أشرطة فارغة، وكيفية تعبئة الأشرطة
   عند إنشاء باركود Planet باستخدام Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

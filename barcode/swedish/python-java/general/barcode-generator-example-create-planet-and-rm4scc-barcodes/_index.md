@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Exempel på streckkodsgenerator som visar hur man skapar Planet‑streckkod
   och hur man ställer in streckkodens höjd med Python. Följ steg‑för‑steg‑guiden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

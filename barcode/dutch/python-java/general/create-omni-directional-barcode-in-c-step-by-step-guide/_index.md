@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Maak een omnidirectionele barcode in C# snel met Aspose.BarCode – leer
   hoe je een barcode in C# genereert met verstelbare balkhoogte en X‑dimensie.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

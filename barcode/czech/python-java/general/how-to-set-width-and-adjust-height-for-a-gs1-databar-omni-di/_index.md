@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Jak nastavit šířku GS1 DataBar Omni‑Directional čárového kódu a jak změnit
   výšku pomocí C#. Postupujte podle průvodce krok za krokem s kompletním kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

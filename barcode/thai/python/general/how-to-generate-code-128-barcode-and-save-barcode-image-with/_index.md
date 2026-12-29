@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: เรียนรู้วิธีสร้างบาร์โค้ด Code 128 และบันทึกภาพบาร์โค้ดโดยใช้ Aspose.BarCode
   ใน Python – คู่มือแบบขั้นตอนต่อขั้นตอน
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

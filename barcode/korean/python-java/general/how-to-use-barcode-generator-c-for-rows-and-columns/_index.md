@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: 바코드 생성기 C# 가이드는 C#에서 Databar Expanded Stacked 바코드를 만들 때 행을 설정하는 방법과 열을
   설정하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

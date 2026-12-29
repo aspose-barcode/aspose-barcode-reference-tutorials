@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: बारकोड जेनरेटर C# ट्यूटोरियल जिसमें Aspose.BarCode के साथ प्लैनेट बारकोड
   बनाना, X‑डायमेंशन सेट करना, और PNG इमेजेज़ के रूप में सहेजना दिखाया गया है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

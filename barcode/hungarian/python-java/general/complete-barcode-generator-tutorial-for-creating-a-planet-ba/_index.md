@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Vonalkód-generátor oktatóanyag, amely bemutatja, hogyan hozhatunk létre
   és generálhatunk egy Planet vonalkódot üres sávokkal Python használatával. Kövesse
   a lépésről‑lépésre útmutatót.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

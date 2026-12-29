@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 使用 Aspose.BarCode 在 Python 中创建邮政条形码图像。了解如何快速生成条形码 PNG、设置尺寸并嵌入数据。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

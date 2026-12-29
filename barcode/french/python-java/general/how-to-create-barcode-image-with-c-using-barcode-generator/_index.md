@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Créez rapidement une image de code‑barres en C#. Apprenez à utiliser
   le générateur de codes‑barres C#, comment définir la taille des pixels et comment
   modifier le rapport d’aspect pour DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

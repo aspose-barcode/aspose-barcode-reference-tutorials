@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Aprende cómo establecer columnas y filas en un generador de códigos de
   barras en C# para crear códigos de barras DataBar. Guía paso a paso con código completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

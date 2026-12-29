@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Οδηγός εικόνας barcode PNG για προγραμματιστές C#. Μάθετε πώς να ορίζετε
   το μέγεθος των pixel, να δημιουργείτε barcode πλανήτη και να παράγετε γρήγορα εικόνες
   ταχυδρομικού barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

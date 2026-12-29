@@ -4,7 +4,7 @@ date: 2026-07-24
 description: C# barkod oluşturucu kullanarak posta barkodu oluşturun. Planet barkodu
   nasıl oluşturulacağını ve barkodun görüntüsünün sadece birkaç satır kodla nasıl
   kaydedileceğini öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Příklad generátoru čárových kódů v C# ukazující, jak nastavit sloupce,
   jak nastavit řádky a rychle exportovat obrázek čárového kódu. Postupujte podle tohoto
   návodu krok za krokem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

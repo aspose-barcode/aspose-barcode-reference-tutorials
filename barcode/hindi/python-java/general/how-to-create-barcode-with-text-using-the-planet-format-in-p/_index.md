@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Python में टेक्स्ट के साथ बारकोड बनाना और प्लैनेट बारकोड जेनरेट करना
   सीखें—उच्च-रिज़ॉल्यूशन PNG आउटपुट के लिए चरण-दर-चरण गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

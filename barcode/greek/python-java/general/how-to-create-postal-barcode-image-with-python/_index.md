@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Δημιουργήστε εικόνα ταχυδρομικού barcode σε Python χρησιμοποιώντας το
   Aspose.BarCode. Μάθετε πώς να δημιουργείτε barcode PNG, να ορίζετε διαστάσεις και
   να ενσωματώνετε δεδομένα γρήγορα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

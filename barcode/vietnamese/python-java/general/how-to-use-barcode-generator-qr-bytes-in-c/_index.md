@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Hướng dẫn tạo mã QR từ byte của Barcode Generator cho thấy cách mã hoá
   dữ liệu byte thô và tùy chỉnh kích thước mã QR bằng Aspose.BarCode trong C#. Học
   từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

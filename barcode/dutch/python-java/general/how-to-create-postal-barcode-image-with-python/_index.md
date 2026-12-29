@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Maak een postbarcode‑afbeelding in Python met Aspose.BarCode. Leer hoe
   je een barcode‑PNG genereert, de afmetingen instelt en gegevens snel inbedt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Skapa en omnidirektionell streckkod i C# snabbt med Aspose.BarCode –
   lär dig hur du genererar streckkod i C# med justerbar stapelhöjd och X‑dimension.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

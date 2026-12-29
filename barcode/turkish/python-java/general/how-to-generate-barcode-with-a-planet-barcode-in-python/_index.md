@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Python’da Planet sembolojisini kullanarak barkod oluşturmayı öğrenin.
   Bu adım‑adım kılavuz, boş çubuklu planet barkodu oluşturmayı da gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

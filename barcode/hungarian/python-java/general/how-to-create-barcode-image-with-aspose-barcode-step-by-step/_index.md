@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Tanulja meg, hogyan hozhat létre vonalkód képet, módosíthatja a vonalkód
   méretét, és generálhat postai vonalkódot az Aspose.Barcode használatával. Tartalmazza
   a vonalkód modul szélességének beállításait.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

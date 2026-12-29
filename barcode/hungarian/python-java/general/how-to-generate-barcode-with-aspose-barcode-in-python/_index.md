@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Hogyan generáljunk vonalkódot az Aspose.BarCode segítségével Pythonban
   – tanulja meg, hogyan állíthatja be a méreteket, változtathatja a kitöltést, és
   menthet PNG képeket percek alatt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: สร้างภาพบาร์โค้ดใน C# ด้วยไลบรารี Barcode Generator. ทำตามคู่มือนี้เพื่อเรียนรู้วิธีสร้างโค้ด
   DataBar stacked omnidirectional อย่างเป็นขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

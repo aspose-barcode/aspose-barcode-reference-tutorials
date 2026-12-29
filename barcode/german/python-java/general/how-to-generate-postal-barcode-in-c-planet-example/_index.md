@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Generieren Sie einen Post-Barcode in C# im Planet-Format. Dieses Planet-Barcode-Beispiel
   zeigt, wie man die Barcode-Breite einstellt und sowohl gefüllte als auch leere Balken
   speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Cách đặt chiều rộng của mã vạch GS1 DataBar Omni‑Directional và cách
   thay đổi chiều cao bằng C#. Thực hiện theo hướng dẫn từng bước kèm mã nguồn đầy
   đủ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

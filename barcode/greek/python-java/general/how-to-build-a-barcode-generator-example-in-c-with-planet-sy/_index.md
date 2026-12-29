@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Παράδειγμα γεννήτριας barcode σε C# που δείχνει πώς να δημιουργήσετε
   barcode πλανήτη και να δημιουργήσετε εικόνα barcode σε C#. Ακολουθήστε αυτόν τον
   οδηγό βήμα‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

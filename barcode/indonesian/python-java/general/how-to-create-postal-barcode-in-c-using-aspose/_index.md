@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Buat kode batang pos dalam C# dengan cepat. Pelajari pengaturan generator
   kode batang C#, cara mengatur ukuran kode batang, dan cara menghasilkan gambar kode
   batang dengan Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

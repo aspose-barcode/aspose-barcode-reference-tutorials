@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Tìm hiểu cách trình tạo mã vạch C# có thể thay đổi kích thước mã vạch,
   điều chỉnh các chiều, và tạo nhiều hàng trong mã vạch DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

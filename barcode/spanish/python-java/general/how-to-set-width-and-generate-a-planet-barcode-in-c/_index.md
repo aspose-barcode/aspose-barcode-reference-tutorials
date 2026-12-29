@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Aprenda a establecer el ancho, a crear barras vacías y a rellenar las
   barras al generar códigos de barras Planet con Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

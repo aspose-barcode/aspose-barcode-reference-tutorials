@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Generuj obraz kodu kreskowego databar expanded stacked w C# przy użyciu
   BarcodeGenerator. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby tworzyć
   obrazy kodów kreskowych, dostosowywać wiersze i kolumny oraz eksportować pliki PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

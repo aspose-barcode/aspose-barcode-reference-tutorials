@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Barcode‑Generator‑Beispiel in C#, das zeigt, wie man die Breite festlegt,
   die Höhe ändert und ein Barcode‑Bild erzeugt. Befolgen Sie die Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

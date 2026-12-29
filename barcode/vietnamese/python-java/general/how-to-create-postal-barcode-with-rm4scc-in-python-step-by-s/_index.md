@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Học cách tạo mã vạch bưu chính trong Python bằng định dạng RM4SCC. Hướng
   dẫn này bao gồm kích thước X, chiều cao thanh và lưu hình ảnh dưới dạng PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

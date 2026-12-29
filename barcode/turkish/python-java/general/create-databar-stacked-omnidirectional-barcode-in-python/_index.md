@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Python'da Databar Stacked Omnidirectional barkod oluşturun. Aspect ratio
   ve XDimension'ı yapılandırmak ve bir Python barkod üreteci kullanarak PNG dışa aktarmak
   için bu adım adım rehberi izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

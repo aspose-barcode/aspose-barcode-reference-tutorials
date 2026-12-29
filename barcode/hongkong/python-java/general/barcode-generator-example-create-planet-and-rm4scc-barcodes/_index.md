@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-24
 description: 條碼產生器範例，示範如何使用 Python 建立 Planet 條碼以及設定條碼高度。請依照步驟指南操作。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

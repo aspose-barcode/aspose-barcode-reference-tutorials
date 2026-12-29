@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 学习如何在 C# 中保存条形码图像，以及如何为 DataBar Stacked Omnidirectional 条码设置纵横比，附带完整可运行的示例。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

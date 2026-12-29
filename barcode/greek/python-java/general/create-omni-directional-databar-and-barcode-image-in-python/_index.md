@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Δημιουργήστε πολυκατευθυντικό databar με Python και μάθετε πώς να δημιουργήσετε
   εικόνα barcode με Python χρησιμοποιώντας το Aspose.BarCode. Ακολουθήστε τον οδηγό
   βήμα‑βήμα για μια πλήρη λύση.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

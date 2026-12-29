@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Erfahren Sie, wie Sie einen Planet‑Barcode mit einem C#‑Barcode‑Generator
   erzeugen. Die Schritt‑für‑Schritt‑Anleitung behandelt leere Balken, X‑Dimension
   und PNG‑Export.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

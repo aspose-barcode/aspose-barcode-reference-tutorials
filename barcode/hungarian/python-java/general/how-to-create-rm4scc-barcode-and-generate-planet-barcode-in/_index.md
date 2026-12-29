@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Ismerje meg, hogyan hozhat létre RM4SCC vonalkódot, és generálhat planet
   vonalkódot automatikus vagy rögzített magassággal az Aspose.BarCode for .NET használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

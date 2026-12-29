@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: إنشاء صورة باركود بصيغة PNG باستخدام C# وتعلم كيفية تغيير نسبة العرض
   إلى الارتفاع لصور DataBar. اتبع هذا المثال الكامل مع الشيفرة والنصائح.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Utwórz kod kreskowy FCC 11 w C# przy użyciu Aspose.BarCode. Poznaj kod
   krok po kroku, skonfiguruj wymiary i wygeneruj obrazy PNG dla Australia Post.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Apprenez à créer du texte de code étendu en Python avec ExtCodetextBuilder.
   Comprend des données en clair et encodées en ECI, du code pas à pas et des conseils
   de bonnes pratiques.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

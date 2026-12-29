@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Tanulja meg, hogyan készítsen vonalkódot szöveggel, és generáljon planet
   vonalkódot Pythonban – lépésről‑lépésre útmutató nagy felbontású PNG kimenethez.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

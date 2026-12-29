@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Configura rápidamente el diseño de códigos de barras Databar en Python.
   Aprende a establecer columnas, filas y guardar imágenes con la biblioteca generadora
   de códigos de barras.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

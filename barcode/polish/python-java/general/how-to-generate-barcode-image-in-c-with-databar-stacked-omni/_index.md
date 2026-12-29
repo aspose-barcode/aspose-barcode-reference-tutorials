@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Naucz się generować obraz kodu kreskowego w C# przy użyciu formatu DataBar
   Stacked Omni‑Directional. Przewodnik krok po kroku obejmuje ustawienia proporcji
   obrazu i eksport do PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Barcode‑Generator‑C#‑Tutorial, das zeigt, wie man DataBar‑Omnidirectional‑Barcodes
   erstellt, die X‑Dimension festlegt und die Bar‑Höhe in Pixeln anpasst.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Aprende a crear códigos de barras postales en Python usando el formato
   RM4SCC. Este tutorial cubre la dimensión X, la altura de la barra y cómo guardar
   la imagen como PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

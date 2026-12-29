@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Planet formatını kullanarak C#'ta posta barkodu oluşturun. Bu planet
   barkodu örneği, barkod genişliğini nasıl ayarlayacağınızı ve dolu ile boş çubukları
   nasıl kaydedeceğinizi gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

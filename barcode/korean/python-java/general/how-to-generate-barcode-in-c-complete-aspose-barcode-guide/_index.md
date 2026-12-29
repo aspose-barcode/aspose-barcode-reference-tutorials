@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Aspose.BarCode for C#를 사용하여 바코드를 빠르게 생성하는 방법. Aspose로 바코드를 만들고, 종횡비를
   조정하며, 몇 분 안에 PNG로 저장하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

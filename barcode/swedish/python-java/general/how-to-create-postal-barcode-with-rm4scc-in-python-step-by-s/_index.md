@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Lär dig hur du skapar poststreckkod i Python med RM4SCC-formatet. Denna
   handledning täcker X-dimension, stapelhöjd och hur du sparar bilden som PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

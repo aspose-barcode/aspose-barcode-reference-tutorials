@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Databar utökade staplad streckkodsgenerering i C#. Lär dig hur du genererar
   streckkodsbild, ställer in kolumner och rader för DataBar‑layouter.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

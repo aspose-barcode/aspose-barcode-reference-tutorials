@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Μάθετε πώς να δημιουργήσετε γραμμωτό κώδικα rm4scc σε C# και πώς να δημιουργήσετε
   ταχυδρομικό γραμμωτό κώδικα με προσαρμοσμένο ύψος. Περιλαμβάνει κώδικα βήμα‑βήμα
   για τους κώδικες Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

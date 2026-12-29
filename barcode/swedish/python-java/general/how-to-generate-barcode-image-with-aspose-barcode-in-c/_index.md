@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hur man genererar streckkodbild med Aspose.BarCode i C#. Lär dig skapa
   GS1‑kompatibel DataBar Expanded, växla kodning och hantera fel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Wie man Spalten für einen Databar Expanded Stacked‑Barcode festlegt und
   lernt, wie man Barcode‑Bilder erzeugt, Zeilen festlegt und die Barcode‑Datei in
   C# speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

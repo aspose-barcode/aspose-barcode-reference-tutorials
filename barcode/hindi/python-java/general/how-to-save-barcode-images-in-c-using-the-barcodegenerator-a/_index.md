@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: बारकोड जेनरेटर उदाहरण के साथ C# में बारकोड छवियों को कैसे सहेजें, अनुपात
   को समायोजित करें, और जल्दी से DataBar बारकोड बनाएं, यह सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

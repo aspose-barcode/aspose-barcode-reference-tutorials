@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Aspose.BarCode を使用して数分で C# でバーコード画像を作成します。このステップバイステップの C# バーコードジェネレータ例では、アスペクト比の設定方法と
   PNG ファイルの保存方法を示しています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

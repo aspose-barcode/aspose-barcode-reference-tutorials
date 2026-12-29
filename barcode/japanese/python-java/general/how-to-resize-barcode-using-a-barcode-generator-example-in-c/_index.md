@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: C# バーコードジェネレーターの例で、バーの高さを30 pxから60 pxに数行のコードだけで調整し、バーコード画像のサイズ変更方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

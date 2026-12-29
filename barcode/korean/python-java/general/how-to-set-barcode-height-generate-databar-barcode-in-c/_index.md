@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Aspose.BarCode를 사용하여 C#에서 바코드 높이를 설정하고 DataBar 바코드를 생성하는 방법. 전체 코드를 포함한
   단계별 가이드를 따라보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

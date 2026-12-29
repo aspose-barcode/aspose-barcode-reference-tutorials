@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Como criar código de barras em C# com um tutorial de gerador de código
   de barras. Aprenda a gerar código de barras em C#, definir altura personalizada
   do código de barras e alterar a altura do código de barras facilmente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

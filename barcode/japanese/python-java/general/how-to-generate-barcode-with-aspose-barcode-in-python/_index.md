@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: PythonでAspose.BarCodeを使用してバーコードを生成する方法 – 寸法の設定、塗りつぶしの変更、PNG画像の保存を数分で学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Metinle barkod oluşturmayı ve Python’da gezegen barkodu üretmeyi öğrenin—yüksek
   çözünürlüklü PNG çıktısı için adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

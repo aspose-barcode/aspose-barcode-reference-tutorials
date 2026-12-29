@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Tutoriál generátoru čárových kódů v C# ukazuje, jak generovat DataBar
   Expanded Stacked čárové kódy, přizpůsobit velikost čárových kódů a nastavit řádky
   a sloupce.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

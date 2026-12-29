@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Create postal barcode image in C# quickly. Learn how to generate postal
   barcode, set barcode dimensions, and generate a Planet barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

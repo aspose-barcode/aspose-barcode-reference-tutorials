@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Tanulja meg, hogyan generáljon vonalkód képet C#-ban a DataBar Stacked
   Omni‑Directional formátummal. A lépésről‑lépésre útmutató bemutatja a képarány beállításait
   és a PNG exportálást.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Erfahren Sie, wie Sie einen rm4scc‑Barcode in C# erstellen und einen
   Post‑Barcode mit benutzerdefinierter Höhe generieren. Enthält Schritt‑für‑Schritt‑Code
   für Planet‑Barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

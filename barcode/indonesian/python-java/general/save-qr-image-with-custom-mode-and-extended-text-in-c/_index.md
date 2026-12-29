@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Simpan gambar QR di C# dengan mengatur mode QR, menyesuaikan barcode,
   dan membuat kode QR yang diperluas dengan teks UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

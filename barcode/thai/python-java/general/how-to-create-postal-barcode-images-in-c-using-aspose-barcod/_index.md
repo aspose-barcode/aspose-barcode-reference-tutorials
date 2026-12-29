@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: เรียนรู้วิธีสร้างภาพบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode – สร้างบาร์โค้ด
   Planet และ RM4SCC, ควบคุมแถบที่เติมสี, และบันทึกไฟล์ PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

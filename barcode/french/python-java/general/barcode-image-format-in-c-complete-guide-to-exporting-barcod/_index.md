@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Tutoriel sur le format d'image de code‑barres pour les développeurs C#
   – apprenez à exporter un code‑barres avec des dimensions personnalisées et à contrôler
   la hauteur en pixels du code‑barres en quelques étapes seulement.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

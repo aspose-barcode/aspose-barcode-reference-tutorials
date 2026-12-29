@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: C#で塗りつぶしと空白のバーを持つ郵便プラネットバーコード画像の作り方を学びましょう。BarcodeGenerator と X 軸の寸法設定を使用したこの完全な例に従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

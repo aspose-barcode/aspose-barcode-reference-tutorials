@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: 学习如何使用 Aspose.BarCode 在 C# 中创建邮政条码图像——生成 Planet 和 RM4SCC 条码，控制实心条，保存为
   PNG 文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

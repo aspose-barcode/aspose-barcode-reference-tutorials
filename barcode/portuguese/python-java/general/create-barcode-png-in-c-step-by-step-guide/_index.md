@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Crie PNG de código de barras em C# e aprenda como alterar a proporção
   de aspecto para imagens DataBar. Siga este exemplo completo com código e dicas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

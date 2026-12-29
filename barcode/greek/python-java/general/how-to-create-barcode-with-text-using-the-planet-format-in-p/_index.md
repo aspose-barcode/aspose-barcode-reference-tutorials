@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Μάθετε πώς να δημιουργήσετε γραμμωτό κώδικα με κείμενο και να δημιουργήσετε
   planet barcode σε Python—βήμα‑βήμα οδηγός για εξαγωγή PNG υψηλής ανάλυσης.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

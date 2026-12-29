@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: كيفية إنشاء الباركود بسرعة وتعلم كيفية تغيير حجم الباركود أثناء تصدير
   صورة الباركود بصيغة PNG باستخدام Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

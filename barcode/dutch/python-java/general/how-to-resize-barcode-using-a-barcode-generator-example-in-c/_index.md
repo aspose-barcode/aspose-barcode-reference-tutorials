@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Leer hoe je barcode‑afbeeldingen kunt aanpassen met een C# barcode‑generatorvoorbeeld,
   waarbij je de balkhoogte van 30 px naar 60 px wijzigt in slechts een paar regels
   code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

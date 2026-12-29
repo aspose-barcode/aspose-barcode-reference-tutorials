@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Hur man snabbt genererar streckkod med Aspose.BarCode för C#. Lär dig
   skapa streckkod med Aspose, justera bildförhållanden och spara PNG-filer på några
   minuter.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

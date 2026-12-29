@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: บทเรียนการสร้างบาร์โค้ดด้วย C# ที่แสดงวิธีสร้างบาร์โค้ด DataBar Omnidirectional
   ตั้งค่า X‑dimension และปรับความสูงของบาร์เป็นพิกเซล
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

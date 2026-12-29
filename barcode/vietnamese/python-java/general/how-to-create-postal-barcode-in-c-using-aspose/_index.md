@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tạo mã vạch bưu chính trong C# nhanh chóng. Tìm hiểu cách cài đặt trình
   tạo mã vạch C#, cách thiết lập kích thước mã vạch và cách tạo hình ảnh mã vạch bằng
   Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

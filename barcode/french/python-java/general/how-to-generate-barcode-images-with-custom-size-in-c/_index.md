@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Comment générer rapidement un code‑barres et apprendre à modifier la
   taille du code‑barres lors de l’exportation de l’image du code‑barres au format
   PNG en utilisant Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

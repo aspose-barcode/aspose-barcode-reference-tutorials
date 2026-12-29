@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Maak een Databar Expanded‑barcode in Java met Aspose.BarCode. Leer hoe
   je een databar genereert, rijen instelt en de barcode‑afbeelding exporteert als
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

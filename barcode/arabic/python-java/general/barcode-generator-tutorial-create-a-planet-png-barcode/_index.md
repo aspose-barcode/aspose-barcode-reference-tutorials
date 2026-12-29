@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: دليل توليد الباركود يوضح كيفية إنشاء باركود بصيغة PNG، وتغيير حجم الباركود،
   وإنشاء باركود كوكب في بايثون مع كود خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

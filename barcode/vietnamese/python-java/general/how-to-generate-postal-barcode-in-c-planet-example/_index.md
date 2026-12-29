@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Tạo mã vạch bưu chính trong C# bằng định dạng Planet. Ví dụ mã vạch Planet
   này cho thấy cách thiết lập độ rộng mã vạch và lưu cả các thanh đầy và thanh trống.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

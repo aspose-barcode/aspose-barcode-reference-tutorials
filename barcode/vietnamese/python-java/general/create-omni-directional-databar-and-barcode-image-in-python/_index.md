@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Tạo databar omnidirectional bằng Python và học cách tạo hình ảnh mã vạch
   bằng Python sử dụng Aspose.BarCode. Thực hiện theo hướng dẫn từng bước để có giải
   pháp hoàn chỉnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

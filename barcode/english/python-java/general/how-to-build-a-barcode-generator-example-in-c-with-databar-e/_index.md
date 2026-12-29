@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: barcode generator example in C# showing how to generate barcode C# using
   Aspose.BarCode for column and row layouts
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

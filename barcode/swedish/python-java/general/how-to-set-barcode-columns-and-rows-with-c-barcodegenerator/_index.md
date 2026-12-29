@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Lär dig hur du ställer in streckkodskolumner i C# med BarcodeGenerator
   och även hur du ställer in streckkodsrader för DataBar Expanded Stacked‑streckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

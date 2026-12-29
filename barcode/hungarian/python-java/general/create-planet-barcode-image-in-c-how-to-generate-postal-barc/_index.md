@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Készítsen gyorsan bolygó vonalkód képet C#-vel. Tanulja meg, hogyan generáljon
   postai vonalkódot, és hogyan mentse a vonalkód képet PNG formátumban az Aspose.BarCode
   használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

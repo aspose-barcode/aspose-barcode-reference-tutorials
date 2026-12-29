@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Naučte se nastavit výšku čárového kódu pomocí generátoru čárových kódů
   v C# a generovat obrázky čárových kódů Planet. Kompletní průvodce krok za krokem
   s kompletním kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

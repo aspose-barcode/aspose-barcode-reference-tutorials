@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Dowiedz się, jak generować kod kreskowy pocztowy w C# przy użyciu Aspere.BarCode.
   Ten przewodnik krok po kroku pokazuje, jak generować kod kreskowy w formatach Planet
   i RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

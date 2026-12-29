@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: C#チュートリアル：データバー スタックド・オムニディレクショナル バーコード。データバーの生成方法、アスペクト比の設定方法、完璧な結果を得るためのC#バーコードジェネレーターの使用方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

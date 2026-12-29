@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Create barcode PNG in C# and learn how to set aspect ratio 15 for stacked
   DataBar omnidirectional barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Jak wygenerować obraz kodu kreskowego przy użyciu Aspose.BarCode w C#.
   Dowiedz się, jak tworzyć DataBar Expanded zgodny z GS1, przełączać kodowanie i obsługiwać
   błędy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

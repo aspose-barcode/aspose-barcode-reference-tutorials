@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Узнайте, как генерировать почтовый штрих‑код в C# и управлять высотой
   штриха, размером X и форматом изображения с помощью библиотеки генератора штрих‑кодов
   C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

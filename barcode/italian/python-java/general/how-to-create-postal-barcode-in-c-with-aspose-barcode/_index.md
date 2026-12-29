@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Crea rapidamente un codice a barre postale in C#, impara come salvare
   le immagini dei codici a barre e genera un codice a barre Planet utilizzando la
   libreria Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

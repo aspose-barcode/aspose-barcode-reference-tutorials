@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: C# 条形码生成器示例，展示如何生成 Planet 条形码并创建条形码图像。请按照此分步指南操作。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

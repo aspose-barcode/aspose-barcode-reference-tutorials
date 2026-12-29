@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Μάθετε πώς να δημιουργήσετε έναν κωδικό Planet με έναν γεννήτρια κωδικών
   C#. Ο οδηγός βήμα‑βήμα καλύπτει κενές γραμμές, τη διάσταση X και την εξαγωγή PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

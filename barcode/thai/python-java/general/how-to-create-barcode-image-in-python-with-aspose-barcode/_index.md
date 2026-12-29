@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: สร้างภาพบาร์โค้ดด้วย Python และ Aspose.BarCode ในไม่กี่บรรทัด – เรียนรู้วิธีสร้างบาร์โค้ดด้วย
   Python อย่างรวดเร็ว
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

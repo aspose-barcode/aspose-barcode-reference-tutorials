@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Εκπαιδευτικό πρόγραμμα δημιουργίας barcode που δείχνει πώς να δημιουργήσετε
   PNG barcode, να αλλάξετε το μέγεθος του barcode και να δημιουργήσετε ένα Planet
   barcode σε Python με βήμα‑βήμα κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-19
 description: C#でバーコードのPNGファイルを生成し、高さを調整する方法を学びます。バーコード画像の生成方法とバーコードの高さを簡単に変更する手順を網羅しています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

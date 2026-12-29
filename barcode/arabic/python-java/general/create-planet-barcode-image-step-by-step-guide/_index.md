@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: أنشئ صورة باركود كوكب بسرعة. تعلم كيفية إنشاء باركود كوكب باستخدام C#
   وتخصيص الأشرطة المملوءة أو الفارغة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

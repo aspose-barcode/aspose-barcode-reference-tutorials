@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Vytvořte planetární čárový kód v C# a naučte se, jak nastavit rozměry
   čárového kódu pro dokonalou velikost. Krok za krokem ukázkový kód s vyplněnými a
   prázdnými pruhy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

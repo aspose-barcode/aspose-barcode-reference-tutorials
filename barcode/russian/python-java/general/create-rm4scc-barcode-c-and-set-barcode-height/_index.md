@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Создайте штрих‑код RM4SCC на C# с пошаговым кодом и узнайте, как задать
   высоту штрих‑кода для точного размера.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

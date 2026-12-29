@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Python में बारकोड बनाना, कॉलम सेट करना, पंक्तियों को सेट करना, और बारकोड
   जेनरेटर का उपयोग करके छवि सहेजना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

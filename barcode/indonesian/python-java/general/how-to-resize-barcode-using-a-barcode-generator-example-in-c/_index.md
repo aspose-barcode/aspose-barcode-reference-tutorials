@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Pelajari cara mengubah ukuran gambar barcode dengan contoh generator
   barcode C#, menyesuaikan tinggi bar dari 30 px menjadi 60 px hanya dalam beberapa
   baris kode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Ο οδηγός δημιουργίας barcode σε C# δείχνει πώς να δημιουργήσετε ένα barcode
   Planet και να εξάγετε την εικόνα του barcode ως PNG σε λίγες μόνο γραμμές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

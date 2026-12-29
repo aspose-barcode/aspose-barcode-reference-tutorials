@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Vytvořte obrázek čárového kódu v C# a naučte se, jak upravit výšku pomocí
   API BarcodeGenerator. Krok za krokem průvodce nastavením vlastní výšky čárového
   kódu a změnou výšky čáry.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

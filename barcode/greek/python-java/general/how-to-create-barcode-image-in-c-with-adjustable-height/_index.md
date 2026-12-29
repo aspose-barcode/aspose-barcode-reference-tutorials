@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Μάθετε πώς να δημιουργήσετε εικόνα barcode σε C# και να προσαρμόσετε
   το ύψος, το πλάτος και τη μορφή της για να δημιουργείτε αρχεία PNG barcode γρήγορα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

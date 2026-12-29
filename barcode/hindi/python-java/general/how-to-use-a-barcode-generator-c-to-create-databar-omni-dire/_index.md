@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: बारकोड जेनरेटर C# ट्यूटोरियल दिखाता है कि कैसे बारकोड PNG फ़ाइलें बनाएं,
   DataBar बारकोड बनाएं, और कुछ ही चरणों में बारकोड की ऊँचाई समायोजित करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

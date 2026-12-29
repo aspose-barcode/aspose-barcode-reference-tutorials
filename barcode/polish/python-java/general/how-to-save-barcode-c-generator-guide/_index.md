@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Jak zapisać obrazy kodów kreskowych w C# przy użyciu klasy BarcodeGenerator
   – dowiedz się, jak generować DataBar i szybko eksportować obraz kodu kreskowego.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

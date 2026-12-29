@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: دليل صورة الباركود بصيغة PNG لمطوري C#. تعلم كيفية ضبط حجم البكسل، وإنشاء
   باركود كوكب، وتوليد صور باركود بريدية بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

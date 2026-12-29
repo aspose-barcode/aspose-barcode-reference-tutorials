@@ -4,7 +4,7 @@ date: 2026-12-19
 description: C# में बारकोड छवियों को कैसे सहेजें और DataBar Stacked Omnidirectional
   बारकोड के लिए एस्पेक्ट रेशियो कैसे सेट करें, यह एक पूर्ण, चलाने योग्य उदाहरण के
   साथ सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

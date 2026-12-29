@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode Generator를 사용하여 C#에서 바코드 이미지를 저장하는 방법을 배우고, 플래닛리 및 RM4SCC 우편
   바코드와 일반 옵션을 다룹니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

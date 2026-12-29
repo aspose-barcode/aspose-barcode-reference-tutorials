@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Δημιουργήστε PNG barcode σε C# και μάθετε πώς να αλλάζετε την αναλογία
   διαστάσεων για εικόνες DataBar. Ακολουθήστε αυτό το πλήρες παράδειγμα με κώδικα
   και συμβουλές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

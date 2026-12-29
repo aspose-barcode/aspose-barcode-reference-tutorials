@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Utwórz kod kreskowy Databar Stacked Omnidirectional w Pythonie. Postępuj
   zgodnie z tym przewodnikiem krok po kroku, aby skonfigurować współczynnik proporcji,
   XDimension i wyeksportować PNG przy użyciu generatora kodów kreskowych w Pythonie.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: Python으로 우편 바코드를 빠르게 생성하세요. RM4SCC 심볼을 사용해 문자열에서 바코드 이미지를 생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

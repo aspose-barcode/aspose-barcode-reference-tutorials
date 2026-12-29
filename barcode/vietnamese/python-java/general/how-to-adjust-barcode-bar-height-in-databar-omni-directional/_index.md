@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Tìm hiểu cách điều chỉnh chiều cao thanh mã vạch trong trình tạo mã vạch
   DataBar Omni‑Directional. Mã từng bước cho thấy việc đặt chiều cao thành 30 px và
   60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

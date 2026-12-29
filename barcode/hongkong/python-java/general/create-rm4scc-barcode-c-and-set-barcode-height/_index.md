@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-25
 description: 使用 C# 建立 RM4SCC 條碼，提供逐步程式碼，並學習如何設定條碼高度以精確調整尺寸。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

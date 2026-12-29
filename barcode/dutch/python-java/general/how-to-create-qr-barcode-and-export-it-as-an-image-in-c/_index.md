@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Leer hoe je een QR‑barcode maakt, een QR‑code‑afbeelding genereert en
   ECI‑codering inschakelt in C#. Stapsgewijze handleiding met volledige broncode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

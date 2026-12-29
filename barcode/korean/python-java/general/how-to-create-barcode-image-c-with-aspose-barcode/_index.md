@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Aspose.BarCode를 사용하여 몇 분 안에 C#로 바코드 이미지를 생성합니다. 단계별 바코드 생성기 예제 C#는 종횡비를
   설정하고 PNG 파일을 저장하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

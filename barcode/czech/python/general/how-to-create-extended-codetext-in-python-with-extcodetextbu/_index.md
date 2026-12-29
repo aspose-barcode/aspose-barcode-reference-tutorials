@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Naučte se, jak vytvořit rozšířený kódový text v Pythonu pomocí ExtCodetextBuilder.
   Obsahuje prostá i ECI‑kódovaná data, krok‑za‑krokem kód a tipy na nejlepší postupy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

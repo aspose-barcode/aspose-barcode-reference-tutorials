@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Learn how to adjust barcode bar height in a DataBar Omni‑Directional
   barcode generator. Step‑by‑step code shows setting heights to 30 px and 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

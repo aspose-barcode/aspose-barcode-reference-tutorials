@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Crie rapidamente uma imagem de código de barras planetário com C#. Aprenda
   como gerar código de barras postal e como salvar a imagem do código de barras como
   PNG usando Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

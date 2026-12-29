@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Aspose.BarCode를 사용하여 바코드를 빠르게 생성하고, PNG 형식으로 바코드 이미지를 내보낼 때 바코드 크기를 변경하는
   방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

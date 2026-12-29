@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Lär dig hur du genererar streckkodsbilder i C# och hur du exporterar
   streckkodsfiler som PNG med Aspose.BarCode för snabba, pålitliga resultat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

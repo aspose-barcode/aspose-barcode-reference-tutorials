@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: 使用 Aspose.BarCode 在 C# 中快速创建 4 列 DataBar 条形码。在本简明指南中了解如何配置列、行并保存 PNG
   图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

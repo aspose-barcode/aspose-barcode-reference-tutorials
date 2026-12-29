@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Cómo establecer columnas para un código de barras Databar Expanded Stacked
   y aprender a generar imágenes de códigos de barras, establecer filas y guardar el
   archivo de código de barras en C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

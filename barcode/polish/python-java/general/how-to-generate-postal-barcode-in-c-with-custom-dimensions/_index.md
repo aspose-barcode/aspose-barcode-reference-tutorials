@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Poznaj sposób generowania kodu kreskowego pocztowego w C# oraz kontrolowania
   wysokości kreski, wymiaru X i formatu obrazu przy użyciu biblioteki generatora kodów
   kreskowych C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

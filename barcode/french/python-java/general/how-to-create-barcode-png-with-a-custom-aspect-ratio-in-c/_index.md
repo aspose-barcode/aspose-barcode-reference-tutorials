@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Créer un PNG de code-barres en C# et apprendre comment définir le rapport
   d’aspect à 15 pour les codes-barres DataBar empilés omnidirectionnels.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

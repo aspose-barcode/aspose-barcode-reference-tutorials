@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Buat gambar barcode di C# menggunakan perpustakaan Barcode Generator.
   Ikuti panduan ini untuk mempelajari cara menghasilkan kode DataBar stacked omnidirectional
   langkah demi langkah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

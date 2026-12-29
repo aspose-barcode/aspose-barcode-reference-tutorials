@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 使用 Aspose.BarCode 在 C# 中建立 FCC 11 條碼。學習逐步程式碼、設定尺寸，並為澳洲郵政產生 PNG 圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

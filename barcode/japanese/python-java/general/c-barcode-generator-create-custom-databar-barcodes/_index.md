@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-19
 description: C# バーコードジェネレータのチュートリアルでは、DataBar Expanded Stacked バーコードの生成方法、バーコードサイズのカスタマイズ、行と列の設定方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

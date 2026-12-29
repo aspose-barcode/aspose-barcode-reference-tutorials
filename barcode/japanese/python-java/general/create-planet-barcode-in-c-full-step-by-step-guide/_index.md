@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: C#でPlanetバーコードを素早く作成。塗りつぶしバーと空白バーの生成方法、Xディメンションの設定、PNG画像の保存方法をすべて1つのチュートリアルで学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

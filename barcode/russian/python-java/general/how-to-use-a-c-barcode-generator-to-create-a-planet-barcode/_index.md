@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Узнайте, как создать штрих‑код Planet с помощью генератора штрих‑кодов
   на C#. Пошаговое руководство охватывает пустые полосы, X‑размер и экспорт в PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

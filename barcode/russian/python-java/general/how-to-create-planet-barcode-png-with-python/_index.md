@@ -4,7 +4,7 @@ date: 2026-10-15
 description: Создайте PNG‑штрихкод планеты с помощью Python за несколько минут. Это
   руководство показывает, как сгенерировать штрихкод планеты, задать размеры и сохранить
   в формате PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

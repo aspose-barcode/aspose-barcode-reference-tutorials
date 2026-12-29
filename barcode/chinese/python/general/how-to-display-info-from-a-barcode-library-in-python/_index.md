@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: 了解如何显示条码库的信息，包括产品名称、版本、程序集版本和发布日期。为 Python 开发者准备的快速指南。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

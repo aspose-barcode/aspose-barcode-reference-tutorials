@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: 學習如何使用 Aspose.Barcode 建立條碼圖像、變更條碼尺寸，並產生郵政條碼。包括條碼模組寬度設定。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

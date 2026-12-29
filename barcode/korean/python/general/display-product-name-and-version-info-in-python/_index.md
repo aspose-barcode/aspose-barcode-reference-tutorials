@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: Python에서 제품 이름을 표시하고 릴리스 날짜를 출력하며 바코드 라이브러리에서 버전 세부 정보를 가져옵니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

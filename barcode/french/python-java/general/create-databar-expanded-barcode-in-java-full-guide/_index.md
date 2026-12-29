@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Créer un code‑barres Databar étendu en Java avec Aspose.BarCode. Apprenez
   à générer le Databar, définir les rangées et exporter l’image du code‑barres au
   format PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

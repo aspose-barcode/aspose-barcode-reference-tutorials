@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: تعلم كيفية إنشاء رمز شريطي rm4scc في C# وكيفية توليد رمز شريطي بريدي
   بارتفاع مخصص. يتضمن كودًا خطوة بخطوة لرموز Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

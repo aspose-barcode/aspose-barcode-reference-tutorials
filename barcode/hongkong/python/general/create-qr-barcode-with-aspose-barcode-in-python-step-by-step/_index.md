@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: 使用 Aspose.BarCode 在 Python 中建立 QR 條碼。了解如何構建擴展代碼文字、調整外觀以及儲存圖像——一次完整教學。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

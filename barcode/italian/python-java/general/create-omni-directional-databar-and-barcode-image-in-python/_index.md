@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Crea un databar omnidirezionale con Python e impara come generare un'immagine
   di codice a barre in Python usando Aspose.BarCode. Segui la guida passo passo per
   una soluzione completa.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

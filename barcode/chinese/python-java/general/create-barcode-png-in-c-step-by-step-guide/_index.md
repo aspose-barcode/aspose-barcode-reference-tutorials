@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: 在 C# 中创建条形码 PNG，并学习如何更改 DataBar 图像的宽高比。请参阅包含代码和技巧的完整示例。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

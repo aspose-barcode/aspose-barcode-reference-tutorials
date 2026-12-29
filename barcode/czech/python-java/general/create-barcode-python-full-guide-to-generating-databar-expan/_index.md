@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Rychle vytvořte čárový kód v Pythonu pomocí krok‑za‑krokem příkladu generátoru
   čárových kódů. Naučte se generovat Databar Expanded Stacked pomocí knihovny python-barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

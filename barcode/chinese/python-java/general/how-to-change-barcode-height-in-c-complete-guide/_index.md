@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 如何在 C# 中快速更改条形码高度。学习 C# 条形码生成器的使用，保存条形码 PNG 图像，并一步步调整条形码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

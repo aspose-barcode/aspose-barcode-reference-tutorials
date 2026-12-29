@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: สร้างบาร์โค้ดหลายทิศทางใน C# อย่างรวดเร็วด้วย Aspose.BarCode – เรียนรู้วิธีสร้างบาร์โค้ดใน
   C# พร้อมความสูงของบาร์และมิติ X ที่ปรับได้
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

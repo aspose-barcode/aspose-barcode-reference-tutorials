@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Como gerar código de barras rapidamente e aprender como alterar o tamanho
   do código de barras ao exportar a imagem do código de barras como PNG usando Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

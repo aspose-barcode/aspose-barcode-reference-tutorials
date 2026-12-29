@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Aspose.BarCode를 사용하여 C#에서 바코드를 빠르게 생성하세요. DataBar 바코드 만들기, 바코드 크기 맞춤
   설정, 바코드 이미지를 몇 단계만에 내보내는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-12
 description: C#에서 바코드를 빠르게 생성하는 방법. 빈 바코드를 만들고 바 너비를 맞춤 설정하여 선명한 우편 바코드를 만드는 방법을 배우세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

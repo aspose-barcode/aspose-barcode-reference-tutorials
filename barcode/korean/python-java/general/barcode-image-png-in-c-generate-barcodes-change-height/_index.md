@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: C#에서 바코드 이미지 PNG – 우편 바코드 생성 방법, Planet 바코드 만들기, 간단한 생성기로 바코드 높이 변경하기를
   배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

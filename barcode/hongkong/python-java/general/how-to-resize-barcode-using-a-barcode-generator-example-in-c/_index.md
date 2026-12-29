@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: 學習如何使用 C# 條碼產生器範例調整條碼圖像大小，僅需幾行程式碼即可將條碼高度從 30 像素改為 60 像素。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

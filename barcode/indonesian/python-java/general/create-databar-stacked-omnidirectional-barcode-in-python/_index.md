@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Buat kode batang Databar Stacked Omnidirectional di Python. Ikuti panduan
   langkah demi langkah ini untuk mengatur rasio aspek, XDimension, dan mengekspor
   PNG menggunakan generator kode batang Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Tanulja meg, hogyan hozhat létre QR vonalkódot, generálhat QR kód képet,
   és engedélyezheti az ECI kódolást C#‑ban. Lépésről‑lépésre útmutató teljes forráskóddal.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

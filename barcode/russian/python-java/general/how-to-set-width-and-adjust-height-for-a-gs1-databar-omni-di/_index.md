@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Как установить ширину штрихкода GS1 DataBar Omni‑Directional и изменить
   его высоту с помощью C#. Следуйте пошаговому руководству с полным кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: 快速使用逐步条码生成器示例创建 Python 条码。学习如何使用 Python 条码库生成 Databar Expanded Stacked。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

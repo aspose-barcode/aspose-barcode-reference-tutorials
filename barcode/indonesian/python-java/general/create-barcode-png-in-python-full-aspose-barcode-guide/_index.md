@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Buat barcode PNG menggunakan Aspose.Barcode di Python. Pelajari cara
   menghasilkan barcode dari data, mengatur dimensi, dan menyimpan gambar barcode dalam
   hitungan menit.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

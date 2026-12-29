@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Maak snel een gestapelde Databar‑streepjescode met C#. Leer hoe je de
   X‑dimensie instelt, de beeldverhouding aanpast en PNG‑afbeeldingen opslaat in deze
   volledige tutorial.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

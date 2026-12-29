@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Barcode‑Bild‑PNG‑Leitfaden für C#‑Entwickler. Erfahren Sie, wie Sie die
   Pixelgröße einstellen, einen Planet‑Barcode erstellen und schnell Post‑Barcode‑Bilder
   generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: كيفية تغيير ارتفاع الباركود في C# بسرعة. تعلّم استخدام مولّد الباركود
   في C#، حفظ صورة الباركود بصيغة PNG، وتعديل ارتفاع الخطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

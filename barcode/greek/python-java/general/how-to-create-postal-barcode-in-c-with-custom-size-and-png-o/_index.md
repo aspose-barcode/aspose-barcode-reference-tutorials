@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Μάθετε πώς να δημιουργήσετε ταχυδρομικό barcode σε C# χρησιμοποιώντας
   έναν δημιουργό barcode, προσαρμόστε το μέγεθός του και αποθηκεύστε το αποτέλεσμα
   ως εικόνα PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

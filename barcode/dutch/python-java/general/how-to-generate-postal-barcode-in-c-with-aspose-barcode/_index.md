@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Leer hoe je een postbarcode genereert in C# met Aspere.BarCode. Deze
   stapsgewijze gids laat zien hoe je een barcode genereert voor de Planet- en RM4SCC-formaten.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

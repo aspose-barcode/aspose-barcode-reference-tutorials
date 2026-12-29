@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Hur man skapar streckkod i C# med en streckkodsgeneratorhandledning.
   Lär dig att generera streckkod med C#‑kod, ställa in anpassad streckkodshöjd och
   enkelt ändra streckkodshöjden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

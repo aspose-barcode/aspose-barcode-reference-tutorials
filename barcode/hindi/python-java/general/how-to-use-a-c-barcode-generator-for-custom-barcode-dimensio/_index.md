@@ -4,7 +4,7 @@ date: 2026-08-22
 description: जानिए कि C# बारकोड जेनरेटर कैसे बारकोड का आकार बदल सकता है, आयाम समायोजित
   कर सकता है, और DataBar Expanded Stacked बारकोड में कई पंक्तियों को उत्पन्न कर सकता
   है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

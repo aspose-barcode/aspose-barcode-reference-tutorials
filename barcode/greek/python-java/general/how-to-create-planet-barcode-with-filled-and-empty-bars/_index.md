@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Δημιουργήστε κωδικό planet barcode σε C# με γεμιστές και κενές γραμμές
   – βήμα‑βήμα οδηγός χρησιμοποιώντας το Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hur man snabbt genererar en streckkod och lär sig hur man ändrar streckkodens
   storlek när man exporterar streckkodsbilden som PNG med Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

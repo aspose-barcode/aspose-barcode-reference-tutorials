@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Δημιουργήστε εικόνα barcode για τη συμβολική του Πλανήτη χρησιμοποιώντας
   Java. Μάθετε πώς να δημιουργήσετε barcode πλανήτη με προσαρμοσμένες διαστάσεις barcode
   και κενές γραμμές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

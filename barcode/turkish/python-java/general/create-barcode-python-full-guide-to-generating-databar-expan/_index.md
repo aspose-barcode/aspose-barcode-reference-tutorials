@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Adım adım bir barkod oluşturucu örneğiyle Python’da hızlıca barkod oluşturun.
   Python barkod kütüphanesini kullanarak Databar Expanded Stacked nasıl oluşturulacağını
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

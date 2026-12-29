@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Создайте штрих‑код stacked databars в C# быстро. Узнайте, как задать
   XDimension, настроить соотношение сторон и экспортировать PNG‑изображения с генератором
   штрих‑кодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

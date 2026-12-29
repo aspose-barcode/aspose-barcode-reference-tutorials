@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Создайте всенаправленный штрих‑код на C# быстро с помощью Aspose.BarCode
   — узнайте, как генерировать штрих‑код в C# с регулируемой высотой полосы и X‑размером.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

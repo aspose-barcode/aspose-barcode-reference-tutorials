@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Créez une image de code‑barres avec un générateur de codes‑barres C#
   et apprenez à générer plusieurs codes‑barres avec des rapports d’aspect personnalisés
   en quelques minutes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

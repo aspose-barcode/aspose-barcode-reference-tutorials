@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: 在 C# 中快速创建邮政条形码图像——学习如何生成邮政条形码、生成行星条形码以及如何设置条形码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

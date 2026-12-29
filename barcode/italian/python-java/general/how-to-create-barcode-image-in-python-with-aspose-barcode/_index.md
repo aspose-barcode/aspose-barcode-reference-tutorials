@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Crea un'immagine di codice a barre in Python con Aspose.BarCode in poche
   righe – scopri come generare un codice a barre con Python rapidamente.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

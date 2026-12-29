@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Как изменить размер штрихкода в C# с помощью генератора DataBar Stacked
   Omni‑Directional. Узнайте, как установить X‑размер и соотношение сторон для вывода
   в PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Leer hoe je een postbarcode maakt in C# met de BarcodeGenerator, de streephoogte
   instelt en barcode‑afbeeldingen efficiënt opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

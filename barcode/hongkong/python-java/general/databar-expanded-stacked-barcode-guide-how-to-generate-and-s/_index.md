@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: DataBar 擴展堆疊條碼指南 – 只需幾個步驟，即可學習如何產生條碼、設定尺寸、建立 DataBar 條碼，並配置條碼大小。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: 學習如何在 C# 中產生 QR Code 圖像並匯出為 PNG。本指南亦說明如何設定 QR 條碼參數。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

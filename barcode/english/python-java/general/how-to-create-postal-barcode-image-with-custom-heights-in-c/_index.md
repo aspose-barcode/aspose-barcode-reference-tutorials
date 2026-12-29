@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Learn how to create postal barcode image in C#. This guide shows you
   how to generate planet barcode and set barcode height for custom output.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Apprenez comment définir la largeur, créer des barres vides et remplir
   les barres lors de la génération d’un code‑barcode Planet avec Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

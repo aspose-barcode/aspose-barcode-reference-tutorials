@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Cách thiết lập chiều cao mã vạch và tạo mã DataBar trong C# bằng Aspose.BarCode.
   Thực hiện theo hướng dẫn từng bước với mã hoàn chỉnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: تعلم كيفية إنشاء باركود كوكب في C# بسرعة. يغطي هذا الدليل باركودات كوكب
   المملوءة والفارغة، إعدادات البُعد X، وتصدير الصورة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

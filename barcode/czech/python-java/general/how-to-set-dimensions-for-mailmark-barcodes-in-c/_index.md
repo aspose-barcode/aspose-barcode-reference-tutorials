@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Naučte se nastavit rozměry pro čárové kódy Mailmark v C# a uložit je
   jako PNG obrázky. Obsahuje kompletní kód, vysvětlení a tipy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

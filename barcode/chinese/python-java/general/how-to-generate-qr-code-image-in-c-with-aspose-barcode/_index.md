@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: 学习如何在 C# 中生成二维码图像并导出为 PNG。本指南还展示了如何配置二维码条码设置。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Tanulja meg, hogyan menthet PNG-t egy vonalkód-generátor példával. Állítsa
   be a képarányt, generáljon DataBar-t, és exportálja a vonalkód képet lépésről lépésre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

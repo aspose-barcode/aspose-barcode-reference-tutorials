@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Узнайте, как сохранять изображения штрихкодов в C# и как задавать соотношение
   сторон для штрихкодов DataBar Stacked Omnidirectional с полным, исполняемым примером.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

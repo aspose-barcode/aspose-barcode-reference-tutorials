@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: 學習如何在 C# 中使用 Aspose.BarCode 建立全向 Databar 條碼。調整 X 尺寸、設定長寬比，並儲存 PNG 圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

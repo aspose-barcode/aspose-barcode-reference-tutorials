@@ -4,7 +4,7 @@ date: 2026-09-29
 description: पूरा कोड उदाहरण के साथ C# में RM4SCC बारकोड बनाएं और उसी लाइब्रेरी का
   उपयोग करके प्लैनेट बारकोड कैसे जेनरेट करें, सीखें। इसमें ऑटो और फिक्स्ड ऊँचाई विकल्प
   शामिल हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

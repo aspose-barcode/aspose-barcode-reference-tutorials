@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Ví dụ trình tạo mã vạch cho thấy cách tạo mã vạch với kích thước pixel
   chính xác. Học cách đặt độ rộng mô-đun, chiều cao thanh và tạo mã vạch Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-18
 description: C#でサイズを設定し、DataBar Stacked Omni‑Directional バーコード画像を生成するバーコードジェネレータの例です。バーコードのエンコードタイプをすぐに学べます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

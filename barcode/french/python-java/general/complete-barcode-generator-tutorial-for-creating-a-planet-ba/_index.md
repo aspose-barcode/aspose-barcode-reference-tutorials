@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Tutoriel de générateur de code‑barres montrant comment créer et générer
   un code‑barres Planet avec des barres vides en utilisant Python. Suivez les instructions
   étape par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

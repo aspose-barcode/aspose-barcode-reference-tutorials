@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Hogyan változtassuk meg a vonalkód magasságát C#-ban gyorsan. Ismerje
   meg a vonalkódgenerátor C# használatát, mentse a vonalkód képet PNG formátumban,
   és állítsa be a vonal magasságát lépésről lépésre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

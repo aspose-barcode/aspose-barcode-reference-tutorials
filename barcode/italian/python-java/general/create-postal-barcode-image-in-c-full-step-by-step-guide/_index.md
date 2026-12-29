@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Crea rapidamente un'immagine di codice a barre postale in C# — scopri
   come generare un codice a barre postale, generare il codice a barre planet e come
   impostare l’altezza del codice a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

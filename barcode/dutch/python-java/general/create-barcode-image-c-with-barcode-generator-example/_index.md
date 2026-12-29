@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Maak snel een barcode‑afbeelding in C# met een barcodegenerator‑voorbeeld
   dat laat zien hoe je de afmetingen instelt en PNG‑bestanden opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

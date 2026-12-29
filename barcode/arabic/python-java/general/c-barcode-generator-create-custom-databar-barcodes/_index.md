@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: دليل مولد الباركود بلغة C# يوضح كيفية إنشاء باركود DataBar Expanded Stacked،
   وتخصيص حجم الباركود، وتكوين الصفوف والأعمدة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

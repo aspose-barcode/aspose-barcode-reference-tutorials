@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Cấu hình bố cục mã vạch Databar trong Python nhanh chóng. Học cách đặt
   cột, hàng và lưu hình ảnh với thư viện tạo mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

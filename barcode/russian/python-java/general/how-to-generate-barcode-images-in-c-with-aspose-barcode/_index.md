@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Как быстро генерировать штрих‑код в C#. Узнайте, как создать пустой штрих‑код
   и настроить ширину полос для чётких почтовых штрих‑кодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

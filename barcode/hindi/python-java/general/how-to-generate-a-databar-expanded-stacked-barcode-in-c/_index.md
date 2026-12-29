@@ -4,7 +4,7 @@ date: 2026-10-21
 description: BarcodeGenerator का उपयोग करके C# में एक डेटाबार विस्तारित स्टैक्ड बारकोड
   छवि बनाएं। बारकोड छवियां बनाने, पंक्तियों और स्तंभों को अनुकूलित करने, और PNG फ़ाइलें
   निर्यात करने के लिए इस चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

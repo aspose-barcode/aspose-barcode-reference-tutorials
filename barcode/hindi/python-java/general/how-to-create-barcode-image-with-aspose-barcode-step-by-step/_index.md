@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Aspose.Barcode का उपयोग करके बारकोड इमेज बनाना, बारकोड का आकार बदलना
   और पोस्टल बारकोड जेनरेट करना सीखें। इसमें बारकोड मॉड्यूल की चौड़ाई सेटिंग्स शामिल
   हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

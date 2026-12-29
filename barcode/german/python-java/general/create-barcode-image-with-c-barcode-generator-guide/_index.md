@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Erstellen Sie ein Barcode‑Bild mit einem C#‑Barcode‑Generator und lernen
   Sie, innerhalb von Minuten mehrere Barcodes mit benutzerdefinierten Seitenverhältnissen
   zu erzeugen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

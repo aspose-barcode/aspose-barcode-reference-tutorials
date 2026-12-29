@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Lär dig hur du skapar poststreckkodsbilder i C# med Aspose.BarCode –
   generera Planet‑ och RM4SCC‑streckkoder, kontrollera fyllda staplar och spara PNG‑filer.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Узнайте, как сохранять изображения штрихкодов в C# с примером генератора
   штрихкодов, регулировать соотношение сторон и быстро создавать DataBar‑штрихкоды.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

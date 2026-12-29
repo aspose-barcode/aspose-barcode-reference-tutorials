@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: يُظهر درس توليد الباركود بلغة C# كيفية إنشاء صورة باركود باستخدام Aspose.BarCode،
   وتحديد الأعمدة والصفوف، وحفظ ملفات PNG لباركود DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

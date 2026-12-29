@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Δημιουργήστε κωδικό QR σε Python χρησιμοποιώντας το Aspose.BarCode. Μάθετε
   πώς να δημιουργήσετε επεκταμένο κείμενο κώδικα, να προσαρμόσετε την εμφάνιση και
   να αποθηκεύσετε την εικόνα—όλα σε ένα μόνο σεμινάριο.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

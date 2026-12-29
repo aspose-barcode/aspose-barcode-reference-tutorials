@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Tutoriel générateur de code-barres C# montrant comment définir des dimensions
   personnalisées du code-barres, ajuster la hauteur en pixels du code-barres et modifier
   rapidement la hauteur de l'image du code-barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

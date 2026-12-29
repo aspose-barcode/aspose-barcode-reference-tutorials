@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Erfahren Sie, wie Sie Barcode‑Bilder mit einem .NET‑Barcode‑Generator
   erzeugen und die Barcode‑Höhe für GS1‑Databar Omni‑Directional‑Symbole einfach ändern
   können.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

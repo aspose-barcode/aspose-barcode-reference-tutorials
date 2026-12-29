@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Pelajari cara menyimpan PNG menggunakan contoh generator kode batang.
   Sesuaikan rasio aspek, hasilkan DataBar, dan ekspor gambar kode batang langkah demi
   langkah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

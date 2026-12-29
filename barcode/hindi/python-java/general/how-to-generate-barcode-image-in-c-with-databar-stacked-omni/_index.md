@@ -4,7 +4,7 @@ date: 2026-09-26
 description: C# में DataBar Stacked Omni‑Directional फ़ॉर्मेट का उपयोग करके बारकोड
   इमेज बनाना सीखें। चरण‑दर‑चरण गाइड में आस्पेक्ट‑रेशियो सेटिंग्स और PNG निर्यात शामिल
   हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

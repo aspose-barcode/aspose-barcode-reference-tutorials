@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Học cách tạo hình ảnh mã vạch bưu chính trong C#. Hướng dẫn này cho bạn
   biết cách tạo mã vạch planet và thiết lập chiều cao mã vạch cho đầu ra tùy chỉnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

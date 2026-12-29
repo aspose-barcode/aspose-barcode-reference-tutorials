@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode generator tutorial showing how to generate barcode image, validate
   input, and catch invalid barcode exceptions in C# with Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

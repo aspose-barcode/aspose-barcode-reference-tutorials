@@ -4,7 +4,7 @@ date: 2026-11-27
 description: DataBar Omni‑Directional barkod üreteçinde barkod çubuğu yüksekliğini
   nasıl ayarlayacağınızı öğrenin. Adım adım kod, yüksekliği 30 px ve 60 px olarak
   ayarlamayı gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: مثال على مولد الباركود يوضح كيفية تغيير الارتفاع، وإنشاء DataBar Omni‑Directional،
   وتعديل أبعاد الباركود لإخراج صورة بلغة C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

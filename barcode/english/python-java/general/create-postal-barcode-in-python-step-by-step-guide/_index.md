@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Create postal barcode quickly with Python. Learn how to generate a barcode
   image from a string using the RM4SCC symbology.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

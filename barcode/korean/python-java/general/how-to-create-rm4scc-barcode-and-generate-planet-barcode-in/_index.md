@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Aspose.BarCode for .NET를 사용하여 RM4SCC 바코드를 만들고 자동 또는 고정 높이로 플래닛 바코드를 생성하는
   방법을 배우세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

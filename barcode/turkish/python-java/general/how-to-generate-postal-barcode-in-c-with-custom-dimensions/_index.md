@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C# ile posta barkodu oluşturmayı ve barkod yüksekliği, X boyutu ve görüntü
   formatını barkod üretici C# kütüphanesini kullanarak kontrol etmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

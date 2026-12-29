@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Aspose.BarCode를 사용하여 C#에서 전방위 바코드를 빠르게 생성하세요 – 조정 가능한 바 높이와 X‑디멘션으로 C#
   바코드 생성 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

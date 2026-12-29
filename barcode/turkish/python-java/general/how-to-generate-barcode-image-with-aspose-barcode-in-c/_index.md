@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C#'ta Aspose.BarCode kullanarak barkod resmi nasıl oluşturulur. GS1 uyumlu
   DataBar Expanded oluşturmayı, kodlamayı değiştirmeyi ve hataları yönetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

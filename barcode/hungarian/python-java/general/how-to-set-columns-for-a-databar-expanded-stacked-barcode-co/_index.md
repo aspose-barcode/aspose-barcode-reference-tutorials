@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz,
   és tanuljuk meg, hogyan generáljunk vonalkód képeket, állítsunk be sorokat, valamint
   hogyan mentsük el a vonalkód fájlt C#‑ban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

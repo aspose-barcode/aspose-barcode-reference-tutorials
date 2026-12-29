@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Créez rapidement une image de code‑barres planétaire. Apprenez à générer
   un code‑barres planétaire avec C# et à personnaliser les barres remplies ou vides.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

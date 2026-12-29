@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: 'C#에서 바코드 생성기 예제: 너비 설정 방법, 높이 변경 방법, 바코드 이미지를 생성하는 방법을 보여줍니다. 단계별 지침을
   따르세요.'
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

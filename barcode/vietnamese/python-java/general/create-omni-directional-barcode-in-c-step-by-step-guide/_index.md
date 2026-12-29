@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: tạo mã vạch đa hướng trong C# nhanh chóng với Aspose.BarCode – tìm hiểu
   cách tạo mã vạch C# với chiều cao thanh và kích thước X có thể điều chỉnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

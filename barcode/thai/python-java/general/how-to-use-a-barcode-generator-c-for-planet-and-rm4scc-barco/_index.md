@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: เรียนรู้วิธีตั้งความสูงของบาร์โค้ดด้วยตัวสร้างบาร์โค้ด C# และสร้างภาพบาร์โค้ดแบบ
   Planet คู่มือขั้นตอนเต็มรูปแบบพร้อมโค้ดทั้งหมด
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

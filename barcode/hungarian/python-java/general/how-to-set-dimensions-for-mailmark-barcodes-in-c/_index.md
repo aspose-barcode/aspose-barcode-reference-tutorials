@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Tanulja meg, hogyan állíthatja be a Mailmark vonalkódok méreteit C#-ban,
   és mentheti őket PNG képként. Teljes kód, magyarázatok és tippek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

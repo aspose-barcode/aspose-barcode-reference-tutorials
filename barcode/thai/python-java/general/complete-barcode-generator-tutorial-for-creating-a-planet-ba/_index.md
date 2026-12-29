@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: บทแนะนำการสร้างบาร์โค้ดที่แสดงวิธีสร้างและสร้างบาร์โค้ด Planet ด้วยแถบว่างโดยใช้
   Python. ทำตามคำแนะนำขั้นตอนต่อขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

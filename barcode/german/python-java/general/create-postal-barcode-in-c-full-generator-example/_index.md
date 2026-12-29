@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Erstellen Sie schnell Post-Barcode in C#. Dieses Beispiel für einen Barcode-Generator
   zeigt, wie man Barcodes im PNG-Format für Planet‑ und RM4SCC‑Barcodes exportiert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

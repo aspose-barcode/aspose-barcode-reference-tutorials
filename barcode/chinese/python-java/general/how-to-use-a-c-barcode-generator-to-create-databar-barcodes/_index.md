@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: 学习如何在 C# 条码生成器中设置列和行以创建 DataBar 条码。一步一步的指南，附完整代码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Erstellen Sie schnell ein Barcode‑PNG in C# – eine Schritt‑für‑Schritt‑Anleitung,
   die zeigt, wie man einen Planet‑Barcode generiert, seine Größe anpasst und das Bild
   speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

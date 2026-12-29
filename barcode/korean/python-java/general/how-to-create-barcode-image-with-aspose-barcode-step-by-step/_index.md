@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Aspose.Barcode를 사용하여 바코드 이미지를 생성하고, 바코드 크기를 변경하며, 우편 바코드를 생성하는 방법을 배웁니다.
   바코드 모듈 폭 설정이 포함됩니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

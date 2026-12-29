@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: 在 Python 中建立 Databar 堆疊全向條碼。請依照此步驟指南設定長寬比、XDimension，並使用 Python 條碼產生器匯出
   PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

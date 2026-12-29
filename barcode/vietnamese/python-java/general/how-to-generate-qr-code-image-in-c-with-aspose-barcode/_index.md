@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Tìm hiểu cách tạo hình ảnh mã QR và xuất ra định dạng PNG trong C#. Hướng
   dẫn này cũng chỉ cách cấu hình các thiết lập mã vạch QR.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: 使用 Aspose.BarCode 在 C# 中快速建立全方向條碼 – 學習如何在 C# 生成可調整條碼高度與 X 尺寸的條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

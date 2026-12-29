@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: QR 모드를 설정하고 바코드를 커스터마이즈하며 UTF‑8 텍스트로 확장 QR 코드를 생성하여 C#에서 QR 이미지를 저장합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

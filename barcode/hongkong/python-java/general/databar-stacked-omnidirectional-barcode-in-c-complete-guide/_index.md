@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: databar 堆疊全方向條碼 C# 教學。學習如何產生 databar、設定長寬比，並使用 C# 條碼產生器取得完美結果。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

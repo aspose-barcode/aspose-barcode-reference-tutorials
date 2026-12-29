@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Lernen Sie, wie Sie einen RM4SCC-Barcode erstellen und einen Planet-Barcode
   mit automatischer oder fester Höhe mithilfe von Aspose.BarCode für .NET generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

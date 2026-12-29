@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Barcode-bildformatstutorial för C#‑utvecklare – lär dig hur du exporterar
   en streckkod med anpassade streckkodsdimensioner och styr streckkodens pixelhöjd
   på bara några steg.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

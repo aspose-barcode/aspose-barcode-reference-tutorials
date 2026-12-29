@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: příklad generátoru čárových kódů v C# ukazující, jak generovat čárový
   kód v C# pomocí Aspose.BarCode pro sloupcové a řádkové rozložení
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

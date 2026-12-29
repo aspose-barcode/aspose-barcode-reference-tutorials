@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Узнайте, как создать изображение штрихкода в C# и настроить его высоту,
   ширину и формат, чтобы быстро генерировать PNG‑файлы штрихкода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

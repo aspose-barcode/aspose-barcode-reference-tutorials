@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Hoe de barcodegrootte te wijzigen in C# met de DataBar Stacked Omni‑Directional
   generator. Leer hoe je de X‑dimensie en beeldverhouding instelt voor PNG‑output.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

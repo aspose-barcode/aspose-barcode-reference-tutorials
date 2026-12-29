@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: C#-barcodegenerator tutorial laat zien hoe je DataBar Expanded Stacked‑barcodes
   genereert, de barcodegrootte aanpast en rijen en kolommen configureert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

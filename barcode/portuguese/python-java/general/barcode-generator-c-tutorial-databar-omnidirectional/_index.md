@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Tutorial de gerador de código de barras em C# que mostra como criar códigos
   de barras DataBar Omnidirectional, definir a dimensão X e ajustar a altura das barras
   em pixels.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

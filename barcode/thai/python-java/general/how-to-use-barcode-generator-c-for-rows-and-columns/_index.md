@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: คู่มือการสร้างบาร์โค้ด C# แสดงวิธีตั้งค่าแถวและคอลัมน์เมื่อสร้างบาร์โค้ด
   Databar Expanded Stacked ด้วย C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

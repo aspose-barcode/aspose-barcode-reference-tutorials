@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Erstelle schnell ein Barcode‑Bild in C# mit einem Barcode‑Generator‑Beispiel,
   das zeigt, wie man die Abmessungen festlegt und PNG‑Dateien speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

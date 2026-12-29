@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Узнайте, как создавать расширенный кодтекст в Python с помощью ExtCodetextBuilder.
   Включает обычные и ECI‑закодированные данные, пошаговый код и советы по лучшим практикам.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

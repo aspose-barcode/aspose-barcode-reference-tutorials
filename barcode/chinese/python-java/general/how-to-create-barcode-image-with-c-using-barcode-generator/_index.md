@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: 快速在 C# 中创建条形码图像。学习条形码生成器 C# 的使用方法，如何设置像素大小，以及如何更改 DataBar 的宽高比。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

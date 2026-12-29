@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: C#에서 바코드 이미지를 빠르게 생성하세요. 바코드 생성기 C# 사용법, 픽셀 크기 설정 방법, 그리고 DataBar의 종횡비를
   변경하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

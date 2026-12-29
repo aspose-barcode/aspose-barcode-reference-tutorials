@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Hướng dẫn tạo mã vạch bằng C# cho thấy cách tạo mã vạch DataBar Expanded
   Stacked, tùy chỉnh kích thước mã vạch và cấu hình hàng và cột.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: C#에서 Databar Expanded Stacked 바코드를 생성하고 바코드 이미지를 만드는 방법을 배웁니다. 이 단계별
   가이드는 BarcodeGenerator를 사용하여 행과 열을 설정하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

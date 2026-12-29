@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Learn how to create QR barcode, generate QR code image, and enable ECI
   encoding in C#. Step‑by‑step guide with full source code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

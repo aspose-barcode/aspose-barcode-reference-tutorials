@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Vytvořte RM4SCC čárový kód v C# s krok‑za‑krokem kódem a naučte se, jak
   nastavit výšku čárového kódu pro přesné rozměry.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

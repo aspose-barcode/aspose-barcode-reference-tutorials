@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Пример генератора штрих‑кодов, показывающий, как создать штрих‑код Planet
   и как задать высоту штрих‑кода с помощью Python. Следуйте пошаговому руководству.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

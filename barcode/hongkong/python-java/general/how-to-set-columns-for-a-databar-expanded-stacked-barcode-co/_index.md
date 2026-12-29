@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-06
 description: 如何為 Databar Expanded Stacked 條碼設定欄位，並學習如何產生條碼圖像、設定列以及於 C# 中儲存條碼檔案。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

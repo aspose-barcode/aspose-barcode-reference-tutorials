@@ -4,7 +4,7 @@ date: 2026-08-09
 description: C# में बारकोड इमेज बनाएं इस चरण-दर-चरण गाइड के साथ। सीखें कैसे बारकोड
   जेनरेट करें, बारकोड की ऊँचाई पिक्सेल में समायोजित करें, और कई बारकोड को कुशलतापूर्वक
   बनाएं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

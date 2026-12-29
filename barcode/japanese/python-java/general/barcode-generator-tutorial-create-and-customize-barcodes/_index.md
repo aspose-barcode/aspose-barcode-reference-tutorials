@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: バーコードジェネレータのチュートリアルです。バーコードの外観をカスタマイズし、バーコード画像をエクスポートする方法を紹介します。Aspose
   を使用してテキストからバーコードを生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

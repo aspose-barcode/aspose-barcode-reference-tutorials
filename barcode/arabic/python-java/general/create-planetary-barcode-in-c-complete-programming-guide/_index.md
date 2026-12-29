@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: أنشئ باركود كوكبي بسرعة باستخدام C#. تعلّم كيفية إنشاء باركود كوكب، وضبط
   ارتفاع الباركود المخصص، وتصدير صورة الباركود.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

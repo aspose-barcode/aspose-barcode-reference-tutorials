@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Hogyan generáljunk gyorsan vonalkódot Python használatával. Tanulja meg,
   hogyan hozhat létre vonalkódot adatból, és exportálja a vonalkód képet egyetlen
   könyvtárral.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

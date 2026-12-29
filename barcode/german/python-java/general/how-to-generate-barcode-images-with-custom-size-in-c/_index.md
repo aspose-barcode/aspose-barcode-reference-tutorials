@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Wie man Barcodes schnell generiert und lernt, die Barcode‑Größe beim
   Exportieren des Barcode‑Bildes als PNG mit Aspose.BarCode zu ändern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

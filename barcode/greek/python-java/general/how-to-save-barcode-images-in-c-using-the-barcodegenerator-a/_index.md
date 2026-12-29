@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Μάθετε πώς να αποθηκεύετε εικόνες barcode σε C# με ένα παράδειγμα γεννήτριας
   barcode, να προσαρμόζετε την αναλογία διαστάσεων και να δημιουργείτε γρήγορα barcode
   DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

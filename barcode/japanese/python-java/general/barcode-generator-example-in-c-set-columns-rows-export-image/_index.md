@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: C# のバーコードジェネレータ例です。列の設定方法、行の設定方法、そしてバーコード画像をすばやくエクスポートする方法を示しています。ステップバイステップのガイドに従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

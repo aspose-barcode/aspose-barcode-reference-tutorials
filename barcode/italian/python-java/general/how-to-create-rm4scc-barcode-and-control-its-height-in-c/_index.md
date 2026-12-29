@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Impara a creare il codice a barre rm4scc in C# e a generare il codice
   a barre postale con altezza personalizzata. Include codice passo‑passo per i codici
   a barre Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

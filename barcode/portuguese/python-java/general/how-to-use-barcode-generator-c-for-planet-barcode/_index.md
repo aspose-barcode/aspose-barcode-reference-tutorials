@@ -4,7 +4,7 @@ date: 2026-09-19
 description: O guia do gerador de código de barras C# mostra como gerar um código
   de barras Planet e exportar a imagem do código de barras como PNG em apenas algumas
   linhas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

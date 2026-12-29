@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Buat barcode pos dengan cepat menggunakan Python. Pelajari cara menghasilkan
   gambar barcode dari string menggunakan simbol RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

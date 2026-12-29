@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Erstellen Sie schnell Planet‑Barcode‑PNGs in C#. Erfahren Sie, wie Sie
   Planet‑Barcode‑Bilder mit Aspose.BarCode und gefüllten sowie leeren Balken generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

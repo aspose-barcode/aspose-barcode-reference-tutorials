@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Tạo mã vạch PNG trong C# và tìm hiểu cách thay đổi tỷ lệ khung hình cho
   hình ảnh DataBar. Theo dõi ví dụ đầy đủ này kèm mã và mẹo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

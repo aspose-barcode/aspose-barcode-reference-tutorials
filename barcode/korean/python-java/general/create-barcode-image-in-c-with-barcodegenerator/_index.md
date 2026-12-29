@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: BarCodeGenerator를 사용하여 C#에서 바코드 이미지를 생성합니다. DataBar를 생성하는 방법, 바코드 이미지
   크기를 제어하는 방법, 그리고 여러 바코드를 효율적으로 만드는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

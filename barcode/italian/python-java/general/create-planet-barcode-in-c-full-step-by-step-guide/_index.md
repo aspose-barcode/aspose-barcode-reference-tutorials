@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Crea rapidamente il codice a barre Planet con C#. Scopri come generare
   barre piene e vuote, impostare la dimensione X e salvare immagini PNG – tutto in
   un unico tutorial.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

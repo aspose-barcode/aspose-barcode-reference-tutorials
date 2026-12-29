@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: เรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วย BarcodeGenerator ตั้งความสูงของบาร์โค้ด
   และบันทึกภาพบาร์โค้ดอย่างมีประสิทธิภาพ
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

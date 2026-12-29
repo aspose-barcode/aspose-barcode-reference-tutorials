@@ -4,7 +4,7 @@ date: 2026-07-27
 description: průvodce rozšířeným vrstveným databar čárovým kódem – naučte se, jak
   generovat čárový kód, nastavit rozměry, vytvořit databar kód a nakonfigurovat velikost
   čárového kódu během několika kroků.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

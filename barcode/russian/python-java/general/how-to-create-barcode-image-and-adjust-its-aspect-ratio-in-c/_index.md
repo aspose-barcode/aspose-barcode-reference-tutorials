@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Узнайте, как создать изображение штрих‑кода в C#, и откройте, как настроить
   соотношение сторон для многоплоскостных (omni‑directional) штрих‑кодов DataBar stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

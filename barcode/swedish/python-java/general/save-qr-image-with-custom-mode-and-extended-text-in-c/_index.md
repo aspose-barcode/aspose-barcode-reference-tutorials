@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Spara QR-bild i C# genom att ställa in QR-läge, anpassa streckkoden och
   skapa en utökad QR-kod med UTF‑8-text.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

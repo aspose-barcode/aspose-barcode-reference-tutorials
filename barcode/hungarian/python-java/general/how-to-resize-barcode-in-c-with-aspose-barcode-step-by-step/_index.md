@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Hogyan méretezzük át a vonalkódot C#-ban az Aspose.BarCode használatával.
   Tanulja meg, hogyan generáljon vonalkódot C# kóddal, testreszabja a méretet, és
   hatékonyan exportálja a vonalkód képet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: Barcode Generator C# 教程，展示如何生成条形码图像、设置列、设置行，并仅用几行代码创建 Databar 条码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

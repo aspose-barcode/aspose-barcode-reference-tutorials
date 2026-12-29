@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Создайте изображение штрих‑кода в C# и узнайте, как настроить высоту
   с помощью API BarcodeGenerator. Пошаговое руководство по настройке пользовательской
   высоты штрих‑кода и изменению высоты полос.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-24
 description: Vonalkód-generátor példa, amely bemutatja, hogyan lehet Planet vonalkódot
   létrehozni, és hogyan állítható be a vonalkód magassága Python használatával. Kövesse
   a lépésről‑lépésre útmutatót.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

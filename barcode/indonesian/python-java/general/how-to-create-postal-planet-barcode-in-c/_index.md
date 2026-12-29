@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Buat kode batang postal planet di C# dengan Aspose.BarCode. Pelajari
   cara menghasilkan kode batang planet, mengatur dimensi X, dan menyimpan batang yang
   terisi atau kosong.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

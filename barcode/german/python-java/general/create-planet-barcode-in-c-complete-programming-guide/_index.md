@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Erstelle einen Planet‑Barcode in C# und lerne, wie du die Barcode‑Abmessungen
   für perfekte Größe einstellst. Schritt‑für‑Schritt‑Codebeispiel mit gefüllten und
   leeren Balken.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

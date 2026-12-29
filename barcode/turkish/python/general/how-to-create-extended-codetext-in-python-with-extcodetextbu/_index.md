@@ -4,7 +4,7 @@ date: 2026-10-28
 description: ExtCodetextBuilder kullanarak Python’da genişletilmiş kod metni oluşturmayı
   öğrenin. Düz ve ECI‑kodlu verileri, adım adım kod örneklerini ve en iyi uygulama
   ipuçlarını içerir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

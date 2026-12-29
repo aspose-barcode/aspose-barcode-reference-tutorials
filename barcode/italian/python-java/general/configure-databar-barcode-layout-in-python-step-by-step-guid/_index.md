@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Configura rapidamente il layout del codice a barre Databar in Python.
   Impara a impostare colonne, righe e a salvare le immagini con la libreria generatore
   di codici a barre.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcodegeneratorhandledning som visar hur man genererar en streckkodsbild,
   validerar inmatning och fångar undantag för ogiltiga streckkoder i C# med Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

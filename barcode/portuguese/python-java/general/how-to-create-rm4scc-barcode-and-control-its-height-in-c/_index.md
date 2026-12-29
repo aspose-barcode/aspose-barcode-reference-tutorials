@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Aprenda a criar códigos de barras rm4scc em C# e a gerar códigos de barras
   postais com altura personalizada. Inclui código passo a passo para códigos de barras
   Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

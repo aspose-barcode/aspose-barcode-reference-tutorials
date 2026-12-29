@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Vytvořte poštovní čárový kód v C# rychle, naučte se, jak ukládat obrázky
   čárových kódů, a generujte Planet čárový kód pomocí knihovny Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: C# バーコードジェネレータを使用して郵便バーコードを生成します。数行のコードで Planet バーコードの作成とバーコード画像の保存方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

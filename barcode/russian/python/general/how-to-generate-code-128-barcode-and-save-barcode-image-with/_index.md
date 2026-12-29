@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Узнайте, как генерировать штрих‑код Code 128 и сохранять изображение
   штрих‑кода с помощью Aspose.BarCode в Python — пошаговое руководство.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

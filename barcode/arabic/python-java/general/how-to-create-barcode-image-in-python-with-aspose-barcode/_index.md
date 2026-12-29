@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: إنشاء صورة باركود باستخدام Python و Aspose.BarCode في بضع أسطر – تعلم
   كيفية توليد باركود باستخدام Python بسرعة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

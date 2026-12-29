@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Lär dig hur du skapar rm4scc‑streckkod i C# och hur du genererar poststreckkod
   med anpassad höjd. Inkluderar steg‑för‑steg‑kod för Planet‑streckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: 如何在 C# 中设置条形码参数并生成条形码图像。一步一步学习创建 Databar 条形码并保存为 PNG 文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

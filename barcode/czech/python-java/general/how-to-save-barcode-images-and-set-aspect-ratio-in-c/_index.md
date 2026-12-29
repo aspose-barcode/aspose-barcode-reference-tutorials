@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Naučte se, jak v C# ukládat obrázky čárových kódů a jak nastavit poměr
   stran pro DataBar Stacked Omnidirectional čárové kódy pomocí kompletního, spustitelného
   příkladu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

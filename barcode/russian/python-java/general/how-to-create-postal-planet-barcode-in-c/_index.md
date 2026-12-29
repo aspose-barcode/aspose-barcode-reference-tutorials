@@ -4,7 +4,7 @@ date: 2026-11-23
 description: Создайте почтовый планетарный штрих‑код в C# с помощью Aspose.BarCode.
   Узнайте, как генерировать планетарный штрих‑код, установить X‑размер и сохранить
   заполненные или пустые штрихи.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

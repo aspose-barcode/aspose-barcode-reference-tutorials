@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: BarcodeGenerator sınıfını kullanarak C#'ta barkod görüntülerini nasıl
   kaydederiz – DataBar oluşturmayı ve barkod görüntüsünü hızlıca dışa aktarmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

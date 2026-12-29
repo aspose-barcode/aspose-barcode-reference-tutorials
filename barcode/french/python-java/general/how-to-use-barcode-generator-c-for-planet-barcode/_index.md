@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Le guide du générateur de codes-barres C# montre comment générer un code-barres
   Planet et exporter l’image du code-barres au format PNG en quelques lignes seulement.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

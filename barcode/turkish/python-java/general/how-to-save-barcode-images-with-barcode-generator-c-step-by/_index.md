@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode Generator ile C#’te barkod görüntülerini nasıl kaydedeceğinizi
   öğrenin; planetary ve RM4SCC posta barkodları ile yaygın seçenekleri kapsar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

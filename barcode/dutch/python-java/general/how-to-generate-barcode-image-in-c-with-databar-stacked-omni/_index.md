@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Leer hoe je een barcode‑afbeelding genereert in C# met het DataBar Stacked
   Omni‑Directional‑formaat. Stapsgewijze handleiding behandelt aspect‑ratio‑instellingen
   en PNG‑export.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

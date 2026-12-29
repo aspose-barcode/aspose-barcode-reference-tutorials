@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: barcode generator tutorial that shows how to create and generate a Planet
   barcode with empty bars using Python. Follow step‑by‑step instructions.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

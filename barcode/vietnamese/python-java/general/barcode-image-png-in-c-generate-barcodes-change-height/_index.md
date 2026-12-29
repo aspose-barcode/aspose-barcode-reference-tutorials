@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Hình ảnh mã vạch PNG trong C# – tìm hiểu cách tạo mã vạch bưu chính,
   tạo mã vạch Planet và thay đổi chiều cao mã vạch bằng một công cụ tạo đơn giản.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

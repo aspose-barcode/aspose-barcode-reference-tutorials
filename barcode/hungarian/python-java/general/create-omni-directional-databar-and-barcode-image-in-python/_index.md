@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Hozzon létre omnidirekcionális databar kódot Pythonban, és tanulja meg,
   hogyan készítsen vonalkód képet Pythonban az Aspose.BarCode segítségével. Kövesse
   a lépésről‑lépésre útmutatót a teljes megoldáshoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

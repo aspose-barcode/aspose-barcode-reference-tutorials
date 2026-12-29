@@ -4,7 +4,7 @@ date: 2026-08-03
 description: C#'ta barkodu nasıl kaydederiz, adım adım barkod oluşturucu örneğiyle.
   Planet barkodları oluşturmayı, boyutları ayarlamayı ve PNG görüntülerini dışa aktarmayı
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

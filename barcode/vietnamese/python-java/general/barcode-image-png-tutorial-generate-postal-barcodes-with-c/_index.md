@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Hướng dẫn tạo ảnh mã vạch PNG cho lập trình viên C#. Tìm hiểu cách đặt
   kích thước pixel, tạo mã vạch Planet và nhanh chóng tạo ảnh mã vạch bưu chính.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

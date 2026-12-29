@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: วิธีสร้างบาร์โค้ดใน C# ด้วยบทแนะนำการใช้เครื่องสร้างบาร์โค้ด เรียนรู้การสร้างบาร์โค้ดด้วย
   C# ตั้งความสูงบาร์โค้ดแบบกำหนดเอง และเปลี่ยนความสูงบาร์โค้ดได้อย่างง่ายดาย
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

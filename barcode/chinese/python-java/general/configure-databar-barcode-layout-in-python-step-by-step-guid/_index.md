@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 在 Python 中快速配置 Databar 条形码布局。学习如何设置列、行，并使用条形码生成库保存图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

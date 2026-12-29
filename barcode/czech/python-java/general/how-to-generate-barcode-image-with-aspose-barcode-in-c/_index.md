@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Jak generovat obrázek čárového kódu pomocí Aspose.BarCode v C#. Naučte
   se vytvářet GS1‑kompatibilní DataBar Expanded, přepínat kódování a zpracovávat chyby.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

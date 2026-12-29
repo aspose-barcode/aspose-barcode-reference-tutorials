@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: สร้าง PNG ของบาร์โค้ดด้วย C# และเรียนรู้วิธีตั้งอัตราส่วน 15 สำหรับบาร์โค้ด
   DataBar แบบซ้อนที่มีทิศทางหลายทิศทาง
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Aprende a redimensionar imágenes de códigos de barras con un ejemplo
   de generador de códigos de barras en C#, ajustando la altura de la barra de 30 px
   a 60 px en solo unas pocas líneas de código.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Python에서 Databar Stacked Omnidirectional 바코드를 생성하세요. 단계별 가이드를 따라 종횡비와
   XDimension을 설정하고, 파이썬 바코드 생성기를 사용해 PNG로 내보내세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

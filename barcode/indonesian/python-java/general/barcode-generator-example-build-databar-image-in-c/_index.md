@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Contoh generator barcode yang menunjukkan cara mengatur dimensi dan menghasilkan
   gambar barcode DataBar Stacked Omni‑Directional dalam C#. Pelajari tipe pengkodean
   barcode dengan cepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

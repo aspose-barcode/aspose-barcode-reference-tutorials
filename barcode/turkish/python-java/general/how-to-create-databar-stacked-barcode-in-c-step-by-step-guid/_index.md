@@ -4,7 +4,7 @@ date: 2026-10-21
 description: C# kullanarak databar yığılmış barkodu hızlıca oluşturun. X‑boyutunu
   ayarlamayı, en‑boy oranını düzenlemeyi ve PNG görüntülerini kaydetmeyi bu kapsamlı
   öğreticide öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

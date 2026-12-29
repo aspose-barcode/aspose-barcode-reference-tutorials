@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: C# のバーコードジェネレータ例で、プラネットバーコードの生成方法とバーコード画像の作成方法を示します。ステップバイステップのガイドに従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

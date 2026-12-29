@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Rychle vytvořte planetární čárový kód pomocí C#. Naučte se, jak generovat
   planetární čárový kód, nastavit vlastní výšku čárového kódu a exportovat obrázek
   čárového kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

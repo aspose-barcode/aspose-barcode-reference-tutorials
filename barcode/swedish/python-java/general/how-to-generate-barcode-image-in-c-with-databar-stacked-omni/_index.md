@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Lär dig hur du genererar streckkodsbilder i C# med DataBar Stacked Omni‑Directional‑formatet.
   Steg‑för‑steg‑guiden täcker inställningar för bildförhållande och PNG‑export.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

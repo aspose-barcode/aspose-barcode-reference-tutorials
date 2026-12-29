@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: 在 Python 中创建 Databar Stacked Omnidirectional 条码。按照本分步指南配置宽高比、XDimension，并使用
   Python 条码生成器导出 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

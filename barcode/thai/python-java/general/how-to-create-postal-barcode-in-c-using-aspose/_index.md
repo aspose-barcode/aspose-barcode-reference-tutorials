@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: สร้างบาร์โค้ดไปรษณีย์ใน C# อย่างรวดเร็ว เรียนรู้การตั้งค่าเครื่องมือสร้างบาร์โค้ด
   C# วิธีกำหนดขนาดบาร์โค้ด และวิธีสร้างภาพบาร์โค้ดด้วย Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

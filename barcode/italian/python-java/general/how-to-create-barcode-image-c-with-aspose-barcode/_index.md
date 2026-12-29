@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Crea un'immagine di codice a barre in C# usando Aspose.BarCode in pochi
   minuti. Questo esempio passo‑passo di generatore di codici a barre in C# mostra
   come impostare i rapporti di aspetto e salvare file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

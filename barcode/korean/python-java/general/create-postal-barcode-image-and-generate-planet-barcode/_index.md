@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: C#에서 우편 바코드 이미지를 빠르게 생성하세요. 사용자 정의 가능한 바 스타일로 플래닛 바코드와 RM4SCC 바코드를 생성하는
   방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

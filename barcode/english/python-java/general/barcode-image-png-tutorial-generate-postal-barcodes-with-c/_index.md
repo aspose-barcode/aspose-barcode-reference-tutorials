@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: barcode image png guide for C# developers. Learn how to set pixel size,
   create planet barcode and generate postal barcode images quickly.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

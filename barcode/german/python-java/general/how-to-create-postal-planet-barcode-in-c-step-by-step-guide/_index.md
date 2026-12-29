@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Erfahren Sie, wie Sie in C# Postal‑Planet‑Strichcode‑Bilder mit gefüllten
   und leeren Balken erstellen. Folgen Sie diesem vollständigen Beispiel mit BarcodeGenerator
   und X‑Dimension‑Einstellungen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

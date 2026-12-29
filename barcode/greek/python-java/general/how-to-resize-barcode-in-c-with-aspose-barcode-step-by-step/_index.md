@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Πώς να αλλάξετε το μέγεθος του barcode σε C# χρησιμοποιώντας το Aspose.BarCode.
   Μάθετε πώς να δημιουργείτε κώδικα barcode σε C#, να προσαρμόζετε το μέγεθος και
   να εξάγετε την εικόνα του barcode αποδοτικά.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: C# 条形码生成器教程展示了如何使用 Aspose.BarCode 库生成具有自定义宽高比的条形码图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

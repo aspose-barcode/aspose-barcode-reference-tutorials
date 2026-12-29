@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: 学习如何在 C# 中创建带有实心和空心条的邮政行星条码图像。请使用 BarcodeGenerator 和 X 维度设置，参考此完整示例。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

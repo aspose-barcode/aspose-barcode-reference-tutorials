@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Erfahren Sie, wie Sie ein Barcode‑Bild erstellen, die Barcode‑Größe ändern
   und einen Post‑Barcode mit Aspose.Barcode generieren. Enthält Einstellungen für
   die Modulbreite des Barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

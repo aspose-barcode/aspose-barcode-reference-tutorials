@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Ví dụ trình tạo mã vạch cho thấy cách thay đổi chiều cao, tạo DataBar
   Omni‑Directional và điều chỉnh kích thước mã vạch cho đầu ra hình ảnh C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

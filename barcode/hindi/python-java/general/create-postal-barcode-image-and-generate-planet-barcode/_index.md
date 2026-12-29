@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: C# में तेज़ी से पोस्टल बारकोड इमेज बनाएं। कस्टमाइज़ेबल बार स्टाइल के
   साथ प्लैनेट बारकोड और RM4SCC बारकोड कैसे जेनरेट करें, सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

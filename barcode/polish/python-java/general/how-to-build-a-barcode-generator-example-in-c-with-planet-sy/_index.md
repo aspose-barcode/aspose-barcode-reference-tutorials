@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Przykład generatora kodów kreskowych w C#, który pokazuje, jak wygenerować
   kod kreskowy Planet i utworzyć obraz kodu kreskowego w C#. Postępuj zgodnie z tym
   przewodnikiem krok po kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

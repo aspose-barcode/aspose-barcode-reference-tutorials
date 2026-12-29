@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Python으로 RM4SCC 형식의 우편 바코드를 만드는 방법을 배워보세요. 이 튜토리얼에서는 X 차원, 바 높이, 그리고
   이미지를 PNG 형식으로 저장하는 방법을 다룹니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

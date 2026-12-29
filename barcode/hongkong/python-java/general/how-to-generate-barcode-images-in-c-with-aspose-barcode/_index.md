@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-12
 description: 如何快速在 C# 中產生條碼。學習建立空白條碼並自訂條寬，以獲得清晰的郵政條碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

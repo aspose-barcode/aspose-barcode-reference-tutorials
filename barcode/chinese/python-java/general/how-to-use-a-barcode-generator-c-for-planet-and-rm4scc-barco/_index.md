@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-19
 description: 学习如何使用 C# 条形码生成器设置条形码高度并生成 Planet 条形码图像。完整的逐步指南，附带完整代码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

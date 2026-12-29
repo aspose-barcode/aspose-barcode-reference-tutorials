@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Hoe barcode‑parameters in C# in te stellen en barcode‑afbeeldingen te
   genereren. Leer stap voor stap hoe je een Databar‑barcode maakt en PNG‑bestanden
   opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

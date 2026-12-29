@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Tìm hiểu cách đặt chiều cao mã vạch bằng trình tạo mã vạch C# và tạo
   hình ảnh mã vạch Planet. Hướng dẫn chi tiết từng bước kèm mã nguồn đầy đủ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

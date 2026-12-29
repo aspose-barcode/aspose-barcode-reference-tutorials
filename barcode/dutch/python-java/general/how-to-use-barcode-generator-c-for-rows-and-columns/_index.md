@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: De barcodegenerator C#‑handleiding laat zien hoe je rijen en kolommen
   instelt bij het maken van Databar Expanded Stacked‑barcodes in C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

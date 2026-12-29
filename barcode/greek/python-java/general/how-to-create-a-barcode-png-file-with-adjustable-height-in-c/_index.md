@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Μάθετε πώς να δημιουργήσετε ένα αρχείο PNG barcode σε C# και να προσαρμόσετε
   το ύψος του, καλύπτοντας πώς να δημιουργείτε εικόνες barcode και να αλλάζετε εύκολα
   το ύψος του barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

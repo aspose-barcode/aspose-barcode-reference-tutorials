@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Узнайте, как отображать информацию из библиотеки штрихкодов, включая
   название продукта, версию, версию сборки и дату выпуска. Краткое руководство для
   разработчиков Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

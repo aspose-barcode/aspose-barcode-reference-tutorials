@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: Pythonで製品名を表示し、リリース日を出力し、バーコードライブラリからバージョン情報を取得する。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

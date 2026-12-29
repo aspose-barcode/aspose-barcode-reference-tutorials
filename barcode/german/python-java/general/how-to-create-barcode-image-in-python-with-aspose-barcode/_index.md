@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Erstellen Sie ein Barcode‑Bild in Python mit Aspose.BarCode in wenigen
   Zeilen – lernen Sie, wie Sie schnell einen Barcode mit Python generieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

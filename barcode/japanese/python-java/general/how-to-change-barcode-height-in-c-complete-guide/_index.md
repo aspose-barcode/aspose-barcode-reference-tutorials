@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: C#でバーコードの高さを素早く変更する方法。バーコードジェネレータのC#使用方法を学び、バーコード画像をPNGで保存し、バーの高さをステップバイステップで調整する。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

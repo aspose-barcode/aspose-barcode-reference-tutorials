@@ -4,7 +4,7 @@ date: 2026-08-03
 description: C#'ta posta barkodu görüntüsü hızlı bir şekilde oluşturun. Posta barkodu
   nasıl oluşturulur, barkod boyutları nasıl ayarlanır ve Planet barkodu nasıl üretilir
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

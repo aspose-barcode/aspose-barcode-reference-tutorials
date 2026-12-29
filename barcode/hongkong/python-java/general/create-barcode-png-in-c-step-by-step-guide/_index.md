@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: 在 C# 中建立條碼 PNG，並學習如何調整 DataBar 圖像的長寬比。跟隨此完整範例，內含程式碼與技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

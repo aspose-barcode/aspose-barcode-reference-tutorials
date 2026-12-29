@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Wie man Barcode‑Parameter in C# festlegt und Barcode‑Bilder erzeugt.
   Lernen Sie Schritt für Schritt, wie man einen Databar‑Barcode erstellt und PNG‑Dateien
   speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

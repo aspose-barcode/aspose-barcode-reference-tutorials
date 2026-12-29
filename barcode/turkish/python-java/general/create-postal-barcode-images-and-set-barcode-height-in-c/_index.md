@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: C# ile posta barkodu görüntüleri oluşturun ve kısa bir barkod üretici
   örneği C# öğreticisiyle barkod yüksekliğini nasıl değiştireceğinizi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

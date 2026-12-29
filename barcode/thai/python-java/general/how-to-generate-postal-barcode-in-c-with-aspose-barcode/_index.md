@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: เรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์ด้วย C# โดยใช้ Aspere.BarCode คู่มือขั้นตอนนี้แสดงวิธีสร้างบาร์โค้ดสำหรับรูปแบบ
   Planet และ RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

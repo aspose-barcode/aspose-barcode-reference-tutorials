@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Aspose.BarCode ile Planet barkodu oluşturmayı, X‑boyutunu ayarlamayı
   ve PNG görüntüleri olarak kaydetmeyi gösteren C# barkod oluşturucu öğreticisi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: How to generate barcode in C# quickly. Learn to create empty barcode
   and customize bar width for clear postal barcodes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

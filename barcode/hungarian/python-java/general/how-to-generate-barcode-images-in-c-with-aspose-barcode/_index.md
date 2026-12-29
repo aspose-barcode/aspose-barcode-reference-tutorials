@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Hogyan generáljunk gyorsan vonalkódot C#-ban. Tanulja meg, hogyan hozzon
   létre üres vonalkódot, és testreszabja a vonalszélességet a tiszta postai vonalkódokhoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

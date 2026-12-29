@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Maak een omnidirectionele barcode‑afbeelding met Aspose.BarCode. Leer
   hoe u een barcode genereert met Aspose, de beeldverhouding aanpast en PNG‑bestanden
   opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

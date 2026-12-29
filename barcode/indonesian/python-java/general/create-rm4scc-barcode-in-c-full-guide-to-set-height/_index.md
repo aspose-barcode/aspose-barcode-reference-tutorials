@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Buat kode batang RM4SCC dalam C# dengan cepat; pelajari cara mengatur
   tinggi kode batang dan juga menghasilkan kode batang Planet dengan dimensi khusus.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

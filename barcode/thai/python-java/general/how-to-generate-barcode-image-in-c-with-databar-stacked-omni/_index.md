@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: เรียนรู้วิธีสร้างภาพบาร์โค้ดใน C# ด้วยรูปแบบ DataBar Stacked Omni‑Directional
   คู่มือแบบขั้นตอนต่อขั้นตอนครอบคลุมการตั้งค่าอัตราส่วนภาพและการส่งออกเป็น PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

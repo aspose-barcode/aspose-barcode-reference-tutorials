@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Hướng dẫn barcode databar stacked omnidirectional bằng C#. Tìm hiểu cách
   tạo databar, thiết lập tỷ lệ khung hình và sử dụng trình tạo mã vạch C# để đạt kết
   quả hoàn hảo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: สร้างบาร์โค้ด RM4SCC ด้วย C# พร้อมตัวอย่างโค้ดเต็มและเรียนรู้วิธีสร้างบาร์โค้ด
   Planet ด้วยไลบรารีเดียวกัน รวมถึงตัวเลือกความสูงอัตโนมัติและความสูงคงที่
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: C#에서 Aspose.Barcode를 사용하여 바코드 이미지를 생성합니다. 바코드 PNG를 생성하고, 사용자 정의 바코드 크기를
   설정하며, 바코드 파일을 효율적으로 저장하는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

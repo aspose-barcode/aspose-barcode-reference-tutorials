@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: C#でバーコードPNGを作成し、DataBar画像のアスペクト比の変更方法を学びましょう。このコードとヒントが含まれた完全な例に従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

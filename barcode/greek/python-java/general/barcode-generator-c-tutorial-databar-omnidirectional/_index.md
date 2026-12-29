@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Μάθημα δημιουργίας barcode σε C# που δείχνει πώς να δημιουργήσετε DataBar
   Omnidirectional barcodes, να ορίσετε τη διάσταση X και να ρυθμίσετε το ύψος των
   γραμμών σε εικονοστοιχεία.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

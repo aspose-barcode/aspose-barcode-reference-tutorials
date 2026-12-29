@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Python ile çok yönlü databar oluşturun ve Aspose.BarCode kullanarak Python’da
   barkod resmi oluşturmayı öğrenin. Tam bir çözüm için adım adım rehberi izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

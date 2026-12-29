@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C# バーコードジェネレーターを使用して Planet バーコードの生成方法を学びましょう。ステップバイステップのガイドでは、空白バー、X
   軸寸法、PNG エクスポートについて解説します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

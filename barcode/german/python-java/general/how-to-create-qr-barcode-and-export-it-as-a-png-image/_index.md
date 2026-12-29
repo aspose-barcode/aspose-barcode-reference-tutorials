@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: QR‑Barcode in C# erstellen und als PNG‑Bild speichern. Erfahren Sie,
   wie Sie QR generieren, Micro‑QR generieren und ein QR‑Bild mit Aspose.BarCode erstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

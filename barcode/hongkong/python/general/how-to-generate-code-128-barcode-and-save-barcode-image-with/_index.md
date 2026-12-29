@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-23
 description: 學習如何使用 Aspose.BarCode 在 Python 中產生 Code 128 條碼並儲存條碼圖像 – 步驟說明指南。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

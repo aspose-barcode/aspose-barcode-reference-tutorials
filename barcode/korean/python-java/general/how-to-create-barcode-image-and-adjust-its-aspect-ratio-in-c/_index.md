@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: C#에서 바코드 이미지를 만드는 방법을 배우고 DataBar 스택형 전방향 바코드의 종횡비를 조정하는 방법을 알아보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

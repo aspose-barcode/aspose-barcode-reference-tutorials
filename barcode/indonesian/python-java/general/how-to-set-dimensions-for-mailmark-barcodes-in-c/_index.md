@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Pelajari cara mengatur dimensi untuk kode batang Mailmark di C# dan menyimpannya
   sebagai gambar PNG. Termasuk kode lengkap, penjelasan, dan tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

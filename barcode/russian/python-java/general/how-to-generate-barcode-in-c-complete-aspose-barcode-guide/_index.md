@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Как быстро генерировать штрих‑код с помощью Aspose.BarCode для C#. Узнайте,
   как создавать штрих‑коды в Aspose, настраивать соотношения сторон и сохранять PNG
   за считанные минуты.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

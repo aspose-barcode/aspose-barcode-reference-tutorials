@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Δημιουργήστε γρήγορα barcode με Python με ένα βήμα‑βήμα παράδειγμα δημιουργού
   barcode. Μάθετε πώς να δημιουργήσετε Databar Expanded Stacked χρησιμοποιώντας τη
   βιβλιοθήκη barcode της Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

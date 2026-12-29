@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Tạo hình ảnh mã vạch bưu chính trong C# nhanh chóng. Tìm hiểu cách tạo
   mã vạch Planet và mã vạch RM4SCC với các kiểu thanh có thể tùy chỉnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

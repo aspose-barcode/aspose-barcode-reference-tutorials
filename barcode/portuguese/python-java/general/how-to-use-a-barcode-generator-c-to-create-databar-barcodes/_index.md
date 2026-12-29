@@ -4,7 +4,7 @@ date: 2026-09-07
 description: tutorial de gerador de código de barras em C# que mostra como gerar arquivos
   PNG de códigos de barras e criar códigos de barras DataBar com linhas e colunas
   personalizáveis
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

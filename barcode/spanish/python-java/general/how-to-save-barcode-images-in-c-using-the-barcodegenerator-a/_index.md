@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Aprende a guardar imágenes de códigos de barras en C# con un ejemplo
   de generador de códigos de barras, ajustar la relación de aspecto y crear rápidamente
   códigos de barras DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Tạo hình ảnh mã vạch bằng trình tạo mã vạch C# và học cách tạo nhiều
   mã vạch với tỷ lệ khung tùy chỉnh trong vài phút.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

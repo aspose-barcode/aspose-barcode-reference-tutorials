@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: إنشاء صورة باركود في C# بسرعة باستخدام مثال مولد باركود C# يوضح كيفية
   ضبط الأبعاد وحفظ ملفات PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: C# barkod oluşturucu ile barkod resmi oluşturun ve dakikalar içinde özel
   en‑boy oranlarıyla birden fazla barkod üretmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

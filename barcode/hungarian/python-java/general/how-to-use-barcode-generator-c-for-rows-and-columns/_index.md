@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: A barcode generator C# útmutató bemutatja, hogyan kell beállítani a sorokat
   és az oszlopokat a Databar Expanded Stacked vonalkódok C#-ban történő létrehozásakor.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

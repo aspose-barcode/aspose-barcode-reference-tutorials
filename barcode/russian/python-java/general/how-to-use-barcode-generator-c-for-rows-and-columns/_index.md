@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Руководство по генератору штрих‑кодов на C# показывает, как задавать
   строки и столбцы при создании штрих‑кодов Databar Expanded Stacked в C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

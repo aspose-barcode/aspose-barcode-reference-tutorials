@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Vytvořte rychle obrázek čárového kódu v C#. Naučte se používat generátor
   čárových kódů v C#, jak nastavit velikost pixelu a jak změnit poměr stran pro DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

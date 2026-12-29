@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Generación ampliada de códigos de barras apilados Databar en C#. Aprende
   a generar la imagen del código de barras, y a establecer columnas y filas para los
   diseños DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

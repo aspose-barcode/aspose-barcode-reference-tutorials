@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Crear código de barras RM4SCC en C# con un ejemplo completo y aprender
   a generar código de barras Planet usando la misma biblioteca. Incluye opciones de
   altura automática y fija.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: C#で郵便バーコード画像を作成し、バーコードの高さの変更方法を学びましょう。フルコードとヒント付きのステップバイステップガイド。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,7 @@ description: Δημιουργήστε γραμμωτό κώδικα Databar Stac
   Ακολουθήστε αυτόν τον οδηγό βήμα‑βήμα για να ρυθμίσετε την αναλογία διαστάσεων,
   το XDimension και να εξάγετε PNG χρησιμοποιώντας έναν δημιουργό γραμμωτών κωδίκων
   σε Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

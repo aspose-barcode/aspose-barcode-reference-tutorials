@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Μάθετε πώς να αποθηκεύετε PNG χρησιμοποιώντας ένα παράδειγμα γεννήτριας
   barcode. Ρυθμίστε την αναλογία διαστάσεων, δημιουργήστε DataBar και εξάγετε την
   εικόνα του barcode βήμα‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

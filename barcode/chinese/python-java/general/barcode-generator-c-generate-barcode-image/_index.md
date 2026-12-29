@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: 条形码生成器 C# 教程展示了如何使用 Aspose.BarCode 生成条形码图像，设置列和行，并为 DataBar Expanded
   Stacked 保存 PNG 文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

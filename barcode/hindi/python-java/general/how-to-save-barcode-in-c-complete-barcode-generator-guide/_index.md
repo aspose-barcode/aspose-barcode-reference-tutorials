@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: C# में बारकोड को कैसे सहेजें, चरण‑दर‑चरण बारकोड जेनरेटर उदाहरण के साथ।
   प्लैनेट बारकोड बनाना सीखें, आयाम सेट करें, और PNG छवियों को निर्यात करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

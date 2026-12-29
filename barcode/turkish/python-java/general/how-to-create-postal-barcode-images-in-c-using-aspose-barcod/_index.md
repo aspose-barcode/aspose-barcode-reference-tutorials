@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Aspose.BarCode ile C#'ta posta barkod görüntüleri oluşturmayı öğrenin
   – Planet ve RM4SCC barkodları oluşturun, dolu çubukları kontrol edin ve PNG dosyalarını
   kaydedin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

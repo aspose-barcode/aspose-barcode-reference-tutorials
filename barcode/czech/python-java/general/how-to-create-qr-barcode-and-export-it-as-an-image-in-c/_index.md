@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Naučte se, jak vytvořit QR čárový kód, vygenerovat obrázek QR kódu a
   povolit ECI kódování v C#. Podrobný návod krok za krokem s kompletním zdrojovým
   kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

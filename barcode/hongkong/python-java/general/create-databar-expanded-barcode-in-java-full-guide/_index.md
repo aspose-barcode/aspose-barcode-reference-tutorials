@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: 使用 Aspose.BarCode 在 Java 中建立 DataBar Expanded 條碼。了解如何產生 DataBar、設定列數，並將條碼影像匯出為
   PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

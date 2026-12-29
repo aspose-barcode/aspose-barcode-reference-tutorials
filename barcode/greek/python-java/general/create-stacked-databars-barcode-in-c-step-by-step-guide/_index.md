@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Δημιουργήστε γρήγορα barcode stacked databars σε C#. Μάθετε να ορίζετε
   το XDimension, να ρυθμίζετε την αναλογία διαστάσεων και να εξάγετε εικόνες PNG με
   έναν δημιουργό barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

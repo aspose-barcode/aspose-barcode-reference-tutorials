@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: บทแนะนำการสร้างบาร์โค้ดที่สอนวิธีสร้างบาร์โค้ดเป็นไฟล์ PNG, ปรับขนาดบาร์โค้ด,
   และสร้างบาร์โค้ดแบบ Planet ด้วย Python พร้อมโค้ดทีละขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Gambar barcode PNG di C# – pelajari cara menghasilkan barcode pos, membuat
   barcode Planet, dan mengubah tinggi barcode dengan generator sederhana.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

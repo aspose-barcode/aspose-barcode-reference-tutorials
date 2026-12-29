@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: C#'ta barkod görüntüsü oluşturmayı öğrenin ve DataBar yığılmış omni‑yönlü
   barkodlar için en‑boy oranını nasıl ayarlayacağınızı keşfedin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

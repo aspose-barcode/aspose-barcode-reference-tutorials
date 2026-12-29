@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tanulja meg, hogyan generálhat postai vonalkódot C#-ban, és hogyan szabályozhatja
   a vonalmagasságot, az X-dimenziót és a képfájl formátumát a C# vonalkódgenerátor
   könyvtár segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

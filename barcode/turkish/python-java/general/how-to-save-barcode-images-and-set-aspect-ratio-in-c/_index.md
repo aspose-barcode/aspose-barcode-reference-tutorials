@@ -4,7 +4,7 @@ date: 2026-12-19
 description: C#'ta barkod görüntülerini nasıl kaydedeceğinizi ve DataBar Stacked Omnidirectional
   barkodları için en‑boy oranını nasıl ayarlayacağınızı eksiksiz, çalıştırılabilir
   bir örnekle öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

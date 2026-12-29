@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Przewodnik po obrazach kodów kreskowych PNG dla programistów C#. Dowiedz
   się, jak ustawić rozmiar piksela, stworzyć kod kreskowy planet oraz szybko generować
   obrazy kodów pocztowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

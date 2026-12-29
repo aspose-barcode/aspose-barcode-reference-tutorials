@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Utwórz plik PNG z kodem kreskowym w C# i dowiedz się, jak ustawić współczynnik
   proporcji 15 dla warstwowych kodów DataBar omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

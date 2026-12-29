@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Dowiedz się, jak zapisać PNG przy użyciu przykładu generatora kodów kreskowych.
   Dostosuj proporcje, wygeneruj DataBar i wyeksportuj obraz kodu kreskowego krok po
   kroku.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

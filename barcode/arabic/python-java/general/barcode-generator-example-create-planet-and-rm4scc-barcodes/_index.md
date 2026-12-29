@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: مثال على مولد الباركود يوضح كيفية إنشاء باركود Planet وكيفية ضبط ارتفاع
   الباركود باستخدام بايثون. اتبع الدليل خطوة بخطوة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

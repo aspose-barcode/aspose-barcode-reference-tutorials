@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Skapa 4‑kolumns databar-kodstreck i C# snabbt med Aspose.BarCode. Lär
   dig hur du konfigurerar kolumner, rader och sparar PNG‑bilder i den här kortfattade
   guiden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: C#でバーコード画像を作成し、高さ・幅・フォーマットを調整して、バーコードのPNGファイルを素早く生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

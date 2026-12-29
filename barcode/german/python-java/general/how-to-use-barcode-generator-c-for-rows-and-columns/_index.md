@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Der Barcode‑Generator C#‑Leitfaden zeigt, wie man beim Erstellen von
   Databar Expanded Stacked Barcodes in C# Zeilen und Spalten festlegt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

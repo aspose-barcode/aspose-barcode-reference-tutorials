@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Utwórz plik PNG z kodem kreskowym przy użyciu Aspose.Barcode w Pythonie.
   Dowiedz się, jak generować kod kreskowy z danych, ustawiać wymiary i zapisywać obraz
   kodu kreskowego w kilka minut.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

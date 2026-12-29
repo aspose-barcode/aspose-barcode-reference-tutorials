@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Aspose.Barcode kullanarak barkod resmi oluşturmayı, barkod boyutunu değiştirmeyi
   ve posta barkodu üretmeyi öğrenin. Barkod modül genişliği ayarlarını içerir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

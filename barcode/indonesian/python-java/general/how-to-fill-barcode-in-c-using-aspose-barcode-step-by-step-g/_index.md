@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Cara mengisi barcode di C# dengan Aspose.BarCode. Pelajari cara menghasilkan
   barcode Planet pos, membuat varian barcode kosong, dan menyesuaikan dimensi X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

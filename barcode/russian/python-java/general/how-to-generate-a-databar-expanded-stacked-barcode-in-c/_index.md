@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Создайте изображение штрих‑кода Databar Expanded Stacked в C# с помощью
   BarcodeGenerator. Следуйте этому пошаговому руководству, чтобы создавать изображения
   штрих‑кодов, настраивать строки и столбцы и экспортировать файлы PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

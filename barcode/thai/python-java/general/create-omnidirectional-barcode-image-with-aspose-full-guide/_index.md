@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: สร้างภาพบาร์โค้ดแบบหลายทิศทางโดยใช้ Aspose.BarCode เรียนรู้วิธีสร้างบาร์โค้ดด้วย
   Aspose ปรับอัตราส่วนภาพ และบันทึกเป็นไฟล์ PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

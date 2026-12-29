@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Dowiedz się, jak tworzyć wielokierunkowy kod kreskowy Databar w C# przy
   użyciu Aspose.BarCode. Dostosuj wymiar X, ustaw współczynnik proporcji i zapisz
   obrazy PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

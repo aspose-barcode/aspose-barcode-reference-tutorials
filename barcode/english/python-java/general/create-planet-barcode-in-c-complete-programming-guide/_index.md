@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: Create planet barcode in C# and learn how to set barcode dimensions for
   perfect sizing. Step‑by‑step code example with filled and empty bars.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

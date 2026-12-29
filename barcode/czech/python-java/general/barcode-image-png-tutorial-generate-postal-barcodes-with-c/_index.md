@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Průvodce obrázkem čárového kódu PNG pro vývojáře C#. Naučte se, jak nastavit
   velikost pixelu, vytvořit planetární čárový kód a rychle generovat obrázky poštovních
   čárových kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

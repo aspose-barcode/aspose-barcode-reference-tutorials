@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: databar 扩展堆叠条码指南 – 了解如何生成条码、设置尺寸、创建 databar 条码，并在几步内配置条码大小。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

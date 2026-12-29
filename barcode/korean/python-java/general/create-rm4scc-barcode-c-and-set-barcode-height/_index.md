@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-25
 description: 단계별 코드로 C#에서 RM4SCC 바코드를 생성하고, 정확한 크기를 위해 바코드 높이를 설정하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

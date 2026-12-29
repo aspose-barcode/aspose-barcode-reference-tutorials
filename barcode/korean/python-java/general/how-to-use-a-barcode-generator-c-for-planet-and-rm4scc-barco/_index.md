@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C# 바코드 생성기로 바코드 높이를 설정하고 Planet 바코드 이미지를 생성하는 방법을 배워보세요. 전체 코드를 포함한 단계별
   완전 가이드.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

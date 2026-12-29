@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: 바코드 생성기 C# 튜토리얼로, 바코드 이미지를 생성하고, 열과 행을 설정하며, 몇 줄의 코드만으로 Databar 바코드를
   만드는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

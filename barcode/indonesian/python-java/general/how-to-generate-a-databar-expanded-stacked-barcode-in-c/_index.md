@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Hasilkan gambar barcode databar expanded stacked di C# menggunakan BarcodeGenerator.
   Ikuti panduan langkah demi langkah ini untuk membuat gambar barcode, menyesuaikan
   baris dan kolom, serta mengekspor file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

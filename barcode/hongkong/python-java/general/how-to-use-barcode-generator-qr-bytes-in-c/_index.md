@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Barcode Generator QR Bytes 教學示範如何使用 Aspose.BarCode 於 C# 中編碼原始位元組資料，並自訂
   QR Code 大小。一步一步學習。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

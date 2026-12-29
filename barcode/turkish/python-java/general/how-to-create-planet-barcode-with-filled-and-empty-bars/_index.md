@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: C#'ta dolu ve boş çubukları olan gezegen barkodu oluşturma – Aspose.Barcode
   ile adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

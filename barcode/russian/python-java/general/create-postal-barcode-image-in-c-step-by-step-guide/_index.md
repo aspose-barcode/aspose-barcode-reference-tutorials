@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Создайте изображение почтового штрихкода на C# быстро. Узнайте, как генерировать
   почтовый штрихкод, задавать размеры штрихкода и создавать штрихкод Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Tanulja meg, hogyan hozhat létre vonalkód képet C#-ban, és fedezze fel,
   hogyan állíthatja be a képarányt a DataBar rétegezett omni‑directional vonalkódokhoz.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

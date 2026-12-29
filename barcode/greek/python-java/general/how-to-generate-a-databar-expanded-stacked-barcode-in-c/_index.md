@@ -5,7 +5,7 @@ description: Δημιουργήστε μια εικόνα barcode τύπου dat
   χρησιμοποιώντας το BarcodeGenerator. Ακολουθήστε αυτόν τον οδηγό βήμα‑βήμα για να
   δημιουργήσετε εικόνες barcode, να προσαρμόσετε γραμμές και στήλες και να εξάγετε
   αρχεία PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

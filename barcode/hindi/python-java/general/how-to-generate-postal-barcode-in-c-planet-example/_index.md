@@ -4,7 +4,7 @@ date: 2026-10-28
 description: C# में Planet फ़ॉर्मेट का उपयोग करके पोस्टल बारकोड जेनरेट करें। यह Planet
   बारकोड उदाहरण दिखाता है कि बारकोड की चौड़ाई कैसे सेट करें और भरे हुए तथा खाली बार
   दोनों को कैसे सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

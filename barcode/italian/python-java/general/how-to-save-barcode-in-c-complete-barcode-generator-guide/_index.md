@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Come salvare un codice a barre in C# con un esempio passo‑passo di generatore
   di codici a barre. Impara a generare codici a barre Planet, impostare le dimensioni
   e esportare immagini PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

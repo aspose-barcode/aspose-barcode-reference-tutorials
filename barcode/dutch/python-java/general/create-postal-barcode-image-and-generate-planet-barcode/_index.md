@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Maak snel een postbarcode‑afbeelding in C#. Leer hoe je planet‑barcode
   en RM4SCC‑barcode kunt genereren met aanpasbare balkstijlen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

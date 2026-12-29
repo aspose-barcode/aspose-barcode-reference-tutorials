@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: C# barkod oluşturucusunda sütun ve satırları nasıl ayarlayarak DataBar
   barkodları oluşturacağınızı öğrenin. Tam kodlu adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

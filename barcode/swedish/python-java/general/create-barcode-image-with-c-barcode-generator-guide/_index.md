@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Skapa streckkodsbilder med en C#‑streckkodsgenerator och lär dig att
   generera flera streckkoder med anpassade bildförhållanden på några minuter.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

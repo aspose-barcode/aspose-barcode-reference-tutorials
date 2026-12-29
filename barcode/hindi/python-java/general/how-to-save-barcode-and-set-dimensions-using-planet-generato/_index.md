@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: सीखें कि कैसे बारकोड को सहेजें और कैसे आयाम सेट करें जब आप एक साधारण
   पायथन जेनरेटर के साथ प्लैनेट बारकोड बनाते हैं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

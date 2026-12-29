@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: C#-barcodegeneratorhandledning visar hur man genererar DataBar Expanded
   Stacked-streckkoder, anpassar streckkodens storlek och konfigurerar rader och kolumner.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-14
 description: Samouczek generatora kodów kreskowych w C#, który pokazuje, jak tworzyć
   kody DataBar Omnidirectional, ustawiać wymiar X oraz regulować wysokość kreski w
   pikselach.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

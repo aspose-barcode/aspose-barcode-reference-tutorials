@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Узнайте, как создать штрих‑код RM4SCC и сгенерировать штрих‑код Planet
   с автоматической или фиксированной высотой, используя Aspose.BarCode для .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

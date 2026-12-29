@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Exemplo de gerador de código de barras em C# mostrando como definir colunas,
   como definir linhas e exportar a imagem do código de barras rapidamente. Siga este
   guia passo a passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

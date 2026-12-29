@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Erstelle schnell Barcodes in Python mit einem Schritt‑für‑Schritt‑Beispiel
   für einen Barcode‑Generator. Lerne, wie man Databar Expanded Stacked mit der Python‑Barcode‑Bibliothek
   erzeugt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Barcode generator C# チュートリアルでは、Aspose.BarCode を使用してバーコード画像を生成し、列と行を設定し、DataBar
   Expanded Stacked 用の PNG ファイルを保存する方法を示します。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

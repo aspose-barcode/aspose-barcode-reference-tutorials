@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutorial generator barcode yang menunjukkan cara menyesuaikan tampilan
   barcode dan mengekspor gambar barcode. Pelajari cara menghasilkan barcode dari teks
   dengan Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

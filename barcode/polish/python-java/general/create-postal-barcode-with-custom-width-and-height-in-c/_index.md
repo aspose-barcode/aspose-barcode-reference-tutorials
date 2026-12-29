@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Utwórz kod kreskowy pocztowy w C# i dowiedz się, jak ustawić szerokość
   oraz zmienić wysokość kodu kreskowego, aby uzyskać idealne skanowanie.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

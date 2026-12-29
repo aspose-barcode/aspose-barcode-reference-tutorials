@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Pelajari cara menampilkan info dari pustaka barcode, termasuk nama produk,
   versi, versi assembly, dan tanggal rilis. Panduan singkat untuk pengembang Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

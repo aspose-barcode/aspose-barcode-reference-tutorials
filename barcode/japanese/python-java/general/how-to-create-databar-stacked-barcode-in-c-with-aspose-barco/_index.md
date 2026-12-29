@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-13
 description: Aspose.Barcode を使用して C# でデータバー スタック型バーコードを素早く作成し、列・行の設定方法と画像の保存方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

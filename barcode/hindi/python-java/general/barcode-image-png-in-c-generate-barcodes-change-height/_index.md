@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: C# में बारकोड इमेज PNG – पोस्टल बारकोड बनाना, प्लैनेट बारकोड बनाना, और
   एक सरल जेनरेटर से बारकोड की ऊँचाई बदलना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

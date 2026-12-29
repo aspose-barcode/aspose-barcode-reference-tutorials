@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Vytvořte planetární čárový kód v C# s plnými i prázdnými pruhy – krok
   za krokem průvodce s využitím Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

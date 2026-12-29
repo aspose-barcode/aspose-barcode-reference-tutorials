@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Δημιουργήστε γρήγορα εικόνα ταχυδρομικού barcode σε C#. Μάθετε πώς να
   δημιουργείτε barcode τύπου planet και RM4SCC με προσαρμόσιμα στυλ γραμμών.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: เรียนรู้วิธีสร้างภาพ QR code และส่งออกเป็น PNG ใน C# คู่มือนี้ยังแสดงวิธีกำหนดค่าการตั้งค่า
   QR barcode ด้วย
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Создайте 4‑колоночный датабар‑код в C# быстро с Aspose.BarCode. Узнайте,
   как настроить столбцы, строки и сохранить PNG‑изображения в этом кратком руководстве.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

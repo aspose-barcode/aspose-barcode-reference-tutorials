@@ -4,7 +4,7 @@ date: 2026-09-19
 description: vonalkód-generátor példa, amely bemutatja, hogyan változtatható a magasság,
   hogyan hozható létre DataBar Omni‑Directional, és hogyan állíthatók be a vonalkód
   méretei C# képkimenethez
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

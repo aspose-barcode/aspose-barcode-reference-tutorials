@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-24
 description: 创建邮政条形码图像，并学习如何在 C# 中更改条形码高度。一步一步的指南，附完整代码和技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Comment générer rapidement un code‑barres en C#. Apprenez à créer un
   code‑barres vide et à personnaliser la largeur des barres pour des codes‑barres
   postaux clairs.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

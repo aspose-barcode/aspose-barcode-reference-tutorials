@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Impara a generare codici a barre con Aspose grazie a una guida passo‑passo
   per personalizzare le dimensioni del codice a barre, impostare la larghezza del
   modulo e regolare le dimensioni per risultati perfetti.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: Aspose.BarCode を使用して C# でバーコードを作成する方法を学びましょう。このステップバイステップガイドにはバーコードジェネレータの例が含まれており、バーの高さの調整方法も示しています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

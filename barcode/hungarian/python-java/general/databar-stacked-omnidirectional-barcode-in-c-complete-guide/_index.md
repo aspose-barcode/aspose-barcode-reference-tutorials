@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Databar stacked omnidirectional vonalkód C#-os oktató. Tanulja meg, hogyan
   generáljon databar kódot, állítsa be a képarányt, és használjon C#-os vonalkód-generátort
   a tökéletes eredményekért.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

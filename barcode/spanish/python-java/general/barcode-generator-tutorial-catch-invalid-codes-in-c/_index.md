@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutorial del generador de códigos de barras que muestra cómo generar
   una imagen de código de barras, validar la entrada y capturar excepciones de códigos
   de barras inválidos en C# con Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

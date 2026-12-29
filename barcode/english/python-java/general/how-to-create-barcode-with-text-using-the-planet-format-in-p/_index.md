@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Learn how to create barcode with text and generate planet barcode in
   Python—step‑by‑step guide for high‑resolution PNG output.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

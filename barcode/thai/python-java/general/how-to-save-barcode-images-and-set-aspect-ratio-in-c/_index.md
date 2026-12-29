@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: เรียนรู้วิธีบันทึกภาพบาร์โค้ดใน C# และวิธีตั้งอัตราส่วนภาพสำหรับบาร์โค้ด
   DataBar Stacked Omnidirectional พร้อมตัวอย่างที่สมบูรณ์และสามารถรันได้
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

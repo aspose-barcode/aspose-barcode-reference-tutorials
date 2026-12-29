@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Learn how to save barcode images in C# using Barcode Generator, covering
   planetary and RM4SCC postal barcodes and common options.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

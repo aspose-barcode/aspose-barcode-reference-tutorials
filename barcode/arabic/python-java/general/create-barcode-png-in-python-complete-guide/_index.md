@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: أنشئ صورة باركود بصيغة PNG بسرعة باستخدام بايثون. تعلّم كيفية إنشاء داتابار،
   وضبط ارتفاع الباركود، وتغيير إعدادات الباركود باستخدام بيانات عينة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

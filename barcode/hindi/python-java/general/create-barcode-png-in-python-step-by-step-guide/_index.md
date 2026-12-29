@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: इस गाइड के साथ जल्दी से बारकोड PNG बनाएं। Aspose.BarCode का उपयोग करके
   बारकोड इमेज बनाना सीखें और प्लैनेट बारकोड जेनरेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

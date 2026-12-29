@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: สร้างภาพบาร์โค้ดใน C# และเรียนรู้วิธีปรับความสูงโดยใช้ BarcodeGenerator
   API คู่มือแบบขั้นตอนต่อขั้นตอนสำหรับการกำหนดความสูงบาร์โค้ดแบบกำหนดเองและการเปลี่ยนความสูงของบาร์.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

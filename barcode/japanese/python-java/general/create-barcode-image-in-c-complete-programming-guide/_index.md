@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-09
 description: C#でバーコード画像を作成するステップバイステップガイドです。バーコードの生成方法、バーコードの高さ（ピクセル）の調整、そして複数のバーコードを効率的に作成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

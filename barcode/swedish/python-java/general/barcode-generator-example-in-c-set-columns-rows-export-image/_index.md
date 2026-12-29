@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Barcode‑generatorexempel i C# som visar hur man ställer in kolumner,
   hur man ställer in rader och snabbt exporterar streckkodsbilden. Följ den här steg‑för‑steg‑guiden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

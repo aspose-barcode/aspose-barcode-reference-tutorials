@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Lär dig hur du sparar streckkodsbilder i C# och hur du ställer in aspektförhållandet
   för DataBar Stacked Omnidirectional‑streckkoder med ett komplett, körbart exempel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

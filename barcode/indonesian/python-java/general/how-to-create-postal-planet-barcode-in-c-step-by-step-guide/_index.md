@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Pelajari cara membuat gambar kode batang Postal Planet di C# dengan bar
   terisi dan kosong. Ikuti contoh lengkap ini menggunakan BarcodeGenerator dan pengaturan
   dimensi X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

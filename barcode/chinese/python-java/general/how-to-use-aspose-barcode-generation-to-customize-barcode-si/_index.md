@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-17
 description: 通过一步步指南学习 Aspose 条码生成，定制条码尺寸、设置模块宽度，并调整条码尺寸，以实现完美效果。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

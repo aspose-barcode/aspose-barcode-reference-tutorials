@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: ตัวอย่างเครื่องสร้างบาร์โค้ดที่แสดงวิธีการสร้างบาร์โค้ดด้วยขนาดพิกเซลที่แม่นยำ
   เรียนรู้การตั้งค่าความกว้างของโมดูล ความสูงของบาร์ และสร้างบาร์โค้ด Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

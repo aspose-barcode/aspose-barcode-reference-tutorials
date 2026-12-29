@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C# barkod oluşturucu ile barkod yüksekliğini nasıl ayarlayacağınızı öğrenin
   ve Planet barkod görüntüleri oluşturun. Tam kodlu adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

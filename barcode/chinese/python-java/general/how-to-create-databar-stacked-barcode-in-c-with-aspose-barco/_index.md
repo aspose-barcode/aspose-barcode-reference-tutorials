@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-13
 description: 使用 Aspose.Barcode 在 C# 中快速创建 DataBar 堆叠条码——学习设置列、行并保存图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

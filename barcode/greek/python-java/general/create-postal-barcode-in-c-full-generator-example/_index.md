@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Δημιουργήστε ταχυδρομικό barcode σε C# γρήγορα. Αυτό το παράδειγμα δημιουργού
   barcode δείχνει πώς να εξάγετε το barcode σε μορφή PNG για τα barcode Planet και
   RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

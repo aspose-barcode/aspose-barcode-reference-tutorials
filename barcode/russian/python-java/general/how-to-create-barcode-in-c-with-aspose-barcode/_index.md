@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Узнайте, как создавать штрихкоды в C# с помощью Aspose.BarCode. Это пошаговое
   руководство включает пример генератора штрихкодов и показывает, как настроить высоту
   полос.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: बारकोड जेनरेटर C# ट्यूटोरियल जो दिखाता है कि DataBar Omnidirectional
   बारकोड कैसे बनाएं, X‑डायमेंशन सेट करें, और पिक्सेल में बार की ऊँचाई समायोजित करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

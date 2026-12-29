@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: 學習如何在 Python 中產生條碼、設定欄位、設定列，並使用條碼產生器儲存圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

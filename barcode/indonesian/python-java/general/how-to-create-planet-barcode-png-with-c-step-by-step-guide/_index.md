@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Buat barcode planet PNG dalam C# dengan cepat. Pelajari cara menghasilkan
   gambar barcode planet menggunakan Aspose.BarCode dengan bar terisi dan kosong.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

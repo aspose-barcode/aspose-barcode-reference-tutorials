@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Hướng dẫn tạo mã vạch C# cho thấy cách tạo mã vạch Planet với Aspose.BarCode,
   thiết lập kích thước X và lưu dưới dạng ảnh PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

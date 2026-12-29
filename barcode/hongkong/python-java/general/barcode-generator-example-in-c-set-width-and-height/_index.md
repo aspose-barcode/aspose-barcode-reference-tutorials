@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-03
 description: C# 條碼產生器範例，示範如何設定寬度、調整高度以及產生條碼圖像。請依照步驟說明操作。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

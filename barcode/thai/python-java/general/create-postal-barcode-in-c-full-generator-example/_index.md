@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: สร้างบาร์โค้ดไปรษณีย์ใน C# อย่างรวดเร็ว ตัวอย่างเครื่องสร้างบาร์โค้ดนี้แสดงวิธีส่งออกบาร์โค้ดเป็นรูปแบบ
   PNG สำหรับบาร์โค้ด Planet และ RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

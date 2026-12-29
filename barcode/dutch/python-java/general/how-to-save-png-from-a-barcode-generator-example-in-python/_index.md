@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Leer hoe je PNG kunt opslaan met een barcodegenerator‑voorbeeld. Pas
   de aspectverhouding aan, genereer DataBar en exporteer de barcode‑afbeelding stap
   voor stap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

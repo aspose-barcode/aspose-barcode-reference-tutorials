@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Mã hoá các ký tự không phải ASCII trong mã QR và lưu hình ảnh mã QR bằng
   một trình xây dựng Python đơn giản. Thực hiện theo hướng dẫn từng bước sử dụng ExtCodetextBuilder
   và BarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

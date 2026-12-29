@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Learn how to generate postal barcode in C# using Aspere.BarCode. This
   step‑by‑step guide shows how to generate barcode for Planet and RM4SCC formats.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

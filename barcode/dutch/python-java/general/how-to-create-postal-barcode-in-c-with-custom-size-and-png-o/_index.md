@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Leer hoe je een postbarcode maakt in C# met een barcodegenerator, de
   grootte aanpast en het resultaat opslaat als PNG-afbeelding.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

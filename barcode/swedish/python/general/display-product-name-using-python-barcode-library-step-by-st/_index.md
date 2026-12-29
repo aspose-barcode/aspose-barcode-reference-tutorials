@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Visa produktnamn och lär dig hur du hämtar versionen, skriver ut versionsnumret
   och visar releasedatum med Pythons streckkodsbibliotek på några minuter.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

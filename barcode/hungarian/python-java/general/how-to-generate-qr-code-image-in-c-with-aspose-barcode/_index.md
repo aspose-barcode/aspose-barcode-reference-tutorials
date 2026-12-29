@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Tanulja meg, hogyan generáljon QR‑kód képet, és exportálja PNG‑ként C#‑ban.
   Ez az útmutató azt is bemutatja, hogyan konfigurálhatja a QR vonalkód beállításait.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

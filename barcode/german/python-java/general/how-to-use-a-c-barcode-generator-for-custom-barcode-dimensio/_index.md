@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Erfahren Sie, wie ein C#‑Barcode‑Generator die Barcode‑Größe ändern,
   die Abmessungen anpassen und mehrere Zeilen in einem DataBar Expanded Stacked‑Barcode
   erzeugen kann.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

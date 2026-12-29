@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: 바코드 생성기를 사용하여 C#에서 바코드 이미지를 생성하고, 바코드 픽셀 크기를 제어하며 맞춤 바코드 치수를 위해 바코드 높이를
   조정합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

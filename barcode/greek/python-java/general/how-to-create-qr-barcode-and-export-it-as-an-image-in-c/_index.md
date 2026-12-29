@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Μάθετε πώς να δημιουργείτε QR barcode, να δημιουργείτε εικόνα QR code
   και να ενεργοποιείτε την κωδικοποίηση ECI σε C#. Οδηγός βήμα‑προς‑βήμα με πλήρες
   κώδικα πηγής.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

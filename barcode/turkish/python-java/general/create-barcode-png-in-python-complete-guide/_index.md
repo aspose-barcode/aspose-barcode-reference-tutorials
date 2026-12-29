@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Python ile barkod PNG'si hızlıca oluşturun. Databar oluşturmayı, barkod
   yüksekliğini ayarlamayı ve örnek veri kullanarak barkod ayarlarını değiştirmeyi
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

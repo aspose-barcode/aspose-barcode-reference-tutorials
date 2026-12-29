@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Aspose.BarCode를 사용하여 C#에서 바코드를 채우는 방법. 우편용 Planet 바코드 생성, 빈 바코드 변형 만들기,
   X‑dimension 맞춤 설정을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Hướng dẫn mã vạch Databar mở rộng xếp chồng – tìm hiểu cách tạo mã vạch,
   đặt kích thước, tạo mã vạch Databar và cấu hình kích thước mã vạch trong vài bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

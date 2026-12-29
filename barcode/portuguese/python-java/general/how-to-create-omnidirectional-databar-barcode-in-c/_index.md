@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Aprenda a criar códigos de barras Databar omnidirecionais em C# com Aspose.BarCode.
   Ajuste a dimensão X, defina a proporção e salve imagens PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

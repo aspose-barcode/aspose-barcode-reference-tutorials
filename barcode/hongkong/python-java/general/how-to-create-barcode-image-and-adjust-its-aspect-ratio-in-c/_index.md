@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-08
 description: 學習如何在 C# 中建立條碼圖像，並了解如何調整 DataBar 堆疊全方向條碼的長寬比。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

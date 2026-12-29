@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Apprenez à créer une image de code‑barres en C# et découvrez comment
   ajuster le rapport d’aspect des codes‑barres DataBar empilés omnidirectionnels.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

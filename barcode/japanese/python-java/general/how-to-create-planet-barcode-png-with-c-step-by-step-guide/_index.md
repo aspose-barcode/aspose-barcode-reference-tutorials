@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: C#で素早くプラネットバーコードPNGを作成する。Aspose.BarCodeを使用し、塗りつぶしバーと空白バーでプラネットバーコード画像を生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: How to resize barcode in C# using Aspose.BarCode. Learn to generate barcode
   C# code, customize size, and export barcode image efficiently.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

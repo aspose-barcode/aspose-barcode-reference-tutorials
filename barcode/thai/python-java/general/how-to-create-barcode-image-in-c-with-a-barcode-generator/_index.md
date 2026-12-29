@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: สร้างภาพบาร์โค้ดใน C# ด้วยตัวสร้างบาร์โค้ด ควบคุมขนาดพิกเซลของบาร์โค้ดและปรับความสูงของบาร์โค้ดเพื่อกำหนดมิติที่ต้องการ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

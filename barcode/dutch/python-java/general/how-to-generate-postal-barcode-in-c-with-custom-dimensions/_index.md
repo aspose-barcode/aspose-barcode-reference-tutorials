@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Leer hoe u een postbarcode genereert in C# en de balkhoogte, X-dimensie
   en afbeeldingsformaat kunt regelen met de barcode‑generator C#‑bibliotheek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

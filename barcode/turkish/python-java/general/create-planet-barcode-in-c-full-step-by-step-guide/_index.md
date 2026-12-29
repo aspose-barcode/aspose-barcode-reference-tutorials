@@ -4,7 +4,7 @@ date: 2026-07-18
 description: C# ile Planet barkodunu hızlıca oluşturun. Dolu ve boş çubukları nasıl
   oluşturacağınızı, X‑boyutunu nasıl ayarlayacağınızı ve PNG görüntülerini nasıl kaydedeceğinizi
   öğrenin – hepsi tek bir öğreticide.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

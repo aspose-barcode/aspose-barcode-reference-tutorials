@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Aspose.BarCode를 사용하여 Java에서 확장형 데이터바 바코드를 생성합니다. 데이터바를 생성하고 행을 설정하며 바코드
   이미지를 PNG로 내보내는 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

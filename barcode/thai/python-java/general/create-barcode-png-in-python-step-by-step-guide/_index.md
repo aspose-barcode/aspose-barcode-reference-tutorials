@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: สร้างไฟล์ PNG ของบาร์โค้ดอย่างรวดเร็วด้วยคู่มือนี้ เรียนรู้วิธีสร้างภาพบาร์โค้ดโดยใช้
   Aspose.BarCode และสร้างบาร์โค้ดแบบ Planet
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

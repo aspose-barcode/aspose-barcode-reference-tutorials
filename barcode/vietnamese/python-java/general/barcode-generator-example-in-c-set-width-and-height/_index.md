@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Ví dụ trình tạo mã vạch bằng C# cho thấy cách đặt chiều rộng, cách thay
   đổi chiều cao và cách tạo hình ảnh mã vạch. Thực hiện theo các hướng dẫn từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

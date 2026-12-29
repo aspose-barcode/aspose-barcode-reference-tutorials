@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Cara menyimpan barcode di C# dengan contoh generator barcode langkah
   demi langkah. Pelajari cara menghasilkan barcode Planet, mengatur dimensi, dan mengekspor
   gambar PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

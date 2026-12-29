@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: บทเรียนการสร้างบาร์โค้ดที่แสดงวิธีการปรับแต่งลักษณะของบาร์โค้ดและส่งออกภาพบาร์โค้ด
   เรียนรู้การสร้างบาร์โค้ดจากข้อความด้วย Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

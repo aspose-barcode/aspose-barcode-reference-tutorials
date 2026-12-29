@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Узнайте, как создать почтовый штрих‑код в Python с помощью Aspose.BarCode.
   Этот пример генератора штрих‑кодов показывает, как генерировать штрих‑код и как
   сохранять его в формате PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

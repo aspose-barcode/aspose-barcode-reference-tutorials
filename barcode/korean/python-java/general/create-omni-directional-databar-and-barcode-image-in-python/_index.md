@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Python으로 전방향 데이터바를 생성하고 Aspose.BarCode를 사용하여 Python에서 바코드 이미지를 만드는 방법을
   배워보세요. 완전한 솔루션을 위한 단계별 가이드를 따라하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

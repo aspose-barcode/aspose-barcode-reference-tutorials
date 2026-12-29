@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Szybko utwórz kod pocztowy w C#. Ten przykład generatora kodów kreskowych
   pokazuje, jak wyeksportować kod kreskowy w formacie PNG dla kodów Planet i RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

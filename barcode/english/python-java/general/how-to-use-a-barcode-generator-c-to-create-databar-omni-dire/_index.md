@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: barcode generator C# tutorial shows how to generate barcode PNG files,
   create DataBar barcodes, and adjust barcode height in just a few steps.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

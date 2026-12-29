@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Tutoriel C# sur la génération de codes-barres montrant comment créer
   une image de code-barres, définir les colonnes, définir les lignes et créer un code-barres
   Databar en quelques lignes de code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

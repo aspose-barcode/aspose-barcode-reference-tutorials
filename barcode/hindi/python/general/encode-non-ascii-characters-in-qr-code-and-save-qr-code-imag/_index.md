@@ -4,7 +4,7 @@ date: 2026-09-10
 description: एक साधारण Python बिल्डर के साथ QR कोड में गैर‑ASCII अक्षरों को एन्कोड
   करें और QR कोड छवि को सहेजें। ExtCodetextBuilder और BarcodeGenerator का उपयोग करके
   चरण‑दर‑चरण मार्गदर्शिका का पालन करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

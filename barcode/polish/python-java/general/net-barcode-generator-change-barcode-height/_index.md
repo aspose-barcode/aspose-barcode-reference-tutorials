@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Dowiedz się, jak generować obrazy kodów kreskowych za pomocą generatora
   kodów kreskowych .NET i łatwo zmieniać wysokość kodu kreskowego dla symboli GS1‑Databar
   Omni‑Directional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

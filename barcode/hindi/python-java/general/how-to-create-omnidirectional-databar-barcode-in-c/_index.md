@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Aspose.BarCode के साथ C# में ओम्निडायरेक्शनल डेटाबार बारकोड बनाना सीखें।
   X‑डायमेंशन को समायोजित करें, अनुपात सेट करें, और PNG इमेजेस को सहेजें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

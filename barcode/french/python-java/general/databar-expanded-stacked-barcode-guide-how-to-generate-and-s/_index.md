@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Guide du code‑barres empilé étendu Databar – apprenez comment générer
   un code‑barres, définir les dimensions, créer un code‑barres Databar et configurer
   la taille du code‑barres en quelques étapes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

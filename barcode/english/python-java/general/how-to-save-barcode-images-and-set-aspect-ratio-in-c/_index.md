@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Learn how to save barcode images in C# and how to set aspect ratio for
   DataBar Stacked Omnidirectional barcodes with a complete, runnable example.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Python का उपयोग करके बारकोड जल्दी कैसे बनाएं। डेटा से बारकोड बनाना सीखें
   और एक ही लाइब्रेरी के साथ बारकोड इमेज निर्यात करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

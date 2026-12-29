@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: صورة الباركود بصيغة PNG في C# – تعلم كيفية إنشاء باركودات بريدية، وإنشاء
   باركود Planet، وتغيير ارتفاع الباركود باستخدام مولد بسيط.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

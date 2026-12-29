@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Tìm hiểu cách đặt chiều rộng, cách tạo các thanh trống và cách điền các
   thanh khi bạn tạo mã vạch Planet bằng Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

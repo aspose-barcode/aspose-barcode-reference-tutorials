@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Gyorsan készítsen barcode PNG-t C#-ban – egy lépésről lépésre útmutató,
   amely megmutatja, hogyan generáljon Planet vonalkódot, testre szabja a méretét,
   és elmenti a képet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

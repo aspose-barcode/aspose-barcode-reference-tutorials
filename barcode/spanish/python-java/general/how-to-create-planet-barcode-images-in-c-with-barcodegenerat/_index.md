@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Aprende a crear códigos de barras Planet en C# rápidamente. Esta guía
   cubre códigos de barras Planet rellenos y vacíos, configuraciones de dimensión X
   y exportación de imágenes.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

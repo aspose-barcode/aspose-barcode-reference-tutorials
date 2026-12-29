@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Barcode generator C# öğreticisi, Aspose.BarCode ile barkod görüntüsü
   oluşturmayı, sütun ve satırları ayarlamayı ve DataBar Expanded Stacked için PNG
   dosyalarını kaydetmeyi gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

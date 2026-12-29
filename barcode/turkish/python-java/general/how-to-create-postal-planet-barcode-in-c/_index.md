@@ -4,7 +4,7 @@ date: 2026-11-23
 description: C# ve Aspose.BarCode ile posta planet barkodu oluşturun. Planet barkodunu
   nasıl oluşturacağınızı, X‑boyutunu nasıl ayarlayacağınızı ve dolu ya da boş çubukları
   nasıl kaydedeceğinizi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

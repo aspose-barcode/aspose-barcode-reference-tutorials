@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Cara menghasilkan barcode dengan cepat dan mempelajari cara mengubah
   ukuran barcode saat mengekspor gambar barcode sebagai PNG menggunakan Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Aspose.BarCode kullanarak C#'ta barkod görüntüsü oluşturmayı, girişi
   doğrulamayı ve geçersiz barkod istisnalarını yakalamayı gösteren barkod oluşturucu
   öğreticisi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

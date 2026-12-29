@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: C#에서 바코드 PNG를 빠르게 만들기 – Planet 바코드를 생성하고, 크기를 맞춤 설정하며, 이미지를 저장하는 단계별
   가이드.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

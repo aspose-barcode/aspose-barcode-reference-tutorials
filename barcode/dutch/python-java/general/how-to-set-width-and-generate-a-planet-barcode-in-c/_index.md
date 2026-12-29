@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Leer hoe u de breedte instelt, hoe u lege staven maakt en hoe u staven
   vult wanneer u een Planet‑barcode genereert met Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

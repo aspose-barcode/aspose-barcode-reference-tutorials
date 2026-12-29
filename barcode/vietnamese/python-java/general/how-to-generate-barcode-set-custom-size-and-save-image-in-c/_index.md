@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Tìm hiểu cách tạo mã vạch trong C#, tùy chỉnh kích thước mã vạch và lưu
   hình ảnh mã vạch dưới dạng PNG bằng Aspose.BarCode. Hướng dẫn chi tiết từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Lär dig hur du skapar RM4SCC‑streckkod och genererar planet‑streckkod
   med automatisk eller fast höjd med Aspose.BarCode för .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

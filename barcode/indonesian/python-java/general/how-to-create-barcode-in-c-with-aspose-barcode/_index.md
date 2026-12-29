@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Pelajari cara membuat barcode di C# menggunakan Aspose.BarCode. Panduan
   langkah demi langkah ini mencakup contoh generator barcode dan menunjukkan cara
   menyesuaikan tinggi bar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

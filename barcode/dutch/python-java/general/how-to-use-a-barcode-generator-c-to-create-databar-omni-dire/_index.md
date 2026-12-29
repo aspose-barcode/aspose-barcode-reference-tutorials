@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Barcode-generator C#-tutorial laat zien hoe je barcode‑PNG‑bestanden
   genereert, DataBar‑barcodes maakt en de barcode‑hoogte aanpast in slechts een paar
   stappen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

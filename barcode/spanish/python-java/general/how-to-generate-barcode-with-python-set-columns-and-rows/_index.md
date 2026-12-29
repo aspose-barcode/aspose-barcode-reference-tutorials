@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Aprende a generar códigos de barras en Python, establecer columnas, establecer
   filas y guardar la imagen usando un generador de códigos de barras.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

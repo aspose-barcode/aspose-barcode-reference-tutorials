@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Gere uma imagem de código de barras databar expanded stacked em C# usando
   BarcodeGenerator. Siga este guia passo a passo para criar imagens de códigos de
   barras, personalizar linhas e colunas e exportar arquivos PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

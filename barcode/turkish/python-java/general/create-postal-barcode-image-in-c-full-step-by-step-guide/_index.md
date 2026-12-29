@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: C#'ta posta barkodu görüntüsü hızlıca oluşturun—posta barkodu nasıl oluşturulur,
   gezegen barkodu nasıl oluşturulur ve barkod yüksekliği nasıl ayarlanır öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

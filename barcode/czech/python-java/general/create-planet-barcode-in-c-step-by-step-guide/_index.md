@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Vytvořte planetový čárový kód v C# rychle – naučte se, jak generovat
   planetový čárový kód s vlastními nastaveními výšky pomocí Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

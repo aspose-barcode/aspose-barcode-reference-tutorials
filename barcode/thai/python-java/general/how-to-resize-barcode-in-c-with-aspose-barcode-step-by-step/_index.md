@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: วิธีปรับขนาดบาร์โค้ดใน C# ด้วย Aspose.BarCode. เรียนรู้การสร้างบาร์โค้ดด้วยโค้ด
   C#, ปรับขนาดตามต้องการ, และส่งออกภาพบาร์โค้ดอย่างมีประสิทธิภาพ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

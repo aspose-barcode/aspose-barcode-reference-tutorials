@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Tutorial de generador de códigos de barras que muestra cómo generar un
   PNG de código de barras, cambiar el tamaño del código de barras y crear un código
   de barras Planet en Python con código paso a paso.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

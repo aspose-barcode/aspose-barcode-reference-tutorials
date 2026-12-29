@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: C#'ta barkod PNG'si oluşturun ve yığılmış DataBar çok yönlü barkodlar
   için en‑boy oranını 15 olarak ayarlamayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

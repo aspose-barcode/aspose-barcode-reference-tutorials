@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Naučte se, jak v Pythonu generovat čárový kód, nastavit sloupce, nastavit
   řádky a uložit obrázek pomocí generátoru čárových kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

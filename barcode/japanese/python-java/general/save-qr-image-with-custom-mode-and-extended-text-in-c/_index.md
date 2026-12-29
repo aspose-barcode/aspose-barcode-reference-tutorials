@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: C#でQRモードを設定し、バーコードをカスタマイズし、UTF‑8テキストを使用した拡張QRコードを作成してQR画像を保存する。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

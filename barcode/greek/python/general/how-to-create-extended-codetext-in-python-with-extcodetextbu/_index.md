@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Μάθετε πώς να δημιουργείτε εκτεταμένο κείμενο κώδικα σε Python χρησιμοποιώντας
   το ExtCodetextBuilder. Περιλαμβάνει απλά και κωδικοποιημένα δεδομένα ECI, κώδικα
   βήμα‑προς‑βήμα και συμβουλές βέλτιστων πρακτικών.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

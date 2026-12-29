@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: تعلم كيفية ضبط ارتفاع الباركود باستخدام مولد باركود C# وإنشاء صور باركود
   Planet. دليل كامل خطوة بخطوة مع الكود الكامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

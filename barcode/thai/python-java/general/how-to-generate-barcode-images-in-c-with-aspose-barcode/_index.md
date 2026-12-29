@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-12
 description: วิธีสร้างบาร์โค้ดใน C# อย่างรวดเร็ว เรียนรู้การสร้างบาร์โค้ดว่างและปรับความกว้างของบาร์เพื่อให้บาร์โค้ดไปรษณีย์ชัดเจน
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

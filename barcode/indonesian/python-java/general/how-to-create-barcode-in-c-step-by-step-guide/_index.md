@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Cara membuat barcode di C# dengan tutorial generator barcode. Pelajari
   cara menghasilkan kode barcode C#, mengatur tinggi barcode khusus, dan mengubah
   tinggi barcode dengan mudah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

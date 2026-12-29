@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Создайте изображение штрихкода на Python с Aspose.BarCode за несколько
   строк — узнайте, как быстро генерировать штрихкоды с помощью Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

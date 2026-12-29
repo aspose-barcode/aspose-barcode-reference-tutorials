@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Crea rapidamente un codice a barre Databar impilato usando C#. Impara
   a impostare la dimensione X, regolare il rapporto d'aspetto e salvare le immagini
   PNG in questo tutorial completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

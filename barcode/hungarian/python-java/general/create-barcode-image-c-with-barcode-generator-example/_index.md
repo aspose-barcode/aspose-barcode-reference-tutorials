@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Készítsen gyorsan C#‑ban vonalkód képet egy C#‑os vonalkódgenerátor példával,
   amely megmutatja, hogyan állítsa be a méreteket és mentse PNG fájlokként.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

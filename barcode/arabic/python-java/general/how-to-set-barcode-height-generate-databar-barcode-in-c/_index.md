@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: كيفية ضبط ارتفاع الباركود وإنشاء باركود DataBar باستخدام C# و Aspose.BarCode.
   اتبع دليلًا خطوة بخطوة مع الكود الكامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

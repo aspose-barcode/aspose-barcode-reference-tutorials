@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: O guia do gerador de códigos de barras em C# mostra como definir linhas
   e como definir colunas ao criar códigos de barras Databar Expanded Stacked em C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

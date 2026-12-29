@@ -4,7 +4,7 @@ date: 2026-07-18
 description: बारकोड जेनरेटर का उदाहरण जो दिखाता है कि कैसे आयाम सेट करें और C# में
   DataBar Stacked Omni‑Directional बारकोड छवि उत्पन्न करें। बारकोड एन्कोड प्रकारों
   को जल्दी सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

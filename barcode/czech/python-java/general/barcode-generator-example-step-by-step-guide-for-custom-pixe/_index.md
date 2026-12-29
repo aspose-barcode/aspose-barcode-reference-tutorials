@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Příklad generátoru čárových kódů, který ukazuje, jak generovat čárový
   kód s přesnou velikostí pixelu. Naučte se nastavit šířku modulu, výšku čáry a vytvořit
   Planet čárové kódy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

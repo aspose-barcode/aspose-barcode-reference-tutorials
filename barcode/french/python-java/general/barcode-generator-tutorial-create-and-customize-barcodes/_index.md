@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutoriel du générateur de codes‑barres montrant comment personnaliser
   l’apparence des codes‑barres et exporter les images de codes‑barres. Apprenez à
   générer un code‑barres à partir du texte avec Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

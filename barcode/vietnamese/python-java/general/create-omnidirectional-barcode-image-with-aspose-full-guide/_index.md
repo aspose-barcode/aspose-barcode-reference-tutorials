@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Tạo hình ảnh mã vạch đa hướng bằng Aspose.BarCode. Tìm hiểu cách tạo
   mã vạch với Aspose, điều chỉnh tỷ lệ khung hình và lưu file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

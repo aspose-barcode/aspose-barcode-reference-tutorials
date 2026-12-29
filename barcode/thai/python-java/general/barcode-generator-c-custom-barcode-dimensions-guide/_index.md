@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: บทเรียนการสร้างบาร์โค้ดด้วย C# แสดงวิธีตั้งค่าขนาดบาร์โค้ดแบบกำหนดเอง
   ปรับความสูงพิกเซลของบาร์โค้ด และเปลี่ยนความสูงของภาพบาร์โค้ดอย่างรวดเร็ว.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

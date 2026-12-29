@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Pelajari cara membuat barcode planet di C# dengan cepat. Panduan ini
   mencakup barcode Planet yang terisi dan kosong, pengaturan dimensi X, serta ekspor
   gambar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

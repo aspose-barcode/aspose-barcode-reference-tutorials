@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: C#에서 바코드 높이를 빠르게 변경하는 방법. 바코드 생성기 C# 사용법을 배우고, 바코드 이미지를 PNG로 저장하며, 바코드
   높이를 단계별로 조정하세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

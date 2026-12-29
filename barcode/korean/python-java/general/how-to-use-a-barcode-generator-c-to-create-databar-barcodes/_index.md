@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: 바코드 생성기 C# 튜토리얼로, 바코드 PNG 파일을 생성하고 사용자 정의 가능한 행과 열을 가진 DataBar 바코드를 만드는
   방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-16
 description: 了解如何在 C# 中使用 BarcodeGenerator 设置条码列，并为 DataBar Expanded Stacked 条码设置条码行。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

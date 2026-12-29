@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Maak een barcode‑afbeelding in Python met Aspose.BarCode in een paar
   regels – leer hoe je snel een barcode genereert met Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

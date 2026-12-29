@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: 条形码生成器示例，展示如何更改高度、创建 DataBar Omni‑Directional 条码，以及调整 C# 图像输出的条码尺寸。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

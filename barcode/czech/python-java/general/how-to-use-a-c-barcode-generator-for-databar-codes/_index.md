@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Návod na generátor čárových kódů v C# ukazuje, jak pomocí knihovny Aspose.BarCode
   vytvářet obrázky čárových kódů s vlastním poměrem stran.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Genera codice a barre postale in C# usando il formato Planet. Questo
   esempio di codice a barre Planet mostra come impostare la larghezza del codice a
   barre e salvare sia le barre piene che quelle vuote.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: สร้างบาร์โค้ด DataBar แบบซ้อนใน C# อย่างรวดเร็ว เรียนรู้การตั้งค่ามิติ
   X ปรับอัตราส่วนภาพ และส่งออกไฟล์ PNG ด้วยเครื่องสร้าง DataBar Stacked Omnidirectional
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

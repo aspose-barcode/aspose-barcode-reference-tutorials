@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Maak een barcode‑afbeelding in C# met deze stapsgewijze handleiding.
   Leer hoe je een barcode genereert, de hoogte van de barcode in pixels aanpast en
   efficiënt meerdere barcodes maakt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

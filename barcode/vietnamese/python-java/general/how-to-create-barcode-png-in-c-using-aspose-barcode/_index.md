@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: Tạo mã vạch PNG trong C# nhanh chóng – hướng dẫn từng bước cách tạo mã
   vạch Planet, tùy chỉnh kích thước và lưu hình ảnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

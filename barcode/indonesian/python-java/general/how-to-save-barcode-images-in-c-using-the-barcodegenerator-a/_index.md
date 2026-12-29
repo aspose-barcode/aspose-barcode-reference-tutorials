@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Pelajari cara menyimpan gambar barcode di C# dengan contoh generator
   barcode, sesuaikan rasio aspek, dan buat barcode DataBar dengan cepat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

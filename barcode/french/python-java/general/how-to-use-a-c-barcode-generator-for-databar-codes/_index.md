@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Le tutoriel du générateur de codes-barres C# montre comment créer des
   images de codes-barres avec des rapports d’aspect personnalisés en utilisant la
   bibliothèque Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Apprenez à créer une image de code‑barres en C# et à ajuster sa hauteur,
   sa largeur et son format pour générer rapidement des fichiers PNG de code‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Jak nastavit sloupce pro čárový kód Databar Expanded Stacked a naučit
   se generovat obrázky čárových kódů, nastavit řádky a uložit soubor čárového kódu
   v C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

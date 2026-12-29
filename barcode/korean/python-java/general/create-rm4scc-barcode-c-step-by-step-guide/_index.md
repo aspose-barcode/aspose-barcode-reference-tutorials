@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: 전체 코드 예제를 포함한 C#에서 RM4SCC 바코드를 생성하고, 동일한 라이브러리를 사용하여 Planet 바코드를 생성하는
   방법을 배웁니다. 자동 및 고정 높이 옵션을 포함합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

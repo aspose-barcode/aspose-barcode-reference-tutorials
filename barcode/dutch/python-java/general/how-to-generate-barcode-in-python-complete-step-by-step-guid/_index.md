@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Hoe je snel een barcode genereert met Python. Leer een barcode te maken
   van gegevens en een barcode‑afbeelding te exporteren met één enkele bibliotheek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

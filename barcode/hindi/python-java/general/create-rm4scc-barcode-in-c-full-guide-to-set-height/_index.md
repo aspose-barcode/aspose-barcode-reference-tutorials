@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: C# में तेज़ी से RM4SCC बारकोड बनाएं; बारकोड की ऊँचाई सेट करना सीखें और
   कस्टम आयामों के साथ प्लैनेट बारकोड भी जनरेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

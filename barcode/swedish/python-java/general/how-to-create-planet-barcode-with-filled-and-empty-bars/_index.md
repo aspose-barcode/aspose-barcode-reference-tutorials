@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Skapa planetstreckkod i C# med både fyllda och tomma staplar – steg‑för‑steg‑guide
   med Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

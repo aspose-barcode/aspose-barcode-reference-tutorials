@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Szybko utwórz obraz kodu pocztowego w C#. Dowiedz się, jak generować
   kod pocztowy, ustawiać wymiary kodu i generować kod Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

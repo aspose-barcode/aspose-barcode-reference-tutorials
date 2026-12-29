@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Rychle vytvořte obrázek planetového čárového kódu pomocí C#. Naučte se,
   jak generovat poštovní čárový kód a jak uložit obrázek čárového kódu jako PNG pomocí
   Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

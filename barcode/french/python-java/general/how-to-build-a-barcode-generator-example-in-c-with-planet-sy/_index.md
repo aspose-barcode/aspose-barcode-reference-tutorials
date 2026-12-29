@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Exemple de générateur de code‑barres en C# qui vous montre comment générer
   un code‑barres Planet et créer une image de code‑barres en C#. Suivez ce guide étape
   par étape.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

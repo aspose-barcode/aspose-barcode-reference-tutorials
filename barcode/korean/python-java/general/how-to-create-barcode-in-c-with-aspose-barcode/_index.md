@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Aspose.BarCode를 사용하여 C#에서 바코드를 만드는 방법을 배웁니다. 이 단계별 가이드에는 바코드 생성기 예제가
   포함되어 있으며 바 높이를 조정하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

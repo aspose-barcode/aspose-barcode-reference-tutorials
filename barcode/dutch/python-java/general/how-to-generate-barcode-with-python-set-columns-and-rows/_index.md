@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Leer hoe je een barcode genereert in Python, kolommen instelt, rijen
   instelt en de afbeelding opslaat met een barcodegenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

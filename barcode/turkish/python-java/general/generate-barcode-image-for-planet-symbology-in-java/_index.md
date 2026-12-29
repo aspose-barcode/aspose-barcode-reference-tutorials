@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Java kullanarak Planet sembolojisi için barkod görüntüsü oluşturun. Özel
   barkod boyutları ve boş çubuklarla planet barkodu oluşturmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

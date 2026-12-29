@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: बारकोड जेनरेटर ट्यूटोरियल जो दिखाता है कि बारकोड PNG कैसे बनाएं, बारकोड
   का आकार बदलें, और पाइथन में चरण-दर-चरण कोड के साथ प्लैनेट बारकोड बनाएं।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

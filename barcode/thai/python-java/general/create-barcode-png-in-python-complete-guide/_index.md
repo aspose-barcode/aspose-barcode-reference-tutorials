@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: สร้างไฟล์ PNG ของบาร์โค้ดอย่างรวดเร็วด้วย Python. เรียนรู้วิธีสร้าง databar,
   ปรับความสูงของบาร์โค้ด, และเปลี่ยนการตั้งค่าบาร์โค้ดโดยใช้ข้อมูลตัวอย่าง.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

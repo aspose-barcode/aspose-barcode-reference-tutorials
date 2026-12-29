@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Pelajari pembuatan barcode Aspose dengan panduan langkah demi langkah
   untuk menyesuaikan ukuran barcode, mengatur lebar modul, dan menyesuaikan dimensi
   barcode demi hasil yang sempurna.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

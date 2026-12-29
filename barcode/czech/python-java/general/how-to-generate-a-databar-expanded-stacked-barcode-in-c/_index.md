@@ -5,7 +5,7 @@ description: Vygenerujte obrázek rozšířeného vrstveného databar čárovéh
   pomocí BarcodeGenerator. Postupujte podle tohoto krok‑za‑krokem průvodce, abyste
   vytvořili obrázky čárových kódů, přizpůsobili řádky a sloupce a exportovali soubory
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

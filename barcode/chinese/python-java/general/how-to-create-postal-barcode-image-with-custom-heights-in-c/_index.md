@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-26
 description: 学习如何在 C# 中创建邮政条形码图像。本指南向您展示如何生成 planet 条码并设置条形码高度，以实现自定义输出。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Создайте почтовый штрих‑код в C# с использованием формата Planet. Этот
   пример штрих‑кода Planet показывает, как задать ширину штрих‑кода и сохранить как
   заполненные, так и пустые полосы.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

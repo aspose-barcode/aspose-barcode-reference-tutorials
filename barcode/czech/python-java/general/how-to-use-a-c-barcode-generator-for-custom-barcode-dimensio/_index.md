@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Zjistěte, jak může generátor čárových kódů v C# měnit velikost čárového
   kódu, upravovat rozměry a generovat více řádků v rozšířeném vrstveném DataBar čárovém
   kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

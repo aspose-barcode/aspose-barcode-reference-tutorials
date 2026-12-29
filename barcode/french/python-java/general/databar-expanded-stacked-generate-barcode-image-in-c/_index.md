@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Génération de codes-barres empilés étendus Databar en C#. Apprenez à
   générer une image de code-barres, à définir les colonnes et les lignes pour les
   mises en page DataBar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

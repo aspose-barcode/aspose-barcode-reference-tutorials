@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 了解如何使用 C# 條碼產生器變更條碼大小、調整尺寸，並在 DataBar Expanded Stacked 條碼中產生多列。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

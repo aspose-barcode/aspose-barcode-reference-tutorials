@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Lưu hình ảnh QR trong C# bằng cách thiết lập chế độ QR, tùy chỉnh mã
   vạch và tạo mã QR mở rộng với văn bản UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

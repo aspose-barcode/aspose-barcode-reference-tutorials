@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-28
 description: 学习如何使用 ExtCodetextBuilder 在 Python 中创建扩展代码文本。包括普通和 ECI 编码的数据、一步一步的代码示例以及最佳实践技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

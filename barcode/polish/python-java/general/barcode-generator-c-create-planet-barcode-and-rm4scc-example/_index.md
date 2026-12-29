@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Samouczek generatora kodów kreskowych w C# pokazujący, jak utworzyć kod
   kreskowy Planet przy użyciu Aspose.BarCode, ustawić wymiar X i zapisać jako obrazy
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

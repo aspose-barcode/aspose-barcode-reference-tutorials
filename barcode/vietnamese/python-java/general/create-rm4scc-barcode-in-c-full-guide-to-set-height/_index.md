@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Tạo mã vạch RM4SCC trong C# nhanh chóng; học cách đặt chiều cao mã vạch
   và cũng tạo mã vạch Planet với kích thước tùy chỉnh.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: C#에서 데이터바 스택드 바코드를 빠르게 생성하세요. X 차원을 설정하고, 종횡비를 조정하며, DataBar Stacked
   Omnidirectional 생성기를 사용해 PNG 파일을 내보내는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: 텍스트가 포함된 바코드를 만드는 방법과 파이썬으로 플래닛 바코드를 생성하는 방법을 배워보세요—고해상도 PNG 출력을 위한 단계별
   가이드.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Erfahren Sie, wie Sie mit Aspose.BarCode in Python einen Code‑128‑Strichcode
   erzeugen und das Strichcode‑Bild speichern – Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

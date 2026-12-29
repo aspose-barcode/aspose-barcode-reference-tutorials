@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Ví dụ trình tạo mã vạch bằng C# cho thấy cách thiết lập cột, cách thiết
   lập hàng và xuất nhanh hình ảnh mã vạch. Hãy làm theo hướng dẫn từng bước này.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

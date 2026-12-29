@@ -3,7 +3,7 @@ category: general
 date: 2026-11-23
 description: Tạo mã vạch Planet bưu chính bằng C# với Aspose.BarCode. Tìm hiểu cách
   tạo mã vạch Planet, thiết lập kích thước X và lưu các thanh đã điền hoặc trống.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

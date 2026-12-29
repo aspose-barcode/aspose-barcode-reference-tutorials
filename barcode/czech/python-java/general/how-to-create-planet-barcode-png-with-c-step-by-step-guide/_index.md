@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Vytvořte PNG planetového čárového kódu v C# rychle. Naučte se, jak generovat
   obrázky planetových čárových kódů pomocí Aspose.BarCode s vyplněnými a prázdnými
   pruhy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

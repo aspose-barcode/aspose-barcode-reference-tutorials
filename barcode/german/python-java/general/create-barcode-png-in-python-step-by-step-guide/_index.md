@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Erstellen Sie schnell ein Barcode‑PNG mit dieser Anleitung. Erfahren
   Sie, wie Sie ein Barcode‑Bild mit Aspose.BarCode generieren und einen Planet‑Barcode
   erstellen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

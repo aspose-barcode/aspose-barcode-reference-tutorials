@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: إنشاء صورة باركود PNG باستخدام C# بسرعة – دليل خطوة بخطوة يوضح كيفية
   توليد باركود Planet، وتخصيص حجمه، وحفظ الصورة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

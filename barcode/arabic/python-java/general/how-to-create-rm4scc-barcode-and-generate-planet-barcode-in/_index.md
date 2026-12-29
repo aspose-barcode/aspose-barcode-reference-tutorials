@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: تعلم كيفية إنشاء رمز شريطي RM4SCC وتوليد رمز شريطي كوكبي بارتفاع تلقائي
   أو ثابت باستخدام Aspose.BarCode لـ .NET.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

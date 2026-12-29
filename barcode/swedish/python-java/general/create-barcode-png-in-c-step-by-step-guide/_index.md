@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Skapa streckkod‑PNG i C# och lär dig hur du ändrar bildförhållandet för
   DataBar‑bilder. Följ detta kompletta exempel med kod och tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

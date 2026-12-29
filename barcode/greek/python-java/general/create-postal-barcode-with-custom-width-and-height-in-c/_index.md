@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: Δημιουργήστε ταχυδρομικό barcode σε C# και μάθετε πώς να ορίσετε το πλάτος
   και να αλλάξετε το ύψος του barcode για τέλεια σάρωση.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

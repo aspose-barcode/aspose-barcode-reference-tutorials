@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: C#で郵便バーコードを迅速に作成します。このバーコードジェネレータの例では、Planet と RM4SCC バーコードを PNG 形式でエクスポートする方法を示しています。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

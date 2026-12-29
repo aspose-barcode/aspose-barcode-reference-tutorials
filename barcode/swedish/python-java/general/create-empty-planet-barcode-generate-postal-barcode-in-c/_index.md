@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Skapa en tom planetstreckkod med C# och lär dig hur du genererar poststreckkod
   med Aspose.BarCode. Steg‑för‑steg‑kod och tips ingår.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

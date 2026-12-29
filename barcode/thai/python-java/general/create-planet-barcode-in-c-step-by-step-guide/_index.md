@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: สร้างบาร์โค้ด Planet ด้วย C# อย่างรวดเร็ว—เรียนรู้วิธีสร้างบาร์โค้ด Planet
   พร้อมตั้งค่าความสูงแบบกำหนดเองโดยใช้ Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

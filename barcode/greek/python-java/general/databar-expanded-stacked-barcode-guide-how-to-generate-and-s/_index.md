@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Οδηγός για τον επεκταμένο στοίβαγμα κώδικα databar – μάθετε πώς να δημιουργήσετε
   κώδικα, να ορίσετε διαστάσεις, να δημιουργήσετε κώδικα databar και να ρυθμίσετε
   το μέγεθος του κώδικα σε λίγα βήματα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

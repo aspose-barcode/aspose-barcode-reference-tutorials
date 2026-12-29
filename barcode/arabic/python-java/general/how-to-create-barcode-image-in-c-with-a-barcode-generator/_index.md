@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: إنشاء صورة باركود في C# باستخدام مولد الباركود، والتحكم في حجم بكسل الباركود
   وضبط ارتفاعه لأبعاد باركود مخصصة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

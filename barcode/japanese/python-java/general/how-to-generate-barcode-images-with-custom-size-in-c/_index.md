@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: Aspose.BarCode を使用して、バーコードを素早く生成し、PNG 形式でエクスポートする際にバーコードのサイズを変更する方法。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

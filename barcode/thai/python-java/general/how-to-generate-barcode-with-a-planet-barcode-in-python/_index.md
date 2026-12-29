@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: เรียนรู้วิธีสร้างบาร์โค้ดใน Python โดยใช้สัญลักษณ์ Planet คู่มือขั้นตอนนี้ยังแสดงวิธีสร้างบาร์โค้ด
   Planet ที่มีแถบว่าง
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

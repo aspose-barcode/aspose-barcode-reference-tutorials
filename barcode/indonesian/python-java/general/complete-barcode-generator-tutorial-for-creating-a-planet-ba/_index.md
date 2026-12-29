@@ -4,7 +4,7 @@ date: 2026-10-24
 description: tutorial generator barcode yang menunjukkan cara membuat dan menghasilkan
   barcode Planet dengan bar kosong menggunakan Python. Ikuti petunjuk langkah demi
   langkah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

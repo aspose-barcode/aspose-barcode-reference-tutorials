@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Быстро создавайте PNG‑штрихкоды с помощью этого руководства. Узнайте,
   как генерировать изображение штрихкода с помощью Aspose.BarCode и создавать planet‑штрихкод.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

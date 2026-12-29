@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Dowiedz się, jak tworzyć kod kreskowy pocztowy w Pythonie przy użyciu
   Aspose.BarCode. Ten przykład generatora kodów kreskowych pokazuje, jak wygenerować
   kod kreskowy i jak zapisać go jako PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-13
 description: Skapa staplad databar-kod i C# snabbt med Aspose.Barcode – lär dig att
   ställa in kolumner, rader och spara bilder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: C#'ta Aspose.BarCode kullanarak sütun ve satır düzenleri için barkod
   oluşturmayı gösteren barcode üretici örneği.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

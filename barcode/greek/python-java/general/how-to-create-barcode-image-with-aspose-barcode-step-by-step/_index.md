@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Μάθετε πώς να δημιουργήσετε εικόνα barcode, να αλλάξετε το μέγεθος του
   barcode και να δημιουργήσετε ταχυδρομικό barcode χρησιμοποιώντας το Aspose.Barcode.
   Περιλαμβάνει ρυθμίσεις πλάτους μονάδας barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

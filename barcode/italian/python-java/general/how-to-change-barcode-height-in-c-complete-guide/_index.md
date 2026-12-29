@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Come modificare rapidamente l'altezza del codice a barre in C#. Impara
   l'uso del generatore di codici a barre in C#, salva l'immagine del codice a barre
   in PNG e regola l'altezza delle barre passo passo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

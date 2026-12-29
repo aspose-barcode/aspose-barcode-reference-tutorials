@@ -3,7 +3,7 @@ category: general
 date: 2026-10-15
 description: Tạo mã vạch hành tinh PNG bằng Python trong vài phút. Hướng dẫn này chỉ
   cách tạo mã vạch hành tinh, thiết lập kích thước và lưu dưới dạng PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

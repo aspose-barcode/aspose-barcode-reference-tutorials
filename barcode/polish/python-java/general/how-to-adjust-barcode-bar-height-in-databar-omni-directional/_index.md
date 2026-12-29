@@ -4,7 +4,7 @@ date: 2026-11-27
 description: Dowiedz się, jak dostosować wysokość pasków kodu kreskowego w generatorze
   kodów DataBar Omni‑Directional. Krok po kroku kod pokazuje ustawianie wysokości
   na 30 px i 60 px.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

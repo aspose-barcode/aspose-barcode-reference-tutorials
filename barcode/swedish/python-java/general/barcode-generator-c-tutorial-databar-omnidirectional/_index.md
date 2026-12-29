@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: C#‑handledning för streckkodsgenerator som visar hur man skapar DataBar
   Omnidirectional‑streckkoder, anger X‑dimension och justerar streckhöjden i pixlar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

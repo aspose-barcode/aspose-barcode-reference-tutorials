@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Ví dụ trình tạo mã vạch cho thấy cách đặt kích thước và tạo hình ảnh
   mã vạch DataBar Stacked Omni‑Directional bằng C#. Nhanh chóng học các loại mã vạch.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-07
 description: C#で郵便バーコード画像を作成し、簡潔なバーコードジェネレータの例を用いたC#チュートリアルでバーコードの高さの変更方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

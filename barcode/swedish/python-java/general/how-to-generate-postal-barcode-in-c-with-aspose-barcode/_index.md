@@ -3,7 +3,7 @@ category: general
 date: 2026-08-19
 description: Lär dig hur du genererar poststreckkod i C# med Aspere.BarCode. Denna
   steg‑för‑steg‑guide visar hur du genererar streckkod för Planet‑ och RM4SCC‑format.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

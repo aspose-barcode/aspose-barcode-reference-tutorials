@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: contoh generator barcode yang menunjukkan cara mengubah tinggi, membuat
   DataBar Omni‑Directional, dan menyesuaikan dimensi barcode untuk output gambar C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

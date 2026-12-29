@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Geef de productnaam weer en leer hoe je de versie kunt ophalen, het versienummer
   kunt afdrukken en de releasedatum kunt tonen met de barcode‑bibliotheek van Python
   in enkele minuten.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

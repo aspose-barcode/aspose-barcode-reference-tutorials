@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: C# kullanarak bir barkod oluşturucu örneğiyle hızlıca barkod resmi oluşturun;
   boyutları nasıl ayarlayacağınızı ve PNG dosyalarını nasıl kaydedeceğinizi gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

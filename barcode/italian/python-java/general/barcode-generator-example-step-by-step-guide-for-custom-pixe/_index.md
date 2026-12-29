@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Esempio di generatore di codici a barre che mostra come generare un codice
   a barre con dimensioni di pixel precise. Impara a impostare la larghezza del modulo,
   l'altezza della barra e a creare codici a barre Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

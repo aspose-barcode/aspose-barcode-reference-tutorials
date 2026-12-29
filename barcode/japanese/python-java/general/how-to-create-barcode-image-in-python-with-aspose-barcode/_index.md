@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-15
 description: 数行のコードでAspose.BarCodeを使用し、Pythonでバーコード画像を作成 – Pythonでバーコードを素早く生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

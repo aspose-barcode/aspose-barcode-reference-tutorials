@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: C# में बारकोड जनरेटर का उदाहरण, जो दिखाता है कि Aspose.BarCode का उपयोग
   करके कॉलम और रो लेआउट के लिए C# में बारकोड कैसे जनरेट करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

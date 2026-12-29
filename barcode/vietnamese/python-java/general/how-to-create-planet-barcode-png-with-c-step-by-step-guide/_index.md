@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Tạo mã vạch planet PNG trong C# nhanh chóng. Tìm hiểu cách tạo hình ảnh
   mã vạch planet bằng Aspose.BarCode với các thanh đầy và trống.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

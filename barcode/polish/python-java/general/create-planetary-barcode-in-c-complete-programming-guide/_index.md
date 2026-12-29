@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Szybko twórz kod kreskowy planety w C#. Dowiedz się, jak wygenerować
   kod kreskowy planety, ustawić niestandardową wysokość kodu kreskowego i wyeksportować
   obraz kodu kreskowego.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

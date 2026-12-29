@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Buat kode batang pos di C# dengan cepat, pelajari cara menyimpan gambar
   kode batang, dan hasilkan kode batang Planet menggunakan pustaka Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

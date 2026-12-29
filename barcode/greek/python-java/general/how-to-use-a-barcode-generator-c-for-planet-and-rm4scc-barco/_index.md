@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Μάθετε πώς να ορίζετε το ύψος του barcode με έναν δημιουργό barcode C#
   και να δημιουργείτε εικόνες barcode Planet. Πλήρης οδηγός βήμα‑βήμα με πλήρη κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

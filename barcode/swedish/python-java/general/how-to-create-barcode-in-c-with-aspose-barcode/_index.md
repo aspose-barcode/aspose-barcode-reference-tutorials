@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Lär dig hur du skapar streckkod i C# med Aspose.BarCode. Denna steg‑för‑steg‑guide
   innehåller ett exempel på en streckkodsgenerator och visar hur du justerar stapelhöjden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

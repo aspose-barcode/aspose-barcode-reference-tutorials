@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Maak snel een 4‑koloms databar‑barcode in C# met Aspose.BarCode. Leer
   hoe je kolommen, rijen configureert en PNG‑afbeeldingen opslaat in deze beknopte
   gids.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

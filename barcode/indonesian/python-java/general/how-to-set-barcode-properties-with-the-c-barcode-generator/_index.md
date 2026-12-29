@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Cara mengatur barcode di C# menggunakan Generator Barcode. Sesuaikan
   lebar modul barcode, hasilkan gambar barcode, dan pelajari cara menyimpan file barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

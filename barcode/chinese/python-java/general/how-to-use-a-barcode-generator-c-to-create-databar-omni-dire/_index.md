@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 条码生成器 C# 教程展示了如何生成条码 PNG 文件、创建 DataBar 条码以及仅需几步即可调整条码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

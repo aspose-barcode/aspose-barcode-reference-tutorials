@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Создайте изображение штрихкода в C# с помощью Aspose.BarCode. Узнайте,
   как генерировать Databar, настраивать пользовательский размер штрихкода и изменять
   высоту штрихкода простым кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

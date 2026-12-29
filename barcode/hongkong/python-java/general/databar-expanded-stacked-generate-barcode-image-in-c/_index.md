@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: Databar 在 C# 中擴充堆疊條碼產生功能。了解如何產生條碼圖像、設定 DataBar 版面的欄與列。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

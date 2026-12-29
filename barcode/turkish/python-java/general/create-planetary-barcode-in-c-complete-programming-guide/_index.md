@@ -4,7 +4,7 @@ date: 2026-07-30
 description: C# ile gezegen barkodunu hızlıca oluşturun. Gezegen barkodu nasıl oluşturulur,
   özel barkod yüksekliği nasıl ayarlanır ve barkod görüntüsü nasıl dışa aktarılır
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

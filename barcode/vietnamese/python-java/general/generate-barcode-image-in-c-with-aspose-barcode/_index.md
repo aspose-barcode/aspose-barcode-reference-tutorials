@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Tạo hình ảnh mã vạch trong C# bằng Aspose.BarCode. Tìm hiểu cách tạo
   Databar, điều chỉnh kích thước mã vạch tùy chỉnh và thay đổi chiều cao mã vạch bằng
   mã đơn giản.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

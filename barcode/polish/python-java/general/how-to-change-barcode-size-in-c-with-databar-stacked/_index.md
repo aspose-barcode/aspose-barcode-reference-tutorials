@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Jak zmienić rozmiar kodu kreskowego w C# przy użyciu generatora DataBar
   Stacked Omni‑Directional. Dowiedz się, jak ustawić wymiar X i współczynnik proporcji
   dla wyjścia PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

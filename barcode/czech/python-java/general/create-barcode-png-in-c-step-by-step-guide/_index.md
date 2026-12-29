@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Vytvořte PNG čárový kód v C# a naučte se, jak změnit poměr stran pro
   obrázky DataBar. Sledujte tento kompletní příklad s kódem a tipy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

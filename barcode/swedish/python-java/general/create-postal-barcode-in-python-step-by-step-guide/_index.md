@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Skapa poststreckkod snabbt med Python. Lär dig hur du genererar en streckkodsbild
   från en sträng med RM4SCC‑symbologi.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

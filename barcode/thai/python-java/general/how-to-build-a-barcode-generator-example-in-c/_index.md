@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: ตัวอย่างตัวสร้างบาร์โค้ดที่แสดงวิธีการเปลี่ยนความสูง, สร้าง DataBar Omni‑Directional,
   และปรับขนาดบาร์โค้ดสำหรับการแสดงผลภาพใน C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

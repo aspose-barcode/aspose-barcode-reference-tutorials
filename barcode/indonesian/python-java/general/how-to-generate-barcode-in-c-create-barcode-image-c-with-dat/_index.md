@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Cara menghasilkan barcode di C# menggunakan Aspose.BarCode. Pelajari
   cara membuat gambar barcode C# langkah demi langkah, menonaktifkan komponen 2‑D,
   dan menyimpan file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

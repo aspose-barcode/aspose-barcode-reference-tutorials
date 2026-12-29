@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Tanulja meg, hogyan generáljon vonalkódot Pythonban, állítson be oszlopokat
   és sorokat, és mentse el a képet egy vonalkód-generátor segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

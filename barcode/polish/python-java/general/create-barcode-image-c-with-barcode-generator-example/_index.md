@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Szybko utwórz obraz kodu kreskowego w C# przy użyciu przykładu generatora
   kodów kreskowych w C#, który pokazuje, jak ustawić wymiary i zapisać pliki PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

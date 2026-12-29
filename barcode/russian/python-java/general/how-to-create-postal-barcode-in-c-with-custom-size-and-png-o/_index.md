@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Узнайте, как создать почтовый штрих‑код на C# с помощью генератора штрих‑кодов,
   настроить его размер и сохранить результат в виде PNG‑изображения.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: DataBar Omnidirectional 바코드를 생성하고 X‑디멘션을 설정하며 픽셀 단위로 바 높이를 조정하는 방법을 보여주는
   C# 바코드 생성기 튜토리얼.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

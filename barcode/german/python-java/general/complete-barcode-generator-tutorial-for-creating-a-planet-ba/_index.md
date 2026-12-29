@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Barcode‑Generator‑Tutorial, das zeigt, wie man einen Planet‑Barcode mit
   leeren Balken in Python erstellt und generiert. Befolgen Sie die Schritt‑für‑Schritt‑Anleitung.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

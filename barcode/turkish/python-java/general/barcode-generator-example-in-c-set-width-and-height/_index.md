@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: C#'ta genişlik ayarlama, yüksekliği değiştirme ve barkod görüntüsü oluşturma
   yöntemlerini gösteren barkod oluşturucu örneği. Adım adım talimatları izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

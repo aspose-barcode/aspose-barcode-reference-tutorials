@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 正確なピクセルサイズでバーコードを生成する方法を示すバーコードジェネレータの例です。モジュール幅やバーの高さの設定方法を学び、Planetバーコードを作成しましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

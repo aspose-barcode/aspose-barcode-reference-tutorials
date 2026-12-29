@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Узнайте, как генератор штрихкодов на C# может изменять размер штрихкода,
   настраивать его параметры и создавать несколько строк в штрихкоде DataBar Expanded
   Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: सी# बारकोड जेनरेटर उदाहरण के साथ बारकोड छवियों का आकार बदलना सीखें, केवल
   कुछ कोड लाइनों में बार की ऊँचाई को 30 px से 60 px तक समायोजित करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

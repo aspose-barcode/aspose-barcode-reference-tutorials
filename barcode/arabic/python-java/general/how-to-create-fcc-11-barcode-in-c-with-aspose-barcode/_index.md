@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: إنشاء رمز شريطي FCC 11 بلغة C# باستخدام Aspose.BarCode. تعلم الكود خطوة
   بخطوة، ضبط الأبعاد، وإنشاء صور PNG لبريد أستراليا.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

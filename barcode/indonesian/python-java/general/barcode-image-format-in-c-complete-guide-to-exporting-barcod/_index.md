@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Tutorial format gambar barcode untuk pengembang C# – pelajari cara mengekspor
   barcode dengan dimensi khusus dan mengontrol tinggi piksel barcode dalam beberapa
   langkah saja.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

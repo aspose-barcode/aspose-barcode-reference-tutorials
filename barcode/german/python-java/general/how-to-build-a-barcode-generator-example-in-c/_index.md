@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Barcode‑Generator‑Beispiel, das zeigt, wie man die Höhe ändert, DataBar
   Omni‑Directional erstellt und die Barcode‑Abmessungen für die C#‑Bildausgabe anpasst.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Δημιουργήστε γρήγορα γραμμωτό κώδικα databar 4‑στηλών σε C# με το Aspose.BarCode.
   Μάθετε πώς να ρυθμίσετε στήλες, γραμμές και να αποθηκεύσετε εικόνες PNG σε αυτόν
   τον σύντομο οδηγό.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

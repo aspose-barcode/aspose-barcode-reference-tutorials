@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: C# ve Aspose.BarCode ile çok yönlü Databar barkodu oluşturmayı öğrenin.
   X‑boyutunu ayarlayın, en‑boy oranını belirleyin ve PNG görüntülerini kaydedin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Δημιουργήστε ταχυδρομικό barcode σε C# γρήγορα. Μάθετε τη ρύθμιση του
   δημιουργού barcode σε C#, πώς να ορίσετε το μέγεθος του barcode και πώς να δημιουργήσετε
   εικόνα barcode με το Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

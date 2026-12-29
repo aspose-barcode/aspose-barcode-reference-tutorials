@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Barcode Generator C#-handledning som visar hur man genererar en streckkodsbild,
   ställer in kolumner, ställer in rader och skapar Databar-streckkod med bara några
   rader kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

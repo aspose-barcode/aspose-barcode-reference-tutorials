@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Cara mengatur tinggi barcode dan menghasilkan barcode DataBar dalam C#
   menggunakan Aspose.BarCode. Ikuti panduan langkah demi langkah dengan kode lengkap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

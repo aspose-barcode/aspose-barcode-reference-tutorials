@@ -4,7 +4,7 @@ date: 2026-07-15
 description: databar staplad omnidirektionell streckkod i C#-handledning. Lär dig
   hur du genererar databar, ställer in bildförhållandet och använder en streckkodsgenerator
   i C# för perfekta resultat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

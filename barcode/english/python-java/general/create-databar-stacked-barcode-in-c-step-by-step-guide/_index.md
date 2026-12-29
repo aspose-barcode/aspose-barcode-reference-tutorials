@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Create databar stacked barcode in C# quickly. Learn to set X dimension,
   adjust aspect ratio, and export PNG files using the DataBar Stacked Omnidirectional
   generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

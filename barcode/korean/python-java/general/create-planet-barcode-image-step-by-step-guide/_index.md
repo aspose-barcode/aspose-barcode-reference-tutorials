@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: 행성 바코드 이미지를 빠르게 만들기. C#로 행성 바코드를 생성하고 채워진 바와 비어있는 바를 사용자 지정하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Hoe de barcodehoogte in C# snel te wijzigen. Leer barcodegenerator C#‑gebruik,
   sla barcode‑afbeelding op als PNG, en pas de balkhoogte stap‑voor‑stap aan.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

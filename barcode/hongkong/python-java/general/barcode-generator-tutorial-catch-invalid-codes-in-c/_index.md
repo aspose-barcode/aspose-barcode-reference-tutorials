@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 條碼產生器教學，示範如何產生條碼影像、驗證輸入，並在 C# 中使用 Aspose.BarCode 捕捉無效條碼例外。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

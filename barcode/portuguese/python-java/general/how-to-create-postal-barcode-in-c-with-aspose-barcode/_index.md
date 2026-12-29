@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Crie código de barras postal em C# rapidamente, aprenda como salvar imagens
   de códigos de barras e gere um código de barras Planet usando a biblioteca Aspose.Barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Lär dig hur du ställer in streckkodshöjd med en streckkodsgenerator i
   C# och genererar Planet‑streckkods­bilder. Komplett steg‑för‑steg‑guide med fullständig
   kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

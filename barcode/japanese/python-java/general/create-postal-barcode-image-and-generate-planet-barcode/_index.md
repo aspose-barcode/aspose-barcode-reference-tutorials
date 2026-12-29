@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-20
 description: C#で郵便バーコード画像を素早く作成。カスタマイズ可能なバーのスタイルで、PlanetバーコードとRM4SCCバーコードの生成方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

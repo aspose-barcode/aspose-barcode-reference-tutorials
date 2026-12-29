@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Tìm hiểu cách tạo mã vạch rm4scc bằng C# và cách tạo mã vạch bưu chính
   với chiều cao tùy chỉnh. Bao gồm mã từng bước cho các mã vạch Planet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

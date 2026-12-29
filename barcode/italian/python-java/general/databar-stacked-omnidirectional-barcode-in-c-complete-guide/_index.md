@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Tutorial sul codice a barre databar stacked omnidirezionale in C#. Scopri
   come generare databar, impostare il rapporto d'aspetto e utilizzare un generatore
   di codici a barre C# per risultati perfetti.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

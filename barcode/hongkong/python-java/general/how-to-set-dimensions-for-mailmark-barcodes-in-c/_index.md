@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 學習如何在 C# 中設定 Mailmark 條碼的尺寸，並將其儲存為 PNG 圖像。包括完整程式碼、說明與技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

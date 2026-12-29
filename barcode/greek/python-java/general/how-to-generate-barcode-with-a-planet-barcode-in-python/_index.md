@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Μάθετε πώς να δημιουργείτε barcode σε Python χρησιμοποιώντας τη συμβολική
   γραφή Planet. Αυτός ο οδηγός βήμα‑βήμα δείχνει επίσης πώς να δημιουργήσετε barcode
   Planet με κενές γραμμές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

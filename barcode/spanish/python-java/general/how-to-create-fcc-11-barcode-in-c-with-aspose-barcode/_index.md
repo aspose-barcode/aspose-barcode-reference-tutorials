@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Crea un código de barras FCC 11 en C# usando Aspose.BarCode. Aprende
   el código paso a paso, configura las dimensiones y genera imágenes PNG para Australia
   Post.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

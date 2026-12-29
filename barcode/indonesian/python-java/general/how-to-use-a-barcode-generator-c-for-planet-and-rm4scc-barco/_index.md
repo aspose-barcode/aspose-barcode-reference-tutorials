@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Pelajari cara mengatur tinggi barcode dengan generator barcode C# dan
   menghasilkan gambar barcode Planet. Panduan lengkap langkah demi langkah dengan
   kode lengkap.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

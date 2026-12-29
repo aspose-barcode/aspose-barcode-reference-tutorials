@@ -4,7 +4,7 @@ date: 2026-08-06
 description: Erstellen Sie schnell einen gestapelten Databar-Barcode in C#. Lernen
   Sie, die X‑Dimension festzulegen, das Seitenverhältnis anzupassen und PNG‑Dateien
   mit dem DataBar Stacked Omnidirectional‑Generator zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Naučte se, jak uložit čárový kód a jak nastavit rozměry při vytváření
   Planet čárového kódu pomocí jednoduchého generátoru v Pythonu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

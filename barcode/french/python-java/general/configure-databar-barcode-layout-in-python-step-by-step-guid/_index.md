@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Configurez rapidement la mise en page du code‑barres Databar en Python.
   Apprenez à définir les colonnes, les lignes et à enregistrer les images avec la
   bibliothèque de génération de codes‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

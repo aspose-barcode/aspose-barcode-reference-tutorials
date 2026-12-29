@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-14
 description: 条形码生成器 C# 教程，展示如何创建 DataBar 全向条码，设置 X 维度，并以像素为单位调整条码高度。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: 使用 Python 快速生成條碼 PNG。學習如何產生 DataBar、調整條碼高度，並使用範例資料更改條碼設定。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

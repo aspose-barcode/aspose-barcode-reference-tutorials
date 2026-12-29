@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: Rychle vytvořte PNG čárový kód v C# – krok za krokem průvodce, který
   ukazuje, jak vygenerovat Planet čárový kód, přizpůsobit jeho velikost a uložit obrázek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

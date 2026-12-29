@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Készítsen postai vonalkód képet C#‑ban gyorsan. Tanulja meg, hogyan generáljon
   postai vonalkódot, állítsa be a vonalkód méreteit, és generáljon Planet vonalkódot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

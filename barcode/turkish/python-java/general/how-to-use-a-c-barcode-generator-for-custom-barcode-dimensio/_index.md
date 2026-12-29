@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C# barkod üreteciyle barkod boyutunu değiştirmeyi, boyutları ayarlamayı
   ve DataBar Expanded Stacked barkodunda birden çok satır oluşturmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

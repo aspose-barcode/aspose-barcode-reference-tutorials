@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Tutorial generator barcode C# menunjukkan cara menghasilkan file PNG
   barcode, membuat barcode DataBar, dan menyesuaikan tinggi barcode dalam beberapa
   langkah saja.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

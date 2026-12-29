@@ -4,7 +4,7 @@ date: 2026-09-19
 description: przykład generatora kodów kreskowych pokazujący, jak zmienić wysokość,
   utworzyć DataBar Omni‑Directional oraz dostosować wymiary kodu kreskowego dla wyjścia
   obrazu w C#
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

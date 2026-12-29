@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Lär dig hur du ändrar storlek på streckkodsbilder med ett C#‑streckkodsgeneratorexempel,
   justerar stapelhöjden från 30 px till 60 px på bara några rader kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

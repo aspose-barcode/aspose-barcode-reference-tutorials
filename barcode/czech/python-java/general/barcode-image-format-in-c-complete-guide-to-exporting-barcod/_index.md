@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Návod na formát obrázku čárového kódu pro vývojáře C# – naučte se exportovat
   čárový kód s vlastními rozměry a řídit výšku pixelů čárového kódu během několika
   kroků.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

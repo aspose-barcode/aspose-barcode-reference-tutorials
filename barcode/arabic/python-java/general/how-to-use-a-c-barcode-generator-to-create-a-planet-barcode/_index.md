@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: تعلم كيفية إنشاء باركود Planet باستخدام مولد باركود C#. يغطي الدليل خطوة
   بخطوة الأعمدة الفارغة، بُعد X، وتصدير PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

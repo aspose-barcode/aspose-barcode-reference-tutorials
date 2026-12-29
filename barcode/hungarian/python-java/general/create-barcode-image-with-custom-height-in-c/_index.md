@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Készítsen vonalkód képet C#-ban, és tanulja meg, hogyan állíthatja be
   a magasságot a BarcodeGenerator API segítségével. Lépésről‑lépésre útmutató az egyedi
   vonalkódmagasság és a vonalmagasság módosításához.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

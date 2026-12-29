@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: C#でDataBar Stacked Omni‑Directionalジェネレータを使用してバーコードのサイズを変更する方法。PNG出力のX寸法とアスペクト比の設定方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Barcode generator tutorial that shows how to customize barcode appearance
   and export barcode images. Learn to generate barcode from text with Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

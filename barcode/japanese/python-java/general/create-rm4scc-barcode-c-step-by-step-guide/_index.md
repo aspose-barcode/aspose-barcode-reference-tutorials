@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: RM4SCCバーコードをC#で作成し、完全なコード例と同じライブラリを使用してPlanetバーコードの生成方法を学びます。自動高さオプションと固定高さオプションが含まれます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

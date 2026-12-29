@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Tạo mã vạch Planet nhanh chóng với C#. Tìm hiểu cách tạo các thanh đầy
   và trống, thiết lập kích thước X, và lưu ảnh PNG – tất cả trong một hướng dẫn.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

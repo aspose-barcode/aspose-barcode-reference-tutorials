@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Tanulja meg, hogyan jelenítheti meg a vonalkód könyvtár információit,
   beleértve a termék nevét, verziót, összeállítási verziót és a kiadási dátumot. Gyors
   útmutató Python fejlesztőknek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

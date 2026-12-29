@@ -3,7 +3,7 @@ category: general
 date: 2026-10-24
 description: Python kullanarak Planet barkodu oluşturmayı ve barkod yüksekliğini ayarlamayı
   gösteren barkod oluşturucu örneği. Adım adım kılavuzu izleyin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: ตัวอย่างโปรแกรมสร้างบาร์โค้ดด้วย C# ที่แสดงวิธีสร้างบาร์โค้ด Planet และสร้างภาพบาร์โค้ดด้วย
   C# ทำตามคู่มือขั้นตอนต่อขั้นตอนนี้.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Μάθετε πώς να ορίζετε στήλες και γραμμές σε έναν δημιουργό barcode C#
   για τη δημιουργία κωδικών DataBar. Οδηγός βήμα‑προς‑βήμα με πλήρη κώδικα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

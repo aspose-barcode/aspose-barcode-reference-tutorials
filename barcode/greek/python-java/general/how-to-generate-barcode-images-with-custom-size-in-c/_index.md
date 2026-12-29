@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Πώς να δημιουργήσετε γρήγορα έναν γραμμικό κώδικα και να μάθετε πώς να
   αλλάζετε το μέγεθός του κατά την εξαγωγή της εικόνας του ως PNG χρησιμοποιώντας
   το Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

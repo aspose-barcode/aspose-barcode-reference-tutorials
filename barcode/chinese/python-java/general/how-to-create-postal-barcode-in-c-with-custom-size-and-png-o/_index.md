@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-27
 description: 学习如何使用条码生成器在 C# 中创建邮政条码，定制其尺寸，并将结果保存为 PNG 图像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-29
 description: 使用 Aspose.Barcode 在 C# 中创建星球条形码（包含实心和空心条）——一步步指南
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

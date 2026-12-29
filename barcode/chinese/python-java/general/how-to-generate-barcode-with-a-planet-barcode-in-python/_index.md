@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-22
 description: 学习如何在 Python 中使用 Planet 符号生成条形码。本分步指南还展示了如何创建带空白条的 Planet 条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

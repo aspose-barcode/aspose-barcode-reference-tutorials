@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: C#에서 빠르게 플래닛 바코드 PNG를 생성하세요. Aspose.BarCode를 사용하여 채워진 바와 비어있는 바가 있는 플래닛
   바코드 이미지를 생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

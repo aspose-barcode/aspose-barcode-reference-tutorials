@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Быстро создавайте штрихкоды на Python с помощью пошагового примера генератора
   штрихкодов. Узнайте, как генерировать Databar Expanded Stacked, используя библиотеку
   python‑barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

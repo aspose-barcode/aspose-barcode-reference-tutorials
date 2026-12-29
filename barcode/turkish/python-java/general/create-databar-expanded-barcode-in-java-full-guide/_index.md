@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Aspose.BarCode ile Java’da genişletilmiş databar barkodu oluşturun. Databar
   oluşturmayı, satırları ayarlamayı ve barkod görüntüsünü PNG olarak dışa aktarmayı
   öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

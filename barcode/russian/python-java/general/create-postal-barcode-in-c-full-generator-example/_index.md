@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Быстро создайте почтовый штрих‑код на C#. Этот пример генератора штрих‑кодов
   показывает, как экспортировать штрих‑код в формате PNG для штрих‑кодов Planet и
   RM4SCC.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

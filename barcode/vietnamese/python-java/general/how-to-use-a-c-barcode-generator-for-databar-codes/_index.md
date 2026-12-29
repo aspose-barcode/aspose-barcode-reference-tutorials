@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Hướng dẫn tạo mã vạch bằng C# cho thấy cách tạo hình ảnh mã vạch với
   tỷ lệ khung hình tùy chỉnh bằng thư viện Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

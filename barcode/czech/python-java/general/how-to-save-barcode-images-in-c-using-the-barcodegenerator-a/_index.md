@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: Naučte se, jak v C# uložit obrázky čárových kódů pomocí příkladu generátoru
   čárových kódů, upravit poměr stran a rychle vytvořit DataBar čárový kód.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

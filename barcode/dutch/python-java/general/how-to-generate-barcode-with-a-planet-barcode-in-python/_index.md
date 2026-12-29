@@ -4,7 +4,7 @@ date: 2026-12-22
 description: Leer hoe je een barcode genereert in Python met de Planet‑symbologie.
   Deze stap‑voor‑stap gids laat ook zien hoe je een Planet‑barcode maakt met lege
   staven.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

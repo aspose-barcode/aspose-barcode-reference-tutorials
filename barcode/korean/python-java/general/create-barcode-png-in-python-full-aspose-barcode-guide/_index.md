@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: Python에서 Aspose.Barcode를 사용하여 바코드 PNG를 생성합니다. 데이터를 기반으로 바코드를 생성하고, 크기를
   설정하며, 몇 분 안에 바코드 이미지를 저장하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

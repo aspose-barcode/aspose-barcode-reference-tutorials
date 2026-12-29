@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Erstellen Sie schnell einen RM4SCC‑Barcode in C#; erfahren Sie, wie Sie
   die Barcode‑Höhe einstellen und zudem einen Planet‑Barcode mit benutzerdefinierten
   Abmessungen erzeugen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

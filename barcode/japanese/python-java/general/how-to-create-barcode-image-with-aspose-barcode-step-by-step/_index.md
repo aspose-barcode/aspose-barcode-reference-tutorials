@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-05
 description: Aspose.Barcode を使用してバーコード画像の作成方法、バーコードサイズの変更方法、郵便バーコードの生成方法を学びます。バーコードモジュール幅の設定も含まれます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

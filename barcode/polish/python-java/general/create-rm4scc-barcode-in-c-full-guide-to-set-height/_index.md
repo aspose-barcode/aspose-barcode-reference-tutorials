@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Szybko utwórz kod kreskowy RM4SCC w C#; dowiedz się, jak ustawić wysokość
   kodu kreskowego i także wygenerować kod Planet z niestandardowymi wymiarami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

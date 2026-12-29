@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Δημιουργήστε γραμμωτό κώδικα RM4SCC σε C# με βήμα‑βήμα κώδικα και μάθετε
   πώς να ορίσετε το ύψος του γραμμωτού κώδικα για ακριβή διάσταση.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Szybko skonfiguruj układ kodu kreskowego Databar w Pythonie. Dowiedz
   się, jak ustawiać kolumny, wiersze i zapisywać obrazy przy użyciu biblioteki generatora
   kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

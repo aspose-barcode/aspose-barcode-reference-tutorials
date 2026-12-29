@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Leer hoe je de afmetingen voor Mailmark‑barcodes in C# instelt en ze
   opslaat als PNG‑afbeeldingen. Inclusief volledige code, uitleg en tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

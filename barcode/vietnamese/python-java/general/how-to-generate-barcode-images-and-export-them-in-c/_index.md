@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Tìm hiểu cách tạo hình ảnh mã vạch trong C# và cách xuất tệp mã vạch
   dưới dạng PNG bằng Aspose.BarCode để có kết quả nhanh chóng, đáng tin cậy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Aprenda a geração de códigos de barras Aspose com um guia passo a passo
   para personalizar o tamanho do código de barras, definir a largura do módulo e ajustar
   as dimensões do código de barras para resultados perfeitos.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

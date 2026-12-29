@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 条形码生成器教程，展示如何自定义条形码外观并导出条形码图像。学习使用 Aspose 从文本生成条形码。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Przewodnik po kodzie kreskowym Databar Expanded Stacked – dowiedz się,
   jak generować kod kreskowy, ustawiać wymiary, tworzyć kod Databar oraz konfigurować
   rozmiar kodu kreskowego w kilku krokach.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

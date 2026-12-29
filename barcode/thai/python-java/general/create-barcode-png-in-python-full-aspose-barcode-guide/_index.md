@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: สร้างไฟล์ PNG ของบาร์โค้ดโดยใช้ Aspose.Barcode ใน Python เรียนรู้วิธีสร้างบาร์โค้ดจากข้อมูล
   ตั้งค่าขนาด และบันทึกภาพบาร์โค้ดภายในไม่กี่นาที.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

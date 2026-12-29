@@ -4,7 +4,7 @@ date: 2026-08-06
 description: C#'ta hızlıca databar yığılmış barkod oluşturun. X boyutunu ayarlamayı,
   en‑boy oranını düzenlemeyi ve DataBar Stacked Omnidirectional jeneratörünü kullanarak
   PNG dosyalarını dışa aktarmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

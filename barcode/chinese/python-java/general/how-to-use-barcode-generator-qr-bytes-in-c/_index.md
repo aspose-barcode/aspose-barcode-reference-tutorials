@@ -2,7 +2,7 @@
 category: general
 date: 2026-11-30
 description: 条形码生成器 QR 字节教程展示了如何使用 Aspose.BarCode 在 C# 中对原始字节数据进行编码并自定义二维码尺寸。一步一步学习。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Generera streckkod i C# snabbt med Aspose.BarCode. Lär dig att skapa
   DataBar‑streckkod, anpassa streckkodens storlek och exportera streckkodsbilden på
   bara några steg.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

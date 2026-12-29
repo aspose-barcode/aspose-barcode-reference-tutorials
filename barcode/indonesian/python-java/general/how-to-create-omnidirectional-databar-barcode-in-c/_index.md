@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Pelajari cara membuat kode batang Databar omnidirectional di C# dengan
   Aspose.BarCode. Sesuaikan dimensi X, atur rasio aspek, dan simpan gambar PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Learn how to create postal barcode in C# using the BarcodeGenerator,
   set bar height, and save barcode images efficiently.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

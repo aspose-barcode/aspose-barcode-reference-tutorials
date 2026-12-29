@@ -4,7 +4,7 @@ date: 2026-09-19
 description: Esempio di generatore di codici a barre che mostra come modificare l'altezza,
   creare DataBar Omni‑Directional e regolare le dimensioni del codice a barre per
   l'output immagine in C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Wie man mit Aspose.BarCode in Python Barcodes erzeugt – lernen Sie, wie
   Sie Abmessungen festlegen, die Füllung ändern und PNG‑Bilder in Minuten speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

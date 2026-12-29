@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Μάθετε πώς να δημιουργείτε barcode σε Python, να ορίζετε στήλες, να ορίζετε
   γραμμές και να αποθηκεύετε την εικόνα χρησιμοποιώντας έναν δημιουργό barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

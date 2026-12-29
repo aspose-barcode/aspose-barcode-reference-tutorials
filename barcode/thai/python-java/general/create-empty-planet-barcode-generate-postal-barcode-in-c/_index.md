@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: สร้างบาร์โค้ด Planet ว่างด้วย C# และเรียนรู้วิธีสร้างบาร์โค้ดไปรษณีย์โดยใช้
   Aspose.BarCode พร้อมโค้ดและเคล็ดลับแบบขั้นตอนต่อขั้นตอน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

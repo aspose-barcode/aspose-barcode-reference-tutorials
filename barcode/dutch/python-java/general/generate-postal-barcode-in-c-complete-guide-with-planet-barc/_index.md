@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Genereer een postbarcode met een C#‑barcodegenerator. Leer hoe je een
   Planet‑barcode maakt en de barcode‑afbeelding opslaat in slechts een paar regels
   code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

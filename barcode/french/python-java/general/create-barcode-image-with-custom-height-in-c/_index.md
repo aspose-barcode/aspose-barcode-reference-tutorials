@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Créer une image de code‑barres en C# et apprendre à ajuster la hauteur
   à l’aide de l’API BarcodeGenerator. Guide étape par étape pour une hauteur de code‑barres
   personnalisée et la modification de la hauteur des barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

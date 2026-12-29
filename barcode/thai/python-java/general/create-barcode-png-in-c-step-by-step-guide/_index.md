@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: สร้างไฟล์ PNG ของบาร์โค้ดด้วย C# และเรียนรู้วิธีการปรับอัตราส่วนของภาพ
   DataBar ทำตามตัวอย่างเต็มรูปแบบนี้พร้อมโค้ดและเคล็ดลับ.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

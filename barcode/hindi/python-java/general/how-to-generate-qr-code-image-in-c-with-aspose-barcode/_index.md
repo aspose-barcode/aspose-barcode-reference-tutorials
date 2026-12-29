@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C# में QR कोड इमेज कैसे जेनरेट करें और उसे PNG के रूप में एक्सपोर्ट करें,
   यह सीखें। यह गाइड QR बारकोड सेटिंग्स को कॉन्फ़िगर करने का तरीका भी दिखाता है।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

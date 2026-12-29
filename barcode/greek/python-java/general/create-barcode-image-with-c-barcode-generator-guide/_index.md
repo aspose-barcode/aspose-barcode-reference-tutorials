@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Δημιουργήστε εικόνα barcode με έναν δημιουργό barcode σε C# και μάθετε
   να δημιουργείτε πολλαπλά barcode με προσαρμοσμένες αναλογίες διαστάσεων σε λίγα
   λεπτά.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

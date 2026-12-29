@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Jak rychle generovat čárový kód pomocí Pythonu. Naučte se vytvořit čárový
   kód z dat a exportovat obrázek čárového kódu pomocí jediné knihovny.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

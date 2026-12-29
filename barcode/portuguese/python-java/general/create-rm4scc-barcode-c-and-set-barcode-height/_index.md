@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Crie código de barras RM4SCC em C# com passo a passo e aprenda como definir
   a altura do código de barras para dimensionamento preciso.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-10-21
 description: إنشاء صورة باركود Databar Expanded Stacked باستخدام C# وBarcodeGenerator.
   اتبع هذا الدليل خطوة بخطوة لإنشاء صور الباركود، وتخصيص الصفوف والأعمدة، وتصدير ملفات
   PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

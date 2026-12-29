@@ -4,7 +4,7 @@ date: 2026-09-19
 description: Παράδειγμα γεννήτριας barcode που δείχνει πώς να αλλάξετε το ύψος, να
   δημιουργήσετε DataBar Omni‑Directional και να προσαρμόσετε τις διαστάσεις του barcode
   για έξοδο εικόνας C#.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

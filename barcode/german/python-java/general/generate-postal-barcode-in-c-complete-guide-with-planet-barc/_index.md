@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Generieren Sie einen Post‑Barcode mit einem C#‑Barcode‑Generator. Erfahren
   Sie, wie Sie einen Planet‑Barcode erstellen und das Barcode‑Bild in nur wenigen
   Codezeilen speichern.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Учебник по генератору штрих‑кодов на C# показывает, как создавать штрих‑коды
   DataBar Expanded Stacked, настраивать размер штрих‑кода и конфигурировать строки
   и столбцы.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

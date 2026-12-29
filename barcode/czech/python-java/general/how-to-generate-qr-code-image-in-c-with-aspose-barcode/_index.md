@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Naučte se, jak v C# vygenerovat obrázek QR kódu a exportovat jej jako
   PNG. Tento průvodce také ukazuje, jak nastavit parametry QR čárového kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

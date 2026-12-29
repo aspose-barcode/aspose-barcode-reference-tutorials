@@ -4,7 +4,7 @@ date: 2026-09-10
 description: Jak nastavit čárový kód v C# pomocí generátoru čárových kódů. Nastavte
   šířku modulu čárového kódu, generujte obrázky čárových kódů a naučte se, jak uložit
   soubory čárových kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

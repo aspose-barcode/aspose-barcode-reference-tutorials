@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Tutorial barcode databar stacked omnidirectional di C#. Pelajari cara
   menghasilkan databar, mengatur rasio aspek, dan menggunakan generator barcode C#
   untuk hasil yang sempurna.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

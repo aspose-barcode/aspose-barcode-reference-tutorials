@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Hur man ställer in streckkodshöjd och genererar en DataBar‑streckkod
   i C# med Aspose.BarCode. Följ en steg‑för‑steg‑guide med komplett kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

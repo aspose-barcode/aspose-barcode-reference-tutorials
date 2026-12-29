@@ -4,7 +4,7 @@ date: 2026-08-03
 description: Jak uložit čárový kód v C# s krok‑za‑krokem příkladem generátoru čárových
   kódů. Naučte se generovat čárové kódy Planet, nastavit rozměry a exportovat PNG
   obrázky.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

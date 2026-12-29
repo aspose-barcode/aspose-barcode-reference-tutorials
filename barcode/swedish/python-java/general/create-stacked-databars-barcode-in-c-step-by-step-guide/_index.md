@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Skapa staplad databars‑streckkod i C# snabbt. Lär dig att ställa in XDimension,
   justera bildförhållandet och exportera PNG‑bilder med en streckkodsgenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

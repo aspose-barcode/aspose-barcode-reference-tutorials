@@ -4,7 +4,7 @@ date: 2026-10-21
 description: 'Aprende a crear imágenes de códigos de barras postales en C# con Aspose.BarCode:
   genera códigos de barras Planet y RM4SCC, controla las barras rellenas y guarda
   archivos PNG.'
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

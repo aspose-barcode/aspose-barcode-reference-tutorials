@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Lär dig hur du skapar poststreckkod i C# med BarcodeGenerator, ställer
   in stapelhöjd och sparar streckkodsbilder effektivt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

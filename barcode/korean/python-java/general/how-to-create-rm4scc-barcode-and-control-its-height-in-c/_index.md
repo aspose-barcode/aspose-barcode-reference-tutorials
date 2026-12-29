@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: C#에서 rm4scc 바코드를 만드는 방법과 사용자 정의 높이로 우편 바코드를 생성하는 방법을 배웁니다. Planet 바코드에
   대한 단계별 코드를 포함합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

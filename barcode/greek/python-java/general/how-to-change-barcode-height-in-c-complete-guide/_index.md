@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Πώς να αλλάξετε γρήγορα το ύψος του barcode σε C#. Μάθετε τη χρήση του
   δημιουργού barcode σε C#, αποθηκεύστε την εικόνα barcode σε PNG και ρυθμίστε το
   ύψος των γραμμών βήμα‑βήμα.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

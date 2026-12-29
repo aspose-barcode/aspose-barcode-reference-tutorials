@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: Leer hoe je snel een Planet-barcode in C# maakt. Deze gids behandelt
   gevulde en lege Planet-barcodes, X‑dimensie-instellingen en het exporteren van afbeeldingen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

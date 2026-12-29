@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: C#でプラネットバーコードを素早く作成—Aspose.Barcode を使用してカスタム高さ設定でプラネットバーコードを生成する方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

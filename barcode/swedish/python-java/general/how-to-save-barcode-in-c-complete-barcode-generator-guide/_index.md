@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Hur man sparar streckkod i C# med ett steg‑för‑steg-exempel på streckkodsgenerator.
   Lär dig att generera Planet‑streckkoder, ställa in dimensioner och exportera PNG‑bilder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

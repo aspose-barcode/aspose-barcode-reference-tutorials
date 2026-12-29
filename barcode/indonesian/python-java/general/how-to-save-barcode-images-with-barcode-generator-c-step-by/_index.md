@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Pelajari cara menyimpan gambar barcode di C# menggunakan Barcode Generator,
   mencakup barcode pos planetary dan RM4SCC serta opsi umum.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

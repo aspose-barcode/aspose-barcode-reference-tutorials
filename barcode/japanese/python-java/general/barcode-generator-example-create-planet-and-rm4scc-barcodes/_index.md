@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-24
 description: Python を使用して Planet バーコードを作成し、バーコードの高さを設定する方法を示すバーコードジェネレータの例です。ステップバイステップのガイドに従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

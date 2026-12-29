@@ -3,7 +3,7 @@ category: general
 date: 2026-10-12
 description: Как установить высоту штрих‑кода и сгенерировать DataBar штрих‑код в
   C# с использованием Aspose.BarCode. Следуйте пошаговому руководству с полным кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

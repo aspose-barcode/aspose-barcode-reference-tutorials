@@ -4,7 +4,7 @@ date: 2026-10-05
 description: Tanulja meg, hogyan generáljon Planet vonalkódot C# vonalkódgenerátorral.
   A lépésről‑lépésre útmutató az üres vonalakat, az X‑dimenziót és a PNG exportot
   tárgyalja.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

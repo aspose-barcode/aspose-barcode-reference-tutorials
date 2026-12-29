@@ -4,7 +4,7 @@ date: 2026-11-17
 description: Создайте изображение штрих‑кода в C# с использованием библиотеки Barcode
   Generator. Следуйте этому руководству, чтобы пошагово узнать, как генерировать коды
   DataBar stacked omnidirectional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

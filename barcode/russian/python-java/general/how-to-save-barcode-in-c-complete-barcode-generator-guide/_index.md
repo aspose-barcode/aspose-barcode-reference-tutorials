@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Как сохранить штрих‑код в C# с пошаговым примером генератора штрих‑кодов.
   Узнайте, как генерировать штрих‑коды Planet, задавать размеры и экспортировать PNG‑изображения.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

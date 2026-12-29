@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Szybko utwórz kod pocztowy w C#. Dowiedz się, jak skonfigurować generator
   kodów kreskowych w C#, jak ustawić rozmiar kodu kreskowego oraz jak wygenerować
   obraz kodu kreskowego przy użyciu Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

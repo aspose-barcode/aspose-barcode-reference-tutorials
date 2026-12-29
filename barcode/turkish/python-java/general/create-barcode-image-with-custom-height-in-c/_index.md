@@ -4,7 +4,7 @@ date: 2026-10-28
 description: C#'ta barkod resmi oluşturun ve BarcodeGenerator API'sini kullanarak
   yüksekliği nasıl ayarlayacağınızı öğrenin. Özel barkod yüksekliği ve çubuk yüksekliğini
   değiştirme konusunda adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

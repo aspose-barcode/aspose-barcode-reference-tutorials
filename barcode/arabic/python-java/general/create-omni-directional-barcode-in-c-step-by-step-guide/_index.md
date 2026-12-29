@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: إنشاء باركود متعدد الاتجاهات في C# بسرعة باستخدام Aspose.BarCode – تعلم
   كيفية توليد باركود C# مع ارتفاع الشريط القابل للتعديل وأبعاد X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

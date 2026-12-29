@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: C#에서 우편 바코드 이미지를 만드는 방법을 배워보세요. 이 가이드는 플래닛 바코드를 생성하고 맞춤 출력용으로 바코드 높이를
   설정하는 방법을 보여줍니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

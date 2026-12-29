@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: تعلم كيفية إنشاء الباركود في بايثون، وتحديد الأعمدة، وتحديد الصفوف، وحفظ
   الصورة باستخدام مولد الباركود.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

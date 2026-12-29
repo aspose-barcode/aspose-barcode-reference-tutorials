@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Create Databar Stacked Omnidirectional barcode in Python. Follow this
   step‑by‑step guide to configure aspect ratio, XDimension, and export PNG using a
   python barcode generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

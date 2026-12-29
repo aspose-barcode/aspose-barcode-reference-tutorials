@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: Generera streckkodsbild för Planet‑symbologi med Java. Lär dig att skapa
   planetstreckkod med anpassade streckkodsdimensioner och tomma staplar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

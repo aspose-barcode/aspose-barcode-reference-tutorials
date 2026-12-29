@@ -4,7 +4,7 @@ date: 2026-07-18
 description: Příklad generátoru čárových kódů, který ukazuje, jak nastavit rozměry
   a vygenerovat obrázek čárového kódu DataBar Stacked Omni‑Directional v C#. Rychle
   se naučte typy kódování čárových kódů.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

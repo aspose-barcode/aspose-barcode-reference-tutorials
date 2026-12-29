@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Generera poststreckkod i C# med Planet-formatet. Detta exempel på en
   Planet-streckkod visar hur du ställer in streckkodens bredd och sparar både fyllda
   och tomma staplar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

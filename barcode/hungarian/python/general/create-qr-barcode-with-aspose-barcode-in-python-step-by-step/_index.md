@@ -4,7 +4,7 @@ date: 2026-08-09
 description: QR vonalkód létrehozása Pythonban az Aspose.BarCode segítségével. Tanulja
   meg, hogyan építsen kiterjesztett kódszöveget, állítsa be a megjelenést, és mentse
   el a képet – mindezt egyetlen útmutatóban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

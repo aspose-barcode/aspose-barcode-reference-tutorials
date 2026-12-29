@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Produktnamen in Python anzeigen, während das Veröffentlichungsdatum ausgegeben
   und Versionsdetails aus der Barcode‑Bibliothek abgerufen werden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

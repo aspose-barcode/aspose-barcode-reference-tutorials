@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: Aspose.BarCode を使用して C# で全方向バーコードを素早く作成 – バーの高さと X 軸寸法を調整可能な C# バーコード生成方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

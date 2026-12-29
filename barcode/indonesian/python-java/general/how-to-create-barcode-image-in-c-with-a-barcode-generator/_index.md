@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Buat gambar kode batang di C# menggunakan generator kode batang, kontrol
   ukuran piksel kode batang, dan sesuaikan tinggi kode batang untuk dimensi kode batang
   khusus.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

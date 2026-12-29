@@ -3,7 +3,7 @@ category: general
 date: 2026-10-05
 description: Crear PNG de código de barras en C# y aprender cómo establecer la relación
   de aspecto 15 para códigos de barras DataBar apilados omnidireccionales.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

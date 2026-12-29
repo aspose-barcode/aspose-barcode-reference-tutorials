@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Create postal barcode images and learn how to change barcode height in
   C#. Step‑by‑step guide with full code and tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

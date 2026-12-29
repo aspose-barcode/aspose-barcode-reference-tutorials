@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Skapa streckkod i Python snabbt med ett steg‑för‑steg‑exempel på en streckkodsgenerator.
   Lär dig hur du genererar Databar Expanded Stacked med Python‑biblioteket för streckkoder.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

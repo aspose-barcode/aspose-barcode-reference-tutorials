@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: Erstellen Sie schnell einen Post-Barcode in C#, lernen Sie, wie Sie Barcode-Bilder
   speichern, und generieren Sie einen Planet-Barcode mit der Aspose.Barcode-Bibliothek.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

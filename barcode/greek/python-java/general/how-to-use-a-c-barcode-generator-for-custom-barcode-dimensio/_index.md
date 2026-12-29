@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Μάθετε πώς ένας δημιουργός barcode σε C# μπορεί να αλλάξει το μέγεθος
   του barcode, να προσαρμόσει τις διαστάσεις και να δημιουργήσει πολλαπλές σειρές
   σε ένα DataBar Expanded Stacked barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

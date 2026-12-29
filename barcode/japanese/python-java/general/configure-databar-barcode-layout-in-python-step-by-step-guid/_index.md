@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: PythonでDatabarバーコードのレイアウトを素早く設定します。列や行の設定方法、バーコードジェネレーターライブラリを使った画像の保存方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: C#で素早く惑星バーコードを作成しましょう。惑星バーコードの生成方法、カスタムバーコードの高さ設定、そしてバーコード画像のエクスポート方法を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

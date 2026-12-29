@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: C#에서 우편 바코드 이미지를 빠르게 만들기—우편 바코드 생성 방법, 플래닛 바코드 생성 방법, 바코드 높이 설정 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

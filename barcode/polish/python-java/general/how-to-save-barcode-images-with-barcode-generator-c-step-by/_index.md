@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Dowiedz się, jak zapisywać obrazy kodów kreskowych w C# przy użyciu Barcode
   Generator, obejmując kody kreskowe planetarne i pocztowe RM4SCC oraz najczęstsze
   opcje.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-11-30
 description: Apprenez à générer une image de code QR et à l’exporter au format PNG
   en C#. Ce guide montre également comment configurer les paramètres du code‑barcode
   QR.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

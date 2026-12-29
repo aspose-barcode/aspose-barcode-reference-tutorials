@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Cách thay đổi chiều cao mã vạch trong C# nhanh chóng. Tìm hiểu cách sử
   dụng trình tạo mã vạch C#, lưu ảnh mã vạch dưới dạng PNG và điều chỉnh chiều cao
   thanh từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

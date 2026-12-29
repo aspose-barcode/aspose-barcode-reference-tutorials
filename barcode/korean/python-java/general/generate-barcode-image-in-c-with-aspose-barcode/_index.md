@@ -3,7 +3,7 @@ category: general
 date: 2026-08-06
 description: Aspose.BarCode를 사용하여 C#에서 바코드 이미지를 생성합니다. Databar를 생성하고, 사용자 지정 바코드 크기를
   조정하며, 간단한 코드로 바코드 높이를 변경하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

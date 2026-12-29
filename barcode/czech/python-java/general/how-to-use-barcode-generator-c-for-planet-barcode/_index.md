@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Průvodce generátorem čárových kódů v C# ukazuje, jak vygenerovat Planet
   čárový kód a exportovat obrázek čárového kódu jako PNG během několika řádků.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

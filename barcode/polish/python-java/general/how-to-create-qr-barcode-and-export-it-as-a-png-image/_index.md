@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Utwórz kod QR w C# i zapisz go jako obraz PNG. Dowiedz się, jak generować
   kod QR, generować mikro‑QR oraz tworzyć obraz QR przy użyciu Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

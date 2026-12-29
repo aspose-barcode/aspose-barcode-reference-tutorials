@@ -4,7 +4,7 @@ date: 2026-11-30
 description: QR vonalkód létrehozása C#-ban és mentése PNG képként. Tanulja meg, hogyan
   generáljon QR-kódot, mikro QR-t, és hogyan hozhat létre QR képet az Aspose.BarCode
   segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C#에서 Aspose.BarCode를 사용해 바코드 이미지를 생성하는 방법. GS1‑준수 DataBar Expanded 생성,
   인코딩 전환 및 오류 처리 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

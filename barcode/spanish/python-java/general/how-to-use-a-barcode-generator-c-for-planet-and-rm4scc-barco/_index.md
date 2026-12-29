@@ -4,7 +4,7 @@ date: 2026-12-19
 description: Aprende cómo establecer la altura del código de barras con un generador
   de códigos de barras en C# y generar imágenes de códigos de barras Planet. Guía
   completa paso a paso con el código completo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

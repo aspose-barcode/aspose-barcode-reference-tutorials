@@ -4,7 +4,7 @@ date: 2026-09-23
 description: Cách thay đổi kích thước mã vạch trong C# bằng Aspose.BarCode. Học cách
   tạo mã vạch bằng C#, tùy chỉnh kích thước và xuất hình ảnh mã vạch một cách hiệu
   quả.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

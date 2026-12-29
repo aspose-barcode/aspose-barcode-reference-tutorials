@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: أنشئ باركود داتابار بأربعة أعمدة في C# بسرعة باستخدام Aspose.BarCode.
   تعلّم كيفية ضبط الأعمدة والصفوف وحفظ صور PNG في هذا الدليل المختصر.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: C# のバーコードジェネレータ例 – Aspose.BarCode を使用して、列レイアウトと行レイアウトでバーコードを生成する方法を示す。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

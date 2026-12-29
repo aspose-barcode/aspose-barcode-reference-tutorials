@@ -4,7 +4,7 @@ date: 2026-09-29
 description: Узнайте, как создать всенаправленный Databar‑штрихкод в C# с помощью
   Aspose.BarCode. Настройте X‑размер, задайте соотношение сторон и сохраните изображения
   в формате PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

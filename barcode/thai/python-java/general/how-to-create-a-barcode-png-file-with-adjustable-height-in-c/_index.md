@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-19
 description: เรียนรู้วิธีสร้างไฟล์ PNG ของบาร์โค้ดด้วย C# และปรับความสูงของมัน รวมถึงวิธีสร้างภาพบาร์โค้ดและเปลี่ยนความสูงของบาร์โค้ดได้อย่างง่ายดาย.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

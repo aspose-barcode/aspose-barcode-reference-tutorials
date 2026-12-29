@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Rychle vytvořte obrázek poštovního čárového kódu v C#. Naučte se generovat
   planetové čárové kódy a RM4SCC čárové kódy s přizpůsobitelnými styly čar.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: ترميز الأحرف غير ASCII في رمز QR وحفظ صورة رمز QR باستخدام أداة بناء
   بسيطة بلغة بايثون. اتبع دليلًا خطوة بخطوة باستخدام ExtCodetextBuilder وBarcodeGenerator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

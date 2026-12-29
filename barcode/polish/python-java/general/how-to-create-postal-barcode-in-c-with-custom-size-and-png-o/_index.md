@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Dowiedz się, jak stworzyć kod pocztowy w C# przy użyciu generatora kodów
   kreskowych, dostosować jego rozmiar i zapisać wynik jako obraz PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

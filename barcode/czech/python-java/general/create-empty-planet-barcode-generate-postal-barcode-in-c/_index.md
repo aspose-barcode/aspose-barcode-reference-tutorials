@@ -3,7 +3,7 @@ category: general
 date: 2026-10-08
 description: Vytvořte prázdný planetární čárový kód pomocí C# a naučte se, jak generovat
   poštovní čárový kód pomocí Aspose.BarCode. Kód krok po kroku a tipy jsou zahrnuty.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

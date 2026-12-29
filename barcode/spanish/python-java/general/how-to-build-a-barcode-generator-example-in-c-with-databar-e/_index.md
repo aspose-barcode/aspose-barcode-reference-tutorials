@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Ejemplo de generador de códigos de barras en C# que muestra cómo generar
   códigos de barras en C# usando Aspose.BarCode para diseños de columnas y filas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

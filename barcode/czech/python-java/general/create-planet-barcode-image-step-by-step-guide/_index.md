@@ -3,7 +3,7 @@ category: general
 date: 2026-07-27
 description: Rychle vytvořte obrázek planetárního čárového kódu. Naučte se, jak generovat
   planetární čárový kód v C# a přizpůsobit vyplněné nebo prázdné pruhy.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

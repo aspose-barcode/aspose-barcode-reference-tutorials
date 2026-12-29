@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: Rychle vytvořte databar stacked čárový kód pomocí C#. Naučte se nastavit
   X‑dimenzi, upravit poměr stran a uložit PNG obrázky v tomto kompletním tutoriálu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

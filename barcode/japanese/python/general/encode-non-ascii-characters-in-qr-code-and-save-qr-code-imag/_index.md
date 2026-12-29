@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: 非ASCII文字をQRコードにエンコードし、シンプルなPythonビルダーでQRコード画像を保存します。ExtCodetextBuilder
   と BarcodeGenerator を使用したステップバイステップのガイドに従ってください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

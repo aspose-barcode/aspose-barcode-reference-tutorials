@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-12
 description: Aspose.BarCode を使用して C# でバーコードの高さを設定し、DataBar バーコードを生成する方法。完全なコード付きのステップバイステップガイドをご覧ください。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

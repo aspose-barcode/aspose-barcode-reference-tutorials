@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Python에서 Aspose.BarCode를 사용해 바코드를 생성하는 방법 – 치수를 설정하고, 채우기를 변경하며, 몇 분
   안에 PNG 이미지를 저장하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

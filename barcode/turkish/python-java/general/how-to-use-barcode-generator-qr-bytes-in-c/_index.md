@@ -4,7 +4,7 @@ date: 2026-11-30
 description: barcode generator qr bytes öğreticisi, ham bayt verilerini nasıl kodlayacağınızı
   ve Aspose.BarCode kullanarak C# içinde QR kod boyutunu nasıl özelleştireceğinizi
   gösterir. Adım adım öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

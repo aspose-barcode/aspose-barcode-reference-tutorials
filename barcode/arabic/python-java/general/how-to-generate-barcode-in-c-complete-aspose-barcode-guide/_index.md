@@ -3,7 +3,7 @@ category: general
 date: 2026-07-21
 description: كيفية إنشاء الباركود بسرعة باستخدام Aspose.BarCode للغة C#. تعلم إنشاء
   الباركود مع Aspose، وضبط نسب الأبعاد، وحفظ ملفات PNG في دقائق.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

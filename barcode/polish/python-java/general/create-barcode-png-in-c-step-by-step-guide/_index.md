@@ -3,7 +3,7 @@ category: general
 date: 2026-08-03
 description: Utwórz plik PNG z kodem kreskowym w C# i dowiedz się, jak zmienić proporcje
   obrazu DataBar. Skorzystaj z tego pełnego przykładu z kodem i wskazówkami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

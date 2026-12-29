@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Учебник по созданию многослойного всенаправленного штрихкода Databar
   в C#. Узнайте, как генерировать Databar, задавать соотношение сторон и использовать
   генератор штрихкодов C# для идеальных результатов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

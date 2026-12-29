@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Készítsen gyorsan vonalkódot Pythonban egy lépésről‑lépésre bemutatóval
   a vonalkód‑generátor példával. Tanulja meg, hogyan generáljon Databar Expanded Stacked-et
   a Python barcode könyvtár segítségével.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Hur man ställer in bredden på en GS1 DataBar Omni‑Directional streckkod
   och hur man ändrar höjden med C#. Följ en steg‑för‑steg‑guide med fullständig kod.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

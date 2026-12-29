@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Panduan barcode databar expanded stacked – pelajari cara menghasilkan
   barcode, mengatur dimensi, membuat barcode databar, dan mengonfigurasi ukuran barcode
   dalam beberapa langkah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

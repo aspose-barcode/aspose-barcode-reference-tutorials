@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: 快速使用 C# 创建邮政条码。此条码生成器示例展示了如何导出 Planet 和 RM4SCC 条码的 PNG 格式。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

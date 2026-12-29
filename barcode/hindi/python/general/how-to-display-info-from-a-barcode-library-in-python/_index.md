@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: बारकोड लाइब्रेरी से जानकारी कैसे प्रदर्शित करें, जिसमें उत्पाद नाम, संस्करण,
   असेंबली संस्करण और रिलीज़ तिथि शामिल हैं, सीखें। पाइथन डेवलपर्स के लिए त्वरित गाइड।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Узнайте, как создать QR‑штрихкод, сгенерировать изображение QR‑кода и
   включить кодирование ECI в C#. Пошаговое руководство с полным исходным кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

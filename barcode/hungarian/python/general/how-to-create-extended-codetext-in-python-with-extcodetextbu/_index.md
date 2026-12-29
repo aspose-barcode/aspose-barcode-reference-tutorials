@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Tanulja meg, hogyan hozhat létre kiterjesztett kódszöveget Pythonban
   az ExtCodetextBuilder használatával. Tartalmazza a sima és ECI‑kódolt adatokat,
   lépésről‑lépésre kódot és a legjobb gyakorlatokra vonatkozó tippeket.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-25
 description: Maak een RM4SCC‑barcode in C# met stap‑voor‑stap code en leer hoe je
   de barcodehoogte instelt voor precieze afmetingen.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

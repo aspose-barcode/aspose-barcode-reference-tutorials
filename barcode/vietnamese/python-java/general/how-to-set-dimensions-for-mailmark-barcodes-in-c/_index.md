@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Tìm hiểu cách đặt kích thước cho mã vạch Mailmark trong C# và lưu chúng
   dưới dạng ảnh PNG. Bao gồm mã nguồn đầy đủ, giải thích và mẹo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

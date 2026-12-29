@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: 如何使用 Aspose.BarCode for C# 快速產生條碼。學習使用 Aspose 建立條碼、調整長寬比，並在數分鐘內儲存 PNG。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

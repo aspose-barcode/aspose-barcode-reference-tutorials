@@ -3,7 +3,7 @@ category: general
 date: 2026-09-16
 description: C# में पोस्टल बारकोड बनाएं और परिपूर्ण स्कैनिंग के लिए चौड़ाई सेट करना
   तथा बारकोड की ऊँचाई बदलना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

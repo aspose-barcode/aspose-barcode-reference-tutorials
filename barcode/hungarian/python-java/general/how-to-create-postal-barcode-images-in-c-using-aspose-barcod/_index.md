@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Tanulja meg, hogyan hozhat létre postai vonalkód képeket C#-ban az Aspose.BarCode
   segítségével – generáljon Planet és RM4SCC vonalkódokat, szabályozza a kitöltött
   vonalakat, és mentse PNG fájlokként.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

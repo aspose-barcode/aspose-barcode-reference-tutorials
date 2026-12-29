@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: كيفية إنشاء الباركود في C# باستخدام دليل مولد الباركود. تعلم توليد كود
   الباركود بلغة C#، ضبط ارتفاع الباركود المخصص، وتغيير ارتفاع الباركود بسهولة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

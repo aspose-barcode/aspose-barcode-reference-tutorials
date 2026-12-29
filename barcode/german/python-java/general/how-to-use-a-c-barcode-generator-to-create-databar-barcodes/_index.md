@@ -4,7 +4,7 @@ date: 2026-10-02
 description: Erfahren Sie, wie Sie Spalten und Zeilen in einem C#‑Barcode‑Generator
   festlegen, um DataBar‑Barcodes zu erstellen. Schritt‑für‑Schritt‑Anleitung mit vollständigem
   Code.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

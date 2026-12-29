@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Δημιουργήστε γρήγορα PNG κώδικα planet barcode σε C#. Μάθετε πώς να δημιουργείτε
   εικόνες planet barcode χρησιμοποιώντας το Aspose.BarCode με γεμιστές και κενές μπάρες.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

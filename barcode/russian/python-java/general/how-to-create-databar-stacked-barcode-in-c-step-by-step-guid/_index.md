@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Быстро создавайте штрих‑код Databar Stacked с помощью C#. Узнайте, как
   задать X‑размер, отрегулировать соотношение сторон и сохранять изображения PNG в
   этом полном руководстве.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

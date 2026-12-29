@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Wie man schnell Barcodes mit Python erzeugt. Lernen Sie, Barcodes aus
   Daten zu erstellen und das Barcode‑Bild mit einer einzigen Bibliothek zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

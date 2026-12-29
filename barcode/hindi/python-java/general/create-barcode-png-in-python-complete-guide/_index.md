@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Python के साथ जल्दी से बारकोड PNG बनाएं। डेटाबार जनरेट करना, बारकोड की
   ऊँचाई समायोजित करना, और सैंपल डेटा का उपयोग करके बारकोड सेटिंग्स बदलना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

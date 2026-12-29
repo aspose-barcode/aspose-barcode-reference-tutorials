@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Руководство по генератору штрихкодов на C# показывает, как сгенерировать
   штрихкод Planet и экспортировать его изображение в PNG всего за несколько строк.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

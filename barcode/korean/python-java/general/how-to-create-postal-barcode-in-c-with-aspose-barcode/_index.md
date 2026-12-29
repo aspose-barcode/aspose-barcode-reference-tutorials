@@ -3,7 +3,7 @@ category: general
 date: 2026-12-19
 description: C#에서 우편 바코드를 빠르게 생성하고, 바코드 이미지를 저장하는 방법을 배우며, Aspose.Barcode 라이브러리를 사용해
   Planet 바코드를 생성합니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

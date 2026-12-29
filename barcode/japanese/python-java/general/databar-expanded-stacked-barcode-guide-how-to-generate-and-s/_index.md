@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-27
 description: データバー拡張スタックバーコードガイド – バーコードの生成方法、寸法設定、データバーコードの作成、そして数ステップでバーコードサイズを設定する方法を学べます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

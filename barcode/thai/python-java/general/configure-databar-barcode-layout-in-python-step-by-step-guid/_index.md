@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: กำหนดค่าเลย์เอาต์บาร์โค้ด Databar ใน Python อย่างรวดเร็ว เรียนรู้การตั้งค่าคอลัมน์
   แถว และบันทึกรูปภาพด้วยไลบรารีสร้างบาร์โค้ด
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: C# में तेज़ी से स्टैक्ड डेटाबार्स बारकोड बनाएं। XDimension सेट करना,
   आस्पेक्ट रेशियो समायोजित करना, और बारकोड जेनरेटर से PNG इमेज एक्सपोर्ट करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

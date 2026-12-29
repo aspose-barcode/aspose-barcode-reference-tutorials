@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Vytvořte obrázek čárového kódu pomocí generátoru čárových kódů v C# a
   během několika minut se naučte generovat více čárových kódů s vlastním poměrem stran.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

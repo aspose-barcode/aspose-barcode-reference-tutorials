@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Apprenez à définir les colonnes et les lignes dans un générateur de codes‑barres
   C# pour créer des codes‑barres DataBar. Guide étape par étape avec le code complet.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

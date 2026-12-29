@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: أنشئ صورة باركود بريدي في C# بسرعة. تعلّم كيفية إنشاء باركود بلانيت وباركود
   RM4SCC مع أنماط أشرطة قابلة للتخصيص.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

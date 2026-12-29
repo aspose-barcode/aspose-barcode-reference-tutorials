@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: C#'ta QR kodu görüntüsü oluşturmayı ve PNG olarak dışa aktarmayı öğrenin.
   Bu kılavuz ayrıca QR barkod ayarlarını nasıl yapılandıracağınızı gösterir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

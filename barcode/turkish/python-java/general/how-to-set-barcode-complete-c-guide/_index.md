@@ -4,7 +4,7 @@ date: 2026-08-15
 description: C#'ta barkod parametrelerini nasıl ayarlayacağınızı ve barkod görüntüleri
   oluşturacağınızı öğrenin. Adım adım Databar barkodu oluşturmayı ve PNG dosyalarını
   kaydetmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

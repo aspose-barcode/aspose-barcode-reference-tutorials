@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Hướng dẫn tạo mã vạch, cho thấy cách tạo PNG mã vạch, thay đổi kích thước
   mã vạch và tạo mã vạch Planet trong Python với mã từng bước.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

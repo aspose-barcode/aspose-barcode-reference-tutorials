@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Crea un código de barras planetario en C# y aprende cómo establecer las
   dimensiones del código de barras para un tamaño perfecto. Ejemplo de código paso
   a paso con barras llenas y vacías.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

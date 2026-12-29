@@ -4,7 +4,7 @@ date: 2026-09-07
 description: Naučte se, jak zobrazit informace z knihovny pro čárové kódy, včetně
   názvu produktu, verze, verze sestavení a data vydání. Rychlý průvodce pro vývojáře
   Pythonu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

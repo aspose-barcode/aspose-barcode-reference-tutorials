@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Scopri come un generatore di codici a barre C# può modificare le dimensioni
   del codice a barre, regolare le dimensioni e generare più righe in un codice a barre
   DataBar Expanded Stacked.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

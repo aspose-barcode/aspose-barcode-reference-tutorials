@@ -4,7 +4,7 @@ date: 2026-10-12
 description: Buat gambar barcode c# menggunakan Aspose.BarCode dalam hitungan menit.
   Contoh generator barcode langkah demi langkah c# ini menunjukkan cara mengatur rasio
   aspek dan menyimpan file PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

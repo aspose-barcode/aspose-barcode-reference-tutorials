@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Apprenez à créer un code‑barres postal en C# avec le BarcodeGenerator,
   à définir la hauteur des barres et à enregistrer efficacement les images de code‑barres.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

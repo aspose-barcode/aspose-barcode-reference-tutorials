@@ -3,7 +3,7 @@ category: general
 date: 2026-09-07
 description: Skapa poststreckkodsbilder i C# och lär dig hur du ändrar streckkodens
   höjd med ett koncist exempel på en streckkodsgenerator i C#‑handledning.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

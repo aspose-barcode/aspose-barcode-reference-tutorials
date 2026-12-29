@@ -3,7 +3,7 @@ category: general
 date: 2026-09-10
 description: Wie man in C# mit einem Barcode-Generator einen Barcode festlegt. Barcode‑Modulbreite
   anpassen, Barcode‑Bilder erzeugen und lernen, wie man Barcode‑Dateien speichert.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

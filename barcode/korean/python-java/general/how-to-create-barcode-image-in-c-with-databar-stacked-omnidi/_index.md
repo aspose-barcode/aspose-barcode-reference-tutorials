@@ -3,7 +3,7 @@ category: general
 date: 2026-11-17
 description: Barcode Generator 라이브러리를 사용하여 C#에서 바코드 이미지를 생성합니다. 이 가이드를 따라 DataBar
   스택형 전방향 코드를 단계별로 생성하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

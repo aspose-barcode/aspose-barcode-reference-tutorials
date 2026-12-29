@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: C# 開發者條碼 PNG 圖像指南。學習如何設定像素大小、建立 Planet 條碼，快速產生郵政條碼圖像。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

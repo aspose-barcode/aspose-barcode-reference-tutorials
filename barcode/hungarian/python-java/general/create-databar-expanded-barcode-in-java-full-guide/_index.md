@@ -4,7 +4,7 @@ date: 2026-10-18
 description: Készítsen kibővített databar vonalkódot Java-ban az Aspose.BarCode segítségével.
   Ismerje meg, hogyan generáljon databar kódot, állítson be sorokat, és exportálja
   a vonalkód képet PNG formátumban.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

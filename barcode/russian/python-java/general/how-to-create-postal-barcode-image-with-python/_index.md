@@ -3,7 +3,7 @@ category: general
 date: 2026-11-27
 description: Создайте изображение почтового штрихкода в Python с помощью Aspose.BarCode.
   Узнайте, как быстро сгенерировать PNG‑штрихкод, задать размеры и внедрить данные.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

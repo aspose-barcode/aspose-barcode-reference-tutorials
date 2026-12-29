@@ -4,7 +4,7 @@ date: 2026-07-24
 description: Generuj kod kreskowy pocztowy przy użyciu generatora kodów kreskowych
   w C#. Dowiedz się, jak stworzyć kod kreskowy Planet i zapisać obraz kodu kreskowego
   w kilku linijkach kodu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

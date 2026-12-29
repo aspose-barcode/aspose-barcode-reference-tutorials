@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: Lär dig hur du ställer in dimensioner för Mailmark‑streckkoder i C# och
   sparar dem som PNG‑bilder. Inkluderar fullständig kod, förklaringar och tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

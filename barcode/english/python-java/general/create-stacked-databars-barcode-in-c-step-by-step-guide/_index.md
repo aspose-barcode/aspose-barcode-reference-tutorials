@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Create stacked databars barcode in C# quickly. Learn to set XDimension,
   adjust aspect ratio, and export PNG images with a barcode generator.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

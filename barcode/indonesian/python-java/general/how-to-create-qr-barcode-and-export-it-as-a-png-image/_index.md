@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Buat kode batang QR dalam C# dan simpan sebagai gambar PNG. Pelajari
   cara menghasilkan QR, menghasilkan micro QR, dan membuat gambar QR dengan Aspose.BarCode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

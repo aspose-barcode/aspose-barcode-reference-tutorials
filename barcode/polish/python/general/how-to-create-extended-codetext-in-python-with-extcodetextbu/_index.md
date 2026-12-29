@@ -4,7 +4,7 @@ date: 2026-10-28
 description: Dowiedz się, jak tworzyć rozszerzony kodtekst w Pythonie przy użyciu
   ExtCodetextBuilder. Zawiera dane w formacie plain i zakodowane ECI, kod krok po
   kroku oraz wskazówki najlepszych praktyk.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

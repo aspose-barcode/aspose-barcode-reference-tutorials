@@ -3,7 +3,7 @@ category: general
 date: 2026-09-26
 description: DataBar Stacked Omni‑Directional 형식을 사용하여 C#에서 바코드 이미지를 생성하는 방법을 배웁니다.
   단계별 가이드에서는 종횡비 설정 및 PNG 내보내기를 다룹니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-09-26
 description: Μάθετε πώς να δημιουργήσετε εικόνα barcode σε C# χρησιμοποιώντας τη μορφή
   DataBar Stacked Omni‑Directional. Ο οδηγός βήμα‑προς‑βήμα καλύπτει τις ρυθμίσεις
   αναλογίας διαστάσεων και την εξαγωγή σε PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

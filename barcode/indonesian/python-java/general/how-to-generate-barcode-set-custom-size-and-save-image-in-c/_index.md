@@ -4,7 +4,7 @@ date: 2026-09-13
 description: Pelajari cara menghasilkan barcode di C#, menyesuaikan ukuran barcode,
   dan menyimpan gambar barcode sebagai PNG menggunakan Aspose.BarCode. Panduan lengkap
   langkah demi langkah.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

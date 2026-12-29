@@ -4,7 +4,7 @@ date: 2026-10-21
 description: Erzeugen Sie ein erweitertes gestapeltes Databar-Barcode‑Bild in C# mit
   BarcodeGenerator. Befolgen Sie diese Schritt‑für‑Schritt‑Anleitung, um Barcode‑Bilder
   zu erstellen, Zeilen und Spalten anzupassen und PNG‑Dateien zu exportieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

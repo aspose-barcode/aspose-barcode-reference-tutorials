@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: C# में Aspose.BarCode के साथ बारकोड कैसे भरें। पोस्टल प्लैनेट बारकोड
   जनरेट करना सीखें, खाली बारकोड वैरिएंट बनाएं, और X‑डायमेंशन को कस्टमाइज़ करें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-11-30
 description: Сохранить изображение QR в C#, задав режим QR, настроив штрих‑код и создав
   расширенный QR‑код с текстом UTF‑8.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

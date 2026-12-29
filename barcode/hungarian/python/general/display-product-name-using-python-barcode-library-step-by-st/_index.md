@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Jelenítse meg a termék nevét, tanulja meg, hogyan szerezze meg a verziót,
   írja ki a verziószámot, és mutassa a kiadási dátumot a Python barcode könyvtárával
   percek alatt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

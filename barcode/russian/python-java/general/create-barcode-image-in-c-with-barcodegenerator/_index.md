@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Создайте изображение штрихкода в C# с помощью BarCodeGenerator. Узнайте,
   как генерировать DataBar, управлять размером изображения штрихкода и эффективно
   создавать несколько штрихкодов.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

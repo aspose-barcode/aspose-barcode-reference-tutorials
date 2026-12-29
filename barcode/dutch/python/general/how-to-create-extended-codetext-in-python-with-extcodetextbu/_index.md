@@ -3,7 +3,7 @@ category: general
 date: 2026-10-28
 description: Leer hoe je uitgebreide codetekst maakt in Python met ExtCodetextBuilder.
   Inclusief platte en ECI‑gecodeerde data, stap‑voor‑stap code en best‑practice tips.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

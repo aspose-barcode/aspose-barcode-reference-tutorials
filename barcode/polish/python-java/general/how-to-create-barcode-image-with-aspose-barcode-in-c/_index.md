@@ -4,7 +4,7 @@ date: 2026-09-13
 description: Utwórz obraz kodu kreskowego przy użyciu Aspose.Barcode w C#. Dowiedz
   się, jak generować kod kreskowy w formacie PNG, ustawiać niestandardowe wymiary
   kodu kreskowego i efektywnie zapisywać pliki kodów kreskowych.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

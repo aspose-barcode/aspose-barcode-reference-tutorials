@@ -3,7 +3,7 @@ category: general
 date: 2026-08-09
 description: Maak een barcode‑afbeelding met een C#‑barcodegenerator en leer in enkele
   minuten meerdere barcodes met aangepaste beeldverhoudingen te genereren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-10-21
 description: 使用 BarcodeGenerator 在 C# 中生成 Databar Expanded Stacked 条码图像。按照本分步指南创建条码图像、定制行列并导出
   PNG 文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

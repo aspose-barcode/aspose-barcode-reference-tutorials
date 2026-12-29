@@ -3,7 +3,7 @@ category: general
 date: 2026-11-20
 description: Szybko utwórz obraz kodu pocztowego w C#. Dowiedz się, jak generować
   kody Planet i RM4SCC z konfigurowalnymi stylami pasków.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

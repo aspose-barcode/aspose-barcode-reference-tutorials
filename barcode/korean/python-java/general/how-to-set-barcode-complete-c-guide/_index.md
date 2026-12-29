@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: C#에서 바코드 매개변수를 설정하고 바코드 이미지를 생성하는 방법. 단계별로 Databar 바코드를 만들고 PNG 파일로 저장하는
   방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-21
 description: C# 開発者向けのバーコード画像 PNG ガイド。ピクセルサイズの設定方法、プラネットバーコードの作成、郵便バーコード画像の迅速な生成方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

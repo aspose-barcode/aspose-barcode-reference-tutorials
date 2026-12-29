@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Узнайте, как изменить размер изображений штрихкода с помощью примера
   генератора штрихкодов на C#, изменив высоту полосы с 30 px до 60 px всего в несколько
   строк кода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

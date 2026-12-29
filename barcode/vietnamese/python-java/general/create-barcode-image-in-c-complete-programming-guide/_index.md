@@ -4,7 +4,7 @@ date: 2026-08-09
 description: Tạo hình ảnh mã vạch trong C# với hướng dẫn từng bước này. Tìm hiểu cách
   tạo mã vạch, điều chỉnh độ cao mã vạch tính bằng pixel và tạo nhiều mã vạch một
   cách hiệu quả.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

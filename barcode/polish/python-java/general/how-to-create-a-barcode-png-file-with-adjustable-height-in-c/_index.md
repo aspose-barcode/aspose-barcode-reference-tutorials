@@ -4,7 +4,7 @@ date: 2026-08-19
 description: Dowiedz się, jak wygenerować plik PNG z kodem kreskowym w C# i dostosować
   jego wysokość, obejmując generowanie obrazów kodów kreskowych oraz łatwą zmianę
   wysokości kodu kreskowego.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

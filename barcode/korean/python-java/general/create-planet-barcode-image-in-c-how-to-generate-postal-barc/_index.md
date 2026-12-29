@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: C#를 사용하여 빠르게 플래닛 바코드 이미지를 생성하세요. 우편 바코드를 생성하는 방법과 Aspose.BarCode를 사용해
   바코드 이미지를 PNG로 저장하는 방법을 배워보세요.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

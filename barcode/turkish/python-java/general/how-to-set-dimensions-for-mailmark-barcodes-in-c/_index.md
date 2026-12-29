@@ -3,7 +3,7 @@ category: general
 date: 2026-08-22
 description: C#'ta Mailmark barkodlarının boyutlarını nasıl ayarlayacağınızı ve PNG
   görüntü olarak kaydedeceğinizi öğrenin. Tam kod, açıklamalar ve ipuçları içerir.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

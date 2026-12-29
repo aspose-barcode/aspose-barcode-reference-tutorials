@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: Create barcode image in C# using a barcode generator, control barcode
   pixel size and adjust barcode height for custom barcode dimensions.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

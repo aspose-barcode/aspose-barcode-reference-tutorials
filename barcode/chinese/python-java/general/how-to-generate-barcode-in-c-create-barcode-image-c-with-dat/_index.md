@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-22
 description: 如何使用 Aspose.BarCode 在 C# 中生成条形码。学习逐步创建条形码图像（C#），禁用二维组件，并保存为 PNG 文件。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

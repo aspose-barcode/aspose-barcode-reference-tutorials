@@ -4,7 +4,7 @@ date: 2026-10-08
 description: Naučte se, jak změnit velikost obrázků čárových kódů pomocí příkladu
   generátoru čárových kódů v C#, úpravou výšky čáry z 30 px na 60 px pomocí několika
   řádků kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

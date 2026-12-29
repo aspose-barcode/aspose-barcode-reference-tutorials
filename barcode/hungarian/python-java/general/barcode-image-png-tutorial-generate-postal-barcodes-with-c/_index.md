@@ -4,7 +4,7 @@ date: 2026-07-21
 description: Vonalkód kép PNG útmutató C# fejlesztőknek. Tanulja meg, hogyan állíthatja
   be a pixelméretet, hozhat létre planet vonalkódot, és generálhat gyorsan postai
   vonalkód képeket.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

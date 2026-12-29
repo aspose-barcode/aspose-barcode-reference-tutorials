@@ -3,7 +3,7 @@ category: general
 date: 2026-12-22
 description: Scopri come salvare il codice a barre e come impostare le dimensioni
   quando crei un codice a barre Planet con un semplice generatore Python.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-23
 description: Leer hoe u een Code 128‑barcode genereert en de barcode‑afbeelding opslaat
   met Aspose.BarCode in Python – stapsgewijze handleiding.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: Databar 扩展堆叠条形码在 C# 中的生成。了解如何生成条形码图像，为 DataBar 布局设置列和行。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

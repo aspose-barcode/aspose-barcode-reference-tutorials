@@ -3,7 +3,7 @@ category: general
 date: 2026-11-14
 description: كيفية تعبئة الباركود في C# باستخدام Aspose.BarCode. تعلم كيفية إنشاء
   باركودات Planet البريدية، وإنشاء متغيرات باركود فارغة، وتخصيص البُعد X.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

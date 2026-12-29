@@ -4,7 +4,7 @@ date: 2026-08-19
 description: A C# vonalkód-generátor oktatóanyag bemutatja, hogyan lehet DataBar Expanded
   Stacked vonalkódokat generálni, a vonalkód méretét testreszabni, valamint a sorokat
   és oszlopokat beállítani.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

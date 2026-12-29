@@ -3,7 +3,7 @@ category: general
 date: 2026-09-29
 description: Tampilkan nama produk dalam Python sambil mencetak tanggal rilis dan
   mengambil detail versi dari pustaka barcode.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

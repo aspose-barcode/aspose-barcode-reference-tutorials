@@ -3,7 +3,7 @@ category: general
 date: 2026-11-23
 description: Maak een postal planet barcode in C# met Aspose.BarCode. Leer hoe je
   een planet barcode genereert, de X‑dimensie instelt en gevulde of lege staven opslaat.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

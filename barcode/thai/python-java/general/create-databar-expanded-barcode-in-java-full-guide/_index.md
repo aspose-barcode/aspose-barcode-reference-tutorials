@@ -3,7 +3,7 @@ category: general
 date: 2026-10-18
 description: สร้างบาร์โค้ด Databar Expanded ด้วย Java และ Aspose.BarCode. เรียนรู้วิธีสร้าง
   Databar, ตั้งค่าแถว, และส่งออกภาพบาร์โค้ดเป็น PNG.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-18
 description: Skapa RM4SCC‑streckkod i C# snabbt; lär dig hur du ställer in streckkodens
   höjd och även genererar Planet‑streckkod med anpassade dimensioner.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

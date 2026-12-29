@@ -4,7 +4,7 @@ date: 2026-07-27
 description: Databar Expanded Stacked Barcode Anleitung – Erfahren Sie, wie Sie einen
   Barcode erzeugen, Abmessungen festlegen, einen Databar-Barcode erstellen und die
   Barcode-Größe in wenigen Schritten konfigurieren.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

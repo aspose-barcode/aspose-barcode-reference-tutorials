@@ -2,7 +2,7 @@
 category: general
 date: 2026-10-02
 description: 學習如何在 C# 條碼產生器中設定欄與列，以產生 DataBar 條碼。逐步指南，附完整程式碼。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

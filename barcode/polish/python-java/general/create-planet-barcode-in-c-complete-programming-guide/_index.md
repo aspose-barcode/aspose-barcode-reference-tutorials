@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Utwórz kod kreskowy planet w C# i dowiedz się, jak ustawić wymiary kodu
   kreskowego, aby uzyskać idealny rozmiar. Przykład kodu krok po kroku z wypełnionymi
   i pustymi paskami.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

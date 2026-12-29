@@ -3,7 +3,7 @@ category: general
 date: 2026-10-02
 description: สร้างบาร์โค้ด stacked databars ด้วย C# อย่างรวดเร็ว เรียนรู้การตั้งค่า
   XDimension ปรับอัตราส่วนภาพ และส่งออกภาพ PNG ด้วยเครื่องสร้างบาร์โค้ด
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

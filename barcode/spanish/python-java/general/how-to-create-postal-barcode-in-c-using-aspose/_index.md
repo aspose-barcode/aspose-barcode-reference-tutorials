@@ -4,7 +4,7 @@ date: 2026-08-22
 description: Crea códigos de barras postales en C# rápidamente. Aprende la configuración
   del generador de códigos de barras en C#, cómo establecer el tamaño del código de
   barras y cómo generar la imagen del código de barras con Aspose.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,7 @@ date: 2026-08-03
 description: A C#-os vonalkód-generátor oktatóanyag bemutatja, hogyan lehet vonalkódképet
   generálni az Aspose.BarCode segítségével, beállítani az oszlopokat és sorokat, valamint
   PNG fájlokként menteni a DataBar Expanded Stacked típusú vonalkódot.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

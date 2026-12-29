@@ -3,7 +3,7 @@ category: general
 date: 2026-07-24
 description: Posta barkod görüntüleri oluşturun ve C#'ta barkod yüksekliğini nasıl
   değiştireceğinizi öğrenin. Tam kod ve ipuçlarıyla adım adım rehber.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

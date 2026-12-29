@@ -4,7 +4,7 @@ date: 2026-09-10
 description: C#'ta Barcode Generator kullanarak barkod nasıl ayarlanır. Barkod modül
   genişliğini ayarlayın, barkod görüntüleri oluşturun ve barkod dosyalarını nasıl
   kaydedeceğinizi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
