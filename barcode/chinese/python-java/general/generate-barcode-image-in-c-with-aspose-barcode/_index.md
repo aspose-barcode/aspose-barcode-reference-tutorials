@@ -32,10 +32,8 @@ schemas:
       printers. A minimum of 1 px for screen rendering is recommended; for print,
       use at least 0.25 mm.
     question: Does changing the X‑dimension affect readability?
-  - answer: 'Replace `BarCodeImageFormat.Png` with `BarCodeImageFormat.Jpeg`. You
-      may also set `generator.Parameters.ImageQuality` to control compression. ##
-      Conclusion You now know how to **generate barcode image** in C# using Aspose.BarCode,
-      how to **create Databar barcode**, adjust a **custom barcode size**, '
+  - answer: Replace `BarCodeImageFormat.Png` with `BarCodeImageFormat.Jpeg`. You may
+      also set `generator.Parameters.ImageQuality` to control compression.
     question: What if I need to generate a barcode in JPEG format?
   type: FAQPage
 tags:

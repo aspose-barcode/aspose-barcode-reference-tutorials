@@ -63,10 +63,9 @@ schemas:
       a web API.
     question: Does Aspose.BarCode support reading from a stream instead of a file
       path?
-  - answer: 'The `MacroPdf417Checksum` field contains the raw CRC‑16 value. You can
+  - answer: The `MacroPdf417Checksum` field contains the raw CRC‑16 value. You can
       recompute the checksum on the reconstructed file and compare it to ensure data
-      integrity. ## Next steps and related topics * **Write PDF417 barcodes** – explore
-      `BarCodeGenerator` to create macro barcodes for testing. * **Combine'
+      integrity.
     question: How do I validate the checksum?
   type: FAQPage
 tags:

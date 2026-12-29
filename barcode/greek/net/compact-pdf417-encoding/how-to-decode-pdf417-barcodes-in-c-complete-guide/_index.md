@@ -51,21 +51,13 @@ schemas:
       a new `.csproj` and run it; it will decode the PDF417 image and print every
       piece of metadata.
   - name: Example filter for
-    text: ' ## What Should You Learn Next?
+    text: 'What Should You Learn Next?
 
 
       The following tutorials cover closely related topics that build on the techniques
       demonstrated in this guide. Each resource includes complete working code examples
       with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [How to decode PDF417 and read multiple barcodes in C#](/barcode/english/net/compact-pdf417-encoding/read-multiple-barcodes-c-complete-guide-with-pdf417/)
-      - [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-      - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-
-       {{< /blocks/products/pf/main-container
-      >}}  {{< blocks/products/products-backtop-button
-      >}}'
+      explore alternative implementation approaches in your own projects.'
   type: HowTo
 tags:
 - barcode decoding

@@ -32,10 +32,8 @@ schemas:
   - answer: Serve the generated PNG via an HTTP endpoint or convert it to a Base64
       string and place it in an `<img>` tag’s `src` attribute.
     question: How do I embed the PNG in a web page?
-  - answer: 'Use `generator.Parameters.Image.BackgroundColor = Color.White;` (or any
-      `System.Drawing.Color`). ## Conclusion You now know how to **generate a barcode
-      PNG file** in C# and precisely **adjust barcode height** to meet scanning or
-      design requirements. By changing the `BarHeight.Pixels` property you ca'
+  - answer: Use `generator.Parameters.Image.BackgroundColor = Color.White;` (or any
+      `System.Drawing.Color`).
     question: Is there a way to set the background color?
   type: FAQPage
 tags:

@@ -50,10 +50,8 @@ schemas:
   - answer: Replace `EncodeTypes.Planet` with any other enum value (e.g., `EncodeTypes.Code128`).
       The rest of the code stays the same.
     question: What if I need a different barcode symbology?
-  - answer: 'Absolutely. Use `generator.Parameters.Barcode.BarColor = Color.Blue;`
-      before saving. ## Conclusion You now know **how to create planet barcode image**
-      in C#, **how to generate postal barcode** with the Aspose.BarCode library, and
-      **how to save barcode image** as PNG files. The full example covered i'
+  - answer: Absolutely. Use `generator.Parameters.Barcode.BarColor = Color.Blue;`
+      before saving.
     question: Can I change the bar color?
   type: FAQPage
 tags:

@@ -62,10 +62,9 @@ schemas:
   - answer: Use `EncodeTypes.Pdf417` instead of `EncodeTypes.MacroPdf417`. The macro‑specific
       properties will be ignored.
     question: What if I need to generate a non‑macro PDF417?
-  - answer: 'Aspose.BarCode does not expose arbitrary user fields for Macro PDF417.
+  - answer: Aspose.BarCode does not expose arbitrary user fields for Macro PDF417.
       If you need extra data, encode it in the main text payload or switch to a QR
-      code, which supports structured append. ## Conclusion You now know how to **generate
-      barcode in C#** with Aspose.BarCode, embed rich metadata, and set a'
+      code, which supports structured append.
     question: Can I add custom key/value pairs beyond the built‑in fields?
   type: FAQPage
 tags:

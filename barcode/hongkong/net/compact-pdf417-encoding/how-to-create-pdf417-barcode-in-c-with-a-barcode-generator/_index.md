@@ -50,10 +50,9 @@ schemas:
   - answer: 'Set the `Resolution` property before saving: ```csharp generator.Parameters.ImageResolution.DpiX
       = 300; generator.Parameters.ImageResolution.DpiY = 300; ```'
     question: What if I need a higher‑resolution image?
-  - answer: 'It will be a standard PDF417 barcode, but it won’t be recognized as a
+  - answer: It will be a standard PDF417 barcode, but it won’t be recognized as a
       GS1‑compliant symbol. Include the `(01)` prefix when you need **create GS1 barcode**
-      compliance. ## Conclusion You now know how to **create PDF417 barcode** in C#
-      using a robust **c# barcode generator**. The tutorial covered: * In'
+      compliance.
     question: Is the barcode still valid without the GS1 Application Identifier?
   type: FAQPage
 tags:
