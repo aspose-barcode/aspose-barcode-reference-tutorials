@@ -128,13 +128,11 @@ Untuk pertanyaan atau bantuan, kunjungi [forum Aspose.BarCode](https://forum.asp
 ### Di mana saya dapat menemukan dokumentasi detail untuk Aspose.BarCode?
 Dokumentasi lengkap tersedia [di sini](https://reference.aspose.com/barcode/java/).
 
-**Pertanyaan Tambahan**
+### Bagaimana cara menghasilkan gambar barcode dalam format berbeda, seperti JPEG?
+Ubah argumen kedua dari `save` menjadi `BarCodeImageFormat.JPEG`.
 
-**T: Bagaimana cara menghasilkan gambar barcode dalam format berbeda, seperti JPEG?**  
-J: Ubah argumen kedua dari `save` menjadi `BarCodeImageFormat.JPEG`.
-
-**T: Bisakah saya menghasilkan beberapa barcode dalam loop?**  
-J: Ya – buat instance baru `BarcodeGenerator` di dalam loop Anda atau gunakan kembali instance yang sama dengan `CodeText` baru.
+### Bisakah saya menghasilkan beberapa barcode dalam loop?
+Ya – buat instance baru `BarcodeGenerator` di dalam loop Anda atau gunakan kembali instance yang sama dengan `CodeText` baru.
 
 ---
 

@@ -127,13 +127,11 @@ Có, bạn có thể khám phá các khả năng của Aspose.BarCode bằng cá
 ### Tôi có thể tìm tài liệu chi tiết cho Aspose.BarCode ở đâu?
 Tài liệu chi tiết có sẵn [tại đây](https://reference.aspose.com/barcode/java/).
 
-**Câu hỏi bổ sung**
+### Làm sao để tôi tạo ảnh mã vạch ở định dạng khác, như JPEG?
+Thay đổi đối số thứ hai của `save` thành `BarCodeImageFormat.JPEG`.
 
-**Q: Làm sao để tôi tạo ảnh mã vạch ở định dạng khác, như JPEG?**  
-A: Thay đổi đối số thứ hai của `save` thành `BarCodeImageFormat.JPEG`.
-
-**Q: Tôi có thể tạo nhiều mã vạch trong một vòng lặp không?**  
-A: Có – khởi tạo một `BarcodeGenerator` mới trong vòng lặp của bạn hoặc tái sử dụng cùng một instance với `CodeText` mới.
+### Tôi có thể tạo nhiều mã vạch trong một vòng lặp không?
+Có – khởi tạo một `BarcodeGenerator` mới trong vòng lặp của bạn hoặc tái sử dụng cùng một instance với `CodeText` mới.
 
 ---
 

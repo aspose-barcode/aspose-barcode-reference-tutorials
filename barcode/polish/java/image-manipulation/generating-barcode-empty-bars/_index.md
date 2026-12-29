@@ -128,13 +128,11 @@ W razie pytań lub potrzebnej pomocy odwiedź [forum Aspose.BarCode](https://for
 ### Gdzie mogę znaleźć szczegółową dokumentację Aspose.BarCode?
 Kompleksowa dokumentacja jest dostępna [tutaj](https://reference.aspose.com/barcode/java/).
 
-**Dodatkowe pytania**
+### Jak wygenerować obraz kodu kreskowego w innym formacie, np. JPEG?
+Zmień drugi argument metody `save` na `BarCodeImageFormat.JPEG`.
 
-**Q: Jak wygenerować obraz kodu kreskowego w innym formacie, np. JPEG?**  
-A: Zmień drugi argument metody `save` na `BarCodeImageFormat.JPEG`.
-
-**Q: Czy mogę generować wiele kodów kreskowych w pętli?**  
-A: Tak – utwórz nową instancję `BarcodeGenerator` wewnątrz pętli lub ponownie użyj tej samej instancji z nowym `CodeText`.
+### Czy mogę generować wiele kodów kreskowych w pętli?
+Tak – utwórz nową instancję `BarcodeGenerator` wewnątrz pętli lub ponownie użyj tej samej instancji z nowym `CodeText`.
 
 ---
 

@@ -131,13 +131,11 @@ generator.save(dataDir + "barcodeWithEmptyBars.png", BarCodeImageFormat.PNG);
 
 完整文件可在[此處](https://reference.aspose.com/barcode/java/) 取得。
 
-**其他問題**
+### 如何以不同格式（例如 JPEG）產生條碼圖像？
+將 `save` 的第二個參數改為 `BarCodeImageFormat.JPEG`。
 
-**Q: 如何以不同格式（例如 JPEG）產生條碼圖像？**  
-A: 將 `save` 的第二個參數改為 `BarCodeImageFormat.JPEG`。
-
-**Q: 我可以在迴圈中產生多個條碼嗎？**  
-A: 是 – 在迴圈內實例化新的 `BarcodeGenerator`，或使用相同實例並設定新的 `CodeText`。
+### 我可以在迴圈中產生多個條碼嗎？
+是 – 在迴圈內實例化新的 `BarcodeGenerator`，或使用相同實例並設定新的 `CodeText`。
 
 ---
 

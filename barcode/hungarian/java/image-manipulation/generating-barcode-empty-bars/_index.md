@@ -126,13 +126,11 @@ Bármilyen kérdés vagy segítség esetén látogassa meg az [Aspose.BarCode f�
 ### Hol találok részletes dokumentációt az Aspose.BarCode-hoz?
 A teljes körű dokumentáció [itt](https://reference.aspose.com/barcode/java/) érhető el.
 
-**További kérdések**
+### Hogyan generálhatok vonalkód képet más formátumban, például JPEG-ben?
+Módosítsa a `save` második argumentumát `BarCodeImageFormat.JPEG`-re.
 
-**K: Hogyan generálhatok vonalkód képet más formátumban, például JPEG-ben?**  
-A: Módosítsa a `save` második argumentumát `BarCodeImageFormat.JPEG`-re.
-
-**K: Generálhatok több vonalkódot egy ciklusban?**  
-A: Igen – példányosítson egy új `BarcodeGenerator`-t a cikluson belül, vagy használja újra ugyanazt a példányt egy új `CodeText`-tel.
+### Generálhatok több vonalkódot egy ciklusban?
+Igen – példányosítson egy új `BarcodeGenerator`-t a cikluson belül, vagy használja újra ugyanazt a példányt egy új `CodeText`-tel.
 
 **Utoljára frissítve:** 2026-04-12  
 **Tesztelve a következővel:** Aspose.BarCode for Java 24.11  

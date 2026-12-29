@@ -128,13 +128,11 @@ generator.save(dataDir + "barcodeWithEmptyBars.png", BarCodeImageFormat.PNG);
 ### Πού μπορώ να βρω λεπτομερή τεκμηρίωση για το Aspose.BarCode;
 Η ολοκληρωμένη τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/barcode/java/).
 
-**Πρόσθετες Ερωτήσεις**
+### Πώς δημιουργώ μια εικόνα barcode σε διαφορετική μορφή, όπως JPEG;
+Αλλάξτε το δεύτερο όρισμα της `save` σε `BarCodeImageFormat.JPEG`.
 
-**Ε: Πώς δημιουργώ μια εικόνα barcode σε διαφορετική μορφή, όπως JPEG;**  
-**Α:** Αλλάξτε το δεύτερο όρισμα της `save` σε `BarCodeImageFormat.JPEG`.
-
-**Ε: Μπορώ να δημιουργήσω πολλαπλά barcode σε βρόχο;**  
-**Α:** Ναι – δημιουργήστε ένα νέο `BarcodeGenerator` μέσα στο βρόχο ή επαναχρησιμοποιήστε το ίδιο αντικείμενο με νέο `CodeText`.
+### Μπορώ να δημιουργήσω πολλαπλά barcode σε βρόχο;
+Ναι – δημιουργήστε ένα νέο `BarcodeGenerator` μέσα στο βρόχο ή επαναχρησιμοποιήστε το ίδιο αντικείμενο με νέο `CodeText`.
 
 ---
 

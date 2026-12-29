@@ -128,13 +128,11 @@ Für Fragen oder Unterstützung besuchen Sie das [Aspose.BarCode forum](https://
 ### Wo finde ich die detaillierte Dokumentation zu Aspose.BarCode?
 Die umfassende Dokumentation ist [hier](https://reference.aspose.com/barcode/java/) verfügbar.
 
-**Zusätzliche Fragen**
+### Wie generiere ich ein Barcode‑Bild in einem anderen Format, z. B. JPEG?
+Ändern Sie das zweite Argument von `save` zu `BarCodeImageFormat.JPEG`.
 
-**Q: Wie generiere ich ein Barcode‑Bild in einem anderen Format, z. B. JPEG?**  
-A: Ändern Sie das zweite Argument von `save` zu `BarCodeImageFormat.JPEG`.
-
-**Q: Kann ich mehrere Barcodes in einer Schleife erzeugen?**  
-A: Ja – instanziieren Sie innerhalb Ihrer Schleife einen neuen `BarcodeGenerator` oder verwenden Sie dieselbe Instanz mit neuem `CodeText`.
+### Kann ich mehrere Barcodes in einer Schleife erzeugen?
+Ja – instanziieren Sie innerhalb Ihrer Schleife einen neuen `BarcodeGenerator` oder verwenden Sie dieselbe Instanz mit neuem `CodeText`.
 
 ---
 

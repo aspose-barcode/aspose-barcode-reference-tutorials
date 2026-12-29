@@ -128,13 +128,11 @@ Para cualquier consulta o asistencia, visita el [foro de Aspose.BarCode](https:/
 ### ¿Dónde puedo encontrar documentación detallada de Aspose.BarCode?
 La documentación completa está disponible [aquí](https://reference.aspose.com/barcode/java/).
 
-**Preguntas adicionales**
+### ¿Cómo generar una imagen de código de barras en un formato diferente, como JPEG?
+Cambia el segundo argumento de `save` a `BarCodeImageFormat.JPEG`.
 
-**P: ¿Cómo generar una imagen de código de barras en un formato diferente, como JPEG?**  
-R: Cambia el segundo argumento de `save` a `BarCodeImageFormat.JPEG`.
-
-**P: ¿Puedo generar varios códigos de barras en un bucle?**  
-R: Sí – instancia un nuevo `BarcodeGenerator` dentro de tu bucle o reutiliza la misma instancia con un nuevo `CodeText`.
+### ¿Puedo generar varios códigos de barras en un bucle?
+Sí – instancia un nuevo `BarcodeGenerator` dentro de tu bucle o reutiliza la misma instancia con un nuevo `CodeText`.
 
 **Última actualización:** 2026-04-12  
 **Probado con:** Aspose.BarCode for Java 24.11  

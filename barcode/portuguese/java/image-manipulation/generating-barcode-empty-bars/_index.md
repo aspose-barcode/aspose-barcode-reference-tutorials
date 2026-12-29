@@ -128,13 +128,11 @@ Para quaisquer dúvidas ou assistência, visite o [fórum Aspose.BarCode](https:
 ### Onde posso encontrar documentação detalhada do Aspose.BarCode?
 A documentação abrangente está disponível [aqui](https://reference.aspose.com/barcode/java/).
 
-**Perguntas Adicionais**
+### Como gerar uma imagem de código de barras em um formato diferente, como JPEG?
+Altere o segundo argumento de `save` para `BarCodeImageFormat.JPEG`.
 
-**Q: Como gerar uma imagem de código de barras em um formato diferente, como JPEG?**  
-A: Altere o segundo argumento de `save` para `BarCodeImageFormat.JPEG`.
-
-**Q: Posso gerar múltiplos códigos de barras em um loop?**  
-A: Sim – instancie um novo `BarcodeGenerator` dentro do seu loop ou reutilize a mesma instância com um novo `CodeText`.
+### Posso gerar múltiplos códigos de barras em um loop?
+Sim – instancie um novo `BarcodeGenerator` dentro do seu loop ou reutilize a mesma instância com um novo `CodeText`.
 
 ---
 

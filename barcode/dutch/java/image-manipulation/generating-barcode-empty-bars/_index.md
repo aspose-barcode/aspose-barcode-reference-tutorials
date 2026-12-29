@@ -127,13 +127,11 @@ Voor vragen of hulp, bezoek het [Aspose.BarCode‑forum](https://forum.aspose.co
 ### Waar kan ik gedetailleerde documentatie voor Aspose.BarCode vinden?
 De uitgebreide documentatie is beschikbaar [hier](https://reference.aspose.com/barcode/java/).
 
-**Aanvullende vragen**
+### Hoe genereer ik een barcode‑afbeelding in een ander formaat, zoals JPEG?
+Verander het tweede argument van `save` naar `BarCodeImageFormat.JPEG`.
 
-**Q: Hoe genereer ik een barcode‑afbeelding in een ander formaat, zoals JPEG?**  
-A: Verander het tweede argument van `save` naar `BarCodeImageFormat.JPEG`.
-
-**Q: Kan ik meerdere barcodes in een lus genereren?**  
-A: Ja – maak een nieuwe `BarcodeGenerator` aan binnen je lus of hergebruik dezelfde instantie met een nieuwe `CodeText`.
+### Kan ik meerdere barcodes in een lus genereren?
+Ja – maak een nieuwe `BarcodeGenerator` aan binnen je lus of hergebruik dezelfde instantie met een nieuwe `CodeText`.
 
 ---
 

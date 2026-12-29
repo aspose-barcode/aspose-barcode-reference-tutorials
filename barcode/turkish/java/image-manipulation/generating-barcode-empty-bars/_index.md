@@ -127,13 +127,11 @@ Herhangi bir soru veya yardım için, [Aspose.BarCode forum](https://forum.aspos
 ### Aspose.BarCode için ayrıntılı belgeleri nerede bulabilirim?
 Kapsamlı dokümantasyon [here](https://reference.aspose.com/barcode/java/) adresinde mevcuttur.
 
-**Ek Sorular**
+### Farklı bir formatta, örneğin JPEG olarak bir barkod görüntüsü nasıl oluşturabilirim?
+İkinci `save` argümanını `BarCodeImageFormat.JPEG` olarak değiştirin.
 
-**Q: Farklı bir formatta, örneğin JPEG olarak bir barkod görüntüsü nasıl oluşturabilirim?**  
-A: İkinci `save` argümanını `BarCodeImageFormat.JPEG` olarak değiştirin.
-
-**Q: Bir döngü içinde birden fazla barkod oluşturabilir miyim?**  
-A: Evet – döngünüz içinde yeni bir `BarcodeGenerator` örneği oluşturabilir veya aynı örneği yeni bir `CodeText` ile yeniden kullanabilirsiniz.
+### Bir döngü içinde birden fazla barkod oluşturabilir miyim?
+Evet – döngünüz içinde yeni bir `BarcodeGenerator` örneği oluşturabilir veya aynı örneği yeni bir `CodeText` ile yeniden kullanabilirsiniz.
 
 ---
 

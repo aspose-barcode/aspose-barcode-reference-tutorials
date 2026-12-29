@@ -126,13 +126,11 @@ For any queries or assistance, visit the [Aspose.BarCode forum](https://forum.as
 ### Where can I find detailed documentation for Aspose.BarCode?
 The comprehensive documentation is available [here](https://reference.aspose.com/barcode/java/).
 
-**Additional Questions**
+### How do I generate a barcode image in a different format, such as JPEG?
+Change the second argument of `save` to `BarCodeImageFormat.JPEG`.
 
-**Q: How do I generate a barcode image in a different format, such as JPEG?**  
-A: Change the second argument of `save` to `BarCodeImageFormat.JPEG`.
-
-**Q: Can I generate multiple barcodes in a loop?**  
-A: Yes – instantiate a new `BarcodeGenerator` inside your loop or reuse the same instance with a new `CodeText`.
+### Can I generate multiple barcodes in a loop?
+Yes – instantiate a new `BarcodeGenerator` inside your loop or reuse the same instance with a new `CodeText`.
 
 ---
 

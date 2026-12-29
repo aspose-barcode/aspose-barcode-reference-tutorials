@@ -128,13 +128,11 @@ För frågor eller hjälp, besök [Aspose.BarCode forum](https://forum.aspose.co
 ### Var kan jag hitta detaljerad dokumentation för Aspose.BarCode?
 Den omfattande dokumentationen finns tillgänglig [här](https://reference.aspose.com/barcode/java/).
 
-**Ytterligare frågor**
+### Hur genererar jag en streckkodsbild i ett annat format, till exempel JPEG?
+Ändra det andra argumentet i `save` till `BarCodeImageFormat.JPEG`.
 
-**Q: Hur genererar jag en streckkodsbild i ett annat format, till exempel JPEG?**  
-A: Ändra det andra argumentet i `save` till `BarCodeImageFormat.JPEG`.
-
-**Q: Kan jag generera flera streckkoder i en loop?**  
-A: Ja – instansiera en ny `BarcodeGenerator` inom din loop eller återanvänd samma instans med en ny `CodeText`.
+### Kan jag generera flera streckkoder i en loop?
+Ja – instansiera en ny `BarcodeGenerator` inom din loop eller återanvänd samma instans med en ny `CodeText`.
 
 ---
 

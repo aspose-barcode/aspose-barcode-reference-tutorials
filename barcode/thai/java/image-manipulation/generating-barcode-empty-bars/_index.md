@@ -127,13 +127,11 @@ generator.save(dataDir + "barcodeWithEmptyBars.png", BarCodeImageFormat.PNG);
 ### ฉันสามารถค้นหาเอกสารรายละเอียดของ Aspose.BarCode ได้ที่ไหน?
 เอกสารที่ครอบคลุมพร้อมให้บริการ [here](https://reference.aspose.com/barcode/java/).
 
-**คำถามเพิ่มเติม**
+### ฉันจะสร้างภาพบาร์โค้ดในรูปแบบอื่น เช่น JPEG ได้อย่างไร?
+Change the second argument of `save` to `BarCodeImageFormat.JPEG`.
 
-**Q: ฉันจะสร้างภาพบาร์โค้ดในรูปแบบอื่น เช่น JPEG ได้อย่างไร?**  
-A: Change the second argument of `save` to `BarCodeImageFormat.JPEG`.
-
-**Q: ฉันสามารถสร้างบาร์โค้ดหลายรายการในลูปได้หรือไม่?**  
-A: Yes – instantiate a new `BarcodeGenerator` inside your loop or reuse the same instance with a new `CodeText`.
+### ฉันสามารถสร้างบาร์โค้ดหลายรายการในลูปได้หรือไม่?
+Yes – instantiate a new `BarcodeGenerator` inside your loop or reuse the same instance with a new `CodeText`.
 
 ---
 

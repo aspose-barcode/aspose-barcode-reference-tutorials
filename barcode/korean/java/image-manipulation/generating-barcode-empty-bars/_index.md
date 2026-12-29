@@ -123,13 +123,11 @@ generator.save(dataDir + "barcodeWithEmptyBars.png", BarCodeImageFormat.PNG);
 ### Aspose.BarCode에 대한 자세한 문서는 어디서 찾을 수 있나요?
 포괄적인 문서는 [here](https://reference.aspose.com/barcode/java/)에서 확인할 수 있습니다.
 
-**추가 질문**
+### JPEG와 같은 다른 형식으로 바코드 이미지를 생성하려면 어떻게 해야 하나요?
+`save`의 두 번째 인수를 `BarCodeImageFormat.JPEG`로 변경합니다.
 
-**Q: JPEG와 같은 다른 형식으로 바코드 이미지를 생성하려면 어떻게 해야 하나요?**  
-A: `save`의 두 번째 인수를 `BarCodeImageFormat.JPEG`로 변경합니다.
-
-**Q: 루프에서 여러 바코드를 생성할 수 있나요?**  
-A: 예 – 루프 내부에서 새로운 `BarcodeGenerator`를 인스턴스화하거나 동일 인스턴스를 새로운 `CodeText`와 함께 재사용하면 됩니다.
+### 루프에서 여러 바코드를 생성할 수 있나요?
+예 – 루프 내부에서 새로운 `BarcodeGenerator`를 인스턴스화하거나 동일 인스턴스를 새로운 `CodeText`와 함께 재사용하면 됩니다.
 
 ---
 
