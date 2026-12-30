@@ -1,27 +1,27 @@
 ---
-date: 2026-10-30
-description: Lär dig hur du avkodar streckkoder i Java med Aspose.BarCode, ett högpresterande
-  java‑streckkodsbibliotek som läser flera 1D‑streckkoder från bilder snabbt.
+date: 2026-12-30
+description: Lär dig hur du läser 1d barcodes java med Aspose.BarCode, ett högpresterande
+  Java-barkodavkodningsbibliotek som extraherar flera 1D-symboler från bilder på sekunder.
 images:
 - /java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/og-image.png
 keywords:
-- how to decode barcodes
-- java barcode library
-- read barcodes from image
-- java barcode reader
-- java barcode decoding
-lastmod: 2026-10-30
-linktitle: läsa 1d streckkoder java
-og_description: Hur man avkodar streckkoder i Java med Aspose.BarCode, ett snabbt
-  java‑streckkodsbibliotek som extraherar flera 1D‑symboler från bilder på sekunder.
+- read 1d barcodes java
+- java barcode decoding library
+- barcode extraction from images
+- Aspose.BarCode
+- Java barcode processing
+lastmod: 2026-12-30
+linktitle: läsa 1d barcodes java
+og_description: Lär dig hur du läser 1d barcodes java med Aspose.BarCode, ett snabbt
+  Java-barkodbibliotek som extraherar flera 1D-symboler från bilder på sekunder.
 og_image_alt: 'Developer guide: read 1d barcodes in Java with Aspose.BarCode'
-og_title: Hur man avkodar streckkoder i Java – Aspose.BarCode guide
+og_title: Hur man läser 1d barcodes java snabbt med Aspose.BarCode
 schemas:
 - author: Aspose
-  dateModified: '2026-10-30'
-  description: Learn how to decode barcodes in Java using Aspose.BarCode, a fast Java
+  dateModified: '2026-12-30'
+  description: Learn how to read 1d barcodes java using Aspose.BarCode, a fast Java
     barcode decoding library that extracts multiple barcodes from images.
-  headline: How to decode barcodes in Java with Aspose.BarCode
+  headline: How to read 1d barcodes java with Aspose.BarCode
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license removes all evaluation limitations and grants
@@ -46,19 +46,19 @@ tags:
 - Java barcode processing
 - java barcode library
 - barcode decoding
-title: Hur man avkodar streckkoder i Java med Aspose.BarCode snabbt
+title: Hur man läser 1d barcodes java snabbt med Aspose.BarCode
 url: /sv/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/
 weight: 20
 ---
 
-# Hur man avkodar streckkoder i Java med Aspose.BarCode snabbt
+# Hur man läser 1D streckkoder i Java snabbt med Aspose.BarCode
 
 ## Introduktion
 
-I den här praktiska guiden kommer du att upptäcka **hur man avkodar streckkoder** i Java med det kraftfulla **Aspose.BarCode**-biblioteket. Oavsett om du behöver skanna produktetiketter, lageretiketter eller någon linjär streckkod som är inbäddad i en bild, så leder dig denna handledning genom varje steg – från att konfigurera miljön till att extrahera alla möjliga streckkoder som bilden innehåller. I slutet kommer du att kunna avkoda streckkoder från bildfiler med bara några rader Java‑kod.
+I den här praktiska guiden kommer du att upptäcka hur du läser 1D streckkoder i Java med det kraftfulla Aspose.BarCode‑biblioteket. Oavsett om du behöver skanna produktetiketter, lageretiketter eller någon linjär streckkod som är inbäddad i en bild, guidar den här tutorialen dig genom varje steg – från att sätta upp miljön till att extrahera alla möjliga streckkoder som bilden innehåller. I slutet kommer du att kunna avkoda streckkoder från bildfiler med bara några rader Java‑kod.
 
 ## Snabba svar
-- **Vad gör Aspose.BarCode?** Det tillhandahåller ett fullständigt streckkodsbibliotek för Java som kan generera och avkoda 1D/2D‑streckkoder.  
+- **Vad gör Aspose.BarCode?** Det erbjuder ett fullständigt streckkodsbibliotek för Java som kan generera och avkoda 1D/2D streckkoder.  
 - **Kan jag läsa flera streckkoder från en bild?** Ja – metoden `BarCodeReader.readBarCodes()` returnerar alla upptäckta symboler.  
 - **Behöver jag en licens för utveckling?** En tillfällig licens fungerar för testning; en kommersiell licens krävs för produktion.  
 - **Vilka Java‑versioner stöds?** Java 8 + (JDK 11 rekommenderas).  
@@ -68,24 +68,24 @@ I den här praktiska guiden kommer du att upptäcka **hur man avkodar streckkode
 
 ## Vad är “read 1d barcodes java”?
 
-Att läsa 1D‑streckkoder i Java innebär att extrahera linjär streckkodsdata från en bild med ett Java‑bibliotek; processen analyserar bilden, lokaliserar streckkodsmönster och returnerar den kodade texten samt metadata som symbologi och orientering. Aspose.BarCode för Java utför denna analys automatiskt, hanterar rotation, låg kontrast och ett brett spektrum av symbologier så att du kan fokusera på att integrera resultaten i din applikation.
+Att läsa 1D streckkoder i Java innebär att extrahera linjära streckkodsdatan från en bild med ett Java‑bibliotek; processen analyserar bilden, lokalisera streckkodsmönster och returnerar den kodade texten samt metadata såsom symbologi och orientering. Aspose.BarCode för Java utför denna analys automatiskt, hanterar rotation, låg kontrast och ett brett spektrum av symbologier så att du kan fokusera på att integrera resultaten i din applikation.
 
 ## Varför välja Aspose.BarCode för avkodning av streckkoder från bild?
 
-Aspose.BarCode levererar branschledande noggrannhet och hastighet: den kan avkoda över **50 + 1D‑ och 2D‑symbologier** i ett enda pass och bearbetar vanliga 300 dpi‑bilder på **under 0,2 sekunder** på en standardserver. API‑et kräver bara några metodanrop, eliminerar externa beroenden och fungerar med Java 8 + samtidigt som det stödjer batchbearbetning av tusentals bilder per minut. Dessa kvantifierade fördelar gör det till det självklara valet för företagsklassad streckkodsskanning.
+Aspose.BarCode kan avkoda över 50 + 1D‑ och 2D‑symbologier i ett enda pass och bearbetar vanliga 300 dpi‑bilder på under 0,2 sekunder på en standardserver. API‑et kräver bara några metodanrop, eliminerar externa beroenden och fungerar med Java 8 + samtidigt som det stödjer batchbearbetning av tusentals bilder per minut. Dessa kvantifierade fördelar gör det till det självklara valet för företagsklassad streckkodsskanning.
 
 ## Förutsättningar
 
 Innan vi dyker ner i koden, se till att du har följande:
 
-- **Java Development Kit (JDK)** – version 8 eller nyare. Ladda ner det från den officiella [Oracle JDK page](https://www.oracle.com/java/technologies/javase-downloads.html).  
-- **Aspose.BarCode för Java** – hämta den senaste JAR‑filen från [Aspose release page](https://releases.aspose.com/barcode/java/).  
+- **Java Development Kit (JDK)** – version 8 eller nyare. Ladda ner det från den officiella [Oracle JDK‑sidan](https://www.oracle.com/java/technologies/javase-downloads.html).  
+- **Aspose.BarCode for Java** – hämta den senaste JAR‑filen från [Aspose release‑sidan](https://releases.aspose.com/barcode/java/).  
 
 Nu när din miljö är klar, låt oss börja koda.
 
 ## Importera namnrymder
 
-Lägg till de nödvändiga `import`‑satserna så att kompilatorn kan hitta Asposes klasser.
+Lägg till de nödvändiga `import`‑satserna så kompilatorn kan hitta Asposes klasser.
 
 ```java
 import java.awt.Point;
@@ -97,7 +97,7 @@ import com.aspose.barcode.barcoderecognition.DecodeType;
 
 ## Steg 1: initiera barCodeReader‑objektet
 
-`BarCodeReader`‑klassen är Aspose.BarCodes kärnkomponent som skannar en bild och extraherar streckkodsdata. Skapa en `BarCodeReader`‑instans som pekar på din bildfil. `DecodeType`‑parametern talar om för motorn vilka symbologier som ska sökas efter; att använda `CODE_128` som exempel fungerar för många vanliga 1D‑koder.
+`BarCodeReader` är Aspose.BarCode:s kärnklass som skannar en bild och extraherar streckkodsdatan. Skapa en `BarCodeReader`‑instans som pekar på din bildfil. `DecodeType`‑parametern talar om för motorn vilka symbologier som ska sökas; att använda `CODE_128` som exempel fungerar för många vanliga 1D‑koder.
 
 ```java
 BarCodeReader reader = new BarCodeReader("path/to/your/image.png", DecodeType.CODE_128);
@@ -107,7 +107,7 @@ BarCodeReader reader = new BarCodeReader("path/to/your/image.png", DecodeType.CO
 
 ## Steg 2: läs alla möjliga streckkoder
 
-`BarCodeResult`‑objektet representerar en enskild upptäckt streckkod och tillhandahåller egenskaper såsom den avkodade texten, symbologinamnet, rotationsvinkeln och hörnkoordinaterna för streckkodsområdet. `readBarCodes()` skannar bilden och returnerar en array av `BarCodeResult`‑objekt. Iterera genom samlingen som returneras av `readBarCodes()`.
+`BarCodeResult` är objektet som representerar en enskild upptäckt streckkod och tillhandahåller egenskaper såsom den avkodade texten, symbologinamnet, rotationsvinkeln och hörnkoordinaterna för streckkodsområdet. `readBarCodes()` skannar bilden och returnerar en array av `BarCodeResult`‑objekt. Iterera genom samlingen som returneras av `readBarCodes()`.
 
 ```java
 int iCount = 0;
@@ -128,15 +128,15 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-Loopen bearbetar automatiskt varje hittad streckkod, så du behöver inte anropa läsaren upprepade gånger. När loopen är klar innehåller `iCount` det totala antalet upptäckta streckkoder.
+Loopen bearbetar automatiskt varje streckkod som hittas, så du behöver inte anropa läsaren upprepade gånger. När loopen är klar innehåller `iCount` det totala antalet upptäckta streckkoder.
 
-## Vanliga problem & hur man åtgärdar dem
+## Vanliga problem & hur du åtgärdar dem
 
-| Symptom | Trolig orsak | Lösning |
-|---------|--------------|----------|
-| Inga streckkoder returnerade | Bilden är för suddig eller har låg kontrast | Förbehandla bilden (öka kontrast, binarisera) innan den matas till läsaren. |
+| Symtom | Trolig orsak | Lösning |
+|--------|--------------|----------|
+| Inga streckkoder returnerade | Bilden är för suddig eller har låg kontrast | Förbehandla bilden (öka kontrast, binarisera) innan du skickar den till läsaren. |
 | Fel symbologi rapporterad | Fel `DecodeType` använd | Använd `DecodeType.ALL_1D` för att låta motorn automatiskt upptäcka någon 1D‑typ. |
-| Vinkelvärden är felaktiga | Bilden roterad | API‑et returnerar redan rotationsvinkeln; du kan rotera bilden tillbaka om det behövs. |
+| Vinkelvärden är felaktiga | Bilden är roterad | API‑et returnerar redan rotationsvinkeln; du kan rotera bilden tillbaka om det behövs. |
 
 ## Vanliga frågor
 
@@ -150,19 +150,19 @@ A: Absolut. Skaffa en tillfällig licens från [Aspose temporary‑license page]
 A: Den omfattande dokumentationen finns på [Aspose.BarCode Java API reference](https://reference.aspose.com/barcode/java/).
 
 **Q: Hur får jag hjälp om jag stöter på ett problem?**  
-A: Posta din fråga på [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) där communityn och Aspose‑ingenjörer kan hjälpa dig.
+A: Ställ din fråga på [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) där communityn och Aspose‑ingenjörer kan hjälpa dig.
 
 **Q: Finns det en gratis provnedladdning?**  
 A: Ja – du kan ladda ner en provversion från [Aspose releases page](https://releases.aspose.com/).
 
 ## Slutsats
 
-Du har nu lärt dig **hur man avkodar streckkoder** i Java med Aspose.BarCode, ett robust streckkodsbibliotek som gör avkodning av streckkoder från bildfiler enkel och pålitlig. Integrera detta kodexempel i dina egna applikationer för att automatisera lageravläsningar, biljettvalidering eller någon situation där linjära streckkoder förekommer i bilder.
+Du har nu lärt dig hur du läser 1D streckkoder i Java med Aspose.BarCode, ett robust streckkodsbibliotek som gör avkodning av streckkoder från bildfiler enkel och pålitlig. Integrera detta kodexempel i dina egna applikationer för att automatisera lagerskanningar, biljettvalidering eller någon situation där linjära streckkoder förekommer i bilder.
 
 ---
 
-**Senast uppdaterad:** 2026-10-30  
-**Testat med:** Aspose.BarCode 24.11 för Java  
+**Senast uppdaterad:** 2026-12-30  
+**Testad med:** Aspose.BarCode 24.11 for Java  
 **Författare:** Aspose
 
 ## Relaterade handledningar
