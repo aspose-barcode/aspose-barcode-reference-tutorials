@@ -1,0 +1,7 @@
+Title: How to create barcode with checksum using Aspose.BarCode for C#
+Slug: how-to-create-barcode-with-checksum-using-aspose-barcode-for
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-12-30T14:29:10.901599
+SourceRepo: AI Search API
+Keywords: create barcode with checksum
+PRNumber: 199
