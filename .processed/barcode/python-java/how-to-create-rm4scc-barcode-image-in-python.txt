@@ -1,0 +1,7 @@
+Title: How to create RM4SCC barcode image in Python
+Slug: how-to-create-rm4scc-barcode-image-in-python
+Category: general
+ProcessedDate: 2026-12-30T15:06:46.290802
+SourceRepo: AI Search API
+Keywords: create rm4scc barcode image, how to generate postal barcode, encode data into barcode, how to change barcode height
+PRNumber: 201
