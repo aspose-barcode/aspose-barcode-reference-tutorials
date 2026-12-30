@@ -1,0 +1,7 @@
+Title: Decode macro PDF417 barcode with C# barcode reader example
+Slug: decode-macro-pdf417-barcode-with-c-barcode-reader-example
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-12-30T14:29:17.665772
+SourceRepo: AI Search API
+Keywords: decode macro pdf417 barcode, c# barcode reader example
+PRNumber: 199
