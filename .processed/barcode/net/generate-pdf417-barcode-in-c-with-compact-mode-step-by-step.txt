@@ -1,0 +1,7 @@
+Title: Generate PDF417 barcode in C# with compact mode – step‑by‑step guide
+Slug: generate-pdf417-barcode-in-c-with-compact-mode-step-by-step
+Category: compact-pdf417-encoding
+ProcessedDate: 2026-12-30T14:29:08.400512
+SourceRepo: AI Search API
+Keywords: generate pdf417 barcode, barcode generator c#, how to enable compact mode, how to generate pdf417
+PRNumber: 199
