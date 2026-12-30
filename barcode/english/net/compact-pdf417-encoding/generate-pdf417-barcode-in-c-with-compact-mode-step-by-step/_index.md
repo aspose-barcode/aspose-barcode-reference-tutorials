@@ -1,8 +1,7 @@
 ---
 category: barcode
 date: 2026-12-30
-description: Generate PDF417 barcode in C# quickly. Learn how to enable compact mode,
-  set column count, and save the result as a PNG image.
+description: Generate a PDF417 barcode in C# quickly, enable compact mode, set column count, and export the image as a PNG file.
 draft: false
 keywords:
 - generate PDF417 barcode in C#
@@ -51,7 +50,7 @@ tags:
 - C#
 - barcode
 - image generation
-title: Compact barcode creation in .NET – step‑by‑step guide
+title: Generate a compact PDF417 barcode in .NET – step‑by‑step guide
 url: /net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-compact-mode-step-by-step/
 ---
 

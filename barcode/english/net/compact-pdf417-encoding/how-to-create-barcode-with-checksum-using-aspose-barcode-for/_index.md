@@ -1,7 +1,7 @@
 ---
 category: general
 date: 2026-12-30
-description: Learn how to generate a checksum‑enabled Macro PDF417 symbol in C# by configuring file‑level metadata and a CCITT‑16 checksum.
+description: Learn how to generate a checksum‑enabled Macro PDF417 symbol in C# using Aspose.BarCode by configuring file‑level metadata and a CCITT‑16 checksum.
 draft: false
 images:
 - /barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-with-checksum-using-aspose-barcode-for/og-image.png
@@ -26,7 +26,7 @@ tags:
 - barcode
 - C#
 - Aspose
-title: Generate a checksum‑enabled Macro PDF417 symbol in C#
+title: Generate a checksum‑enabled Macro PDF417 symbol in C# using Aspose.BarCode
 url: /net/compact-pdf417-encoding/how-to-create-barcode-with-checksum-using-aspose-barcode-for/
 ---
 
@@ -68,6 +68,7 @@ The first code block creates a `BarcodeGenerator` instance that produces a **Mac
 
 ```csharp
 using Aspose.BarCode.Generation;
+using Aspose.BarCode;   // for BarCodeImageFormat
 using System;
 
 class Program
@@ -80,7 +81,6 @@ class Program
         {
             // Subsequent steps are performed inside this using block
 ```
-``` 
 
 **Why this matters:** Initializing the generator inside a `using` statement guarantees that unmanaged resources (such as image buffers) are released automatically.
 
@@ -93,7 +93,6 @@ Adjusting the module width (`XDimension`) and the number of columns determines t
             barcodeGenerator.Parameters.Barcode.XDimension.Pixels = 2;   // module width
             barcodeGenerator.Parameters.Barcode.Pdf417.Columns = 5;    // number of columns
 ```
-``` 
 
 **Why this matters:** A smaller `XDimension` produces a more compact symbol, while more columns increase the horizontal space required. Choose values that match your printing hardware.
 
@@ -105,10 +104,9 @@ Macro PDF417 allows you to split a large data set across several symbols. The me
             // Step 4: Define Macro PDF417 file‑level metadata
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417FileId = 12345678;
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417SegmentId = 12;
-            barcodeGenerator.Parameters.Barcode.PPdf417.MacroPdf417SegmentsCount = 20;
+            barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417SegmentsCount = 20;
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417FileName = "file01";
 ```
-``` 
 
 **Why this matters:** Without proper metadata, a scanner cannot determine the order of segmented symbols, leading to data loss.
 
@@ -125,7 +123,6 @@ A checksum validates the integrity of the encoded data. For Macro PDF417 the def
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417Sender = "aspose";
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417Terminator = Pdf417MacroTerminator.Set;
 ```
-``` 
 
 **Why this matters:** The checksum (`MacroPdf417Checksum`) enables the scanner to detect transmission errors. The other fields (file size, timestamp, sender, etc.) are optional but often required in logistics or document‑management systems.
 
@@ -140,7 +137,6 @@ Finally, export the generated symbol to a PNG file. You can change the format to
     }
 }
 ```
-``` 
 
 ### Expected output
 

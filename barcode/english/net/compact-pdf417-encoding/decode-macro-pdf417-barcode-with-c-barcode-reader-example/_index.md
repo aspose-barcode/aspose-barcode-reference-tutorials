@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-12-30
-description: Decode macro PDF417 barcode using a C# barcode reader example that shows
-  how to extract all Macro PDF417 fields from an image.
+description: Example of reading a Macro PDF417 barcode with C# that extracts all Macro PDF417 fields from an image.
 draft: false
 images:
 - /barcode/english/net/compact-pdf417-encoding/decode-macro-pdf417-barcode-with-c-barcode-reader-example/og-image.png
@@ -14,8 +13,7 @@ keywords:
 - barcode decoding tutorial
 language: en
 lastmod: 2026-12-30
-og_description: Decode macro PDF417 barcode with a C# barcode reader example. Follow
-  the step‑by‑step guide to read all Macro PDF417 metadata from an image.
+og_description: Example showing how to read Macro PDF417 metadata from an image using C#.
 og_image_alt: Diagram showing decode macro PDF417 barcode process in C#
 og_title: Decode macro PDF417 barcode with C# – complete reader example
 schemas:
@@ -29,11 +27,11 @@ tags:
 - barcode
 - C#
 - PDF417
-title: Use GroupDocs.Barcode to decode Macro PDF417 barcodes in C# – full example
+title: Macro PDF417 barcode example in C# – full guide
 url: /net/compact-pdf417-encoding/decode-macro-pdf417-barcode-with-c-barcode-reader-example/
 ---
 
-# Use GroupDocs.Barcode to decode Macro PDF417 barcodes in C# – full example
+# Macro PDF417 barcode example in C# – full guide
 
 If you need to **decode macro PDF417 barcode** in a .NET application, this tutorial shows you a complete, ready‑to‑run C# barcode reader example. You’ll see how to configure the reader, iterate over detected symbols, and pull every extended Macro PDF417 property such as file ID, segment ID, checksum, and timestamp.
 
