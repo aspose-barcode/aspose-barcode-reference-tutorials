@@ -1,0 +1,222 @@
+---
+category: general
+date: 2026-12-30
+description: 바코드 생성기 파이썬 튜토리얼은 플래닛 바코드를 생성하고, 빈 바를 만든 뒤, 바코드 이미지를 PNG로 저장하는 방법을 보여줍니다.
+draft: false
+images:
+- PLACEHOLDER_URL/og-image.png
+keywords:
+- barcode generator python
+- how to generate planet barcode
+- create planet barcode
+- barcode image save
+- how to create empty barcode
+language: ko
+lastmod: 2026-12-30
+og_description: 파이썬 바코드 생성기를 사용하면 Planet 바코드를 생성하고, 빈 바를 설정하며, 바코드 이미지를 저장할 수 있습니다.
+  이 단계별 튜토리얼을 따라 파이썬에서 바코드 생성 기술을 마스터하세요.
+og_image_alt: barcode generator python example output showing empty Planet barcode
+  PNG
+og_title: 바코드 생성기 파이썬 – 플래닛 바코드 제작 완전 가이드
+schemas:
+- author: Aspose
+  dateModified: '2026-12-30'
+  description: Barcode generator python tutorial shows how to generate a Planet barcode,
+    create empty bars, and save the barcode image as PNG.
+  headline: 'Barcode generator python: generate a Planet barcode'
+  type: TechArticle
+tags:
+- barcode
+- python
+- imaging
+title: '바코드 생성기 파이썬: 플래닛 바코드 생성'
+url: /ko/python-java/general/barcode-generator-python-generate-a-planet-barcode/
+---
+
+# Barcode generator python: Planet 바코드 생성
+
+If you need to **generate a Planet barcode** from Python code, **barcode generator python** makes it straightforward. This tutorial shows exactly **how to generate planet barcode** with empty bars and how to **barcode image save** the result as a PNG file.
+
+You’ll learn how to:
+
+* Python용 Aspose.BarCode 라이브러리를 설치합니다.
+* **planet barcode**를 생성기를 사용하여 생성합니다.
+* 바 너비를 조정하고 빈(채워지지 않은) 바로 전환합니다.
+* **barcode image save** 메서드로 바코드 이미지를 저장합니다.
+* 예제를 다양한 크기, 형식 또는 사용자 정의 데이터에 맞게 확장합니다.
+
+The guide assumes basic Python knowledge and a working development environment (Python 3.8+ recommended).
+
+---
+
+## Prerequisites
+
+| 요구 사항 | 중요한 이유 |
+|-------------|----------------|
+| Python 3.8 이상 | Aspose.BarCode Python 패키지는 Python 3.8+을 대상으로 합니다. |
+| `pip` (Python package manager) | 바코드 라이브러리를 설치하는 데 필요합니다. |
+| PNG가 저장될 폴더에 대한 쓰기 권한 | **barcode image save** 단계는 파일을 디스크에 씁니다. |
+
+If you meet these prerequisites, you’re ready to start.
+
+---
+
+## Step 1 – barcode 라이브러리 설치
+
+The most reliable way to get **barcode generator python** is via PyPI. Run the following command in your terminal:
+
+```bash
+pip install aspose-barcode
+```
+
+The `aspose-barcode` package bundles the `BarcodeGenerator` class used throughout this tutorial. After installation, you can import the necessary symbols:
+
+```python
+from aspose.barcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat
+```
+
+> **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하여 다른 프로젝트와 의존성을 분리하세요.
+
+---
+
+## Step 2 – barcode generator python으로 planet 바코드 생성
+
+Now that the library is available, instantiate the generator with the **planet barcode** format and the data you want to encode:
+
+```python
+# Step 2: Initialise a Planet barcode with the data "123456"
+barcode_generator = BarcodeGenerator(EncodeTypes.Planet, "123456")
+```
+
+*`EncodeTypes.Planet`* 은 생성기에게 우편 서비스에서 일반적으로 사용되는 Planet 심볼을 사용하도록 지시합니다. 두 번째 인자는 원시 데이터 문자열이며, `"123456"`을 Planet 사양에 맞는 숫자 문자열로 교체할 수 있습니다.
+
+---
+
+## Step 3 – 빈 바코드 생성 방법 – 빈(채워지지 않은) 바 설정
+
+A typical Planet barcode prints solid bars, but many postal systems require **empty bars** (bars that are not filled). The following line toggles that behavior:
+
+```python
+# Step 3: Configure the barcode to use empty (unfilled) bars
+barcode_generator.parameters.barcode.filled_bars = False
+```
+
+Setting `filled_bars` to `False` instructs the renderer to draw only the outlines of each bar, leaving the interior transparent. This is the core of **how to create empty barcode** in the Planet format.
+
+---
+
+## Step 4 – 가독성을 위한 바 너비 (픽셀) 설정
+
+You can control the visual weight of each bar using the `x_dimension` property. A value of `4` pixels works well for most screen displays:
+
+```python
+# Step 4: Set the width of each bar (in pixels)
+barcode_generator.parameters.barcode.x_dimension.pixels = 4
+```
+
+If you need a finer or coarser appearance, adjust the integer value accordingly. Larger numbers produce thicker bars, which can be helpful when printing on low‑resolution printers.
+
+---
+
+## Step 5 – barcode image save – 바코드를 PNG로 내보내기
+
+Finally, write the generated image to disk. The **barcode image save** method accepts the target path and the desired image format:
+
+```python
+# Step 5: Save the barcode image as a PNG file
+output_path = "output/PostalPlanetEmptyBars.png"
+barcode_generator.save(output_path, BarCodeImageFormat.PNG)
+print(f"Barcode saved to {output_path}")
+```
+
+Make sure the `output` directory exists before running the script, or Python will raise a `FileNotFoundError`. You can create the folder programmatically:
+
+```python
+import os
+os.makedirs(os.path.dirname(output_path), exist_ok=True)
+```
+
+The resulting PNG file contains an empty‑bar Planet barcode that looks like this (illustrative only):
+
+![barcode generator python example output showing empty Planet barcode PNG](https://example.com/planet-empty.png "Empty Planet barcode generated by barcode generator python")
+
+*Alt text: barcode generator python 예제 출력으로 빈 Planet 바코드 PNG를 보여줍니다.*
+
+---
+
+## 전체 작업 예제
+
+Putting everything together, here is a complete, runnable script that demonstrates **how to generate planet barcode**, **create planet barcode** with empty bars, and **barcode image save** the result:
+
+```python
+# full_example.py
+import os
+from aspose.barcode import BarcodeGenerator, EncodeTypes, BarCodeImageFormat
+
+def generate_planet_barcode(data: str, output_file: str, bar_width: int = 4,
+                            filled: bool = False) -> None:
+    """
+    Generates a Planet barcode with the given data and saves it as a PNG.
+
+    Args:
+        data: Numeric string to encode (e.g., "123456").
+        output_file: Full path where the PNG will be stored.
+        bar_width: Width of each bar in pixels (default 4).
+        filled: When False, creates an empty (unfilled) barcode.
+    """
+    # Initialise the generator with Planet symbology
+    generator = BarcodeGenerator(EncodeTypes.Planet, data)
+
+    # Configure bar width
+    generator.parameters.barcode.x_dimension.pixels = bar_width
+
+    # Choose filled or empty bars
+    generator.parameters.barcode.filled_bars = filled
+
+    # Ensure the output directory exists
+    os.makedirs(os.path.dirname(output_file), exist_ok=True)
+
+    # Save the image as PNG
+    generator.save(output_file, BarCodeImageFormat.PNG)
+    print(f"Barcode saved to {output_file}")
+
+if __name__ == "__main__":
+    # Example usage
+    generate_planet_barcode(
+        data="123456",
+        output_file="output/PostalPlanetEmptyBars.png",
+        bar_width=4,
+        filled=False  # This creates an empty barcode
+    )
+```
+
+Running `python full_example.py` creates `output/PostalPlanetEmptyBars.png`. Open the file with any image viewer to verify that the barcode is rendered correctly.
+
+---
+
+## 일반적인 질문 및 엣지 케이스 처리
+
+| Question | Answer |
+|----------|--------|
+| **채워진 Planet 바코드를 생성할 수 있나요?** | `filled=True`(또는 해당 라인을 생략)로 설정하면 실선 바를 사용합니다. |
+| **`barcode image save`에서 지원되는 형식은 무엇인가요?** | Aspose.BarCode는 PNG, JPEG, BMP, GIF, TIFF, SVG를 지원합니다. `BarCodeImageFormat.PNG`를 다른 열거값으로 변경하세요. |
+| **데이터에 숫자가 아닌 문자가 포함되면 어떻게 되나요?** | Planet 바코드는 숫자 데이터만 허용합니다. 문자를 제공하면 검증 오류가 발생합니다. |
+| **바 너비에 영향을 주지 않고 이미지 크기를 어떻게 변경하나요?** | `generator.parameters.image.width`와 `height` 속성을 조정하면 바는 비례적으로 스케일됩니다. |
+| **사람이 읽을 수 있는 캡션을 추가할 방법이 있나요?** | 저장하기 전에 `generator.parameters.caption.visible = True`를 사용하고 `generator.parameters.caption.text = "Your text"`를 설정하세요. |
+
+---
+
+## 프로덕션 사용 팁
+
+* **생성기 캐시**: 동일한 설정으로 많은 바코드를 생성해야 할 경우, 인스턴스를 재사용하면 오버헤드가 감소합니다.
+* **입력 검증**: `generate_planet_barcode`를 호출하기 전에 **입력 검증**을 수행하여 런타임 예외를 방지합니다.
+* **배치 처리**: 데이터 문자열 리스트를 순회하면서 각 PNG를 고유한 파일명으로 저장합니다.
+* **성능**: 대량 배치의 경우, 고려하세요
+
+## 다음에 배울 내용은?
+
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
+
+- [Python에서 Planet 바코드 생성 완전 가이드](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
+- [Python에서 바코드 생성기 예제로 PNG 저장하는 방법](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Python에서 Planet 형식으로 텍스트가 포함된 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
