@@ -5,7 +5,7 @@ description: Decode macro PDF417 barcode using a C# barcode reader example that 
   how to extract all Macro PDF417 fields from an image.
 draft: false
 images:
-- PLACEHOLDER_URL/og-image.png
+- /barcode/english/net/compact-pdf417-encoding/decode-macro-pdf417-barcode-with-c-barcode-reader-example/og-image.png
 keywords:
 - decode macro PDF417 barcode
 - c# barcode reader example
@@ -29,17 +29,17 @@ tags:
 - barcode
 - C#
 - PDF417
-title: Decode macro PDF417 barcode with C# barcode reader example
+title: Use GroupDocs.Barcode to decode Macro PDF417 barcodes in C# – full example
 url: /net/compact-pdf417-encoding/decode-macro-pdf417-barcode-with-c-barcode-reader-example/
 ---
 
-# Decode macro PDF417 barcode with C# barcode reader example
+# Use GroupDocs.Barcode to decode Macro PDF417 barcodes in C# – full example
 
 If you need to **decode macro PDF417 barcode** in a .NET application, this tutorial shows you a complete, ready‑to‑run C# barcode reader example. You’ll see how to configure the reader, iterate over detected symbols, and pull every extended Macro PDF417 property such as file ID, segment ID, checksum, and timestamp.
 
 Reading macro‑PDF417 data is common when scanning shipping labels, boarding passes, or any document that splits a large payload across multiple symbols. This guide covers the whole workflow so you can integrate the solution into a point‑of‑sale system, a mobile scanning app, or a back‑office batch processor.
 
-![Decode macro PDF417 barcode process in C#](placeholder.png "Decode macro PDF417 barcode process in C#")
+![Decode macro PDF417 barcode process in C#](/barcode/english/net/compact-pdf417-encoding/decode-macro-pdf417-barcode-with-c-barcode-reader-example/og-image.png "Decode macro PDF417 barcode process in C#")
 
 ## Prerequisites
 
@@ -200,11 +200,10 @@ using (BarCodeReader reader = new BarCodeReader(
 This is handy when a label mixes a QR code for quick URL access and a Macro PDF417 block for bulk data. It also demonstrates how you can **read barcode in C#** across multiple symbologies without creating separate readers.
 
 ## Conclusion
-## What Should You Learn Next?
+## What should you learn next?
 
+The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [c# barcode reader tutorial – read Macro PDF417 barcodes step by step using GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [C# barcode reader tutorial – read Macro PDF417 barcodes step by step using GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
 - [Generate barcode C# with Macro PDF417 – full example](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
 - [How to read macro PDF417 barcode in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)

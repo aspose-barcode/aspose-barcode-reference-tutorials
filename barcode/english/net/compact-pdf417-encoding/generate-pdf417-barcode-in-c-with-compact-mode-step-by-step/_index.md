@@ -4,8 +4,6 @@ date: 2026-12-30
 description: Generate PDF417 barcode in C# quickly. Learn how to enable compact mode,
   set column count, and save the result as a PNG image.
 draft: false
-images:
-- PLACEHOLDER_URL/og-image.png
 keywords:
 - generate PDF417 barcode in C#
 - PDF417 column count
@@ -17,17 +15,17 @@ lastmod: 2026-12-30
 og_description: Generate PDF417 barcode in C# using Aspose.BarCode. This guide shows
   how to enable compact mode, set columns, and produce a PNG image.
 og_image_alt: Compact PDF417 barcode rendered as a PNG image
-og_title: Generate PDF417 barcode in C# – compact mode tutorial
+og_title: Compact barcode creation in .NET – tutorial
 schemas:
 - author: Aspose
   dateModified: '2026-12-30'
   description: Generate PDF417 barcode in C# quickly. Learn how to enable compact
     mode, set column count, and save the result as a PNG image.
-  headline: Generate PDF417 barcode in C# with compact mode – step‑by‑step guide
+  headline: Compact barcode creation in .NET – step‑by‑step guide
   type: TechArticle
 - description: Generate PDF417 barcode in C# quickly. Learn how to enable compact
     mode, set column count, and save the result as a PNG image.
-  name: Generate PDF417 barcode in C# with compact mode – step‑by‑step guide
+  name: Compact barcode creation in .NET – step‑by‑step guide
   steps:
   - name: '**Unicode characters not rendering** – Ensure the source string is encoded
       as UTF‑8. The `BarcodeGenerator` constructor handles this automatically, but
@@ -53,11 +51,11 @@ tags:
 - C#
 - barcode
 - image generation
-title: Generate PDF417 barcode in C# with compact mode – step‑by‑step guide
+title: Compact barcode creation in .NET – step‑by‑step guide
 url: /net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-compact-mode-step-by-step/
 ---
 
-# Generate PDF417 barcode in C# with compact mode – step‑by‑step guide
+# Compact barcode creation in .NET – step‑by‑step guide
 
 If you need to **generate PDF417 barcode in C#**, this guide walks you through a complete, ready‑to‑run solution. You’ll see how the Aspose.BarCode library creates a compact PDF417 symbol, customizes the module size, and saves the result as a PNG file.
 
@@ -175,11 +173,7 @@ Adjusting the column count at runtime lets you generate barcodes that adapt to d
 
 ## Expected output
 
-Running the program creates a file named **CompactPdf417.png** in the project folder. The image looks similar to the illustration below:
-
-![Compact PDF417 barcode rendered as a PNG image](https://example.com/placeholder.png){: .center-image alt="Compact PDF417 barcode rendered as a PNG image"}
-
-The barcode contains the Unicode string `"Åspóse.Barcóde©"` and is rendered in compact mode, so it occupies fewer rows than a standard PDF417 symbol.
+Running the program creates a file named **CompactPdf417.png** in the project folder. The image contains the Unicode string `"Åspóse.Barcóde©"` and is rendered in compact mode, so it occupies fewer rows than a standard PDF417 symbol.
 
 ## Common pitfalls and how to avoid them
 
@@ -205,9 +199,17 @@ namespace Pdf417Demo
         {
             var generator = new BarcodeGenerator(EncodeTypes.Pdf417, "Åspóse.Barcóde©");
             generator.Parameters.Barcode.XDimension.Pixels = 2;
-            generator
-## What Should You Learn Next?
+            generator.Parameters.Barcode.Pdf417.Columns = 3;
+            generator.Parameters.Barcode.Pdf417.Truncate = true;
+            string outputPath = "CompactPdf417.png";
+            generator.Save(outputPath, BarCodeImageFormat.Png);
+            Console.WriteLine($"PDF417 barcode saved to {outputPath}");
+        }
+    }
+}
+```
 
+## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
