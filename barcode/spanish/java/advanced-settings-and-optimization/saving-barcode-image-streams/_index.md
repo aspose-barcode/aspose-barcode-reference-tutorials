@@ -1,23 +1,26 @@
 ---
-date: 2026-10-25
-description: Aprenda a generar código de barras java usando Aspose.BarCode. Esta guía
-  paso a paso muestra la generación dinámica de códigos de barras y el guardado de
-  imágenes en streams.
+date: 2026-12-30
+description: Aprenda cómo generar código de barras Java usando Aspose.BarCode. Esta
+  guía paso a paso muestra la generación dinámica de códigos de barras y el guardado
+  de imágenes en streams.
+images:
+- /java/advanced-settings-and-optimization/saving-barcode-image-streams/og-image.png
 keywords:
 - generate barcode java
 - dynamic barcode generation java
 - save barcode image to streams
-- Aspose.BarCode Java
-lastmod: 2026-10-25
+- store barcode in database
+- create code_128 barcode
+lastmod: 2026-12-30
 linktitle: Guardando imagen de código de barras en streams
-og_description: Aprenda a generar código de barras java con Aspose.BarCode, guarde
-  la imagen en un ByteArrayOutputStream y úsela en web APIs o databases.
+og_description: Aprenda cómo generar código de barras Java con Aspose.BarCode, guardar
+  la imagen en un ByteArrayOutputStream y usarla en APIs web o bases de datos.
 og_image_alt: Guide showing Java code to generate a barcode and store it in a memory
   stream
-og_title: Cómo generar código de barras java y guardarlo en streams
+og_title: Cómo generar código de barras Java y guardarlo en streams
 schemas:
 - author: Aspose
-  dateModified: '2026-10-25'
+  dateModified: '2026-12-30'
   description: Learn how to generate barcode java using Aspose.BarCode. This step‑by‑step
     guide shows dynamic barcode generation and saving images to streams.
   headline: How to generate barcode java and save to streams
@@ -39,11 +42,12 @@ schemas:
   type: FAQPage
 second_title: Aspose.BarCode Java API
 tags:
-- barcode generation
-- Aspose.BarCode
-- Java streams
-- image processing
-title: Cómo generar código de barras java y guardarlo en streams
+- generate barcode java
+- store barcode in database
+- create code_128 barcode
+- dynamic barcode generation
+- barcode image for pdf
+title: Cómo generar código de barras Java y guardarlo en streams
 url: /es/java/advanced-settings-and-optimization/saving-barcode-image-streams/
 weight: 14
 ---
@@ -52,22 +56,22 @@ weight: 14
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Guardar imagen de código de barras en streams en Java con Aspose.BarCode
+# Guardando imagen de código de barras en streams en Java con Aspose.BarCode
 
-En este tutorial aprenderá **how to generate barcode java** y almacenará la imagen resultante directamente en un stream de memoria. Guardar en un stream evita archivos temporales, reduce la sobrecarga de E/S y facilita incrustar el código de barras en respuestas HTTP, PDFs o bases de datos. Aspose.BarCode para Java admite más de 30 simbologías de códigos de barras y puede renderizar imágenes de hasta 10 000 × 10 000 píxeles, brindándole el rendimiento y la calidad necesarios para escenarios empresariales de alto volumen.
+En este tutorial aprenderá **cómo generar código de barras java** y almacenar la imagen resultante directamente en un flujo de memoria. Guardar en un flujo evita archivos temporales, reduce la sobrecarga de I/O y facilita incrustar el código de barras en respuestas HTTP, PDFs o bases de datos. Aspose.BarCode para Java admite más de 30 simbologías de códigos de barras y puede renderizar imágenes de hasta 10 000 × 10 000 píxeles, brindándole el rendimiento y la calidad necesarios para escenarios empresariales de alto volumen.
 
 ## Respuestas rápidas
 - **¿Qué cubre este tutorial?** Guardar una imagen de código de barras en un `ByteArrayOutputStream` usando Aspose.BarCode para Java.  
 - **¿Qué tipo de código de barras se usa en el ejemplo?** CODE_128.  
-- **¿Qué formato de imagen se muestra?** JPEG.  
+- **¿Qué formato de imagen se demuestra?** JPEG.  
 - **¿Necesito una licencia para ejecutar el código?** Una prueba gratuita funciona para desarrollo; se requiere una licencia comercial para producción.  
-- **¿Puedo usar el stream con otras APIs?** Sí, el `ByteArrayOutputStream` puede pasarse a servicios web, guardarse en una base de datos o escribirse en un archivo.
+- **¿Puedo usar el flujo con otras API?** Sí, el `ByteArrayOutputStream` puede pasarse a servicios web, guardarse en una base de datos o escribirse en un archivo.
 
-## ¿Qué es generate barcode java?
-Generar un código de barras en Java significa crear una representación visual de datos que pueda ser escaneada por un lector de códigos de barras. El proceso codifica la cadena suministrada en un patrón de barras y espacios según una simbología elegida. Aspose.BarCode ofrece una API de una sola línea para producir códigos de barras en docenas de formatos sin dependencias externas, simplificando la integración.
+## ¿Qué es generar código de barras java?
+Generar un código de barras en Java significa crear un patrón visual que codifica datos según una simbología específica, que luego puede ser leído por un escáner. La API de Aspose.BarCode le permite producir este patrón en una sola llamada, manejando reglas de codificación, cálculo de checksum y renderizado de imagen automáticamente.
 
 ## ¿Por qué usar Aspose.BarCode para la generación de códigos de barras?
-Aspose.BarCode admite **más de 30 simbologías de códigos de barras**, puede renderizar imágenes **de hasta 10 000 × 10 000 píxeles**, y procesa un código de barras de 500 píxeles en menos de 15 ms en un servidor típico. Ofrece salida de alta resolución, cálculo automático de sumas de verificación y amplias opciones de personalización como colores, márgenes y texto legible por humanos. Estas capacidades cuantificadas lo convierten en una opción fiable para aplicaciones de alto rendimiento.
+Aspose.BarCode ofrece **más de 30 simbologías de códigos de barras**, puede renderizar imágenes **de hasta 10 000 × 10 000 píxeles**, y procesa un código de 500 píxeles en menos de 15 ms en un servidor típico. También incluye corrección de errores incorporada, optimización automática de tamaño y personalización completa de colores, lo que lo convierte en una opción fiable para aplicaciones empresariales de alto rendimiento.
 
 ## Requisitos previos
 
@@ -76,7 +80,7 @@ Aspose.BarCode admite **más de 30 simbologías de códigos de barras**, puede r
 
 ## Importar espacios de nombres
 
-Para comenzar, importe las clases que necesitará. La clase `BarcodeGenerator` es el punto de entrada principal para crear códigos de barras, mientras que `BarCodeImageFormat` define el tipo de imagen de salida.
+`BarcodeGenerator` es la clase principal que crea un objeto de código de barras. `BarCodeImageFormat` enumera los tipos de imagen de salida compatibles, como JPEG, PNG o BMP.
 
 ```java
 import java.io.ByteArrayOutputStream;
@@ -89,11 +93,11 @@ import com.aspose.barcode.EncodeTypes;
 
 ## ¿Cómo generar una imagen de código de barras en Java?
 
-Cargue el `BarcodeGenerator` con la simbología y los datos deseados, luego llame a `save` para escribir la imagen en un `ByteArrayOutputStream`. Este patrón de dos pasos—instanciar, luego guardar—cubre todos los formatos compatibles y le permite mantener la imagen completamente en memoria, lo que es ideal para APIs web y micro‑servicios.
+Cargue sus datos en una instancia de `BarcodeGenerator`, elija la simbología CODE_128 y llame al método `save` con un `ByteArrayOutputStream`. Este enfoque de dos pasos (instanciar, luego guardar) funciona para cualquier formato compatible y mantiene la imagen completamente en memoria, lo que es ideal para servicios web que deben devolver el código de barras sin tocar el sistema de archivos.
 
-## Paso 1: crear generador de códigos de barras
+## Paso 1: crear generador de código de barras
 
-`BarcodeGenerator` es la clase principal que crea objetos de código de barras basados en la simbología elegida y los datos que proporcione. Encapsula toda la lógica de renderizado, por lo que no necesita gestionar gráficos de bajo nivel.
+`BarcodeGenerator` es la clase primaria que crea objetos de código de barras basados en la simbología elegida y los datos que proporcione. Encapsula toda la lógica de renderizado, por lo que no necesita gestionar gráficos de bajo nivel.
 
 ```java
 BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.CODE_128, "123456");
@@ -101,11 +105,11 @@ BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.CODE_128, "123456"
 
 ## ¿Cómo se usa ByteArrayOutputStream y por qué?
 
-`ByteArrayOutputStream` es una clase de I/O de Java que almacena datos en un arreglo de bytes que crece según sea necesario. Al residir en memoria, elimina la I/O de disco, reduce la latencia y puede convertirse directamente a una cadena Base64 para APIs JSON o transmitirse por HTTP sin archivos temporales.
+`ByteArrayOutputStream` es una clase de I/O de Java que almacena datos en un arreglo de bytes ampliable en memoria. Como nunca escribe en disco, elimina la latencia de I/O, reduce el riesgo de problemas de permisos del sistema de archivos y puede convertirse directamente en una cadena Base64 para API JSON o transmitirse por HTTP.
 
 ## Paso 2: generar imagen de código de barras
 
-El método `save` escribe el código de barras renderizado en el stream proporcionado en el formato especificado por `BarCodeImageFormat`. JPEG se usa en este ejemplo por su equilibrio entre calidad y tamaño, pero PNG, GIF y BMP también están disponibles.
+El método `save` escribe el código de barras renderizado en el flujo proporcionado en el formato especificado por `BarCodeImageFormat`. En este ejemplo se usa JPEG por su equilibrio entre calidad y tamaño, pero también están disponibles PNG, GIF y BMP.
 
 ```java
 ByteArrayOutputStream outStream = new ByteArrayOutputStream();
@@ -122,49 +126,49 @@ En este punto, la imagen del código de barras está almacenada en el `ByteArray
 
 ## ¿Por qué guardar en streams?
 
-Guardar en un stream mantiene la imagen del código de barras completamente en memoria, eliminando la necesidad de archivos temporales y reduciendo la latencia de I/O de disco. Este enfoque mejora el rendimiento de los servicios web, permite una fácil conversión a Base64 para cargas JSON y simplifica el paso de la imagen a otras APIs o mecanismos de almacenamiento.
+Guardar en un flujo mantiene la imagen del código de barras completamente en memoria, eliminando la necesidad de archivos temporales y reduciendo la latencia de I/O en disco. Este enfoque mejora el rendimiento de los servicios web, permite una fácil conversión a Base64 para cargas JSON y simplifica el paso de la imagen a otras API o mecanismos de almacenamiento.
 
-- **Web APIs** que necesitan devolver el código de barras directamente en la respuesta.  
-- **Microservicios** donde la sobrecarga de I/O de archivos debe minimizarse.  
+- **APIs web** que necesitan devolver el código de barras directamente en la respuesta.  
+- **Microservicios** donde se debe minimizar la sobrecarga de I/O de archivos.  
 - **Generación de contenido dinámico** donde cada solicitud puede producir un código de barras único.
 
 ## Problemas comunes y consejos
 
-- **OutOfMemoryError** – Si genera códigos de barras muy grandes, considere vaciar el stream periódicamente o usar un `BufferedOutputStream`.  
+- **OutOfMemoryError** – Si genera códigos de barras muy grandes, considere vaciar el flujo periódicamente o usar un `BufferedOutputStream`.  
 - **Formato no compatible** – Asegúrese de que el `BarCodeImageFormat` elegido coincida con las capacidades de su sistema downstream (p. ej., PNG para necesidades sin pérdida).  
 - **Excepciones de licencia** – Ejecutar sin una licencia válida puede añadir una marca de agua a la imagen generada.
 
 ## Preguntas frecuentes
 
-**Q1: ¿Es Aspose.BarCode compatible con todos los entornos de desarrollo Java?**  
-A1: Sí, Aspose.BarCode funciona con Java SE estándar, Android y cualquier tiempo de ejecución Java que soporte JDK 8 o superior.
+**Q: ¿Es Aspose.BarCode compatible con todos los entornos de desarrollo Java?**  
+A: Sí, Aspose.BarCode funciona con Java SE estándar, Android y cualquier tiempo de ejecución Java que soporte JDK 8 o superior.
 
-**Q2: ¿Puedo personalizar la apariencia del código de barras generado?**  
-A2: Por supuesto. Puede establecer colores de primer plano/fondo, márgenes e incluso añadir texto legible por humanos usando las propiedades `setForeColor`, `setBackColor` y `setCodeText`.
+**Q: ¿Puedo personalizar la apariencia del código de barras generado?**  
+A: Por supuesto. Puede establecer colores de primer plano/fondo, márgenes e incluso añadir texto legible por humanos usando las propiedades `setForeColor`, `setBackColor` y `setCodeText`.
 
-**Q3: ¿Hay una prueba gratuita disponible para Aspose.BarCode para Java?**  
-A3: Sí, puede explorar una página de descarga de prueba gratuita [free trial download page](https://releases.aspose.com/).
+**Q: ¿Hay una prueba gratuita disponible para Aspose.BarCode para Java?**  
+A: Sí, puede explorar la página de descarga de prueba gratuita [free trial download page](https://releases.aspose.com/).
 
-**Q4: ¿Cómo puedo obtener soporte para Aspose.BarCode para Java?**  
-A4: Para soporte, visite el foro de Aspose.BarCode en [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13).
+**Q: ¿Cómo puedo obtener soporte para Aspose.BarCode para Java?**  
+A: Para soporte, visite el foro de Aspose.BarCode en [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13).
 
-**Q5: ¿Están disponibles licencias temporales para Aspose.BarCode?**  
-A5: Sí, se pueden obtener licencias temporales en [temporary license page](https://purchase.aspose.com/temporary-license/).
+**Q: ¿Existen licencias temporales disponibles para Aspose.BarCode?**  
+A: Sí, las licencias temporales pueden obtenerse en la [temporary license page](https://purchase.aspose.com/temporary-license/).
 
-**Q6: ¿Puedo convertir el stream a una cadena Base64 para APIs JSON?**  
-A6: Sí, simplemente llame a `Base64.getEncoder().encodeToString(outStream.toByteArray())` para incrustar la imagen directamente en la carga JSON.
+**Q: ¿Puedo convertir el flujo a una cadena Base64 para APIs JSON?**  
+A: Sí, simplemente llame a `Base64.getEncoder().encodeToString(outStream.toByteArray())` para incrustar la imagen directamente en la carga JSON.
 
-**Q7: ¿Funciona esto con otros formatos de imagen como PNG o GIF?**  
-A6: El método `save` admite varios formatos; reemplace `BarCodeImageFormat.JPEG` por `BarCodeImageFormat.PNG` o `BarCodeImageFormat.GIF` según sea necesario.
+**Q: ¿Esto funciona con otros formatos de imagen como PNG o GIF?**  
+A: El método `save` admite varios formatos; reemplace `BarCodeImageFormat.JPEG` por `BarCodeImageFormat.PNG` o `BarCodeImageFormat.GIF` según sea necesario.
 
 ## Conclusión
 
-Aspose.BarCode para Java ofrece una solución potente y flexible para tareas de **generate barcode java**. Siguiendo esta guía paso a paso, podrá guardar imágenes de códigos de barras en streams sin esfuerzo, habilitando la generación dinámica de códigos de barras e integración fluida con aplicaciones Java modernas.
+Aspose.BarCode para Java proporciona una solución potente y flexible para **generar código de barras java**. Siguiendo esta guía paso a paso, podrá guardar imágenes de códigos de barras en streams de forma sencilla, habilitando la generación dinámica de códigos de barras e integración fluida con aplicaciones Java modernas.
 
 ---
 
-**Última actualización:** 2026-10-25  
-**Probado con:** Aspose.BarCode 24.12 for Java  
+**Última actualización:** 2026-12-30  
+**Probado con:** Aspose.BarCode 24.12 para Java  
 **Autor:** Aspose
 
 ## Tutoriales relacionados
@@ -172,7 +176,6 @@ Aspose.BarCode para Java ofrece una solución potente y flexible para tareas de 
 - [Java Generar Imagen de Código de Barras y Guardar en Base de Datos](/barcode/java/symbology-and-format/generating-saving-barcode/)
 - [Guardar Imágenes de Código de Barras en Diferentes Formatos](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
 - [Cómo Generar Código de Barras Java e Imprimir Código de Barras con Aspose](/barcode/java/barcode-rendering-techniques/rendering-barcode-printer/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

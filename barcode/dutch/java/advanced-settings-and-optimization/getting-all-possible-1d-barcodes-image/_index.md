@@ -1,27 +1,29 @@
 ---
-date: 2026-10-30
-description: Leer hoe u barcodes in Java kunt decoderen met Aspose.BarCode, een high‑performance
-  java barcode‑bibliotheek die meerdere 1D‑barcodes snel uit afbeeldingen leest.
+date: 2026-12-30
+description: Leer hoe je 1d barcodes in Java kunt lezen met Aspose.BarCode, een high‑performance
+  Java barcode‑decodeerbibliotheek die meerdere 1D‑symbolen uit afbeeldingen haalt
+  in enkele seconden.
 images:
 - /java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/og-image.png
 keywords:
-- how to decode barcodes
-- java barcode library
-- read barcodes from image
-- java barcode reader
-- java barcode decoding
-lastmod: 2026-10-30
-linktitle: lees 1d barcodes java
-og_description: Hoe barcodes in Java te decoderen met Aspose.BarCode, een snelle java
-  barcode‑bibliotheek die meerdere 1D‑symbolen in seconden uit afbeeldingen haalt.
+- read 1d barcodes java
+- java barcode decoding library
+- barcode extraction from images
+- Aspose.BarCode
+- Java barcode processing
+lastmod: 2026-12-30
+linktitle: Lees 1d barcodes Java
+og_description: Leer hoe je 1d barcodes in Java kunt lezen met Aspose.BarCode, een
+  snelle Java barcode‑bibliotheek die meerdere 1D‑symbolen uit afbeeldingen haalt
+  in enkele seconden.
 og_image_alt: 'Developer guide: read 1d barcodes in Java with Aspose.BarCode'
-og_title: Hoe barcodes in Java te decoderen – Aspose.BarCode gids
+og_title: Hoe 1d barcodes in Java snel te lezen met Aspose.BarCode
 schemas:
 - author: Aspose
-  dateModified: '2026-10-30'
-  description: Learn how to decode barcodes in Java using Aspose.BarCode, a fast Java
+  dateModified: '2026-12-30'
+  description: Learn how to read 1d barcodes java using Aspose.BarCode, a fast Java
     barcode decoding library that extracts multiple barcodes from images.
-  headline: How to decode barcodes in Java with Aspose.BarCode
+  headline: How to read 1d barcodes java with Aspose.BarCode
   type: TechArticle
 - questions:
   - answer: Yes. A commercial license removes all evaluation limitations and grants
@@ -46,7 +48,7 @@ tags:
 - Java barcode processing
 - java barcode library
 - barcode decoding
-title: Hoe barcodes in Java met Aspose.BarCode snel decoderen
+title: Hoe 1d barcodes in Java snel te lezen met Aspose.BarCode
 url: /nl/java/advanced-settings-and-optimization/getting-all-possible-1d-barcodes-image/
 weight: 20
 ---
@@ -55,41 +57,39 @@ weight: 20
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hoe barcodes in Java met Aspose.BarCode snel te decoderen
+# Hoe 1d-barcodes Java snel te lezen met Aspose.BarCode
 
 ## Introductie
 
-In deze praktische gids ontdek je **hoe barcodes te decoderen** in Java met de krachtige **Aspose.BarCode** bibliotheek. Of je nu productetiketten, voorraadlabels of een lineaire barcode in een afbeelding moet scannen, deze tutorial leidt je door elke stap — van het opzetten van de omgeving tot het extraheren van elke mogelijke barcode die de afbeelding bevat. Aan het einde kun je barcodes uit afbeeldingsbestanden decoderen met slechts een paar regels Java‑code.
+In deze hands‑on gids ontdek je hoe je 1d-barcodes Java kunt lezen met de krachtige Aspose.BarCode‑bibliotheek. Of je nu productetiketten, voorraadlabels of een andere lineaire barcode in een afbeelding moet scannen, deze tutorial leidt je stap voor stap – van het opzetten van de omgeving tot het extraheren van elke mogelijke barcode die de afbeelding bevat. Aan het einde kun je barcodes uit afbeeldingsbestanden decoderen met slechts een paar regels Java‑code.
 
 ## Snelle antwoorden
-- **Wat doet Aspose.BarCode?** Het biedt een volledig uitgeruste barcode‑bibliotheek voor Java die 1D/2D barcodes kan genereren en decoderen.  
+- **Wat doet Aspose.BarCode?** Het biedt een volledig uitgeruste barcode‑bibliotheek voor Java die 1D/2D‑barcodes kan genereren en decoderen.  
 - **Kan ik meerdere barcodes uit één afbeelding lezen?** Ja – de `BarCodeReader.readBarCodes()`‑methode retourneert alle gedetecteerde symbolen.  
 - **Heb ik een licentie nodig voor ontwikkeling?** Een tijdelijke licentie werkt voor testen; een commerciële licentie is vereist voor productie.  
 - **Welke Java‑versies worden ondersteund?** Java 8 + (JDK 11 aanbevolen).  
-- **Is deze bibliotheek snel genoeg voor realtime scannen?** Zeker – hij verwerkt typische 300 dpi‑afbeeldingen in minder dan 0,2 seconden.  
+- **Is deze bibliotheek snel genoeg voor realtime scannen?** Absoluut – hij verwerkt typische 300 dpi‑afbeeldingen in minder dan 0,2 seconden.  
 
 De `BarCodeReader.readBarCodes()`‑methode scant de opgegeven afbeelding en retourneert een collectie van `BarCodeResult`‑objecten die elke gedetecteerde barcode vertegenwoordigen.
 
 ## Wat is “read 1d barcodes java”?
 
-Het lezen van 1D‑barcodes in Java betekent het extraheren van lineaire barcode‑gegevens uit een afbeelding met behulp van een Java‑bibliotheek; het proces analyseert de afbeelding, lokaliseert barcode‑patronen en retourneert de gecodeerde tekst plus metadata zoals symbooltype en oriëntatie. Aspose.BarCode voor Java voert deze analyse automatisch uit, behandelt rotatie, laag contrast en een breed scala aan symbologieën zodat je je kunt concentreren op het integreren van de resultaten in je applicatie.
+Het lezen van 1D‑barcodes in Java betekent het extraheren van lineaire barcode‑gegevens uit een afbeelding met behulp van een Java‑bibliotheek; het proces analyseert de afbeelding, lokaliseert barcode‑patronen en geeft de gecodeerde tekst plus metadata zoals symbologie en oriëntatie terug. Aspose.BarCode for Java voert deze analyse automatisch uit, verwerkt rotatie, laag contrast en een breed scala aan symbologieën zodat jij je kunt concentreren op het integreren van de resultaten in je applicatie.
 
 ## Waarom Aspose.BarCode kiezen voor het decoderen van barcodes uit een afbeelding?
 
-Aspose.BarCode levert toonaangevende nauwkeurigheid en snelheid: het kan meer dan **50 + 1D‑ en 2D‑symbologieën** in één enkele doorloop decoderen en verwerkt typische 300 dpi‑afbeeldingen in **minder dan 0,2 seconden** op een standaard server. De API vereist slechts enkele methode‑aanroepen, elimineert externe afhankelijkheden en werkt met Java 8 + terwijl het batchverwerking van duizenden afbeeldingen per minuut ondersteunt. Deze gekwantificeerde voordelen maken het de voorkeurskeuze voor enterprise‑grade barcode‑scanning.
+Aspose.BarCode kan meer dan 50 + 1D‑ en 2D‑symbologieën in één enkele doorgang decoderen en verwerkt typische 300 dpi‑afbeeldingen in minder dan 0,2 seconden op een standaard server. De API vereist slechts een paar methode‑aanroepen, elimineert externe afhankelijkheden en werkt met Java 8 + terwijl batchverwerking van duizenden afbeeldingen per minuut wordt ondersteund. Deze gekwantificeerde voordelen maken het de voorkeurskeuze voor enterprise‑grade barcode‑scanning.
 
-## Voorvereisten
+## Vereisten
 
-Voordat we in de code duiken, zorg ervoor dat je het volgende hebt:
+Voordat we in de code duiken, zorg dat je het volgende hebt:
 
-- **Java Development Kit (JDK)** – versie 8 of nieuwer. Download deze van de officiële [Oracle JDK-pagina](https://www.oracle.com/java/technologies/javase-downloads.html).  
-- **Aspose.BarCode for Java** – haal de nieuwste JAR van de [Aspose release‑pagina](https://releases.aspose.com/barcode/java/).  
+- **Java Development Kit (JDK)** – versie 8 of nieuwer. Download het van de officiële [Oracle JDK page](https://www.oracle.com/java/technologies/javase-downloads.html).  
+- **Aspose.BarCode for Java** – haal de nieuwste JAR van de [Aspose release page](https://releases.aspose.com/barcode/java/).  
 
 Nu je omgeving klaar is, laten we beginnen met coderen.
 
 ## Importeer namespaces
-
-Voeg de benodigde `import`‑statements toe zodat de compiler de klassen van Aspose kan vinden.
 
 ```java
 import java.awt.Point;
@@ -101,17 +101,17 @@ import com.aspose.barcode.barcoderecognition.DecodeType;
 
 ## Stap 1: initialiseert het barCodeReader‑object
 
-De `BarCodeReader`‑klasse is het kernonderdeel van Aspose.BarCode dat een afbeelding scant en barcode‑gegevens extraheert. Maak een `BarCodeReader`‑instantie die naar je afbeeldingsbestand wijst. De `DecodeType`‑parameter vertelt de engine welke symbologieën gezocht moeten worden; het gebruik van `CODE_128` als voorbeeld werkt voor veel gangbare 1D‑codes.
+`BarCodeReader` is de kernklasse van Aspose.BarCode die een afbeelding scant en barcode‑gegevens extraheert. Maak een `BarCodeReader`‑instantie die naar je afbeeldingsbestand wijst. De parameter `DecodeType` vertelt de engine welke symbologieën gezocht moeten worden; het gebruik van `CODE_128` als voorbeeld werkt voor veel gangbare 1D‑codes.
 
 ```java
 BarCodeReader reader = new BarCodeReader("path/to/your/image.png", DecodeType.CODE_128);
 ```
 
-> **Pro tip:** Als je *alle* ondersteunde 1D‑typen wilt scannen, geef dan `DecodeType.ALL_1D` door in plaats van één symbologie.
+> **Pro tip:** Als je *alle* ondersteunde 1D‑typen wilt scannen, geef `DecodeType.ALL_1D` door in plaats van een enkele symbologie.
 
 ## Stap 2: lees alle mogelijke barcodes
 
-Het `BarCodeResult`‑object vertegenwoordigt een enkele gedetecteerde barcode en biedt eigenschappen zoals de gedecodeerde tekst, symbologie‑naam, rotatie‑hoek en hoekcoördinaten van het barcode‑gebied. `readBarCodes()` scant de afbeelding en retourneert een array van `BarCodeResult`‑objecten. Iterate door de collectie die door `readBarCodes()` wordt geretourneerd.
+`BarCodeResult` is het object dat een enkele gedetecteerde barcode vertegenwoordigt en eigenschappen biedt zoals de gedecodeerde tekst, symbologie‑naam, rotatie‑hoek en hoekcoördinaten van het barcode‑gebied. `readBarCodes()` scant de afbeelding en retourneert een array van `BarCodeResult`‑objecten. Doorloop de collectie die door `readBarCodes()` wordt geretourneerd.
 
 ```java
 int iCount = 0;
@@ -132,48 +132,48 @@ for (BarCodeResult result : reader.readBarCodes()) {
 }
 ```
 
-De lus verwerkt automatisch elke gevonden barcode, zodat je de lezer niet herhaaldelijk hoeft aan te roepen. Nadat de lus is voltooid, bevat `iCount` het totale aantal gedetecteerde barcodes.
+De lus verwerkt automatisch elke gevonden barcode, dus je hoeft de reader niet herhaaldelijk aan te roepen. Na afloop van de lus bevat `iCount` het totale aantal gedetecteerde barcodes.
 
 ## Veelvoorkomende problemen & hoe ze op te lossen
 
 | Symptoom | Waarschijnlijke oorzaak | Oplossing |
 |----------|--------------------------|-----------|
-| Geen barcodes geretourneerd | Afbeelding te onscherp of laag contrast | Pre‑process de afbeelding (verhoog contrast, binariseer) voordat je deze aan de lezer geeft. |
+| Geen barcodes geretourneerd | Afbeelding te onscherp of laag contrast | Pre‑process de afbeelding (verhoog contrast, binariseer) voordat je deze aan de reader geeft. |
 | Verkeerde symbologie gerapporteerd | Onjuiste `DecodeType` gebruikt | Gebruik `DecodeType.ALL_1D` zodat de engine elke 1D‑type automatisch detecteert. |
-| Hoekwaarden zijn onjuist | Afbeelding gedraaid | De API retourneert al de rotatie‑hoek; je kunt de afbeelding terugdraaien indien nodig. |
+| Hoekwaarden zijn onjuist | Afbeelding geroteerd | De API retourneert al de rotatie‑hoek; je kunt de afbeelding indien nodig terugdraaien. |
 
 ## Veelgestelde vragen
 
 **Q: Is Aspose.BarCode for Java geschikt voor commerciële projecten?**  
 A: Ja. Een commerciële licentie verwijdert alle evaluatiebeperkingen en geeft je volledige herdistributierechten.
 
-**Q: Kan ik de bibliotheek testen zonder een licentie te kopen?**  
-A: Absoluut. Verkrijg een tijdelijke licentie van de [Aspose tijdelijke‑licentiepagina](https://purchase.aspose.com/temporary-license/) voor ontwikkeling en testen.
+**Q: Kan ik de bibliotheek testen zonder een licentie aan te schaffen?**  
+A: Absoluut. Verkrijg een tijdelijke licentie via de [Aspose temporary‑license page](https://purchase.aspose.com/temporary-license/) voor ontwikkeling en testen.
 
-**Q: Waar kan ik de volledige API‑referentie vinden?**  
-A: De uitgebreide documentatie is beschikbaar op [Aspose.BarCode Java API-referentie](https://reference.aspose.com/barcode/java/).
+**Q: Waar vind ik de volledige API‑referentie?**  
+A: De uitgebreide documentatie is beschikbaar op de [Aspose.BarCode Java API reference](https://reference.aspose.com/barcode/java/).
 
-**Q: Hoe krijg ik hulp als ik een probleem tegenkom?**  
-A: Plaats je vraag op het [Aspose.BarCode‑forum](https://forum.aspose.com/c/barcode/13) waar de community en Aspose‑ingenieurs je kunnen helpen.
+**Q: Hoe krijg ik hulp als ik tegen een probleem aanloop?**  
+A: Plaats je vraag op het [Aspose.BarCode forum](https://forum.aspose.com/c/barcode/13) waar de community en Aspose‑engineers je kunnen assisteren.
 
 **Q: Is er een gratis proefdownload?**  
-A: Ja – je kunt een proefversie downloaden van de [Aspose releases‑pagina](https://releases.aspose.com/).
+A: Ja – je kunt een proefversie downloaden vanaf de [Aspose releases page](https://releases.aspose.com/).
 
 ## Conclusie
 
-Je hebt nu geleerd **hoe barcodes te decoderen** in Java met Aspose.BarCode, een robuuste barcode‑bibliotheek die het decoderen van barcodes uit afbeeldingsbestanden eenvoudig en betrouwbaar maakt. Integreer dit fragment in je eigen applicaties om voorraadscans, ticketvalidatie of elke situatie waarin lineaire barcodes in afbeeldingen voorkomen te automatiseren.
+Je hebt nu geleerd hoe je 1d-barcodes Java kunt lezen met Aspose.BarCode, een robuuste barcode‑bibliotheek die het decoderen van barcodes uit afbeeldingsbestanden eenvoudig en betrouwbaar maakt. Integreer dit fragment in je eigen applicaties om voorraad‑scans, ticketvalidatie of elke situatie waarin lineaire barcodes in afbeeldingen voorkomen te automatiseren.
 
 ---
 
-**Laatst bijgewerkt:** 2026-10-30  
+**Laatst bijgewerkt:** 2026-12-30  
 **Getest met:** Aspose.BarCode 24.11 for Java  
 **Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
-- [Barcode lezen Java: High Performance Barcode Reader voor Snellere Afbeeldingsverwerking](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
-- [Barcode lezen uit afbeelding – Beheersing van Barcode Regio‑extractie in Java met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
-- [Aspose.Barcode Java – Barcode‑herkenningskwaliteit in procent verkrijgen](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
+- [Barcode lezen Java: High Performance Barcode Reader voor snellere beeldverwerking](/barcode/java/advanced-settings-and-optimization/faster-image-processing-barcode-recognition/)
+- [Barcode lezen van afbeelding – Beheersen van barcode‑regio‑extractie in Java met Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.Barcode Java – Barcode‑herkenningskwaliteit in procenten verkrijgen](/barcode/java/advanced-settings-and-optimization/getting-barcode-recognition-quality-percent/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
