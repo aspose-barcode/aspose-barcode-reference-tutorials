@@ -216,6 +216,6 @@ namespace OmniDirectionalDemo
 
 다음 튜토리얼은 이번 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/ko/net/code-16k-encoding/code-16k-quiet-zone-settings/)

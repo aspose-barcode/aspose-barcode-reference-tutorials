@@ -193,6 +193,6 @@ Both postal barcodes have been saved.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة باركود بريدي في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [إنشاء باركود بريدي في C# – مثال مولد كامل](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [مثال مولد باركود في C# – تعيين العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [إنشاء صورة باركود بريدي في C# – دليل كامل خطوة بخطوة](/barcode/ar/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [إنشاء باركود بريدي في C# – مثال مولد كامل](/barcode/ar/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [مثال مولد باركود في C# – تعيين العرض والارتفاع](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

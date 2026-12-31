@@ -254,6 +254,6 @@ print(f"Barcode saved to {output_file}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε dotcode extended codetext με Aspose.BarCode για .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Δημιουργία barcode aspose .net - Διαμόρφωση κειμένου DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Πώς να δημιουργήσετε Quiet Zone για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Πώς να δημιουργήσετε dotcode extended codetext με Aspose.BarCode για .NET](/barcode/el/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Δημιουργία barcode aspose .net - Διαμόρφωση κειμένου DataMatrix](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Πώς να δημιουργήσετε Quiet Zone για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

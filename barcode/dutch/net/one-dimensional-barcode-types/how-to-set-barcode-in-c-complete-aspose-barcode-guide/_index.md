@@ -147,6 +147,6 @@ Veel programmeerplezier, en voel je vrij om te experimenteren met verschillende 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode‑quiet zone te maken voor Code 16K met Aspose.BarCode voor .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hoe dotcode‑uitgebreide codetext te maken met Aspose.BarCode voor .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Hoe een rand in te stellen voor ITF‑14 Barcode‑customisatie](/barcode/english/net/itf-14-barcode-customization/)
+- [Hoe een barcode‑quiet zone te maken voor Code 16K met Aspose.BarCode voor .NET](/barcode/nl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hoe dotcode‑uitgebreide codetext te maken met Aspose.BarCode voor .NET](/barcode/nl/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Hoe een rand in te stellen voor ITF‑14 Barcode‑customisatie](/barcode/nl/net/itf-14-barcode-customization/)

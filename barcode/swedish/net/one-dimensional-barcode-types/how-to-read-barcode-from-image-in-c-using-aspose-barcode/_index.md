@@ -292,6 +292,6 @@ I den här handledningen lärde du dig **hur man läser streckkod från bild** m
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Läs streckkod från bild C# – komplett guide med Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Hur man skapar macro PDF417‑streckkod i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Hur man läser PDF417‑streckkod i C# – komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Läs streckkod från bild C# – komplett guide med Macro PDF417](/barcode/sv/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Hur man skapar macro PDF417‑streckkod i C# med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hur man läser PDF417‑streckkod i C# – komplett steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

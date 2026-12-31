@@ -247,6 +247,6 @@ Elk van deze onderwerpen bouwt voort op de hier behandelde basis en helpt je rij
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode‑kolommen en -rijen in te stellen met C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Barcode Generator‑voorbeeld in C# – Kolommen, rijen instellen & afbeelding exporteren](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Hoe barcode‑kolommen en -rijen in te stellen met C# BarcodeGenerator](/barcode/nl/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Barcode Generator‑voorbeeld in C# – Kolommen, rijen instellen & afbeelding exporteren](/barcode/nl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken](/barcode/nl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

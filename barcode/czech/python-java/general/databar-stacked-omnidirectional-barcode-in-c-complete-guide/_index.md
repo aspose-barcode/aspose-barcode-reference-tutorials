@@ -209,6 +209,6 @@ Vyzkoušejte kód, pohrávejte si s čísly a sledujte, jak scanner tančí. Pok
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Přizpůsobení poměru stran databar stacked omnidirectional v .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-- [Úprava výšky jednorozměrného Databar čárového kódu](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generování obrázku čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Přizpůsobení poměru stran databar stacked omnidirectional v .NET](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Úprava výšky jednorozměrného Databar čárového kódu](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generování obrázku čárového kódu – GS1 Coupon UPC-A Databar](/barcode/cs/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

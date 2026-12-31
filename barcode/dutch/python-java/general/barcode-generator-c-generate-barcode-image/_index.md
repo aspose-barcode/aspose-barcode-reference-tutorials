@@ -209,6 +209,6 @@ Deze uitbreidingen stellen je in staat een volledige barcode‑oplossing te bouw
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/nl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

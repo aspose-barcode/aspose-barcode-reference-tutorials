@@ -219,5 +219,5 @@ namespace BarcodeSpecialCharsDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [บาร์โค้ดที่มีอักขระพิเศษ – คู่มือครบถ้วนสำหรับการสร้าง PDF417 ด้วย](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [บาร์โค้ดที่มีอักขระพิเศษ – คู่มือครบถ้วนสำหรับการสร้าง PDF417 ด้วย](/barcode/th/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

@@ -269,6 +269,6 @@ class Program
 
 Οι παρακάτω οδηγοί καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/el/net/datamatrix-barcode-reading/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/el/net/code-16k-encoding/code-16k-quiet-zone-settings/)

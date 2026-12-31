@@ -249,6 +249,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/th/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

@@ -239,6 +239,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Java에서 Aspose.BarCode로 바코드 이미지 생성하기](/barcode/english/java/barcode-rendering-techniques/)
-- [Java에서 바코드 생성 – 완전 구성 가이드](/barcode/english/java/barcode-configuration/)
-- [Java에서 Aspose.BarCode로 code128 바코드 이미지 만들기](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Java에서 Aspose.BarCode로 바코드 이미지 생성하기](/barcode/ko/java/barcode-rendering-techniques/)
+- [Java에서 바코드 생성 – 완전 구성 가이드](/barcode/ko/java/barcode-configuration/)
+- [Java에서 Aspose.BarCode로 code128 바코드 이미지 만들기](/barcode/ko/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

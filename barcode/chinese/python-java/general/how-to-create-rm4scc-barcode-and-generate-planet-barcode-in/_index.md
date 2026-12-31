@@ -208,6 +208,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 C# 中创建 RM4SCC 条形码 – 设置高度的完整指南](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [条形码生成器 C# – 创建 Planet 条形码和 RM4SCC 示例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [在 C# 中生成邮政条形码 – 包含 Planet 条形码的完整指南](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [在 C# 中创建 RM4SCC 条形码 – 设置高度的完整指南](/barcode/zh/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [条形码生成器 C# – 创建 Planet 条形码和 RM4SCC 示例](/barcode/zh/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [在 C# 中生成邮政条形码 – 包含 Planet 条形码的完整指南](/barcode/zh/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

@@ -193,6 +193,6 @@ Experimentujte s různými hodnotami X‑dimenze a formáty obrázků, aby vyhov
 
 Následující tutoriály se věnují úzce souvisejícím tématům, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit poštovní čárový kód v Pythonu s Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Jak vytvořit čárový kód ze řetězce v Pythonu pomocí Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [Jak vytvořit obrázek čárového kódu v Pythonu s Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Jak vytvořit poštovní čárový kód v Pythonu s Aspose.BarCode](/barcode/cs/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Jak vytvořit čárový kód ze řetězce v Pythonu pomocí Aspose](/barcode/cs/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Jak vytvořit obrázek čárového kódu v Pythonu s Aspose.BarCode](/barcode/cs/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

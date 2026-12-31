@@ -199,6 +199,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate barcode images in Python using Aspose.BarCode](/barcode/ar/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [How to save PNG from a barcode generator example in Python](/barcode/ar/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

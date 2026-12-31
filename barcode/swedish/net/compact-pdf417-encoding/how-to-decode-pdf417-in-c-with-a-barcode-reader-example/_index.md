@@ -223,6 +223,6 @@ Nästa steg, utforska relaterade ämnen som **läsa QR‑koder**, **batch‑stre
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man läser PDF417 i C# – komplett streckkodsläsarexempel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Hur man genererar PDF417‑streckkodbild i C# med Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Läs streckkod från bild – C#‑streckkodsläsarexempel](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
+- [Hur man läser PDF417 i C# – komplett streckkodsläsarexempel](/barcode/sv/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Hur man genererar PDF417‑streckkodbild i C# med Aspose](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Läs streckkod från bild – C#‑streckkodsläsarexempel](/barcode/sv/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)

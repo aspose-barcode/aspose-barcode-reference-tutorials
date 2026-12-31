@@ -244,6 +244,6 @@ Bir sonraki adıma hazır mısınız? Sürüm kontrolü başarısız olduğunda 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode ile Java'da Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-rendering-techniques/)
-- [.NET için Aspose.BarCode ile DataMatrix Barkodlarını Okuma](/barcode/english/net/datamatrix-barcode-reading/)
-- [.NET için Aspose.BarCode kullanarak özel en‑boy oranı ile Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode ile Java'da Barkod Görüntüsü Oluşturma](/barcode/tr/java/barcode-rendering-techniques/)
+- [.NET için Aspose.BarCode ile DataMatrix Barkodlarını Okuma](/barcode/tr/net/datamatrix-barcode-reading/)
+- [.NET için Aspose.BarCode kullanarak özel en‑boy oranı ile Aztec barkod oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

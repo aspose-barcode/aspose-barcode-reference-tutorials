@@ -212,6 +212,6 @@ Happy coding, and may your barcodes always scan on the first try!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
-- [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/nl/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/nl/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
+- [How to save PNG from a barcode generator example in Python](/barcode/nl/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)

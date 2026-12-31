@@ -271,6 +271,6 @@ Igen. Használd a `generator.Parameters.Barcode.BarcodeImageFormat = BarCodeImag
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási módok felfedezésében a saját projektjeidben.
 
-- [Vonalkód kép generálása – GS1 Kupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Hogyan generáljunk vonalkódot Java‑ban – Teljes konfigurációs útmutató](/barcode/english/java/barcode-configuration/)
-- [Vonalkód létrehozása Aspose‑dal – X és Y dimenziók beállítása Java‑ban](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Vonalkód kép generálása – GS1 Kupon UPC‑A Databar](/barcode/hu/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Hogyan generáljunk vonalkódot Java‑ban – Teljes konfigurációs útmutató](/barcode/hu/java/barcode-configuration/)
+- [Vonalkód létrehozása Aspose‑dal – X és Y dimenziók beállítása Java‑ban](/barcode/hu/java/barcode-configuration/managing-x-y-dimension-barcode/)

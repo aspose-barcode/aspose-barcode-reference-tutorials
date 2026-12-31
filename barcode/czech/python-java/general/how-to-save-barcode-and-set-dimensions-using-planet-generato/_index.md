@@ -225,6 +225,6 @@ Nyní víte **jak uložit čárový kód** jako obrázek, **jak nastavit rozměr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Jak vytvořit PNG Planet čárového kódu v Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Jak vytvořit čárový kód s textem pomocí formátu Planet v Pythonu](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/cs/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Jak vytvořit PNG Planet čárového kódu v Pythonu](/barcode/cs/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak vytvořit čárový kód s textem pomocí formátu Planet v Pythonu](/barcode/cs/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)

@@ -187,6 +187,6 @@ generator.Parameters.Barcode.Pdf417.ErrorLevel = 5; // Levels 0–5, higher = mo
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [How to generate PDF417 barcode in C# – compact example](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
-- [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [How to generate PDF417 barcode in C# – compact example](/barcode/hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [How to create PDF417 barcode in C# with compact mode](/barcode/hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)

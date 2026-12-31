@@ -173,6 +173,6 @@ Buradan, hata düzeltme seviyesi, barkod kenar boşlukları veya görüntüyü d
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF417 Barkodu Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [C#'ta PDF417 barkodu nasıl oluşturulur ve barkod boyutu nasıl ayarlanır](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-- [Aspose ile PDF417 Barkodu Nasıl Oluşturulur – Tam Rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [PDF417 Barkodu Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C#'ta PDF417 barkodu nasıl oluşturulur ve barkod boyutu nasıl ayarlanır](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Aspose ile PDF417 Barkodu Nasıl Oluşturulur – Tam Rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

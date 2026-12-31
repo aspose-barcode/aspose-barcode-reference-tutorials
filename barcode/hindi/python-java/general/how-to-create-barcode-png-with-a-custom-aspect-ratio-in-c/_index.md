@@ -167,6 +167,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन करीबी संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# और Aspose.Barcode के साथ databar PNG इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [C# में Aspose.Barcode के साथ databar stacked barcode कैसे बनाएं](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [.NET में databar stacked omnidirectional Aspect Ratio को कस्टमाइज़ करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [C# और Aspose.Barcode के साथ databar PNG इमेज कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [C# में Aspose.Barcode के साथ databar stacked barcode कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [.NET में databar stacked omnidirectional Aspect Ratio को कस्टमाइज़ करें](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

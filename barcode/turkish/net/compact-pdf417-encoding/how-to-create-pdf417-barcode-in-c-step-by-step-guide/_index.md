@@ -182,6 +182,6 @@ Kodlamaktan keyif alın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C# içinde PDF417 Barkod Metaverisi Oluşturma – Tam Adım Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [C# içinde PDF417 Nasıl Okunur – Tam Barkod Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [C# içinde PDF417 Barkod Oluşturma – Tam Programlama Kılavuzu](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [C# içinde PDF417 Barkod Metaverisi Oluşturma – Tam Adım Adım Kılavuz](/barcode/tr/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [C# içinde PDF417 Nasıl Okunur – Tam Barkod Örneği](/barcode/tr/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [C# içinde PDF417 Barkod Oluşturma – Tam Programlama Kılavuzu](/barcode/tr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

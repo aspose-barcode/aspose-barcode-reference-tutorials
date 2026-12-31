@@ -237,6 +237,6 @@ Nyní víte, jak **vytvořit databar stacked čárový kód** v C# pomocí Aspos
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Barcode Generator C# – Create DataBar Expanded Stacked Images](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode Generator C# – Create DataBar Expanded Stacked Images](/barcode/cs/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/cs/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

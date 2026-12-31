@@ -233,6 +233,6 @@ if not data.isdigit() or len(data) > 6:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать PNG штрих‑кода Planet с помощью Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Как создать штрих‑код с текстом, используя формат Planet в Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Как создать штрих‑код Planet с заполненными и пустыми полосами](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Как создать PNG штрих‑кода Planet с помощью Python](/barcode/ru/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Как создать штрих‑код с текстом, используя формат Planet в Python](/barcode/ru/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Как создать штрих‑код Planet с заполненными и пустыми полосами](/barcode/ru/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

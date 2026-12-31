@@ -178,6 +178,6 @@ Dále prozkoumejte související témata, jako je **přizpůsobení barev čáro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Příklad generátoru čárových kódů v C# – nastavení sloupců, řádků a export obrázku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Průvodce čárovým kódem DataBar Expanded Stacked – jak jej generovat a nastavit velikost v C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Příklad generátoru čárových kódů v C# – nastavení sloupců, řádků a export obrázku](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Průvodce čárovým kódem DataBar Expanded Stacked – jak jej generovat a nastavit velikost v C#](/barcode/cs/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

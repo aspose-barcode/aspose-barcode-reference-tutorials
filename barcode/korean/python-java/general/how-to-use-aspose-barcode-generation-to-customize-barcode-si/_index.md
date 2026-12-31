@@ -158,6 +158,6 @@ namespace BarcodeDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose를 사용한 Java에서 바코드 차원 맞춤 방법](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Aspose.BarCode를 사용한 Java에서 사용자 정의 바코드 크기 설정](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Java에서 바코드 여백 설정 – Aspose로 바코드 이미지 간격 조정](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Aspose를 사용한 Java에서 바코드 차원 맞춤 방법](/barcode/ko/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Aspose.BarCode를 사용한 Java에서 사용자 정의 바코드 크기 설정](/barcode/ko/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Java에서 바코드 여백 설정 – Aspose로 바코드 이미지 간격 조정](/barcode/ko/java/image-manipulation/setting-margins-barcode-image/)

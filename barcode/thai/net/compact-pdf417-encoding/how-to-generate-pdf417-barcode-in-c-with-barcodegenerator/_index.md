@@ -269,6 +269,6 @@ namespace Pdf417Demo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [สร้างบาร์โค้ด PDF417 เป็น PNG ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
-- [วิธีสร้างบาร์โค้ด PDF417 ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วยมิติที่กำหนดเอง](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [สร้างบาร์โค้ด PDF417 เป็น PNG ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/th/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
+- [วิธีสร้างบาร์โค้ด PDF417 ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วยมิติที่กำหนดเอง](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

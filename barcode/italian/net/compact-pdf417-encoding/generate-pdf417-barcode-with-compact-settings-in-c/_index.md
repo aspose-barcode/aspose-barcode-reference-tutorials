@@ -222,6 +222,6 @@ Buon coding, e sentiti libero di modificare le impostazioni per adattarle al tuo
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/it/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/it/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

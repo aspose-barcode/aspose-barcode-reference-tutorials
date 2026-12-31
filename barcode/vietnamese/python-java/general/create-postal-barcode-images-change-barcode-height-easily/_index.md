@@ -209,6 +209,6 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có ý tưởng mở rộng
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Chiều Cao Tùy Chỉnh cho Mã Vạch – Mã Vạch Một Chiều](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Cách tạo vùng yên tĩnh (quiet zone) cho Code 16K bằng Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Cách tạo vùng yên tĩnh cho ITF-14 bằng Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Tạo Chiều Cao Tùy Chỉnh cho Mã Vạch – Mã Vạch Một Chiều](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Cách tạo vùng yên tĩnh (quiet zone) cho Code 16K bằng Aspose.BarCode for .NET](/barcode/vi/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cách tạo vùng yên tĩnh cho ITF-14 bằng Aspose.BarCode for .NET](/barcode/vi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

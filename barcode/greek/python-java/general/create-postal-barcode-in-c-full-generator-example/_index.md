@@ -263,6 +263,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/el/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/el/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [How to create Aztec barcode with error correction in .NET](/barcode/el/net/aztec-barcode-encoding/aztec-error-level-example/)

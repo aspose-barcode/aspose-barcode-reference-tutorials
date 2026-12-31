@@ -130,6 +130,6 @@ RM4SCC नया USPS बारकोड है जो Planet के समा�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [C# के साथ प्लैनेट बारकोड PNG कैसे बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [C# में पोस्टल बारकोड जनरेट करें – प्लैनेट बारकोड के साथ पूर्ण गाइड](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [C# में Aspose.BarCode के साथ पोस्टल बारकोड कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [C# के साथ प्लैनेट बारकोड PNG कैसे बनाएं – चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [C# में पोस्टल बारकोड जनरेट करें – प्लैनेट बारकोड के साथ पूर्ण गाइड](/barcode/hi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C# में Aspose.BarCode के साथ पोस्टल बारकोड कैसे जनरेट करें](/barcode/hi/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

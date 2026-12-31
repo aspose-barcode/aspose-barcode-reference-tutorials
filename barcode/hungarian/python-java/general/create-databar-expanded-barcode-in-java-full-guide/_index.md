@@ -164,6 +164,6 @@ Boldog kódolást!
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot Java-ban: pontos vonalkód kép létrehozása](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Hogyan hozzunk létre omnidirekcionális Databar vonalkódot C#-ban](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Hogyan generáljunk vonalkódot Java-ban: pontos vonalkód kép létrehozása](/barcode/hu/java/barcode-basics/creating-image-exact-barcode/)
+- [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/hu/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Hogyan hozzunk létre omnidirekcionális Databar vonalkódot C#-ban](/barcode/hu/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

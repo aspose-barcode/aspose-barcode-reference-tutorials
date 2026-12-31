@@ -183,6 +183,6 @@ Bu eklemeler, .NET içinde barkod otomasyonunu daha derinlemesine anlamanızı s
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Barcode generator C# – barkod görüntüsü oluşturma](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [C#’ta Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Üretilir](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [C#’ta Barcode Generator Örneği – Sütun, Satır Ayarlama & Görüntü Dışa Aktarma](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – barkod görüntüsü oluşturma](/barcode/tr/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [C#’ta Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Üretilir](/barcode/tr/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [C#’ta Barcode Generator Örneği – Sütun, Satır Ayarlama & Görüntü Dışa Aktarma](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

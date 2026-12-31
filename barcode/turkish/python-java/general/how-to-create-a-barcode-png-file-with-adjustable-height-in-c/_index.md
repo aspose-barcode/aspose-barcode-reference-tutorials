@@ -205,6 +205,6 @@ Keyifli kodlamalar ve barkodlarınızın ilk denemede sorunsuz taranmasını dil
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Barkod Oluşturma - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
-- [Aspose.BarCode for .NET ile Aztec barkodunu özel en-boy oranı ile oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Barkod Oluşturma - Tek Boyutlu Barkod Türleri](/barcode/tr/net/one-dimensional-barcode-types/)
+- [Aspose.BarCode for .NET ile Aztec barkodunu özel en-boy oranı ile oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

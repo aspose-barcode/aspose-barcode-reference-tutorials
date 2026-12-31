@@ -223,6 +223,6 @@ namespace DatabarExpandedStackedDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [바코드 이미지 생성 – GS1 쿠폰 UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
+- [바코드 이미지 생성 – GS1 쿠폰 UPC‑A Databar](/barcode/ko/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/ko/net/one-dimensional-barcode-types/)

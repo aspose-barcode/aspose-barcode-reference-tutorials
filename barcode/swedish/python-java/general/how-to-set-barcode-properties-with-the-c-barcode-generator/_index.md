@@ -172,6 +172,6 @@ Fortsätt sedan med relaterade ämnen som **c# barcode generator performance tun
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Barcode Generator‑handledning: Hur man genererar PDF417‑streckkod i C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Hur man ställer in felnivå i PDF417‑streckkod – Komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/sv/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Barcode Generator‑handledning: Hur man genererar PDF417‑streckkod i C#](/barcode/sv/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Hur man ställer in felnivå i PDF417‑streckkod – Komplett guide](/barcode/sv/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

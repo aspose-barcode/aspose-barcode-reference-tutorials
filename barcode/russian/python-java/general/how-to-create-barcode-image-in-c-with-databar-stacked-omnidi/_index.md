@@ -194,6 +194,6 @@ namespace BarcodeDemo
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как использовать генератор штрих‑кодов C# для создания DataBar штрих‑кодов](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [Как использовать генератор штрих‑кодов C# для создания DataBar Omni‑directional штрих‑кодов](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [Как создать stacked DataBar штрих‑код в C# – пошаговое руководство](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [Как использовать генератор штрих‑кодов C# для создания DataBar штрих‑кодов](/barcode/ru/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Как использовать генератор штрих‑кодов C# для создания DataBar Omni‑directional штрих‑кодов](/barcode/ru/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Как создать stacked DataBar штрих‑код в C# – пошаговое руководство](/barcode/ru/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

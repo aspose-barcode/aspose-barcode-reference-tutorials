@@ -221,6 +221,6 @@ A continuación, explora otras simbologías como QR, Code128 o DataMatrix cambia
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar una imagen de código de barras PDF417 en C# con Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Cómo crear un código de barras PDF417 con Aspose – Guía completa paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Cómo guardar códigos de barras en C# – Generar códigos de barras PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cómo generar una imagen de código de barras PDF417 en C# con Aspose](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Cómo crear un código de barras PDF417 con Aspose – Guía completa paso a paso](/barcode/es/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Cómo guardar códigos de barras en C# – Generar códigos de barras PDF417](/barcode/es/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

@@ -197,5 +197,5 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Macro PDF417 seçenekleriyle C#'ta PDF417 barkod resmi nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Aspose.BarCode ile C# kullanarak görüntüden barkod okuma – adım adım kılavuz](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Macro PDF417 seçenekleriyle C#'ta PDF417 barkod resmi nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Aspose.BarCode ile C# kullanarak görüntüden barkod okuma – adım adım kılavuz](/barcode/tr/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

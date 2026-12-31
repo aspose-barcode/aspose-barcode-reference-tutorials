@@ -297,6 +297,6 @@ Sekarang Anda sudah tahu **cara menghasilkan QR code**
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/id/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

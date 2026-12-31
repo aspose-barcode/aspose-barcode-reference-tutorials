@@ -176,6 +176,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，均提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/zh/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Barcode generator example in C# – set width and height](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

@@ -196,6 +196,6 @@ Farklı sembolojelerle (ör. `EncodeTypes.Postnet`) denemeler yapın ve sonuçla
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.BarCode kullanarak Ekstra Boşluk Özelleştirmeli Barkod Görüntüsü Oluşturma](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Aspose.BarCode ile Barkod – Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode kullanarak Ekstra Boşluk Özelleştirmeli Barkod Görüntüsü Oluşturma](/barcode/tr/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Aspose.BarCode ile Barkod – Code 39 Yapılandırması](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

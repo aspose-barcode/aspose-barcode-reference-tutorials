@@ -222,6 +222,6 @@ namespace Pdf417Decoder
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية فك تشفير PDF417 في C# مع مثال قارئ باركود](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [كيفية قراءة باركود من صورة c# باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [كيفية فك تشفير PDF417 في C# مع مثال قارئ باركود](/barcode/ar/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [كيفية قراءة باركود من صورة c# باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

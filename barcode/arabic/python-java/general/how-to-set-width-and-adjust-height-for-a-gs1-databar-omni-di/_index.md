@@ -234,6 +234,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [مثال مولد باركود في C# – ضبط العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [كيفية استخدام مولد باركود C# لإنشاء باركود DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/ar/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [مثال مولد باركود في C# – ضبط العرض والارتفاع](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [كيفية استخدام مولد باركود C# لإنشاء باركود DataBar Omni‑directional](/barcode/ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

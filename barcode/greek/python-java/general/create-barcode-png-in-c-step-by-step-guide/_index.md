@@ -202,6 +202,6 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση σας.
 
-- [Δημιουργία Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο aspect ratio χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να προσαρμόσετε Barcode - Codablock F Aspect Ratio με Aspose.BarCode για .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Δημιουργία Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο aspect ratio χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να προσαρμόσετε Barcode - Codablock F Aspect Ratio με Aspose.BarCode για .NET](/barcode/el/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

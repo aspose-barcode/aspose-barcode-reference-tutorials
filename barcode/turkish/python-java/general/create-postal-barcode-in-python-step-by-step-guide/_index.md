@@ -192,6 +192,6 @@ Farklı X‑dimension değerleri ve görüntü formatlarıyla deney yaparak yaz�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Python’da Aspose.BarCode ile posta barkodu oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Python’da Aspose kullanarak dizeden barkod oluşturma](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [Python’da Aspose.BarCode ile barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Python’da Aspose.BarCode ile posta barkodu oluşturma](/barcode/tr/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Python’da Aspose kullanarak dizeden barkod oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Python’da Aspose.BarCode ile barkod görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

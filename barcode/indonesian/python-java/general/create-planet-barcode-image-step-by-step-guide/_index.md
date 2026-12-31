@@ -299,6 +299,6 @@ Ada skenario rumit yang belum Anda pahami? Tinggalkan komentar di bawah, dan kam
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Buat gambar barcode c# – Konfigurasi Baris & Kolom Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Buat gambar barcode DotCode – baris & kolom (Aspose.BarCode)](/barcode/id/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/id/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Buat gambar barcode c# – Konfigurasi Baris & Kolom Codablock F](/barcode/id/net/codablock-f-encoding/codablock-f-row-column-configuration/)

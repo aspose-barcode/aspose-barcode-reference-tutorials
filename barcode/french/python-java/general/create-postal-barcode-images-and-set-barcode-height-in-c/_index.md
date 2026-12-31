@@ -260,6 +260,6 @@ Each
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un code‑barres postal en C# – Exemple complet de générateur](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barcode generator – modifier la hauteur du code‑barres](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Créer une hauteur personnalisée de code‑barres – Codes‑barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Créer un code‑barres postal en C# – Exemple complet de générateur](/barcode/fr/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barcode generator – modifier la hauteur du code‑barres](/barcode/fr/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Créer une hauteur personnalisée de code‑barres – Codes‑barres unidimensionnels](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

@@ -206,6 +206,6 @@ dotnet run
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Barcode generator C# – Planet 바코드 및 RM4SCC 예제 만들기](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [RM4SCC 바코드 C# 만들기 및 바코드 높이 설정](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [C#에서 Planet 바코드 만들기 – 전체 단계별 가이드](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – Planet 바코드 및 RM4SCC 예제 만들기](/barcode/ko/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [RM4SCC 바코드 C# 만들기 및 바코드 높이 설정](/barcode/ko/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [C#에서 Planet 바코드 만들기 – 전체 단계별 가이드](/barcode/ko/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

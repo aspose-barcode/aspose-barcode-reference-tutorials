@@ -182,6 +182,6 @@ You now know how to **create PDF417 barcode** in C# while **enabling compact mod
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

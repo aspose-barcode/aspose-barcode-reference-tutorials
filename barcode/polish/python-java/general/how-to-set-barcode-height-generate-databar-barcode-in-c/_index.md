@@ -193,6 +193,6 @@ Ponowne użycie tej samej instancji `BarcodeGenerator` eliminuje konieczność p
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, pomagając opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Jak tworzyć obrazy PNG databar w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Jak generować kod kreskowy o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Jak tworzyć obrazy PNG databar w C# przy użyciu Aspose.BarCode](/barcode/pl/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Jak generować kod kreskowy o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/pl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

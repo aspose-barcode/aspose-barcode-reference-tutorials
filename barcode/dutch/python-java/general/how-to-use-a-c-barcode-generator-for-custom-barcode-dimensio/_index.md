@@ -246,6 +246,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe de barcode‑hoogte te genereren en aan te passen voor One‑Dimensional Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hoe de barcode‑grootte aan te passen – Codablock F aspect‑ratio met Aspose.BarCode voor .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Hoe een Aztec barcode te genereren met aangepaste aspect‑ratio met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe de barcode‑hoogte te genereren en aan te passen voor One‑Dimensional Databar met Aspose.BarCode voor .NET](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hoe de barcode‑grootte aan te passen – Codablock F aspect‑ratio met Aspose.BarCode voor .NET](/barcode/nl/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Hoe een Aztec barcode te genereren met aangepaste aspect‑ratio met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -233,6 +233,6 @@ Bon codage, et que vos scans soient toujours impeccables !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to create planet barcode PNG with Python](/barcode/fr/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to create barcode with text using the Planet format in Python](/barcode/fr/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [How to create planet barcode with filled and empty bars](/barcode/fr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

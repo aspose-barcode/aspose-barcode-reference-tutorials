@@ -202,6 +202,6 @@ using (MemoryStream ms = new MemoryStream())
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [كيفية إنشاء رمز QR في جافا باستخدام مكتبة Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [كيفية إنشاء صورة باركود PDF417 في C# – دليل كامل](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [كيفية إنشاء رمز QR في جافا باستخدام مكتبة Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)
+- [كيفية إنشاء صورة باركود PDF417 في C# – دليل كامل](/barcode/ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

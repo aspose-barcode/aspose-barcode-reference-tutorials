@@ -214,6 +214,6 @@ Door dit **C# barcode lezer voorbeeld** te volgen, heb je nu een betrouwbare man
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417 te lezen in C# – Volledig barcode lezer voorbeeld](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Barcode genereren met tekst – Volledige PDF417 Macro gids](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Hoe PDF417 barcode te maken met Aspose – Volledige stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Hoe PDF417 te lezen in C# – Volledig barcode lezer voorbeeld](/barcode/nl/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Barcode genereren met tekst – Volledige PDF417 Macro gids](/barcode/nl/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Hoe PDF417 barcode te maken met Aspose – Volledige stap‑voor‑stap gids](/barcode/nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

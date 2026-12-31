@@ -241,6 +241,6 @@ You now know **how to generate PDF417** barcodes in C# using Aspose.BarCode, fro
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [テキスト付きバーコード生成 – 完全な PDF417 マクロガイド](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [バーコードサイズ調整 – PDF417 バーコード生成の C# ガイド](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [PDF417 バーコード生成方法 – 完全プログラミングガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [テキスト付きバーコード生成 – 完全な PDF417 マクロガイド](/barcode/ja/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [バーコードサイズ調整 – PDF417 バーコード生成の C# ガイド](/barcode/ja/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [PDF417 バーコード生成方法 – 完全プログラミングガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

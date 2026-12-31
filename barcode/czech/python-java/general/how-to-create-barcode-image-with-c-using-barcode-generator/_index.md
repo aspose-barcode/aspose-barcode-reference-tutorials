@@ -176,6 +176,6 @@ Neváhejte experimentovat s různými hodnotami `XDimension`, poměry stran a v�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Jak vygenerovat sadu čárových kódů s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Jak použít barcode generator C# k vytvoření DataBar čárových kódů](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#](/barcode/cs/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Jak vygenerovat sadu čárových kódů s vlastní velikostí a uložit obrázek v C#](/barcode/cs/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak použít barcode generator C# k vytvoření DataBar čárových kódů](/barcode/cs/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

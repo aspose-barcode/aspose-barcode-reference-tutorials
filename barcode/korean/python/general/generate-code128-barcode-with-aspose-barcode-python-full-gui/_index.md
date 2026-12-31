@@ -309,6 +309,6 @@ A: Not reliably. Without ECI, the barcode assumes the default ISO‑8859‑1 enc
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하며, 다양한 구현 방식을 탐구하는 데 도움이 됩니다.
 
-- [Java에서 Aspose.BarCode로 code128 바코드 이미지 만들기](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: 크기 단위로 CODE_128 바코드 생성](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Aspose.BarCode로 Barcode – Code 39 구성 생성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Java에서 Aspose.BarCode로 code128 바코드 이미지 만들기](/barcode/ko/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: 크기 단위로 CODE_128 바코드 생성](/barcode/ko/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Aspose.BarCode로 Barcode – Code 39 구성 생성](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

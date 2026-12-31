@@ -206,6 +206,6 @@ Selanjutnya, Anda dapat menjelajahi simbol lain seperti QR, Code128, atau DataMa
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [buat gambar barcode planet – Panduan Langkah‑per‑Langkah](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Generator barcode C# – buat barcode Planet dan contoh RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Buat gambar barcode C# dengan contoh generator barcode](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [buat gambar barcode planet – Panduan Langkah‑per‑Langkah](/barcode/id/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Generator barcode C# – buat barcode Planet dan contoh RM4SCC](/barcode/id/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Buat gambar barcode C# dengan contoh generator barcode](/barcode/id/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

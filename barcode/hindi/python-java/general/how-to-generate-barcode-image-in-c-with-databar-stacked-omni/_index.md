@@ -198,6 +198,6 @@ Saved barcode with aspect ratio 30 to: C:\YourPath\Barcodes\DatabarAspectRatio30
 
 निम्नलिखित ट्यूटोरियल्स करीबी संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [डेटाबार विस्तारित स्टैक्ड बारकोड गाइड – C# में कैसे जनरेट करें और आकार निर्धारित करें](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Aspose.BarCode for .NET का उपयोग करके वन-डायमेंशनल डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C# में Aspose.BarCode के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [डेटाबार विस्तारित स्टैक्ड बारकोड गाइड – C# में कैसे जनरेट करें और आकार निर्धारित करें](/barcode/hi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Aspose.BarCode for .NET का उपयोग करके वन-डायमेंशनल डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C# में Aspose.BarCode के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/hi/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

@@ -202,9 +202,9 @@ A: X‑dimension और कॉलम सेटिंग्स की जाँ�
 ## आगे आप क्या सीखें?
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/english/net/itf-14-barcode-customization/)
-- [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/hi/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

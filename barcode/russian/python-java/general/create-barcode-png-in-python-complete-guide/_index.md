@@ -188,6 +188,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрих‑код code128 в Java и задать высоту полосы](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Как сгенерировать штрих‑код в Java: создать точное изображение штрих‑кода](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Как создать штрих‑код code128 в Java и задать высоту полосы](/barcode/ru/java/barcode-configuration/setting-bars-height/)
+- [Как сгенерировать штрих‑код в Java: создать точное изображение штрих‑кода](/barcode/ru/java/barcode-basics/creating-image-exact-barcode/)
+- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

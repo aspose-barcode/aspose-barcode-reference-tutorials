@@ -190,9 +190,9 @@ Co dál? Zkuste kódovat větší náklady (např. JSON řetězce), experimentuj
 ## Co byste se měli naučit dál?
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generovat čárový kód v Javě – Nastavit rozlišení obrázku s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)
+- [Generovat čárový kód v Javě – Nastavit rozlišení obrázku s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Často kladené otázky
 

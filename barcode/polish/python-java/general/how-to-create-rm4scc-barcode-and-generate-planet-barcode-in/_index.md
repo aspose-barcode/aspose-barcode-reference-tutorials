@@ -214,6 +214,6 @@ Postępując zgodnie z tym przewodnikiem, wiesz już, jak **utworzyć kod kresko
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz kod kreskowy RM4SCC w C# – Pełny przewodnik ustawiania wysokości](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [Generator kodów kreskowych C# – przykład tworzenia kodu Planet i RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Generuj kod kreskowy pocztowy w C# – Kompletny przewodnik z kodem Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Utwórz kod kreskowy RM4SCC w C# – Pełny przewodnik ustawiania wysokości](/barcode/pl/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [Generator kodów kreskowych C# – przykład tworzenia kodu Planet i RM4SCC](/barcode/pl/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Generuj kod kreskowy pocztowy w C# – Kompletny przewodnik z kodem Planet](/barcode/pl/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

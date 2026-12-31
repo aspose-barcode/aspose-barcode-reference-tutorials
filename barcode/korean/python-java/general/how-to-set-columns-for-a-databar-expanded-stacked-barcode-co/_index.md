@@ -206,6 +206,6 @@ PNG 파일 중 하나를 이미지 뷰어로 열면, 스캔 준비가 된 선명
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/ko/net/one-dimensional-barcode-types/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -278,6 +278,6 @@ catch (ArgumentException ex)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية توليد باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [كيفية إنشاء باركود Aspose Java - ضبط جودة الصورة](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [كيفية توليد باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية إنشاء باركود Aspose Java - ضبط جودة الصورة](/barcode/ar/java/image-manipulation/adjusting-image-quality-barcode/)
+- [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)

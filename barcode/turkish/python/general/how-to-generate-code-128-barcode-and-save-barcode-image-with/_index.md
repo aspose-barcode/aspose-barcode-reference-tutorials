@@ -158,6 +158,6 @@ Kodlamaktan keyif alın ve diğer sembolojilerle ve görüntü formatlarıyla de
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Barcode Python ile Code128 Barkod Oluşturma – Tam Kılavuz](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Python’da barkod nasıl oluşturulur – tam adım‑adım kılavuz](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Aspose.Barcode ile Python’da QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.Barcode Python ile Code128 Barkod Oluşturma – Tam Kılavuz](/barcode/tr/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Python’da barkod nasıl oluşturulur – tam adım‑adım kılavuz](/barcode/tr/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Aspose.Barcode ile Python’da QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

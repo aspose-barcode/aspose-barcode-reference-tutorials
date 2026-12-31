@@ -275,9 +275,9 @@ Boldog kódolást, és élvezd az Aspose.BarCode megbízhatóságát .NET vonalk
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Vonalkód generálása Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode for .NET használatával](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Vonalkód generálása Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/hu/java/text-and-styling/setting-code-text/)
 
 ---
 

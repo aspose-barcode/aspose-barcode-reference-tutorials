@@ -186,6 +186,6 @@ Als Nächstes können Sie die Optionen zur Barcode‑Erzeugung wie QR‑Codes, D
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Lizenz in Aspose.BarCode für Python setzt – Vollständige Anleitung](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Wie man die Version von Aspose.Barcode (Python) ausgibt](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Wie man ein QR‑Code‑Bild in Python mit Aspose.Barcode erzeugt – Vollständige Anleitung](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Wie man die Lizenz in Aspose.BarCode für Python setzt – Vollständige Anleitung](/barcode/de/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Wie man die Version von Aspose.Barcode (Python) ausgibt](/barcode/de/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Wie man ein QR‑Code‑Bild in Python mit Aspose.Barcode erzeugt – Vollständige Anleitung](/barcode/de/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

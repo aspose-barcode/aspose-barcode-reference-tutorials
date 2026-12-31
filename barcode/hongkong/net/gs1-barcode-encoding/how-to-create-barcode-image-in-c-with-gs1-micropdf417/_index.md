@@ -211,4 +211,4 @@ namespace BarcodeDemo
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [How to create PDF417 barcode image in C# – complete guide](/barcode/zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

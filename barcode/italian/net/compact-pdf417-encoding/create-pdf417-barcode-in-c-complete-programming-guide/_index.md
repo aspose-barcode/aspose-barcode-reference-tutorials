@@ -212,6 +212,6 @@ Provalo, modifica il numero di colonne, sperimenta con i colori e lascia che il 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

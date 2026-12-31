@@ -181,6 +181,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能習得や別の実装アプローチの探求に役立ちます。
 
-- [Generate PDF417 barcode image with Aspose.BarCode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [How to generate barcode with custom text using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Generate PDF417 barcode image with Aspose.BarCode in C# – step‑by‑step guide](/barcode/ja/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [How to generate barcode with custom text using Aspose.BarCode for .NET](/barcode/ja/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [How to read barcodes from image using C# with Aspose.BarCode – step‑by‑step guide](/barcode/ja/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

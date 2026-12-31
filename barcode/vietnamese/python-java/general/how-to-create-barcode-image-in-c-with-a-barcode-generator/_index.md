@@ -212,6 +212,6 @@ Hãy tự do thử nghiệm các tham số, và tích hợp mẫu này vào hệ
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo ảnh mã vạch trong C# với chiều cao có thể điều chỉnh](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Tạo ảnh mã vạch C# với ví dụ trình tạo mã vạch](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Cách tạo ảnh mã vạch trong C# với chiều cao có thể điều chỉnh](/barcode/vi/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu ảnh trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Tạo ảnh mã vạch C# với ví dụ trình tạo mã vạch](/barcode/vi/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

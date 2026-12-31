@@ -182,6 +182,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Metadata PDF417 Barcode di C# – Panduan Lengkap Langkah‑per‑Langkah](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Cara Membaca PDF417 di C# – Contoh Barcode Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Buat PDF417 Barcode di C# – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [Buat Metadata PDF417 Barcode di C# – Panduan Lengkap Langkah‑per‑Langkah](/barcode/id/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Cara Membaca PDF417 di C# – Contoh Barcode Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Buat PDF417 Barcode di C# – Panduan Pemrograman Lengkap](/barcode/id/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

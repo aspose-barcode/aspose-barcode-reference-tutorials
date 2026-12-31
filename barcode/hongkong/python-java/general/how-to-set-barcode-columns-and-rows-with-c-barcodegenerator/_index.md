@@ -176,6 +176,6 @@ class Program
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並提供其他實作方式的範例。
 
-- [C# 條碼產生器範例 – 設定欄、列與匯出影像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [DataBar Expanded Stacked 條碼指南 – 如何在 C# 中產生與調整尺寸](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# 條碼產生器範例 – 設定欄、列與匯出影像](/barcode/zh-hant/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [DataBar Expanded Stacked 條碼指南 – 如何在 C# 中產生與調整尺寸](/barcode/zh-hant/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/zh-hant/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

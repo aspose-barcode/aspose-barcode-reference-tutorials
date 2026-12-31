@@ -179,6 +179,6 @@ license_stream.close()
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명이 포함된 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Python.NET용 Aspose.BarCode에서 라이선스 적용 방법](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [Python용 Aspose.BarCode에서 라이선스 설정 방법 – 완전 가이드](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Aspose.Barcode를 사용하여 Python에서 라이브러리 버전 출력하는 방법](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [Python.NET용 Aspose.BarCode에서 라이선스 적용 방법](/barcode/ko/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Python용 Aspose.BarCode에서 라이선스 설정 방법 – 완전 가이드](/barcode/ko/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Aspose.Barcode를 사용하여 Python에서 라이브러리 버전 출력하는 방법](/barcode/ko/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

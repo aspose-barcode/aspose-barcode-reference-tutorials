@@ -176,6 +176,6 @@ Silakan memodifikasi contoh, mencoba tinggi bar tambahan, atau mengubah format o
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara mengatur lebar dan menyesuaikan tinggi untuk barcode GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Cara mengatur tinggi barcode, menghasilkan barcode DataBar dalam C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [Cara membuat barcode Databar omnidirectional dalam C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Cara mengatur lebar dan menyesuaikan tinggi untuk barcode GS1 DataBar Omni‑Directional](/barcode/id/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Cara mengatur tinggi barcode, menghasilkan barcode DataBar dalam C#](/barcode/id/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [Cara membuat barcode Databar omnidirectional dalam C#](/barcode/id/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

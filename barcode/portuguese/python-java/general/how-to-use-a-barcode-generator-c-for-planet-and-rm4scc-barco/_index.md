@@ -233,6 +233,6 @@ Experimente diferentes dimensões X, cores e formatos de saída para adaptar o *
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como definir largura e gerar um código de barras Planet em C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Exemplo de barcode generator em C# – definir largura e altura](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Como salvar imagens de código de barras com Barcode Generator C# – guia passo a passo](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Como definir largura e gerar um código de barras Planet em C#](/barcode/pt/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Exemplo de barcode generator em C# – definir largura e altura](/barcode/pt/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Como salvar imagens de código de barras com Barcode Generator C# – guia passo a passo](/barcode/pt/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

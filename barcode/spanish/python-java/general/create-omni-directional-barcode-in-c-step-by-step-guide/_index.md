@@ -218,6 +218,6 @@ Hemos demostrado **how to generate barcode C#** código que crea un **create omn
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Cómo crear zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cómo crear zona silenciosa de código de barras para Code 16K usando Aspose.BarCode para .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cómo crear zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/es/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cómo crear zona silenciosa de código de barras para Code 16K usando Aspose.BarCode para .NET](/barcode/es/net/code-16k-encoding/code-16k-quiet-zone-settings/)

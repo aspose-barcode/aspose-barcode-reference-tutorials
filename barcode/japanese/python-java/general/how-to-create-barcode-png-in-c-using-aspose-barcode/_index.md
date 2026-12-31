@@ -253,6 +253,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で barcode PNG を作成する – ステップバイステップ ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [C# でカスタムアスペクト比の barcode PNG を作成する方法](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [C# バーコードジェネレータを使用して Planet バーコードを作成する方法](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [C# で barcode PNG を作成する – ステップバイステップ ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [C# でカスタムアスペクト比の barcode PNG を作成する方法](/barcode/ja/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [C# バーコードジェネレータを使用して Planet バーコードを作成する方法](/barcode/ja/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

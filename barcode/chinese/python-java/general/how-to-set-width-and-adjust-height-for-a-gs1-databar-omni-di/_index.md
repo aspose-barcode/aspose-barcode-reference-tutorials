@@ -232,6 +232,6 @@ namespace BarcodeDemo
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [How to Change Barcode Height in C# – Complete Guide](/barcode/zh/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator example in C# – set width and height](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/zh/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

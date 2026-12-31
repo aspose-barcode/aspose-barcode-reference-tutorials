@@ -239,6 +239,6 @@ Chúc lập trình vui vẻ, và bạn có thể tự do điều chỉnh ví d�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Cách tạo mã vạch Java – Hướng dẫn cấu hình đầy đủ](/barcode/english/java/barcode-configuration/)
-- [Cách tạo hình ảnh mã code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)
+- [Cách tạo mã vạch Java – Hướng dẫn cấu hình đầy đủ](/barcode/vi/java/barcode-configuration/)
+- [Cách tạo hình ảnh mã code128 trong Java với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

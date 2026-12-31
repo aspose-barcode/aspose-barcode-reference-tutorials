@@ -243,6 +243,6 @@ Sperimenta con valori diversi di colonne e righe per vedere come influenzano l�
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/it/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/it/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

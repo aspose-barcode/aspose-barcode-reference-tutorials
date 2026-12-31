@@ -299,6 +299,6 @@ Got a tricky scenario you’re not sure about? Drop a comment below, and we’ll
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/it/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/it/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/it/net/codablock-f-encoding/codablock-f-row-column-configuration/)

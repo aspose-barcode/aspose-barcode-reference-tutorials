@@ -210,6 +210,6 @@ public IActionResult GetPdf417([FromQuery] string data)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でPDF417バーコードを生成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [C#でバーコードを保存する方法 – PDF417バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [PDF417バーコードの生成方法 – 完全プログラミングガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C#でPDF417バーコードを生成する方法 – ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [C#でバーコードを保存する方法 – PDF417バーコードの生成](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417バーコードの生成方法 – 完全プログラミングガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

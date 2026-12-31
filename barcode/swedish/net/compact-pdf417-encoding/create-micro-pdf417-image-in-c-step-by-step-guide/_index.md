@@ -210,6 +210,6 @@ Nästa steg är att utforska relaterade ämnen som **generating standard PDF417 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man genererar PDF417‑streckkoder – kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
-- [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man genererar PDF417‑streckkoder – kompakt PDF417‑kodning](/barcode/sv/net/compact-pdf417-encoding/)
+- [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/sv/net/gs1-barcode-encoding/gs1-datamatrix-example/)

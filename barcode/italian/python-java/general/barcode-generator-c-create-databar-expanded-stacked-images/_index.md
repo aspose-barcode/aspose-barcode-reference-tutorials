@@ -240,6 +240,6 @@ Se incontri problemi, lascia un commento qui sotto o consulta la documentazione 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea immagine di codice a barre DotCode – righe e colonne (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Crea immagine di codice a barre c# – Configura righe e colonne Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Genera immagine di codice a barre – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Crea immagine di codice a barre DotCode – righe e colonne (Aspose.BarCode)](/barcode/it/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Crea immagine di codice a barre c# – Configura righe e colonne Codablock F](/barcode/it/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Genera immagine di codice a barre – GS1 Coupon UPC-A Databar](/barcode/it/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

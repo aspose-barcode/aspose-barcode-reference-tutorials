@@ -238,6 +238,6 @@ Ez a minta jól skálázható termékkatalógusok tömeges feldolgozásához.
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Vonalkód‑generátor példa C# – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Hogyan méretezzen át vonalkódot C#‑ban az Aspose.BarCode használatával – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [Hogyan mentse a vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Vonalkód‑generátor példa C# – szélesség és magasság beállítása](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Hogyan méretezzen át vonalkódot C#‑ban az Aspose.BarCode használatával – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [Hogyan mentse a vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

@@ -198,6 +198,6 @@ Bereksperimenlah dengan pengaturan untuk menyesuaikan DPI printer Anda dan spesi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [How to create postal barcode images in C# using Aspose.BarCode](/barcode/id/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [How to create postal barcode in C# with custom size and PNG output](/barcode/id/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/id/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

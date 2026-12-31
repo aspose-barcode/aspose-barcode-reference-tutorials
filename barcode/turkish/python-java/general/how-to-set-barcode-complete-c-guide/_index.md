@@ -222,6 +222,6 @@ Sonraki adımda, toplu **how to generate barcode** üretimi, barkodları PDF’l
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Aspose.BarCode for .NET ile Özel En‑Boy Oranı Kullanarak Aztec Barkod Nasıl Oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode ile Barkod Oluşturma – Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode for .NET ile Özel En‑Boy Oranı Kullanarak Aztec Barkod Nasıl Oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode ile Barkod Oluşturma – Code 39 Yapılandırması](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

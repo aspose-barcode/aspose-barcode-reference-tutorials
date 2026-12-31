@@ -202,6 +202,6 @@ Teraz wiesz, jak **utworzyć makro kod kreskowy PDF417** w C# przy użyciu Aspos
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generuj kod kreskowy z tekstem – Pełny przewodnik PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Utwórz metadane kodu PDF417 w C# – Kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Generuj kod kreskowy z tekstem – Pełny przewodnik PDF417 Macro](/barcode/pl/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Utwórz metadane kodu PDF417 w C# – Kompletny przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

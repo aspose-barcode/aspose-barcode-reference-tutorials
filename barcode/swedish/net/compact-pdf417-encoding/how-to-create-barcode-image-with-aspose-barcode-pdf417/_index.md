@@ -223,6 +223,6 @@ Härifrån kan du utforska ytterligare **barcode generator tutorial**
 
 Följande guider täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa PDF417‑streckkod i C# med Aspose.BarCode – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-- [Hur man skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Hur man läser streckkoder från bild med C# och Aspose.BarCode – steg‑för‑steg‑guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Skapa PDF417‑streckkod i C# med Aspose.BarCode – steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [Hur man skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Hur man läser streckkoder från bild med C# och Aspose.BarCode – steg‑för‑steg‑guide](/barcode/sv/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

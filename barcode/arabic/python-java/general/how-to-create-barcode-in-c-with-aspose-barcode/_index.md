@@ -262,6 +262,6 @@ catch (ArgumentException ex)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [How to create a barcode PNG file with adjustable height in C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [How to create a barcode PNG file with adjustable height in C#](/barcode/ar/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [How to Generate Barcode in C# – Complete Aspose.BarCode Guide](/barcode/ar/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

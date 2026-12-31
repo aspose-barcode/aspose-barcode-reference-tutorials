@@ -214,6 +214,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **cách điều chỉnh
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [How to Change Barcode Height in C# – Complete Guide](/barcode/vi/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/vi/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [How to create rm4scc barcode and control its height in C#](/barcode/vi/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

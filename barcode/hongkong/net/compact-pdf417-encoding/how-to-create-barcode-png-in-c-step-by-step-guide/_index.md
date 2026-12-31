@@ -268,6 +268,6 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 
 以下教學與本篇內容密切相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
 
-- [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [How to create PDF417 barcode and save it as PNG in C#](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [How to create PDF417 barcode and set its size in C#](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [How to create PDF417 barcode in C# with compact mode](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

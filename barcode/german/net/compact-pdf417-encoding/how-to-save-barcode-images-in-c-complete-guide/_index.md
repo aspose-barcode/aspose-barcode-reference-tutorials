@@ -222,6 +222,6 @@ Als Nächstes können Sie verwandte Themen erkunden, wie **Embedding Barcodes in
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/de/net/compact-pdf417-encoding/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/de/net/one-dimensional-barcode-types/)

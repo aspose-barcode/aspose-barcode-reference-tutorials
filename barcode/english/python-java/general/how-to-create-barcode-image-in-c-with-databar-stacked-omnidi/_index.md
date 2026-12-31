@@ -194,6 +194,6 @@ Feel free to experiment with the parameters, and let the code serve as a reliabl
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

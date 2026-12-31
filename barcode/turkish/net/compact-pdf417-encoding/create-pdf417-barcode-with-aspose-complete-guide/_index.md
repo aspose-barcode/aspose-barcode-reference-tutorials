@@ -217,6 +217,6 @@ Kodlamaktan keyif alın, ve taramalarınız her zaman hatasız olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Aspose.BarCode ile Kompakt PDF417 Barkodu Nasıl Oluşturulur](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

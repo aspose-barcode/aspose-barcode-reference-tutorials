@@ -297,6 +297,6 @@ A: `MacroPdf417Checksum` 字段包含原始 CRC‑16 值。您可以在重建的
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Read barcode from image C# – complete guide with Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [How to Read PDF417 in C# – Complete Barcode Example](/barcode/zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [How to create macro PDF417 barcode in C# using Aspose.BarCode](/barcode/zh/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Read barcode from image C# – complete guide with Macro PDF417](/barcode/zh/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

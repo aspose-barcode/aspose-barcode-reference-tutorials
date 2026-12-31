@@ -165,6 +165,6 @@ Buradan toplu üretim, farklı çıktı formatları veya insan doğrulaması iç
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Barcode Generator C# ile barkod görüntülerini kaydetme – adım adım kılavuz](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Planet barkodu için barcode generator C# kullanma](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
+- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/tr/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Barcode Generator C# ile barkod görüntülerini kaydetme – adım adım kılavuz](/barcode/tr/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Planet barkodu için barcode generator C# kullanma](/barcode/tr/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)

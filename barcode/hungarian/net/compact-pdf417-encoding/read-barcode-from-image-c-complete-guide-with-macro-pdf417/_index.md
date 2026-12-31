@@ -221,5 +221,5 @@ Nyugodtan kísérletezzen a mintaképpel, módosítsa a fájlútvonalat, vagy á
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Olvassa be a vonalkódot képről C#‑ban – BarCodeReader bemutató](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
-- [Hogyan generáljunk PDF417 vonalkód képet C#‑ban az Aspose segítségével](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Olvassa be a vonalkódot képről C#‑ban – BarCodeReader bemutató](/barcode/hu/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
+- [Hogyan generáljunk PDF417 vonalkód képet C#‑ban az Aspose segítségével](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

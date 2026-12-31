@@ -225,6 +225,6 @@ python show_version.py
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีตั้งค่า License ใน Aspose.BarCode สำหรับ Python – คู่มือฉบับสมบูรณ์](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [สร้าง Code128 Barcode ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [วิธีตั้งค่า License ใน Aspose.BarCode สำหรับ Python – คู่มือฉบับสมบูรณ์](/barcode/th/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [สร้าง Code128 Barcode ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/th/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

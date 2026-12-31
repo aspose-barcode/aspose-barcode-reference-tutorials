@@ -187,6 +187,6 @@ Du vet nu hur du **genererar PDF417‑streckkod** i C# med hjälp av **barcode g
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/sv/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java barcode library – Add barcode to PDF using Aspose](/barcode/sv/java/barcode-basics/adding-barcode-to-pdf-document/)

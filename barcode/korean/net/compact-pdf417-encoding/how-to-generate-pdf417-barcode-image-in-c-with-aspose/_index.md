@@ -183,9 +183,9 @@ A: 예, UTF‑8 문자열을 인코딩할 수 있으며, Aspose가 자동으로 
 
 다음 튜토리얼은 여기서 시연한 기술을 확장하고 다른 바코드 심볼을 통합하는 방법을 보여줍니다:
 
-- [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 (ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Aspose.BarCode for .NET를 사용한 사용자 정의 종횡비 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성 방법](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 (ECC 200) 생성 방법](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode for .NET를 사용한 사용자 정의 종횡비 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

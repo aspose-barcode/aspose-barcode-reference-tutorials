@@ -195,6 +195,6 @@ Chúng tôi đã trình bày cách **tạo ảnh mã vạch** bằng **.net barc
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cách tạo dotcode với văn bản mở rộng bằng Aspose.BarCode cho .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Cách tạo mã DataMatrix (ECC 200) bằng Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo dotcode với văn bản mở rộng bằng Aspose.BarCode cho .NET](/barcode/vi/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Cách tạo mã DataMatrix (ECC 200) bằng Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

@@ -264,6 +264,6 @@ Most már tudja, **hogyan generáljon vonalkódot** C#-ban az Aspose.BarCode has
 
 Az alábbi útmutatók szorosan kapcsolódó témákat tárgyalnak, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási megközelítések felfedezését saját projektjeiben.
 
-- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével – Lépésről lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Hogyan generáljunk PDF417 vonalkód képet C#-ban az Aspose segítségével](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET segítségével](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével – Lépésről lépésre útmutató](/barcode/hu/net/datamatrix-barcode-configuration/)
+- [Hogyan generáljunk PDF417 vonalkód képet C#-ban az Aspose segítségével](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET segítségével](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

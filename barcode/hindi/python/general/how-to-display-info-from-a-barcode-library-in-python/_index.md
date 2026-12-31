@@ -263,6 +263,6 @@ print("Python:", sys.version.split()[0])
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to Generate Barcode in C# – Complete Aspose.Barcode Guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [display product name using Python barcode library – step‑by‑step guide](/barcode/hi/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/hi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to Generate Barcode in C# – Complete Aspose.Barcode Guide](/barcode/hi/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

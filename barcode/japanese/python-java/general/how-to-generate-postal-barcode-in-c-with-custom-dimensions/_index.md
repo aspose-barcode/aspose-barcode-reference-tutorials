@@ -222,6 +222,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Aspose.BarCode を使用した Code 93 のバーコード画像生成](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Aspose.BarCode for .NET を使用した カスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Aspose.BarCode を使用した Code 93 のバーコード画像生成](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Aspose.BarCode for .NET を使用した カスタムアスペクト比の Aztec バーコード生成](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

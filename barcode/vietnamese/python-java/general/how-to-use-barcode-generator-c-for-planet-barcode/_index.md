@@ -182,6 +182,6 @@ Những mở rộng này sẽ giúp bạn hiểu sâu hơn về tự động ho�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – generate barcode image](/barcode/vi/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/vi/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -182,6 +182,6 @@ Ekstensi ini memperdalam pemahaman Anda tentang otomatisasi barcode di .NET dan 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – generate barcode image](/barcode/id/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/id/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/id/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

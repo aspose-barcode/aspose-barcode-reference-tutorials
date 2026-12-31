@@ -175,6 +175,6 @@ C# と Barcode Generator を使って **バーコード画像を作成** し、�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to create barcode image and adjust its aspect ratio in C#](/barcode/ja/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/ja/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/ja/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

@@ -219,6 +219,6 @@ Australia Post 定義了三種編碼表：
 
 以下教學與本篇內容緊密相關，能進一步深化您對本指南所示技術的掌握。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
 
-- [如何在 Java 中產生 Australia Post 條碼 – 使用 Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [使用 Aspose.BarCode 建立一維 Databar GS1 編碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [如何在 .NET 中為 Code 16K 條碼設定靜默區 (quiet zone) – 使用 Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [如何在 Java 中產生 Australia Post 條碼 – 使用 Aspose](/barcode/zh-hant/java/barcode-configuration/generating-australia-post-barcode/)
+- [使用 Aspose.BarCode 建立一維 Databar GS1 編碼](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [如何在 .NET 中為 Code 16K 條碼設定靜默區 (quiet zone) – 使用 Aspose.BarCode](/barcode/zh-hant/net/code-16k-encoding/code-16k-quiet-zone-settings/)

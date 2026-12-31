@@ -204,6 +204,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [create planet barcode image – Step‑by‑Step Guide](/barcode/ar/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/ar/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Create barcode image C# with barcode generator example](/barcode/ar/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

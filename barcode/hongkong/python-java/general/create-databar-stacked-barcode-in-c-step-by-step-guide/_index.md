@@ -176,5 +176,5 @@ X 維度決定最小條紋（模組）的寬度。若設定過小，低解析度
 
 以下教學涵蓋與本指南密切相關的主題，並以步驟說明的完整程式碼範例，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [單維 Databar 條碼高度調整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [產生條碼影像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [單維 Databar 條碼高度調整](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [產生條碼影像 – GS1 Coupon UPC-A Databar](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

@@ -259,6 +259,6 @@ Chúc lập trình vui vẻ, và mã vạch của bạn luôn có thể quét đ
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator Example – Build DataBar Image in C#](/barcode/vi/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Barcode generator example in C# – set width and height](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

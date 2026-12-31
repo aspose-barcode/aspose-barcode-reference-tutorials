@@ -181,6 +181,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Learn How to Generate and Position Barcode Text in Java with Aspose.BarCode – Customize Text and Styling](/barcode/english/java/text-and-styling/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Learn How to Generate and Position Barcode Text in Java with Aspose.BarCode – Customize Text and Styling](/barcode/ar/java/text-and-styling/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)

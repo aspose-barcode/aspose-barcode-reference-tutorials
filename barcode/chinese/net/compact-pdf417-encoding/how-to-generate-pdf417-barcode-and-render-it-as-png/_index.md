@@ -166,6 +166,6 @@ static void Main(string[] args)
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中生成 PDF417 条形码 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [如何在 C# 中生成微型 PDF417 条形码 – 分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [如何设置 PDF417 条形码的错误级别 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [如何在 C# 中生成 PDF417 条形码 – 完整分步指南](/barcode/zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [如何在 C# 中生成微型 PDF417 条形码 – 分步指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何设置 PDF417 条形码的错误级别 – 完整指南](/barcode/zh/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

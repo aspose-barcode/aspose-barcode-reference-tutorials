@@ -210,6 +210,6 @@ generator.Parameters.Pdf417.Truncate = true;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [كيفية إنشاء باركود - أنواع الباركود أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/)
+- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [كيفية إنشاء باركود - أنواع الباركود أحادية البعد](/barcode/ar/net/one-dimensional-barcode-types/)

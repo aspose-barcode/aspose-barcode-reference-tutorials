@@ -212,6 +212,6 @@ Boldog kódolást, és legyenek a vonalkódjaid mindig első próbálkozásra ol
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
-- [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/hu/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Complete barcode generator tutorial for creating a Planet barcode in Python](/barcode/hu/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
+- [How to save PNG from a barcode generator example in Python](/barcode/hu/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)

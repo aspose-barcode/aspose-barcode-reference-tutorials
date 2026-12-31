@@ -230,6 +230,6 @@ Hãy thoải mái thử nghiệm các ECI, kích thước mô-đun và màu sắ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to save barcode as an image – complete C# guide](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to save barcode as an image – complete C# guide](/barcode/vi/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/vi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -222,6 +222,6 @@ Próximos pasos que podría explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo generar código de barras PDF417 – Codificación PDF417 compacta](/barcode/english/net/compact-pdf417-encoding/)
-- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Cómo generar código de barras PDF417 – Codificación PDF417 compacta](/barcode/es/net/compact-pdf417-encoding/)
+- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

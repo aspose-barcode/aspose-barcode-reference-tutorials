@@ -213,6 +213,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen beherrschen und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/de/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -219,6 +219,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每篇资源都包含完整的代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.BarCode 创建条形码 – 紧凑型 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 的 DataMatrix C40 保存 PNG](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode 创建条形码 – 紧凑型 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 的 DataMatrix C40 保存 PNG](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

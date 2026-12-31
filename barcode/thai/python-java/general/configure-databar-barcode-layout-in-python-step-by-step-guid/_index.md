@@ -239,6 +239,6 @@ print(f"Row layout saved to {row_path}")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [สร้างภาพบาร์โค้ด c# – กำหนดค่า Codablock F แถวและคอลัมน์](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [การปรับความสูงของบาร์โค้ด Databar มิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/th/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [สร้างภาพบาร์โค้ด c# – กำหนดค่า Codablock F แถวและคอลัมน์](/barcode/th/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [การปรับความสูงของบาร์โค้ด Databar มิติเดียว](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

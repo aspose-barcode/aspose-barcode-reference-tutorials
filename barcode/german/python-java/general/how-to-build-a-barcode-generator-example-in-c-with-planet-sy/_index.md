@@ -205,6 +205,6 @@ Als Nächstes können Sie weitere Symboliken wie QR, Code128 oder DataMatrix erk
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Planet‑Barcode‑Bild erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Barcode‑Generator C# – Planet‑Barcode und RM4SCC‑Beispiel erstellen](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Barcode‑Bild in C# mit Barcode‑Generator‑Beispiel erstellen](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Planet‑Barcode‑Bild erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/de/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Barcode‑Generator C# – Planet‑Barcode und RM4SCC‑Beispiel erstellen](/barcode/de/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Barcode‑Bild in C# mit Barcode‑Generator‑Beispiel erstellen](/barcode/de/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

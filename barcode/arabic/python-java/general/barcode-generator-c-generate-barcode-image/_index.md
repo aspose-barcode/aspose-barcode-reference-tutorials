@@ -206,6 +206,6 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/ar/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/ar/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [كيفية إنشاء باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

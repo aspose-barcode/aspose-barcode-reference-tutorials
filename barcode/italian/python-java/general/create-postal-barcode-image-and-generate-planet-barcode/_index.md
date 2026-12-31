@@ -167,6 +167,6 @@ Copia il codice qui sotto in un nuovo progetto console C#. Compila con .NET 6.
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [How to create postal barcode image with custom heights in C#](/barcode/it/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/it/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Create postal barcode image in C# – step‑by‑step guide](/barcode/it/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

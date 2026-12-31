@@ -224,6 +224,6 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [建立條碼自訂高度 – 一維條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [如何使用 Aspose.BarCode for .NET 產生具有自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [建立條碼影像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [建立條碼自訂高度 – 一維條碼](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [如何使用 Aspose.BarCode for .NET 產生具有自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [建立條碼影像 C# – GS1 DataMatrix 範例](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-datamatrix-example/)

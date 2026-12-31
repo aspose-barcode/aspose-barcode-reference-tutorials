@@ -220,5 +220,5 @@ ABC123Привет
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε barcode με ECI χρησιμοποιώντας Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Πώς να δημιουργήσετε barcode με ECI χρησιμοποιώντας Aspose.Barcode Python](/barcode/el/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/el/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

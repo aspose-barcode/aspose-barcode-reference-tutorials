@@ -212,6 +212,6 @@ Selanjutnya, jelajahi topik terkait seperti optimasi **pdf417 barcode layout**, 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghasilkan PDF417 barcode di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Cara menghasilkan PDF417 barcode di C# – panduan langkah demi langkah](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/id/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

@@ -197,6 +197,6 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến các mã vạch th
 
 Những hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [How to Read PDF417 in C# – Complete Barcode Example](/barcode/vi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/vi/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

@@ -243,6 +243,6 @@ Ab hier können Sie:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417 in C# liest – Komplettes Barcode‑Reader‑Beispiel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Wie man PDF417‑Barcode mit Aspose erstellt – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [PDF417‑Barcode in C# lesen – Barcode‑Reader‑Beispiel](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
+- [Wie man PDF417 in C# liest – Komplettes Barcode‑Reader‑Beispiel](/barcode/de/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Wie man PDF417‑Barcode mit Aspose erstellt – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [PDF417‑Barcode in C# lesen – Barcode‑Reader‑Beispiel](/barcode/de/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)

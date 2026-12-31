@@ -187,6 +187,6 @@ Artık **PNG nasıl kaydedilir** sorusunun cevabını, **en‑boy oranı nasıl 
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/tr/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [How to create barcode PNG with a custom aspect ratio in C#](/barcode/tr/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/tr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

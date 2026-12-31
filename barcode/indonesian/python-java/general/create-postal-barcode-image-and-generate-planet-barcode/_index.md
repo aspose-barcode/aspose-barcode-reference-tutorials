@@ -167,6 +167,6 @@ Salin kode di bawah ini ke dalam proyek konsol C# baru. Kode ini dapat dikompila
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat gambar barcode pos dengan tinggi khusus dalam C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [Cara membuat barcode RM4SCC dan menghasilkan barcode planet dalam C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Buat gambar barcode pos dalam C# – panduan langkah demi langkah](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Cara membuat gambar barcode pos dengan tinggi khusus dalam C#](/barcode/id/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [Cara membuat barcode RM4SCC dan menghasilkan barcode planet dalam C#](/barcode/id/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Buat gambar barcode pos dalam C# – panduan langkah demi langkah](/barcode/id/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

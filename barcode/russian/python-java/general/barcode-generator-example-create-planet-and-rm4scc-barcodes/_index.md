@@ -223,6 +223,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [How to save PNG from a barcode generator example in Python](/barcode/ru/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/ru/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to use a C# barcode generator to create a Planet barcode](/barcode/ru/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

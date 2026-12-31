@@ -244,5 +244,5 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg, 90);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να δημιουργήσετε barcode PDF417 με το Aspose – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Πώς να δημιουργήσετε barcode DataMatrix χρησιμοποιώντας το Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Πώς να δημιουργήσετε barcode PDF417 με το Aspose – Πλήρης οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Πώς να δημιουργήσετε barcode DataMatrix χρησιμοποιώντας το Aspose.BarCode για .NET – Οδηγός βήμα‑βήμα](/barcode/el/net/datamatrix-barcode-configuration/)

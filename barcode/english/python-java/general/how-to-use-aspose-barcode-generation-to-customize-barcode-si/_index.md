@@ -160,6 +160,6 @@ Ready to explore more? Try changing the `EncodeTypes` to create QR codes, or exp
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to customize barcode dimensions in Java with Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [How to set custom barcode size java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [How to customize barcode dimensions in Java with Aspose](/barcode/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to set custom barcode size java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/java/image-manipulation/setting-margins-barcode-image/)

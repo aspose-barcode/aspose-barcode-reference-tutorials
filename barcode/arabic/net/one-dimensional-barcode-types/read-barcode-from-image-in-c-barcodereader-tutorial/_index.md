@@ -243,6 +243,6 @@ PDF417 text: 0987654321
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-reading/)
+- [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

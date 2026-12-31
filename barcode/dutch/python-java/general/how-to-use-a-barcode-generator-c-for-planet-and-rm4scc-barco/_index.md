@@ -235,6 +235,6 @@ Experimenteer met verschillende X‑dimensies, kleuren en outputformaten om de *
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe breedte in te stellen en een Planet‑barcode te genereren in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Barcode generator‑voorbeeld in C# – breedte en hoogte instellen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Hoe barcode‑afbeeldingen op te slaan met Barcode Generator C# – stap‑voor‑stap gids](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Hoe breedte in te stellen en een Planet‑barcode te genereren in C#](/barcode/nl/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Barcode generator‑voorbeeld in C# – breedte en hoogte instellen](/barcode/nl/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Hoe barcode‑afbeeldingen op te slaan met Barcode Generator C# – stap‑voor‑stap gids](/barcode/nl/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

@@ -202,6 +202,6 @@ foreach (var line in lines)
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать тихую зону штрих‑кода для Code 16K с помощью Aspose.BarCode для .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Как генерировать штрих‑код – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Как создать тихую зону штрих‑кода для Code 16K с помощью Aspose.BarCode для .NET](/barcode/ru/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode для .NET](/barcode/ru/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Как генерировать штрих‑код – конфигурация Code 39 с Aspose.BarCode](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

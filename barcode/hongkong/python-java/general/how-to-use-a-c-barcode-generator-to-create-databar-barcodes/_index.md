@@ -244,6 +244,6 @@ namespace DatabarDemo
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 C# BarcodeGenerator 設定條碼欄位與列](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [C# 條碼產生器範例 – 設定欄位、列與匯出影像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [如何使用 C# 條碼產生器建立 DataBar 條碼](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [如何使用 C# BarcodeGenerator 設定條碼欄位與列](/barcode/zh-hant/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [C# 條碼產生器範例 – 設定欄位、列與匯出影像](/barcode/zh-hant/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [如何使用 C# 條碼產生器建立 DataBar 條碼](/barcode/zh-hant/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

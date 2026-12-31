@@ -242,6 +242,6 @@ Pokud narazíte na potíže, dvakrát zkontrolujte cestu, ujistěte se, že pou�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními krok za krokem, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Jak vytvořit Aztec čárový kód s korekcí chyb v .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-reading/)
+- [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak vytvořit Aztec čárový kód s korekcí chyb v .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-error-level-example/)

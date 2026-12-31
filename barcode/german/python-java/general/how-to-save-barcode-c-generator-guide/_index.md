@@ -222,6 +222,6 @@ Viel Spaß beim Programmieren und experimentieren Sie gern mit anderen Symbologi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PNG mit DataMatrix C40 und Aspose.BarCode speichert](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Wie man Barcodes generiert – Ein‑dimensional‑Barcode‑Typen](/barcode/english/net/one-dimensional-barcode-types/)
+- [Wie man PNG mit DataMatrix C40 und Aspose.BarCode speichert](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man Barcodes generiert – Ein‑dimensional‑Barcode‑Typen](/barcode/de/net/one-dimensional-barcode-types/)

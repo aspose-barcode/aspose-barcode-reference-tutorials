@@ -170,6 +170,6 @@ class Program
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa streckkod med anpassad höjd – En-dimensionella streckkoder](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Skapa streckkod PNG – DataMatrix bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Skapa streckkod bild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Skapa streckkod med anpassad höjd – En-dimensionella streckkoder](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Skapa streckkod PNG – DataMatrix bildförhållande – Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Skapa streckkod bild C# – GS1 DataMatrix‑exempel](/barcode/sv/net/gs1-barcode-encoding/gs1-datamatrix-example/)

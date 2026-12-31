@@ -217,6 +217,6 @@ Barcode image creation complete.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как задать столбцы и строки штрих‑кода с помощью C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Как сгенерировать штрих‑код с пользовательским размером и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Как создать изображение штрих‑кода с Aspose.Barcode в C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Как задать столбцы и строки штрих‑кода с помощью C# BarcodeGenerator](/barcode/ru/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Как сгенерировать штрих‑код с пользовательским размером и сохранить изображение в C#](/barcode/ru/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Как создать изображение штрих‑кода с Aspose.Barcode в C#](/barcode/ru/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

@@ -181,6 +181,6 @@ foreach (var ratio in ratios)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام مولد الباركود C# لإنشاء باركود DataBar متعدد الاتجاهات](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [باركود Databar المتراكم متعدد الاتجاهات في C# – دليل كامل](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [كيفية إنشاء باركود في C# – إنشاء صورة باركود C# باستخدام DataBar الموسع](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [كيفية استخدام مولد الباركود C# لإنشاء باركود DataBar متعدد الاتجاهات](/barcode/ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [باركود Databar المتراكم متعدد الاتجاهات في C# – دليل كامل](/barcode/ar/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [كيفية إنشاء باركود في C# – إنشاء صورة باركود C# باستخدام DataBar الموسع](/barcode/ar/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

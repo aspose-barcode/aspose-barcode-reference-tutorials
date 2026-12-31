@@ -178,6 +178,6 @@ namespace BarcodeDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีตั้งความกว้างและปรับความสูงสำหรับ GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [วิธีตั้งความสูงของ barcode, สร้าง DataBar barcode ด้วย C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [วิธีสร้าง omnidirectional Databar barcode ด้วย C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [วิธีตั้งความกว้างและปรับความสูงสำหรับ GS1 DataBar Omni‑Directional barcode](/barcode/th/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [วิธีตั้งความสูงของ barcode, สร้าง DataBar barcode ด้วย C#](/barcode/th/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [วิธีสร้าง omnidirectional Databar barcode ด้วย C#](/barcode/th/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

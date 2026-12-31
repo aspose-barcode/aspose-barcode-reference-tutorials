@@ -184,6 +184,6 @@ using (var generator = new BarcodeGenerator(...))
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [How to change barcode size in C# with DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: generate barcode image in C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/ru/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [How to change barcode size in C# with DataBar Stacked](/barcode/ru/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: generate barcode image in C#](/barcode/ru/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

@@ -276,6 +276,6 @@ Od tego momentu możesz:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odczytać PDF417 w C# – kompletny przewodnik po czytniku kodów kreskowych](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
-- [Jak wygenerować kod kreskowy PDF417 z Aspose – kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Jak utworzyć kod kreskowy PDF417 z Aspose – kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Jak odczytać PDF417 w C# – kompletny przewodnik po czytniku kodów kreskowych](/barcode/pl/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
+- [Jak wygenerować kod kreskowy PDF417 z Aspose – kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Jak utworzyć kod kreskowy PDF417 z Aspose – kompletny przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

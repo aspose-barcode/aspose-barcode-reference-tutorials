@@ -199,6 +199,6 @@ namespace MicroPdf417Demo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/ru/net/compact-pdf417-encoding/)
+- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/ru/net/aztec-barcode-encoding/)

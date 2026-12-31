@@ -268,6 +268,6 @@ Logo, taranabilirliği koruyarak üzerine bindirilir (Aspose sessiz bölgeleri o
 
 Şimdi **QR kod nasıl oluşturulur** sorusunun cevabını bildiğinize göre, aşağıdaki öğreticilerle ilgili konuları keşfedebilirsiniz. Her kaynak, tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir; böylece API özelliklerini daha da pekiştirir ve alternatif uygulama yaklaşımlarını projelerinizde deneyebilirsiniz.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/tr/java/barcode-rendering-techniques/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/tr/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

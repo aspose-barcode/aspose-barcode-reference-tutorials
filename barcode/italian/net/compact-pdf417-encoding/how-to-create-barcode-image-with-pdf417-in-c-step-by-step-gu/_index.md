@@ -230,6 +230,6 @@ Sentiti libero di sperimentare con i rapporti colonna/riga, i livelli di correzi
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un'immagine di codice a barre PDF417 in C# – guida completa](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Come creare un'immagine di codice a barre PDF417 in C# con opzioni Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Come creare un micro PDF417 barcode e generare PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Come creare un'immagine di codice a barre PDF417 in C# – guida completa](/barcode/it/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Come creare un'immagine di codice a barre PDF417 in C# con opzioni Macro PDF417](/barcode/it/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Come creare un micro PDF417 barcode e generare PNG in C#](/barcode/it/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

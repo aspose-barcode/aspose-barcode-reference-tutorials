@@ -237,6 +237,6 @@ Bir sonraki adıma hazır mısınız? Görüntü formatını SVG'ye değiştirin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Java'da Çince Karakterli PDF417 Barkod Tanıma](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Java'da Türkçe Karakterli PDF417 Barkod Tanıma](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Java'da Çince Karakterli PDF417 Barkod Tanıma](/barcode/tr/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Java'da Türkçe Karakterli PDF417 Barkod Tanıma](/barcode/tr/java/multilingual-support/recognizing-pdf417-turkish-characters/)

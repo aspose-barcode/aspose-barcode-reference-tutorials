@@ -197,6 +197,6 @@ Viel Spaß beim Coden und möge Ihre Scans immer fehlerfrei sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode‑Bilder in Python mit Aspose.BarCode generiert](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [Wie man PNG aus einem Barcode‑Generator‑Beispiel in Python speichert](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Wie man QR‑Code‑Bild in Python mit Aspose.Barcode generiert – Vollständige Anleitung](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Wie man Barcode‑Bilder in Python mit Aspose.BarCode generiert](/barcode/de/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Wie man PNG aus einem Barcode‑Generator‑Beispiel in Python speichert](/barcode/de/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Wie man QR‑Code‑Bild in Python mit Aspose.Barcode generiert – Vollständige Anleitung](/barcode/de/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

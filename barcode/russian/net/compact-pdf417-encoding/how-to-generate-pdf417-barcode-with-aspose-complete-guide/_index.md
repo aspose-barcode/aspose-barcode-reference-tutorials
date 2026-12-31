@@ -238,6 +238,6 @@ Aspose автоматически кодирует Unicode‑символы, к�
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать штрихкод – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как генерировать DataMatrix штрихкод с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как создать штрихкод – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как генерировать DataMatrix штрихкод с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

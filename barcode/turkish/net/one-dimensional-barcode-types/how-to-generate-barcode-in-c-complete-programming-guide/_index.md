@@ -260,6 +260,6 @@ Belirli bir barkod formatı veya görüntü gereksinimi hakkında sorularınız 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
-- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/tr/net/one-dimensional-barcode-types/)
+- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Code 39 Yapılandırması](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

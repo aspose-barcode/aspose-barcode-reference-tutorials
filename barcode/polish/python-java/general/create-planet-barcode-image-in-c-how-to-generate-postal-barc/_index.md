@@ -269,6 +269,6 @@ Jeśli napotkałeś jakiekolwiek problemy lub masz pomysły na rozszerzenia, zos
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Generowanie obrazu kodu kreskowego – Code 93 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Generowanie obrazu kodu kreskowego – Code 93 z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

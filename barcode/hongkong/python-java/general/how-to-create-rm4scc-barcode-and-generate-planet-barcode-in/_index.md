@@ -210,6 +210,6 @@ class Program
 
 以下教學與本篇內容緊密相關，能進一步深化您對 API 功能的掌握，並提供其他實作方式的範例：
 
-- [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/zh-hant/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/zh-hant/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/zh-hant/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

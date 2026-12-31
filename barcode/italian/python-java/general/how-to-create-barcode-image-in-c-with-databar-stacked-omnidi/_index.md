@@ -196,6 +196,6 @@ Sentiti libero di sperimentare con i parametri, e lascia che il codice sia una b
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come usare un generatore di codici a barre C# per creare codici DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [Come usare un generatore di codici a barre C# per creare codici DataBar omnidirezionali](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [Come creare un codice a barre DataBar impilato in C# – guida passo‑passo](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [Come usare un generatore di codici a barre C# per creare codici DataBar](/barcode/it/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Come usare un generatore di codici a barre C# per creare codici DataBar omnidirezionali](/barcode/it/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Come creare un codice a barre DataBar impilato in C# – guida passo‑passo](/barcode/it/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

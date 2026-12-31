@@ -210,6 +210,6 @@ Voel je vrij om te experimenteren met verschillende kolom‑/rij‑combinaties, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hoe barcode te genereren – Code 39 configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Hoe Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/nl/net/one-dimensional-barcode-types/)
+- [Hoe barcode te genereren – Code 39 configuratie met Aspose.BarCode](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hoe Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

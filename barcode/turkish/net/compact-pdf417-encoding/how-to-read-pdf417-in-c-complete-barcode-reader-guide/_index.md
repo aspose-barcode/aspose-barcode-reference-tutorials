@@ -195,6 +195,6 @@ Modeli doldurun:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri içerir.
 
-- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/english/net/datamatrix-barcode-reading/)
-- [Aspose.BarCode ile Barkod Oluşturma – Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DataMatrix barkodunu C# ile Okuma – DataMatrix Modu (Otomatik) Oluştur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/tr/net/datamatrix-barcode-reading/)
+- [Aspose.BarCode ile Barkod Oluşturma – Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DataMatrix barkodunu C# ile Okuma – DataMatrix Modu (Otomatik) Oluştur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)

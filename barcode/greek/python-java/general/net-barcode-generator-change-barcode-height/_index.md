@@ -196,6 +196,6 @@ dotnet run
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε barcode Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε dotcode με εκτεταμένο κείμενο κώδικα χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Πώς να δημιουργήσετε barcode Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε dotcode με εκτεταμένο κείμενο κώδικα χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode for .NET](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

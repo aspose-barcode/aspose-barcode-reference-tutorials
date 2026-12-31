@@ -221,5 +221,5 @@ Fühlen Sie sich frei, mit dem Beispielbild zu experimentieren, den Dateipfad an
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barcode aus Bild in C# lesen – BarCodeReader‑Tutorial](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
-- [Wie man ein PDF417 Barcode‑Bild in C# mit Aspose erzeugt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Barcode aus Bild in C# lesen – BarCodeReader‑Tutorial](/barcode/de/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
+- [Wie man ein PDF417 Barcode‑Bild in C# mit Aspose erzeugt](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

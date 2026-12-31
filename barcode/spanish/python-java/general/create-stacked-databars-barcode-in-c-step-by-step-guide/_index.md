@@ -194,6 +194,6 @@ Ahora que puedes **crear códigos de barras DataBar apilados** con relaciones de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear código de barras DataBar apilado en C# – guía paso a paso](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [Código de barras DataBar omnidireccional apilado en C# – Guía completa](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Cómo crear imágenes PNG de DataBar con C# y Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Crear código de barras DataBar apilado en C# – guía paso a paso](/barcode/es/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [Código de barras DataBar omnidireccional apilado en C# – Guía completa](/barcode/es/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Cómo crear imágenes PNG de DataBar con C# y Aspose.BarCode](/barcode/es/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

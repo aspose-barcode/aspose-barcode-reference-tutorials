@@ -213,6 +213,6 @@ Bahkan dengan perpustakaan yang solid, pengembang sering tersandung pada beberap
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/id/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/id/net/one-dimensional-barcode-types/)

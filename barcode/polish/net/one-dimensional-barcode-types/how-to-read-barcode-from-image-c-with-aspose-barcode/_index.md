@@ -209,6 +209,6 @@ Następnie, poznaj powiązane tematy, takie jak **dekodowanie kodów kreskowych 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odczytać kod kreskowy macro PDF417 w C# przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Jak dekodować kody PDF417 w C# i odczytać obraz kodu kreskowego w C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Generowanie obrazu kodu PDF417 przy użyciu Aspose.BarCode w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Jak odczytać kod kreskowy macro PDF417 w C# przy użyciu Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Jak dekodować kody PDF417 w C# i odczytać obraz kodu kreskowego w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Generowanie obrazu kodu PDF417 przy użyciu Aspose.BarCode w C# – przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

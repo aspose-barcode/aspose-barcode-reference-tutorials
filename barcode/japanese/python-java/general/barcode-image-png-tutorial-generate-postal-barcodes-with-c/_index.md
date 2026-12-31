@@ -251,6 +251,6 @@ C# で **barcode image png** ファイルを生成するために必要なすべ
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [.NET 用 Aspose.BarCode で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [バーコード画像 C# の作成 – GS1 DataMatrix の例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [.NET 用 Aspose.BarCode で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [バーコード画像 C# の作成 – GS1 DataMatrix の例](/barcode/ja/net/gs1-barcode-encoding/gs1-datamatrix-example/)

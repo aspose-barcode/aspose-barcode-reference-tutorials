@@ -251,6 +251,6 @@ Boldog kódolást, és legyenek a beolvasásaid mindig hibamentesek!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk vonalkódot – Compact PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode‑dal](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hogyan készítsünk vonalkódot – Compact PDF417 az Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/hu/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode‑dal](/barcode/hu/net/datamatrix-barcode-configuration/)

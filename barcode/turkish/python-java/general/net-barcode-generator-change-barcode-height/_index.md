@@ -196,6 +196,6 @@ Her iki görüntü de benzer görünecek, ancak ikincisi belirgin şekilde daha 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni nasıl oluşturulur](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) nasıl oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni nasıl oluşturulur](/barcode/tr/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) nasıl oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

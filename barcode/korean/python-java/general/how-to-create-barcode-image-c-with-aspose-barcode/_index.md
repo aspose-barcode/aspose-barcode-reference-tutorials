@@ -201,6 +201,6 @@ namespace BarcodeDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 숙달하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Barcode를 사용하여 C#에서 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [C#에서 Barcode Generator 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Aspose.BarCode를 사용하여 C#에서 우편 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Aspose.Barcode를 사용하여 C#에서 바코드 이미지 생성 방법](/barcode/ko/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [C#에서 Barcode Generator 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Aspose.BarCode를 사용하여 C#에서 우편 바코드 이미지 생성 방법](/barcode/ko/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)

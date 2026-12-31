@@ -224,6 +224,6 @@ namespace PostalBarcodeDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 작업 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#와 Aspose를 사용하여 우편 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [C#에서 우편 바코드 생성 – Planet 예제](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [C#에서 사용자 정의 크기와 PNG 출력으로 우편 바코드 생성](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [C#와 Aspose를 사용하여 우편 바코드 생성 방법](/barcode/ko/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [C#에서 우편 바코드 생성 – Planet 예제](/barcode/ko/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [C#에서 사용자 정의 크기와 PNG 출력으로 우편 바코드 생성](/barcode/ko/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

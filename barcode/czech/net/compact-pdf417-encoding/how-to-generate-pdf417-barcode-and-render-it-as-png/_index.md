@@ -170,6 +170,6 @@ Dále prozkoumejte související témata, jako je **vkládání PNG do PDF** (vy
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [How to generate PDF417 barcode in C# – complete step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [How to generate micro pdf417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [How to generate PDF417 barcode in C# – complete step‑by‑step guide](/barcode/cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [How to generate micro pdf417 barcode in C# – step‑by‑step guide](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/cs/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

@@ -219,6 +219,6 @@ Aspose.Barcode 提供 `PdfGenerator` 类。生成图像后，您可以使用 Asp
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

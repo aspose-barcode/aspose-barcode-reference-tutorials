@@ -220,6 +220,6 @@ Even with a solid library, developers often stumble over a few recurring issues:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode ile DataMatrix C40 kullanarak PNG Kaydetme](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Barkod Oluşturma – Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
+- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode ile DataMatrix C40 kullanarak PNG Kaydetme](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Barkod Oluşturma – Tek Boyutlu Barkod Türleri](/barcode/tr/net/one-dimensional-barcode-types/)

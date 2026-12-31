@@ -40,7 +40,7 @@ url: /el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 Σε αυτό το μάθημα θα περάσουμε από το **πώς να δημιουργήσετε γραμμωτό κώδικα από κείμενο**, να προσαρμόσουμε το μέγεθος του κώδικα και να ορίσουμε προσαρμοσμένες διαστάσεις — όλα χρησιμοποιώντας τη δημοφιλή βιβλιοθήκη Aspose.BarCode. Στο τέλος θα έχετε ένα έτοιμο δείγμα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο .NET.
 
-[Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
+[Generate PDF417 barcode example](og-image.png "Generate PDF417 barcode example")
 
 ## Γρήγορες απαντήσεις
 - **Ποια βιβλιοθήκη δημιουργεί γραμμωτούς κώδικες PDF417 στο .NET;** Aspose.BarCode for .NET.
@@ -209,9 +209,9 @@ class Program
 
 Τα παρακάτω μαθήματα καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα - Τύποι μονοδιάστατων γραμμωτών κωδίκων](/barcode/english/net/one-dimensional-barcode-types/)
-- [Δημιουργία γραμμωτού κώδικα DataMatrix – Επαγγελματικός οδηγός με Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα - Τύποι μονοδιάστατων γραμμωτών κωδίκων](/barcode/el/net/one-dimensional-barcode-types/)
+- [Δημιουργία γραμμωτού κώδικα DataMatrix – Επαγγελματικός οδηγός με Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/)
 
 **Τελευταία ενημέρωση:** 2026-09-23  
 **Δοκιμή με:** Aspose.BarCode 24.11 for .NET  

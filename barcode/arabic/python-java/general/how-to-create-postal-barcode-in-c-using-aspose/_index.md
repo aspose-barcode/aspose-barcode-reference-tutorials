@@ -151,6 +151,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء باركود ITF-14 .NET – دروس شاملة عن Aspose.BarCode](/barcode/english/net/)
-- [كيفية إنشاء منطقة هادئة للباركود ITF-14 باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [كيفية إنشاء منطقة هادئة للباركود .NET للترميز Code 16K باستخدام Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [كيفية إنشاء باركود ITF-14 .NET – دروس شاملة عن Aspose.BarCode](/barcode/ar/net/)
+- [كيفية إنشاء منطقة هادئة للباركود ITF-14 باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [كيفية إنشاء منطقة هادئة للباركود .NET للترميز Code 16K باستخدام Aspose.BarCode](/barcode/ar/net/code-16k-encoding/code-16k-quiet-zone-settings/)

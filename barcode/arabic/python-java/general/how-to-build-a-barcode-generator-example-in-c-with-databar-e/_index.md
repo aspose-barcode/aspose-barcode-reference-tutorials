@@ -215,6 +215,6 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مثال مولد الباركود في C# – ضبط الأعمدة، الصفوف وتصدير الصورة](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصف والعمود](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [مثال مولد الباركود في C# – ضبط العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [مثال مولد الباركود في C# – ضبط الأعمدة، الصفوف وتصدير الصورة](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصف والعمود](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [مثال مولد الباركود في C# – ضبط العرض والارتفاع](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

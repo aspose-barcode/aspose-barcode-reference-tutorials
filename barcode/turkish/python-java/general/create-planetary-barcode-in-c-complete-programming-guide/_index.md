@@ -224,6 +224,6 @@ Sorularınız mı var ya da kendi barkod ipuçlarınızı paylaşmak mı istiyor
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Barkod görüntüsü oluşturma C# – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Barkod görüntüsü oluşturma C# – GS1 DataMatrix Örneği](/barcode/tr/net/gs1-barcode-encoding/gs1-datamatrix-example/)

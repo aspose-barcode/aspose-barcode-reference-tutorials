@@ -219,6 +219,6 @@ namespace BarcodeHeightDemo
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [如何變更邊框 – ITF-14 條碼邊框類型產生](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [如何產生條碼 – 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
-- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何變更邊框 – ITF-14 條碼邊框類型產生](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [如何產生條碼 – 一維條碼類型](/barcode/zh-hant/net/one-dimensional-barcode-types/)
+- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

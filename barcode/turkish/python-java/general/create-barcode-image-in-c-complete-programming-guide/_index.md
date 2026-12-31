@@ -289,6 +289,6 @@ Bu programı çalıştırmak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod Özel Yükseklik Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [C# – GS1 DataMatrix Örneği ile barkod resmi oluşturma](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [DotCode barkod resmi oluşturma – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Barkod Özel Yükseklik Oluşturma – Tek Boyutlu Barkodlar](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [C# – GS1 DataMatrix Örneği ile barkod resmi oluşturma](/barcode/tr/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [DotCode barkod resmi oluşturma – satırlar & sütunlar (Aspose.BarCode)](/barcode/tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

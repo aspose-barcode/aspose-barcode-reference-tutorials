@@ -242,6 +242,6 @@ Teraz wiesz, jak **odczytać kod kreskowy z obrazu** w C# przy użyciu `BarCodeR
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odczytać kody DataMatrix przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Odczyt kodu DataMatrix w C# – Generowanie trybu DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Odczyt kodu kreskowego z obrazu – Opanowanie wyodrębniania regionu kodu kreskowego w Javie z Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Jak odczytać kody DataMatrix przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/datamatrix-barcode-reading/)
+- [Odczyt kodu DataMatrix w C# – Generowanie trybu DataMatrix (Auto)](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Odczyt kodu kreskowego z obrazu – Opanowanie wyodrębniania regionu kodu kreskowego w Javie z Aspose.BarCode](/barcode/pl/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

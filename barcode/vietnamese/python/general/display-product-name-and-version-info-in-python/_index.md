@@ -238,6 +238,6 @@ Hãy tự do thử nghiệm với các định dạng đầu ra khác nhau hoặ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [hiển thị tên sản phẩm bằng thư viện Python barcode – hướng dẫn chi tiết](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Cách in phiên bản của Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Cách tạo mã vạch với Aspose.BarCode trong Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [hiển thị tên sản phẩm bằng thư viện Python barcode – hướng dẫn chi tiết](/barcode/vi/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Cách in phiên bản của Aspose.Barcode (Python)](/barcode/vi/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Cách tạo mã vạch với Aspose.BarCode trong Python](/barcode/vi/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

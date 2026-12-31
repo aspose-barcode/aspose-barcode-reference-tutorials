@@ -219,5 +219,5 @@ PNG はロスレス品質を保てるため、特にバーコードを印刷す�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [C# で PDF417 バーコードを作成し PNG にエクスポートする方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [Aspose.BarCode を使用して C# で PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [C# で PDF417 バーコードを作成し PNG にエクスポートする方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Aspose.BarCode を使用して C# で PDF417 バーコードを生成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

@@ -278,6 +278,6 @@ Buona programmazione, e che i tuoi progetti di barcode siano sempre privi di err
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea barcode Codabar con Aspose.Barcode – API Generatore & Lettore](/barcode/english/)
-- [Genera barcode Java - Imposta testo del codice usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Genera barcode Java – Imposta risoluzione immagine con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Crea barcode Codabar con Aspose.Barcode – API Generatore & Lettore](/barcode/it/)
+- [Genera barcode Java - Imposta testo del codice usando Aspose.BarCode](/barcode/it/java/text-and-styling/setting-code-text/)
+- [Genera barcode Java – Imposta risoluzione immagine con Aspose.BarCode](/barcode/it/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

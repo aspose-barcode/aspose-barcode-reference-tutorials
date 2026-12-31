@@ -143,6 +143,6 @@ Nu har du två PNG‑filer — `DatabarAspectRatio15.png` och `DatabarAspectRati
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

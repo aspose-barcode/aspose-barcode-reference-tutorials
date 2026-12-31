@@ -217,5 +217,5 @@ Press any key to exit...
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [Read barcode from image in C# – BarCodeReader tutorial](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
-- [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Read barcode from image in C# – BarCodeReader tutorial](/barcode/zh/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
+- [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

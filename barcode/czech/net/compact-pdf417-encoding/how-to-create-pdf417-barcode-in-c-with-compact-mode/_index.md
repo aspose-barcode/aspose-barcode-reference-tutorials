@@ -182,6 +182,6 @@ Nyní víte, jak **vytvořit PDF417 čárový kód** v C# při **povolení kompa
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Create PDF417 Barcode in C# – Complete Step‑by‑Step Guide](/barcode/cs/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/cs/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/cs/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

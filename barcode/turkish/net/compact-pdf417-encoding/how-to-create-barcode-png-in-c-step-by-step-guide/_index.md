@@ -270,6 +270,6 @@ Kodlamaktan keyif alın ve C#'ta programlı olarak net barkod PNG'leri oluşturm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta PDF417 barkodu oluşturma ve PNG olarak kaydetme](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [C#'ta PDF417 barkodu oluşturma ve boyutunu ayarlama](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [C#'ta kompakt modda PDF417 barkodu oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [C#'ta PDF417 barkodu oluşturma ve PNG olarak kaydetme](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [C#'ta PDF417 barkodu oluşturma ve boyutunu ayarlama](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [C#'ta kompakt modda PDF417 barkodu oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

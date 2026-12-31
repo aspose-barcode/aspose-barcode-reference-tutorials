@@ -237,6 +237,6 @@ Saved row barcode → C:\MyProject\DatabarRows3.png
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [إنشاء صورة باركود c# – ضبط صفوف وأعمدة Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/ar/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [إنشاء صورة باركود c# – ضبط صفوف وأعمدة Codablock F](/barcode/ar/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/ar/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

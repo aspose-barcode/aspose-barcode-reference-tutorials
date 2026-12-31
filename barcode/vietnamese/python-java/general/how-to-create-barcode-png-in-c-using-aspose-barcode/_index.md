@@ -224,6 +224,6 @@ Từ đây bạn có thể khám phá các ký hiệu khác, thêm văn bản c�
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo barcode PNG trong C# – hướng dẫn từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Cách tạo barcode PNG với tỷ lệ khung tùy chỉnh trong C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Cách sử dụng trình tạo barcode C# để tạo barcode Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Cách tạo barcode PNG trong C# – hướng dẫn từng bước](/barcode/vi/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Cách tạo barcode PNG với tỷ lệ khung tùy chỉnh trong C#](/barcode/vi/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Cách sử dụng trình tạo barcode C# để tạo barcode Planet](/barcode/vi/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

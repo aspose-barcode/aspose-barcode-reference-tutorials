@@ -277,6 +277,6 @@ python aspose_metered_demo.py
 
 以下教學涵蓋與本指南密切相關的主題，並以此技術為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索不同的實作方式。
 
-- [使用 Aspose.Barcode 建立 Codabar 條碼 – 產生器與讀取器 API](/barcode/english/)
-- [產生條碼 Java - 使用 Aspose.BarCode 設定條碼文字](/barcode/english/java/text-and-styling/setting-code-text/)
-- [產生條碼 Java – 使用 Aspose.BarCode 設定影像解析度](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [使用 Aspose.Barcode 建立 Codabar 條碼 – 產生器與讀取器 API](/barcode/zh-hant/)
+- [產生條碼 Java - 使用 Aspose.BarCode 設定條碼文字](/barcode/zh-hant/java/text-and-styling/setting-code-text/)
+- [產生條碼 Java – 使用 Aspose.BarCode 設定影像解析度](/barcode/zh-hant/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

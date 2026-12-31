@@ -167,6 +167,6 @@ Aşağıdaki kodu yeni bir C# konsol projesine kopyalayın. .NET 6.0 ile derle
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C#'ta özel yüksekliklerle posta barkod görüntüsü nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [C#'ta RM4SCC barkodu oluşturma ve gezegen barkodu üretme](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [C#'ta posta barkod görüntüsü oluşturma – adım adım kılavuz](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [C#'ta özel yüksekliklerle posta barkod görüntüsü nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [C#'ta RM4SCC barkodu oluşturma ve gezegen barkodu üretme](/barcode/tr/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [C#'ta posta barkod görüntüsü oluşturma – adım adım kılavuz](/barcode/tr/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

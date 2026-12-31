@@ -171,6 +171,6 @@ class Program
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Egyedi magasságú vonalkód létrehozása – egydimenziós vonalkódok](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Barcode kép létrehozása C#‑ban – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Egyedi magasságú vonalkód létrehozása – egydimenziós vonalkódok](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Barcode kép létrehozása C#‑ban – GS1 DataMatrix példa](/barcode/hu/net/gs1-barcode-encoding/gs1-datamatrix-example/)

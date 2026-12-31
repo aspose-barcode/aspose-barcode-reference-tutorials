@@ -169,6 +169,6 @@ Buradan diğer sembolojileri keşfedebilir, görüntüleri raporlara entegre ede
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Ayarlanabilir yükseklikte C# ile barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [C#'ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [C#'ta PDF417 barkodu oluşturma – bir barkod oluşturucu ile](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Ayarlanabilir yükseklikte C# ile barkod görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [C#'ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/tr/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [C#'ta PDF417 barkodu oluşturma – bir barkod oluşturucu ile](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

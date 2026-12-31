@@ -222,6 +222,6 @@ Mindent összevonva, itt egy egyetlen szkript, amelyet azonnal futtathatsz. Tele
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
-- [Vonalkód generálás Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Vonalkód létrehozása Aspose-szal – X és Y méretek beállítása Java-ban](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode segítségével](/barcode/hu/java/barcode-rendering-techniques/)
+- [Vonalkód generálás Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/hu/java/text-and-styling/setting-code-text/)
+- [Vonalkód létrehozása Aspose-szal – X és Y méretek beállítása Java-ban](/barcode/hu/java/barcode-configuration/managing-x-y-dimension-barcode/)

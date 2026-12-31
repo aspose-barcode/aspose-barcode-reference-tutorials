@@ -230,6 +230,6 @@ Console.WriteLine($"Top‑left pixel black? {topLeftIsBlack}");
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать изображение штрих‑кода PDF417 в C# – полное руководство](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Как создать изображение штрих‑кода PDF417 в C# с опциями Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Как создать микро‑PDF417 штрих‑код и сгенерировать PNG в C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Как создать изображение штрих‑кода PDF417 в C# – полное руководство](/barcode/ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Как создать изображение штрих‑кода PDF417 в C# с опциями Macro PDF417](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Как создать микро‑PDF417 штрих‑код и сгенерировать PNG в C#](/barcode/ru/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

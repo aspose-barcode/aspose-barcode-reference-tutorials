@@ -205,6 +205,6 @@ class Program
 
 以下教學與本指南的技巧緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/zh-hant/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [How to create Aztec barcode with error correction in .NET](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-error-level-example/)

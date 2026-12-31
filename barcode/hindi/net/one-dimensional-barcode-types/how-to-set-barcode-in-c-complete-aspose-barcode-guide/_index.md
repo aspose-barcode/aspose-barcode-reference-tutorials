@@ -147,6 +147,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का पता लगा सकें।
 
-- [Aspose.BarCode for .NET का उपयोग करके Code 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode for .NET के साथ डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/english/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET का उपयोग करके Code 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/hi/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET के साथ डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/hi/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/hi/net/itf-14-barcode-customization/)

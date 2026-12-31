@@ -258,9 +258,9 @@ Eksperymentuj z różnymi wymiarami, ustawieniami kolumn i typami kodowania. Szc
 ## Co powinieneś się nauczyć dalej?
 Poniższe samouczki obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak stworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Jak generować kod kreskowy – typy jednowymiarowych kodów kreskowych](/barcode/english/net/one-dimensional-barcode-types/)
+- [Jak stworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Jak generować kod kreskowy – typy jednowymiarowych kodów kreskowych](/barcode/pl/net/one-dimensional-barcode-types/)
 
 ## Najczęściej zadawane pytania
 

@@ -208,4 +208,4 @@ Ezután fedezd fel a többi szimbólumot (`EncodeTypes.Code128`, `EncodeTypes.QR
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot ECI‑vel az Aspose.Barcode Python használatával](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Hogyan generáljunk vonalkódot ECI‑vel az Aspose.Barcode Python használatával](/barcode/hu/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)

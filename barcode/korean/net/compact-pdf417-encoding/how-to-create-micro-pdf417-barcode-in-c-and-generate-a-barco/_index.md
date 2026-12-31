@@ -212,6 +212,6 @@ foreach (var product in productList)
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [C#에서 마이크로 PDF417 바코드 생성 및 PNG로 변환하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-- [C#에서 바코드 PNG 생성 – GS1 마이크로 PDF417 전체 가이드](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [C#에서 마이크로 PDF417 바코드 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [C#에서 마이크로 PDF417 바코드 생성 및 PNG로 변환하는 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
+- [C#에서 바코드 PNG 생성 – GS1 마이크로 PDF417 전체 가이드](/barcode/ko/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [C#에서 마이크로 PDF417 바코드 생성 – 단계별 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)

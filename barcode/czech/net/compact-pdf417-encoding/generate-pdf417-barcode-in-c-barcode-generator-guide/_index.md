@@ -97,6 +97,6 @@ Binární režim vám umožní uložit libovolnou sekvenci bajtů – užitečn�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generovat čárové kódy PDF417 – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generovat čárové kódy PDF417 – Kompaktní PDF417 kódování](/barcode/cs/net/compact-pdf417-encoding/)
+- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

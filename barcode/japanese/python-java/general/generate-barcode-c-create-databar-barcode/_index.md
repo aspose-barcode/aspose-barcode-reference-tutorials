@@ -210,6 +210,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [バーコード画像の生成 – GS1 クーポン UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [DataMatrix バーコード生成 – Aspose.BarCode のプロガイド](/barcode/english/net/datamatrix-barcode-configuration/)
+- [バーコード画像の生成 – GS1 クーポン UPC-A Databar](/barcode/ja/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [DataMatrix バーコード生成 – Aspose.BarCode のプロガイド](/barcode/ja/net/datamatrix-barcode-configuration/)

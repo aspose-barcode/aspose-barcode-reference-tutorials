@@ -196,6 +196,6 @@ Bạn có thể tự do thử nghiệm các giá trị X‑dimension khác nhau,
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Tạo mã vạch bưu chính trong C# – Ví dụ đầy đủ về trình tạo](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Tạo mã vạch bưu chính trong C# – Ví dụ đầy đủ về trình tạo](/barcode/vi/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

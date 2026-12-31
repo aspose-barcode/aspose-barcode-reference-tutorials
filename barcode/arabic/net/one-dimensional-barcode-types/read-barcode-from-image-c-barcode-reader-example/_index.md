@@ -261,6 +261,6 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [برمجة قارئ DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-- [تهيئة قارئ DotCode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-- [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [برمجة قارئ DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
+- [تهيئة قارئ DotCode باستخدام Aspose.BarCode for .NET](/barcode/ar/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
+- [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-reading/)

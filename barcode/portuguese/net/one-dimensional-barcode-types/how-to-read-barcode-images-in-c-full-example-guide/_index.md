@@ -254,6 +254,6 @@ Se a imagem contiver mais de um símbolo Macro‑PDF417, o programa imprime um b
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Ler código de barras a partir de imagem C# – guia completo com Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Como criar código de barras macro PDF417 em C# usando Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Como ler PDF417 em C# – Exemplo completo de leitor de código de barras](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Ler código de barras a partir de imagem C# – guia completo com Macro PDF417](/barcode/pt/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Como criar código de barras macro PDF417 em C# usando Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Como ler PDF417 em C# – Exemplo completo de leitor de código de barras](/barcode/pt/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)

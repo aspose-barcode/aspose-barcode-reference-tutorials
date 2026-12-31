@@ -218,6 +218,6 @@ foreach (var file in files)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Δημιουργία εικόνας barcode DotCode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/el/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Δημιουργία εικόνας barcode DotCode – γραμμές & στήλες (Aspose.BarCode)](/barcode/el/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

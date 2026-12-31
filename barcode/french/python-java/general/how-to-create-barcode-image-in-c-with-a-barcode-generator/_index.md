@@ -213,6 +213,6 @@ N’hésitez pas à expérimenter avec les paramètres et à intégrer ce modèl
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer une image de code‑barres en C# avec hauteur réglable](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Comment générer un jeu de codes‑barres taille personnalisée et enregistrer l’image en C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Créer une image de code‑barres C# avec exemple de générateur de code‑barres](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Comment créer une image de code‑barres en C# avec hauteur réglable](/barcode/fr/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Comment générer un jeu de codes‑barres taille personnalisée et enregistrer l’image en C#](/barcode/fr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Créer une image de code‑barres C# avec exemple de générateur de code‑barres](/barcode/fr/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

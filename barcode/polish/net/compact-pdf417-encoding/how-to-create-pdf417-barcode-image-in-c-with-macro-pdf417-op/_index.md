@@ -232,6 +232,6 @@ namespace Pdf417BarcodeDemo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz kod kreskowy PDF417 w C# – Kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Utwórz metadane kodu kreskowego PDF417 w C# – Kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Generuj kod kreskowy z tekstem – Pełny przewodnik PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Utwórz kod kreskowy PDF417 w C# – Kompletny przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Utwórz metadane kodu kreskowego PDF417 w C# – Kompletny przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Generuj kod kreskowy z tekstem – Pełny przewodnik PDF417 Macro](/barcode/pl/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)

@@ -237,6 +237,6 @@ Happy coding, and may your scans always be successful!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [Barcode Generator C# – Create DataBar Expanded Stacked Images](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode Generator C# – Create DataBar Expanded Stacked Images](/barcode/ko/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/ko/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

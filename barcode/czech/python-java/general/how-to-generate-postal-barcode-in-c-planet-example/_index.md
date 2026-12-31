@@ -230,6 +230,6 @@ namespace PostalBarcodeDemo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Jak nastavit šířku a vygenerovat Planet čárový kód v C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Vytvořit poštovní čárový kód v C# – kompletní příklad generátoru](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Jak vytvořit planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/cs/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Jak nastavit šířku a vygenerovat Planet čárový kód v C#](/barcode/cs/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Vytvořit poštovní čárový kód v C# – kompletní příklad generátoru](/barcode/cs/python-java/general/create-postal-barcode-in-c-full-generator-example/)

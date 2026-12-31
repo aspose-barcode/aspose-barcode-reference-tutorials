@@ -235,6 +235,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مولد الباركود C# – إنشاء صور DataBar Expanded Stacked](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [دليل باركود databar expanded stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصف والعمود](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [مولد الباركود C# – إنشاء صور DataBar Expanded Stacked](/barcode/ar/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [دليل باركود databar expanded stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/ar/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصف والعمود](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

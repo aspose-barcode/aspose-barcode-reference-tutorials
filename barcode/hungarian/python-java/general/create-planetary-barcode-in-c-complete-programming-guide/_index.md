@@ -223,6 +223,6 @@ Van kérdésed, vagy szeretnéd megosztani saját vonalkód trükkjeidet? Hagyj 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Egyedi magasságú vonalkód létrehozása – Egy-dimenziós vonalkódok](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Vonalkód kép létrehozása C# – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Egyedi magasságú vonalkód létrehozása – Egy-dimenziós vonalkódok](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Vonalkód kép létrehozása C# – GS1 DataMatrix példa](/barcode/hu/net/gs1-barcode-encoding/gs1-datamatrix-example/)

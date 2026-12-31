@@ -175,6 +175,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية ضبط العرض وتعديل الارتفاع لباركود GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [كيفية ضبط ارتفاع الباركود، إنشاء باركود DataBar في C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [كيفية إنشاء باركود Databar Omnidirectional في C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [كيفية ضبط العرض وتعديل الارتفاع لباركود GS1 DataBar Omni‑Directional](/barcode/ar/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [كيفية ضبط ارتفاع الباركود، إنشاء باركود DataBar في C#](/barcode/ar/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [كيفية إنشاء باركود Databar Omnidirectional في C#](/barcode/ar/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

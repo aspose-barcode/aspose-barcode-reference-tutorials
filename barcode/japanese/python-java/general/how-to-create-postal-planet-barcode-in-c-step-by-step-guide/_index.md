@@ -165,6 +165,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/ja/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/ja/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/ja/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

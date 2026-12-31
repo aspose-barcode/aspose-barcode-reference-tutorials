@@ -232,6 +232,6 @@ Aspose
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
 
-- [How to save barcode as an image – complete C# guide](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to save barcode as an image – complete C# guide](/barcode/el/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/el/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

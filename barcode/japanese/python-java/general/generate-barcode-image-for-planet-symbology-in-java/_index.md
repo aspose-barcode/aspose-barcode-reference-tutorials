@@ -186,6 +186,6 @@ public class PlanetBarcodeDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [塗りつぶしバーと空バーで planet バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [planet バーコード画像の作成 – ステップバイステップガイド](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Java でバーコードを生成する方法: 正確なバーコード画像の作成](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [塗りつぶしバーと空バーで planet バーコードを作成する方法](/barcode/ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [planet バーコード画像の作成 – ステップバイステップガイド](/barcode/ja/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Java でバーコードを生成する方法: 正確なバーコード画像の作成](/barcode/ja/java/barcode-basics/creating-image-exact-barcode/)

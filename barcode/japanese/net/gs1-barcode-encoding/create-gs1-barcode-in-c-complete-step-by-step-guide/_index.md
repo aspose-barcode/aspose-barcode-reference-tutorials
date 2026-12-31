@@ -243,6 +243,6 @@ GS1 バーコード画像の作成に慣れたら、以下のテーマも検討�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれています。
 
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/ja/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/ja/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/ja/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

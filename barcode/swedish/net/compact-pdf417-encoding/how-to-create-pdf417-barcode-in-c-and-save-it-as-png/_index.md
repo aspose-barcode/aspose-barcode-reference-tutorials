@@ -181,6 +181,6 @@ Känn dig fri att experimentera med olika kolumn-/radinställningar, färger ell
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man genererar PDF417 streckkod – Compact PDF417 kodning](/barcode/english/net/compact-pdf417-encoding/)
-- [Hur man skapar streckkodens tysta zon för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man genererar PDF417 streckkod – Compact PDF417 kodning](/barcode/sv/net/compact-pdf417-encoding/)
+- [Hur man skapar streckkodens tysta zon för ITF-14 med Aspose.BarCode för .NET](/barcode/sv/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

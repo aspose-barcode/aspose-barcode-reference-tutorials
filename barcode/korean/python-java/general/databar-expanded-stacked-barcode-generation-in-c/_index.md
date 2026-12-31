@@ -182,6 +182,6 @@ using (var generator = new BarcodeGenerator(...))
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Databar Expanded Stacked 바코드의 열 설정 방법 – 완전한 C# 가이드](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [DataBar Stacked을 사용한 C# 바코드 크기 변경 방법](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: C#에서 바코드 이미지 생성](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [Databar Expanded Stacked 바코드의 열 설정 방법 – 완전한 C# 가이드](/barcode/ko/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [DataBar Stacked을 사용한 C# 바코드 크기 변경 방법](/barcode/ko/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: C#에서 바코드 이미지 생성](/barcode/ko/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

@@ -199,6 +199,6 @@ Sonraki adımda **Python'da QR kodları nasıl oluşturulur**, **PDF raporların
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Python'da Aspose.BarCode kullanarak barkod görüntüleri oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [Python'da bir barkod üreteci örneğinden PNG kaydetme](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Python'da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Python'da Aspose.BarCode kullanarak barkod görüntüleri oluşturma](/barcode/tr/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Python'da bir barkod üreteci örneğinden PNG kaydetme](/barcode/tr/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Python'da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -203,5 +203,5 @@ Použijte tyto vzory pro libovolný produkt Aspose, který podporuje Python .N
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Tutoriál licencování Aspose barcode – nastavení a ověření licence v Pythonu](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Jak použít licenci v Aspose.BarCode pro Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Tutoriál licencování Aspose barcode – nastavení a ověření licence v Pythonu](/barcode/cs/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Jak použít licenci v Aspose.BarCode pro Python.NET](/barcode/cs/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

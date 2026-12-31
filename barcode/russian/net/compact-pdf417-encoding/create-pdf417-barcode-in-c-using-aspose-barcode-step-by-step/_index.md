@@ -230,6 +230,6 @@ Running the program creates four PNG files in the specified folder:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как создать штрих‑код pdf417 в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Как создать PDF417 штрих‑код в C# с компактным режимом](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [Как создать macro PDF417 штрих‑код в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Как создать штрих‑код pdf417 в C# – пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Как создать PDF417 штрих‑код в C# с компактным режимом](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Как создать macro PDF417 штрих‑код в C# с использованием Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

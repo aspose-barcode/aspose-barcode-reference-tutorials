@@ -244,6 +244,6 @@ Anda kini tahu cara **membaca barcode dari gambar** di C# menggunakan `BarCodeRe
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode yang lengkap dan berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Baca barcode DataMatrix C# – Hasilkan Mode DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Baca Barcode dari Gambar – Menguasai Ekstraksi Region Barcode di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/id/net/datamatrix-barcode-reading/)
+- [Baca barcode DataMatrix C# – Hasilkan Mode DataMatrix (Auto)](/barcode/id/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Baca Barcode dari Gambar – Menguasai Ekstraksi Region Barcode di Java dengan Aspose.BarCode](/barcode/id/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

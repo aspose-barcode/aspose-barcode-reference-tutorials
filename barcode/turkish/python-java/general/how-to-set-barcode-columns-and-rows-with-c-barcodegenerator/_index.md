@@ -180,6 +180,6 @@ Sonraki adımda **barkod renklerini özelleştirme**, **insan‑okunur metin ekl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/tr/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Barcode generator example in C# – set width and height](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

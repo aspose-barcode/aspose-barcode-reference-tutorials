@@ -210,6 +210,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνων GS1 Barcode σε C# – Πώς να δημιουργήσετε Barcode C# γρήγορα](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Πώς να δημιουργήσετε και να ρυθμίσετε το ύψος Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Πώς να δημιουργήσετε εικόνα Barcode σε C# – Οδηγός MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [Δημιουργία εικόνων GS1 Barcode σε C# – Πώς να δημιουργήσετε Barcode C# γρήγορα](/barcode/el/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Πώς να δημιουργήσετε και να ρυθμίσετε το ύψος Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Πώς να δημιουργήσετε εικόνα Barcode σε C# – Οδηγός MicroPdf417](/barcode/el/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

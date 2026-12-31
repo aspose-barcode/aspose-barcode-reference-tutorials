@@ -295,6 +295,6 @@ generator.parameters.qr.logo_image = logo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [كيفية إنشاء باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [كيفية إنشاء نص موسع لباركود dotcode باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)
+- [كيفية إنشاء باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية إنشاء نص موسع لباركود dotcode باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

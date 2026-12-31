@@ -223,6 +223,6 @@ Happy coding, and enjoy the crisp, printable barcodes you can now generate with 
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [How to save PNG from a barcode generator example in Python](/barcode/ja/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/ja/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to create barcode with text using the Planet format in Python](/barcode/ja/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)

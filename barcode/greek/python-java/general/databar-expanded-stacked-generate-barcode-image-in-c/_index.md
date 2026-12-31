@@ -225,6 +225,6 @@ namespace DatabarExpandedStackedDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Δημιουργία εικόνας DotCode barcode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Πώς να δημιουργήσετε Barcode - Τύποι One-Dimensional Barcode](/barcode/english/net/one-dimensional-barcode-types/)
+- [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/el/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Δημιουργία εικόνας DotCode barcode – γραμμές & στήλες (Aspose.BarCode)](/barcode/el/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Πώς να δημιουργήσετε Barcode - Τύποι One-Dimensional Barcode](/barcode/el/net/one-dimensional-barcode-types/)

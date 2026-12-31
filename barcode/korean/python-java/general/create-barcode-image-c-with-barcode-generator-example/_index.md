@@ -188,6 +188,6 @@ Happy coding, and enjoy the flexibility that C# provides for barcode image creat
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 바코드 생성기 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [C#에서 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [바코드 생성기 예제 – C#에서 DataBar 이미지 만들기](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [C#에서 바코드 생성기 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [C#에서 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/ko/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [바코드 생성기 예제 – C#에서 DataBar 이미지 만들기](/barcode/ko/python-java/general/barcode-generator-example-build-databar-image-in-c/)

@@ -263,6 +263,6 @@ Od sem můžete dále zkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Jak vytvořit PNG soubor čárového kódu s nastavitelnou výškou v C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [Jak generovat čárový kód v C# – Kompletní průvodce Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Jak vytvořit PNG soubor čárového kódu s nastavitelnou výškou v C#](/barcode/cs/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [Jak generovat čárový kód v C# – Kompletní průvodce Aspose.BarCode](/barcode/cs/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

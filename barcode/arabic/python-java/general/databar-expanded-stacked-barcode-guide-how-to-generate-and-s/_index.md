@@ -268,6 +268,6 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة شيفرة – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [كيفية إنشاء شيفرة Java – دليل التكوين الكامل](/barcode/english/java/barcode-configuration/)
-- [إنشاء شيفرة مع Aspose - ضبط أبعاد X و Y في Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [إنشاء صورة شيفرة – قسيمة GS1 UPC-A Databar](/barcode/ar/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [كيفية إنشاء شيفرة Java – دليل التكوين الكامل](/barcode/ar/java/barcode-configuration/)
+- [إنشاء شيفرة مع Aspose - ضبط أبعاد X و Y في Java](/barcode/ar/java/barcode-configuration/managing-x-y-dimension-barcode/)

@@ -190,6 +190,6 @@ Ekstensi ini memungkinkan Anda membangun layanan generasi barcode lengkap yang d
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghasilkan Gambar Barcode PDF417 di C# dengan Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Cara Membuat Barcode PDF417 dengan Aspose – Panduan Lengkap Langkah‑per‑Langkah](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cara Menghasilkan Gambar Barcode PDF417 di C# dengan Aspose](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Cara Membuat Barcode PDF417 dengan Aspose – Panduan Lengkap Langkah‑per‑Langkah](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/id/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

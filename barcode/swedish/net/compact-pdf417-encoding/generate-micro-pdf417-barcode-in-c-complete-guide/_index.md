@@ -250,6 +250,6 @@ Lycklig kodning, och må dina skanningar alltid vara felfria!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Skapa DotCode‑streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Generera DataMatrix‑streckkod – Pro‑guide med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Skapa DotCode‑streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/sv/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Generera DataMatrix‑streckkod – Pro‑guide med Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/)

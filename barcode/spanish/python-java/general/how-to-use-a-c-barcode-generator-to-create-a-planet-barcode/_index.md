@@ -173,6 +173,6 @@ Desde aquí puedes experimentar con generación por lotes, diferentes formatos d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [How to use barcode generator C# for Planet barcode](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
+- [How to set width and generate a Planet barcode in C#](/barcode/es/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/es/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [How to use barcode generator C# for Planet barcode](/barcode/es/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)

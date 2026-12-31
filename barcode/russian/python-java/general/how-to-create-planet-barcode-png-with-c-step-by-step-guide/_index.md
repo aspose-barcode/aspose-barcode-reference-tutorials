@@ -223,6 +223,6 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать изображение штрих‑кода Planet в C# – Как генерировать почтовый штрих‑код](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Создать штрих‑код Planet в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Генерировать PNG штрих‑код с Aspose.BarCode для .NET: Одномерные заполненные полосы](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Создать изображение штрих‑кода Planet в C# – Как генерировать почтовый штрих‑код](/barcode/ru/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Создать штрих‑код Planet в C# – Полное пошаговое руководство](/barcode/ru/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Генерировать PNG штрих‑код с Aspose.BarCode для .NET: Одномерные заполненные полосы](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

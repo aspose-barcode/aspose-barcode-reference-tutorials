@@ -214,6 +214,6 @@ namespace BarcodeHeightDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [مثال مولد باركود – إنشاء باركودات Planet و RM4SCC بارتفاع مخصص](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [كيفية إنشاء باركود rm4scc والتحكم في ارتفاعه في C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/ar/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [مثال مولد باركود – إنشاء باركودات Planet و RM4SCC بارتفاع مخصص](/barcode/ar/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [كيفية إنشاء باركود rm4scc والتحكم في ارتفاعه في C#](/barcode/ar/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

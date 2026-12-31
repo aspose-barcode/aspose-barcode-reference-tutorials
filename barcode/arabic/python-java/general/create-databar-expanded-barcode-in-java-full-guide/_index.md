@@ -162,6 +162,6 @@ public class DatabarExpandedDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة قابلة للتنفيذ مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء باركود في Java: إنشاء صورة باركود دقيقة](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [دليل شريط بيانات موسع مكدس – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [كيفية إنشاء باركود Databar متعدد الاتجاهات في C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [كيفية إنشاء باركود في Java: إنشاء صورة باركود دقيقة](/barcode/ar/java/barcode-basics/creating-image-exact-barcode/)
+- [دليل شريط بيانات موسع مكدس – كيفية الإنشاء وتحديد الحجم في C#](/barcode/ar/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [كيفية إنشاء باركود Databar متعدد الاتجاهات في C#](/barcode/ar/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

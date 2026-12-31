@@ -255,6 +255,6 @@ Aspose.BarCode работает в режиме оценки, но сгенер�
 
 Следующие руководства охватывают смежные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как создать штрих‑код – компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как генерировать штрих‑коды PDF417 – компактное кодирование PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Как генерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Как создать штрих‑код – компактный PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как генерировать штрих‑коды PDF417 – компактное кодирование PDF417](/barcode/ru/net/compact-pdf417-encoding/)
+- [Как генерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/ru/java/barcode-rendering-techniques/)

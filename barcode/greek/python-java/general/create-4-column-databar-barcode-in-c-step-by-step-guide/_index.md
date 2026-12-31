@@ -229,6 +229,6 @@ class FullExample
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας barcode DotCode – σειρές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Δημιουργία εικόνας barcode c# – Διαμόρφωση σειρών & στηλών Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Πώς να δημιουργήσετε εκτεταμένο κείμενο κώδικα dotcode με Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Δημιουργία εικόνας barcode DotCode – σειρές & στήλες (Aspose.BarCode)](/barcode/el/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Δημιουργία εικόνας barcode c# – Διαμόρφωση σειρών & στηλών Codablock F](/barcode/el/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Πώς να δημιουργήσετε εκτεταμένο κείμενο κώδικα dotcode με Aspose.BarCode for .NET](/barcode/el/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

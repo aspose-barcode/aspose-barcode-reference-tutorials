@@ -200,6 +200,6 @@ Farklı veri dizileri, sütun sayıları ve X‑boyutu değerleriyle denemeler y
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Compact PDF417 ile Barkod Oluşturma – Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 Barkod Oluşturma – Compact PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode for .NET ile Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/)
+- [Compact PDF417 ile Barkod Oluşturma – Aspose.BarCode](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 Barkod Oluşturma – Compact PDF417 Kodlaması](/barcode/tr/net/compact-pdf417-encoding/)
+- [Aspose.BarCode for .NET ile Aztec barkod oluşturma](/barcode/tr/net/aztec-barcode-encoding/)

@@ -227,6 +227,6 @@ PNG を保存した後、任意の無料バーコードスキャナーアプリ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PythonでPlanetバーコードPNGを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [PythonでPlanetフォーマットを使用してテキスト付きバーコードを作成する方法](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [塗りつぶしバーと空白バーを持つPlanetバーコードの作成方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [PythonでPlanetバーコードPNGを作成する方法](/barcode/ja/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [PythonでPlanetフォーマットを使用してテキスト付きバーコードを作成する方法](/barcode/ja/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [塗りつぶしバーと空白バーを持つPlanetバーコードの作成方法](/barcode/ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

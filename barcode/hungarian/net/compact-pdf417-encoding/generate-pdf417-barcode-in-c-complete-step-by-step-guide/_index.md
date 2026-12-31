@@ -40,7 +40,7 @@ Valaha szükséged volt **PDF417 vonalkód generálására**, de nem tudtad, mel
 
 Ebben az oktatóanyagban végigvezetünk a **vonalkód generálása szövegből** folyamatán, a vonalkód méretének beállításán, és egyedi vonalkód-dimenziók megadásán — mindezt a népszerű Aspose.BarCode könyvtár segítségével. A végére egy kész, futtatható példát kapsz, amelyet bármely .NET projektbe beilleszthetsz.
 
-[Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
+[Generate PDF417 barcode example](og-image.png "Generate PDF417 barcode example")
 
 ## Gyors válaszok
 - **Melyik könyvtár hoz létre PDF417 vonalkódokat .NET‑ben?** Aspose.BarCode for .NET.
@@ -209,9 +209,9 @@ A: A `BarcodeGenerator` implementálja az `IDisposable` interfészt. Tedd `using
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hogyan generáljunk vonalkódot – egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
-- [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode‑dal](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generáljunk vonalkódot – egydimenziós vonalkód típusok](/barcode/hu/net/one-dimensional-barcode-types/)
+- [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode‑dal](/barcode/hu/net/datamatrix-barcode-configuration/)
 
 ---
 

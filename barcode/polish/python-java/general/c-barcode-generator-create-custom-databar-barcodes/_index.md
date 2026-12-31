@@ -238,6 +238,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **how to generate 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generowanie jednowymiarowych kodów Databar 2D przy użyciu Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Generowanie kodu Databar Aspose.BarCode przy użyciu .NET API – konfiguracja wierszy i kolumn](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generowanie jednowymiarowych kodów Databar 2D przy użyciu Aspose.BarCode .NET API](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Generowanie kodu Databar Aspose.BarCode przy użyciu .NET API – konfiguracja wierszy i kolumn](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

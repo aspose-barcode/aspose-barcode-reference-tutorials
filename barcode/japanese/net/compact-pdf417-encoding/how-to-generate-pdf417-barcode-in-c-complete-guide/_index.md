@@ -158,6 +158,6 @@ PNG を画像ビューアで開くと、3 列のスタックされたデータ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で PDF417 バーコードを生成 – コンパクトレイアウトの完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Aspose バーコード例: C# で Macro PDF417 を生成](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [C# でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [C# で PDF417 バーコードを生成 – コンパクトレイアウトの完全ガイド](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Aspose バーコード例: C# で Macro PDF417 を生成](/barcode/ja/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [C# でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

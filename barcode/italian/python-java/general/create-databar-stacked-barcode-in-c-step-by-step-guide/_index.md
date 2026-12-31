@@ -179,5 +179,5 @@ Questo tutorial ha dimostrato come **creare databar stacked barcode** immagini i
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Regolazione altezza Databar unidimensionale](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Genera immagine barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Regolazione altezza Databar unidimensionale](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Genera immagine barcode – GS1 Coupon UPC-A Databar](/barcode/it/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

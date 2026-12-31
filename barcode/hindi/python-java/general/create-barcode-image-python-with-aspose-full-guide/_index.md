@@ -181,5 +181,5 @@ Happy coding, and enjoy the flexibility that Aspose.Barcode brings to your Pytho
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
 
-- [Python में Aspose.Barcode के साथ QR कोड इमेज जेनरेट कैसे करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Python में Aspose का उपयोग करके स्ट्रिंग से बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Python में Aspose.Barcode के साथ QR कोड इमेज जेनरेट कैसे करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Python में Aspose का उपयोग करके स्ट्रिंग से बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)

@@ -262,6 +262,6 @@ Expérimentez avec différentes valeurs `AspectRatio`, tailles de X‑dimension 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code-barres Aztec avec un rapport d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Comment ajuster la taille du code-barres – Rapport d'aspect Codablock F avec Aspose.BarCode pour .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Comment générer et ajuster la hauteur du code-barres One‑Dimensional Databar en utilisant Aspose.BarCode pour .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Comment générer un code-barres Aztec avec un rapport d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Comment ajuster la taille du code-barres – Rapport d'aspect Codablock F avec Aspose.BarCode pour .NET](/barcode/fr/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Comment générer et ajuster la hauteur du code-barres One‑Dimensional Databar en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

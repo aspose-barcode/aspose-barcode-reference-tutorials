@@ -197,6 +197,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南技術緊密相關的主題，每篇都提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索不同的實作方式。
 
-- [如何使用 Aspose.BarCode 在 Python 中產生條碼影像](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [如何在 Python 中的條碼產生器範例中儲存 PNG](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [如何使用 Aspose.Barcode 在 Python 中產生 QR Code 影像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [如何使用 Aspose.BarCode 在 Python 中產生條碼影像](/barcode/zh-hant/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [如何在 Python 中的條碼產生器範例中儲存 PNG](/barcode/zh-hant/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [如何使用 Aspose.Barcode 在 Python 中產生 QR Code 影像 – 完整指南](/barcode/zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

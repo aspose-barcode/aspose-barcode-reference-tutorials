@@ -249,6 +249,6 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [كيفية إنشاء باركودات DataMatrix (ECC 200) مع Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [كيفية إنشاء باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [كيفية إنشاء باركودات DataMatrix (ECC 200) مع Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [كيفية إنشاء باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

@@ -297,6 +297,6 @@ namespace DatabarExpandedStackedDemo
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – teljes C# útmutató](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Hogyan építsünk fel egy vonalkód generátor példát C#-ban DataBar Expanded Stacked használatával](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
-- [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – teljes C# útmutató](/barcode/hu/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Hogyan építsünk fel egy vonalkód generátor példát C#-ban DataBar Expanded Stacked használatával](/barcode/hu/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
+- [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/hu/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)

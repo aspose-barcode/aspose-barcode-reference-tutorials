@@ -189,6 +189,6 @@ Voel je vrij om te experimenteren met verschillende dimensies, kleuren of bestan
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een postbarcode in Python met Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Barcode PNG maken in Python – Complete gids](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [Hoe maak je een planet barcode PNG met Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hoe maak je een postbarcode in Python met Aspose.BarCode](/barcode/nl/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Barcode PNG maken in Python – Complete gids](/barcode/nl/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [Hoe maak je een planet barcode PNG met Python](/barcode/nl/python-java/general/how-to-create-planet-barcode-png-with-python/)

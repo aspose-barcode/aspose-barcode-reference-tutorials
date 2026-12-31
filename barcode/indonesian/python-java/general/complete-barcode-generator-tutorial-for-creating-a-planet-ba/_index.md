@@ -189,6 +189,6 @@ Dengan mengikuti **tutorial generator barcode** ini, Anda kini tahu cara **membu
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to create planet barcode PNG with Python](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/id/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [How to create planet barcode with filled and empty bars](/barcode/id/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

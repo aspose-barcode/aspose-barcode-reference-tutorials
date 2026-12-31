@@ -195,6 +195,6 @@ Setiap topik ini secara alami memperluas pengetahuan yang Anda peroleh saat bela
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Enkoding Byte Aztec menggunakan generator barcode .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Enkoding Byte Aztec menggunakan generator barcode .net](/barcode/id/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

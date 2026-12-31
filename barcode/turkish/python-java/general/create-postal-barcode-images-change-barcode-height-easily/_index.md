@@ -209,6 +209,6 @@ Herhangi bir tuhaflıkla karşılaştıysanız ya da genişletme fikirleriniz va
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

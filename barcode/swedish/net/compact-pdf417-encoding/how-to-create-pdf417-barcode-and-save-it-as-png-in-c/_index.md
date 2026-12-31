@@ -249,6 +249,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar pdf417-streckkod i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hur man genererar micro pdf417-streckkod i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hur man skapar PDF417-streckkod i C# med kompakt läge](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Hur man skapar pdf417-streckkod i C# – steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hur man genererar micro pdf417-streckkod i C# – steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hur man skapar PDF417-streckkod i C# med kompakt läge](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

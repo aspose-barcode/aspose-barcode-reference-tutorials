@@ -247,6 +247,6 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 
 以下教學與本指南內容緊密相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

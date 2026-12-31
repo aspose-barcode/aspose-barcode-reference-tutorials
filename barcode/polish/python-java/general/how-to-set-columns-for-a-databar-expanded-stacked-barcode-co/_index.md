@@ -210,6 +210,6 @@ Następnie rozważ eksplorację:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.  
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)  
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)  
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)  
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/pl/net/one-dimensional-barcode-types/)  
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)  
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)  

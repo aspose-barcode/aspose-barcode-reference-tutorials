@@ -207,6 +207,6 @@ Give it a try, tweak the parameters, and let the barcode work for your business 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Πώς να δημιουργήσετε PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Πώς να δημιουργήσετε DataMatrix barcode με Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Πώς να δημιουργήσετε Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
+- [Πώς να δημιουργήσετε PDF417 Barcodes – Compact PDF417 Encoding](/barcode/el/net/compact-pdf417-encoding/)
+- [Πώς να δημιουργήσετε DataMatrix barcode με Aspose.BarCode for .NET](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Πώς να δημιουργήσετε Barcode - One-Dimensional Barcode Types](/barcode/el/net/one-dimensional-barcode-types/)

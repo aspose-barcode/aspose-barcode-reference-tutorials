@@ -233,6 +233,6 @@ namespace Pdf417Demo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een macro PDF417 barcode in C# met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Hoe maak je een micro PDF417 barcode in C# met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
-- [Hoe een Barcode – Compact PDF417 te configureren met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe maak je een macro PDF417 barcode in C# met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hoe maak je een micro PDF417 barcode in C# met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
+- [Hoe een Barcode – Compact PDF417 te configureren met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

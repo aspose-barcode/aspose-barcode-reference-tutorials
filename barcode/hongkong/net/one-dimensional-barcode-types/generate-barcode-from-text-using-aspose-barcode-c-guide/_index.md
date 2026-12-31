@@ -223,6 +223,6 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何產生條碼 – Code 39 設定與 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [產生條碼影像 – Code 93 與 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [如何產生 DataMatrix 條碼（ECC 200）與 Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何產生條碼 – Code 39 設定與 Aspose.BarCode](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [產生條碼影像 – Code 93 與 Aspose.BarCode](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [如何產生 DataMatrix 條碼（ECC 200）與 Aspose.BarCode for .NET](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

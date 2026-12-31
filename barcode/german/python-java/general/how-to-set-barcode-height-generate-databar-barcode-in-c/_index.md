@@ -194,6 +194,6 @@ Durch die Wiederverwendung derselben `BarcodeGenerator`‑Instanz vermeiden Sie 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Barcode‑Höhe für eindimensionale Databar mit Aspose.BarCode für .NET generiert und anpasst](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Wie man Databar‑PNG‑Bilder mit C# und Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Wie man Barcodes mit benutzerdefinierter Größe erzeugt und das Bild in C# speichert](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Wie man die Barcode‑Höhe für eindimensionale Databar mit Aspose.BarCode für .NET generiert und anpasst](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Wie man Databar‑PNG‑Bilder mit C# und Aspose.BarCode erstellt](/barcode/de/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Wie man Barcodes mit benutzerdefinierter Größe erzeugt und das Bild in C# speichert](/barcode/de/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

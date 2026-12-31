@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Python barcode लाइब्रेरी का उपयोग करके उत्पाद नाम प्रदर्शित करें – चरण‑दर‑चरण गाइड](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Aspose.Barcode (Python) का संस्करण कैसे प्रिंट करें](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Python में Aspose.BarCode के साथ बारकोड कैसे जेनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Python barcode लाइब्रेरी का उपयोग करके उत्पाद नाम प्रदर्शित करें – चरण‑दर‑चरण गाइड](/barcode/hi/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Aspose.Barcode (Python) का संस्करण कैसे प्रिंट करें](/barcode/hi/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Python में Aspose.BarCode के साथ बारकोड कैसे जेनरेट करें](/barcode/hi/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

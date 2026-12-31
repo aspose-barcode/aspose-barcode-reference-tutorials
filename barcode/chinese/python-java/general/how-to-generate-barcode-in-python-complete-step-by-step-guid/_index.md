@@ -237,6 +237,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/zh/java/barcode-rendering-techniques/)
+- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/zh/java/barcode-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/zh/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

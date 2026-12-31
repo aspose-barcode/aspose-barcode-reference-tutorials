@@ -255,9 +255,9 @@ A: The library can process images up to **200 MP** (approximately 20 000 �
 A: A single license file can be used on multiple servers as long as the total number of concurrent instances does not exceed the purchased seat count.
 
 ## Related articles
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/net/datamatrix-barcode-reading/)
 
 ---
 

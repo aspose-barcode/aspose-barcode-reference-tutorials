@@ -245,6 +245,6 @@ Si ce guide vous a été utile, donnez‑lui une étoile sur GitHub, partagez‑
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/fr/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

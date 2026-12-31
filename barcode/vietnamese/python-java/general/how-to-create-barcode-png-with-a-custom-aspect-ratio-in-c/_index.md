@@ -169,6 +169,6 @@ Tiếp theo, bạn có thể khám phá **cách đặt tỷ lệ khung hình** c
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [How to create databar PNG images with C# and Aspose.Barcode](/barcode/vi/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/vi/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

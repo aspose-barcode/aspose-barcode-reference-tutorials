@@ -217,6 +217,6 @@ Veel plezier met coderen, en voel je vrij om te experimenteren met andere barcod
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode‑kolommen en -rijen in te stellen met C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Hoe een barcode te genereren met aangepaste grootte en afbeelding op te slaan in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Hoe een barcode‑afbeelding te maken met Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Hoe barcode‑kolommen en -rijen in te stellen met C# BarcodeGenerator](/barcode/nl/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Hoe een barcode te genereren met aangepaste grootte en afbeelding op te slaan in C#](/barcode/nl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Hoe een barcode‑afbeelding te maken met Aspose.Barcode in C#](/barcode/nl/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

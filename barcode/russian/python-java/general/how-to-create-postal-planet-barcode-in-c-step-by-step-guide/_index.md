@@ -168,6 +168,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать изображение штрих‑кода Planet в C# – Как генерировать почтовый штрих‑код](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Генератор штрих‑кодов C# – пример создания штрих‑кода Planet и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Создать штрих‑код Planet в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Создать изображение штрих‑кода Planet в C# – Как генерировать почтовый штрих‑код](/barcode/ru/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Генератор штрих‑кодов C# – пример создания штрих‑кода Planet и RM4SCC](/barcode/ru/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Создать штрих‑код Planet в C# – Полное пошаговое руководство](/barcode/ru/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

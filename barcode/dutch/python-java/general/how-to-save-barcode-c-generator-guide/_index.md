@@ -228,6 +228,6 @@ Veel programmeerplezier, en voel je vrij om te experimenteren met andere symbolo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PNG op te slaan met DataMatrix C40 met Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hoe een Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hoe Barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
+- [Hoe PNG op te slaan met DataMatrix C40 met Aspose.BarCode](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hoe een Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe Barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/nl/net/one-dimensional-barcode-types/)

@@ -246,6 +246,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步运用 API 功能并探索替代实现方案。每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何在 C# 中读取 PDF417 – 完整条形码示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [如何在 C# 中读取 PDF417 – 完整条形码读取器示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [如何使用 Aspose 在 C# 中生成 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [如何在 C# 中读取 PDF417 – 完整条形码示例](/barcode/zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [如何在 C# 中读取 PDF417 – 完整条形码读取器示例](/barcode/zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [如何使用 Aspose 在 C# 中生成 PDF417 条形码图像](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

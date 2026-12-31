@@ -205,6 +205,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण करने में मदद करती हैं।
 
-- [C# में Aspose.Barcode के साथ बारकोड इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [C# में कस्टम आकार सेट करके बारकोड जनरेट करें और इमेज सहेजें](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [C# में पोस्टल बारकोड इमेज बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [C# में Aspose.Barcode के साथ बारकोड इमेज कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [C# में कस्टम आकार सेट करके बारकोड जनरेट करें और इमेज सहेजें](/barcode/hi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [C# में पोस्टल बारकोड इमेज बनाएं – चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

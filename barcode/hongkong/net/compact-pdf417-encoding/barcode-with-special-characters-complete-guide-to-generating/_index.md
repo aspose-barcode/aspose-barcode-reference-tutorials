@@ -234,6 +234,6 @@ namespace BarcodeSpecialCharsDemo
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.BarCode 建立條碼 – 緊湊型 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [在 Java 中辨識含中文字符的 PDF417 條碼](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [在 Java 中辨識含土耳其字符的 PDF417 條碼](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [如何使用 Aspose.BarCode 建立條碼 – 緊湊型 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [在 Java 中辨識含中文字符的 PDF417 條碼](/barcode/zh-hant/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [在 Java 中辨識含土耳其字符的 PDF417 條碼](/barcode/zh-hant/java/multilingual-support/recognizing-pdf417-turkish-characters/)

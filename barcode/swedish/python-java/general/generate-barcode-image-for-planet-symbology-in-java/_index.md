@@ -191,6 +191,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [How to create planet barcode with filled and empty bars](/barcode/sv/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [create planet barcode image – Step‑by‑Step Guide](/barcode/sv/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/sv/java/barcode-basics/creating-image-exact-barcode/)

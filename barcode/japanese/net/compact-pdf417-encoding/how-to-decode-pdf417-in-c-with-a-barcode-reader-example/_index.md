@@ -219,6 +219,6 @@ Decoding complete.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でPDF417を読み取る方法 – 完全なバーコードリーダー例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Asposeを使用したC#でPDF417バーコード画像を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [画像からバーコードを読み取る – C# バーコードリーダー例](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
+- [C#でPDF417を読み取る方法 – 完全なバーコードリーダー例](/barcode/ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Asposeを使用したC#でPDF417バーコード画像を生成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [画像からバーコードを読み取る – C# バーコードリーダー例](/barcode/ja/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)

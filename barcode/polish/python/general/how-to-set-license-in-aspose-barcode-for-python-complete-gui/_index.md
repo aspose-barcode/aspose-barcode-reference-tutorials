@@ -224,6 +224,6 @@ To podejście jest przydatne w kontenerach Docker lub potokach CI, gdzie nie chc
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować obraz kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generowanie kodu kreskowego w Javie – ustawienie tekstu kodu przy użyciu Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Utwórz kod kreskowy z Aspose – ustaw wymiary X i Y w Javie](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Jak wygenerować obraz kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/pl/java/barcode-rendering-techniques/)
+- [Generowanie kodu kreskowego w Javie – ustawienie tekstu kodu przy użyciu Aspose.BarCode](/barcode/pl/java/text-and-styling/setting-code-text/)
+- [Utwórz kod kreskowy z Aspose – ustaw wymiary X i Y w Javie](/barcode/pl/java/barcode-configuration/managing-x-y-dimension-barcode/)

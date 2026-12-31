@@ -205,6 +205,6 @@ Projenizin tarama gereksinimlerine uygun farklı en‑boy oranları ve görünt�
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta DataBar Stacked Omni‑Directional ile barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [C#'ta barkod görüntüsü oluşturma ve en‑boy oranını ayarlama](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [C#'ta BarcodeGenerator API kullanarak barkod görüntülerini kaydetme](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [C#'ta DataBar Stacked Omni‑Directional ile barkod görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [C#'ta barkod görüntüsü oluşturma ve en‑boy oranını ayarlama](/barcode/tr/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [C#'ta BarcodeGenerator API kullanarak barkod görüntülerini kaydetme](/barcode/tr/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

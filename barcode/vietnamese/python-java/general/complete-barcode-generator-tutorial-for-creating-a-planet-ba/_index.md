@@ -186,6 +186,6 @@ Bằng cách làm theo **barcode generator tutorial** này, bạn đã biết c�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo planet barcode PNG với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Cách tạo barcode trong Python – hướng dẫn chi tiết từng bước](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Cách tạo planet barcode với thanh đầy và thanh trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Cách tạo planet barcode PNG với Python](/barcode/vi/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cách tạo barcode trong Python – hướng dẫn chi tiết từng bước](/barcode/vi/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Cách tạo planet barcode với thanh đầy và thanh trống](/barcode/vi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

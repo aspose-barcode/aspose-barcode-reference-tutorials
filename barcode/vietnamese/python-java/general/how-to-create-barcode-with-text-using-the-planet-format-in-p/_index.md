@@ -229,6 +229,6 @@ Hãy tự do điều chỉnh script cho nhu cầu dự án của bạn và chia 
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/vi/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Create barcode PNG in Python – step‑by‑step guide](/barcode/vi/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [How to create planet barcode PNG with Python](/barcode/vi/python-java/general/how-to-create-planet-barcode-png-with-python/)

@@ -209,6 +209,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء ارتفاع مخصص للباركود – الباركود أحادي الأبعاد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [كيفية إنشاء منطقة صمت للباركود لرمز Code 16K باستخدام Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [كيفية إنشاء منطقة صمت للباركود لتنسيق ITF-14 باستخدام Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [إنشاء ارتفاع مخصص للباركود – الباركود أحادي الأبعاد](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [كيفية إنشاء منطقة صمت للباركود لرمز Code 16K باستخدام Aspose.BarCode for .NET](/barcode/ar/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [كيفية إنشاء منطقة صمت للباركود لتنسيق ITF-14 باستخدام Aspose.BarCode for .NET](/barcode/ar/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

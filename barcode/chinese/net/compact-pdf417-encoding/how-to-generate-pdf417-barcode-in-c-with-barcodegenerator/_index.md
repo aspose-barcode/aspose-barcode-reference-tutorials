@@ -267,6 +267,6 @@ namespace Pdf417Demo
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索其他实现方式：
 
-- [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
-- [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Generate PDF417 barcode as PNG in C# – step‑by‑step guide](/barcode/zh/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
+- [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [How to generate PDF417 barcode in C# with custom dimensions](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

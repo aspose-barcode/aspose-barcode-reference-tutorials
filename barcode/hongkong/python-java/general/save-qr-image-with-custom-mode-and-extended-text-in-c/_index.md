@@ -228,6 +228,6 @@ Aspose
 
 以下教學與本指南所示技術密切相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能並在專案中探索其他實作方式。
 
-- [如何將條碼儲存為圖片 – 完整 C# 教學](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [在 C# 中使用 Aspose.BarCode 建立條碼圖片並儲存為 PNG 格式](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [如何使用 Aspose.Barcode 於 Python 產生 QR 代碼圖片 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [如何將條碼儲存為圖片 – 完整 C# 教學](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [在 C# 中使用 Aspose.BarCode 建立條碼圖片並儲存為 PNG 格式](/barcode/zh-hant/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [如何使用 Aspose.Barcode 於 Python 產生 QR 代碼圖片 – 完整指南](/barcode/zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

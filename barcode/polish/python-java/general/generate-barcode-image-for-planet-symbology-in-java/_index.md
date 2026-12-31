@@ -190,6 +190,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć kod Planet z wypełnionymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [utwórz obraz kodu Planet – przewodnik krok po kroku](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Jak generować kod kreskowy w Javie: Utwórz dokładny obraz kodu kreskowego](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [Jak stworzyć kod Planet z wypełnionymi i pustymi paskami](/barcode/pl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [utwórz obraz kodu Planet – przewodnik krok po kroku](/barcode/pl/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Jak generować kod kreskowy w Javie: Utwórz dokładny obraz kodu kreskowego](/barcode/pl/java/barcode-basics/creating-image-exact-barcode/)

@@ -188,6 +188,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何生成条形码 - 一维条形码类型](/barcode/english/net/one-dimensional-barcode-types/)
-- [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何生成条形码 - 一维条形码类型](/barcode/zh/net/one-dimensional-barcode-types/)
+- [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/zh/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

@@ -197,6 +197,6 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何调整条形码尺寸 – Codablock F 宽高比自定义（Aspose.BarCode for .NET）](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [如何为一维 Databar 条形码生成并调整高度（Aspose.BarCode for .NET）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何调整条形码尺寸 – Codablock F 宽高比自定义（Aspose.BarCode for .NET）](/barcode/zh/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何为一维 Databar 条形码生成并调整高度（Aspose.BarCode for .NET）](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

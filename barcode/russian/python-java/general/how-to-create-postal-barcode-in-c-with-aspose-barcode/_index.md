@@ -227,6 +227,6 @@ namespace PostalBarcodeDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать почтовый штрих‑код в C# с использованием Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [Как сгенерировать почтовый штрих‑код в C# – пример Planet](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [Как создать почтовый штрих‑код в C# с пользовательским размером и выводом PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Как создать почтовый штрих‑код в C# с использованием Aspose](/barcode/ru/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [Как сгенерировать почтовый штрих‑код в C# – пример Planet](/barcode/ru/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [Как создать почтовый штрих‑код в C# с пользовательским размером и выводом PNG](/barcode/ru/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

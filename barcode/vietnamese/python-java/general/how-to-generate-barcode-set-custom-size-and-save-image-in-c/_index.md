@@ -192,6 +192,6 @@ Bốn tệp hình ảnh sẽ xuất hiện trong chương trình
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Cách tạo mã PDF417 với Aspose – Hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Cách tạo mã Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/vi/net/datamatrix-barcode-configuration/)
+- [Cách tạo mã PDF417 với Aspose – Hướng dẫn đầy đủ](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Cách tạo mã Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

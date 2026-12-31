@@ -221,6 +221,6 @@ A continuación, podrías explorar **cómo obtener la versión** de otros paquet
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar códigos de barras en Java – Guía completa de configuración](/barcode/english/java/barcode-configuration/)
-- [Cómo agregar subtítulo a un código de barras en Java usando Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Cómo generar códigos de barras en Java – Guía completa de configuración](/barcode/es/java/barcode-configuration/)
+- [Cómo agregar subtítulo a un código de barras en Java usando Aspose.BarCode](/barcode/es/java/text-and-styling/adding-caption-barcode/)
+- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/es/java/barcode-rendering-techniques/)

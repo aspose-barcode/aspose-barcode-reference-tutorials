@@ -208,6 +208,6 @@ Selanjutnya, jelajahi topik terkait seperti **dekode barcode C#** untuk QR code,
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membaca barcode macro PDF417 di C# dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Cara mendekode barcode PDF417 di C# dan membaca gambar barcode C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Hasilkan gambar barcode PDF417 dengan Aspose.BarCode di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Cara membaca barcode macro PDF417 di C# dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Cara mendekode barcode PDF417 di C# dan membaca gambar barcode C#](/barcode/id/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Hasilkan gambar barcode PDF417 dengan Aspose.BarCode di C# – panduan langkah demi langkah](/barcode/id/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

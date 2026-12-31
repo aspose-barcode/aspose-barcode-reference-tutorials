@@ -203,5 +203,5 @@ Applicera dessa mönster på alla Aspose‑produkter som stödjer Python .NET,
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Aspose streckkod licenshandledning – konfigurera och verifiera din licens i Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Hur man tillämpar licens i Aspose.BarCode för Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Aspose streckkod licenshandledning – konfigurera och verifiera din licens i Python](/barcode/sv/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Hur man tillämpar licens i Aspose.BarCode för Python.NET](/barcode/sv/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

@@ -215,4 +215,4 @@ Viel Spaß beim Coden, und lassen Sie Ihre Anwendungen **barcode images** erzeug
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein PDF417‑Barcode‑Bild in C# erstellt – vollständige Anleitung](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Wie man ein PDF417‑Barcode‑Bild in C# erstellt – vollständige Anleitung](/barcode/de/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

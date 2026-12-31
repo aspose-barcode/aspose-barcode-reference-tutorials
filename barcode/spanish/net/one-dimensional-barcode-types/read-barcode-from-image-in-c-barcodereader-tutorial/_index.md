@@ -242,6 +242,6 @@ Ahora sabes cómo **leer código de barras desde una imagen** en C# usando `BarC
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo leer códigos de barras DataMatrix con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Leer código de barras DataMatrix C# – Generar modo DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Leer código de barras desde una imagen – Dominio de la extracción de región de código de barras en Java con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Cómo leer códigos de barras DataMatrix con Aspose.BarCode para .NET](/barcode/es/net/datamatrix-barcode-reading/)
+- [Leer código de barras DataMatrix C# – Generar modo DataMatrix (Auto)](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Leer código de barras desde una imagen – Dominio de la extracción de región de código de barras en Java con Aspose.BarCode](/barcode/es/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

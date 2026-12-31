@@ -219,5 +219,5 @@ Press any key to exit...
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Read barcode from image in C# – BarCodeReader tutorial](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
-- [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Read barcode from image in C# – BarCodeReader tutorial](/barcode/ar/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
+- [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

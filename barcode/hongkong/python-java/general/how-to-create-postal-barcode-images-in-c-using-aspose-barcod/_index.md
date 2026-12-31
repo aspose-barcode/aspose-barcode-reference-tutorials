@@ -243,6 +243,6 @@ class PostalBarcodeDemo
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何產生實心與空心條的 Planet 條碼](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [如何在 C# 中產生 RM4SCC 條碼並產生 Planet 條碼](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [在 C# 中產生郵政條碼 – 完整指南與 Planet 條碼](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [如何產生實心與空心條的 Planet 條碼](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [如何在 C# 中產生 RM4SCC 條碼並產生 Planet 條碼](/barcode/zh-hant/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [在 C# 中產生郵政條碼 – 完整指南與 Planet 條碼](/barcode/zh-hant/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

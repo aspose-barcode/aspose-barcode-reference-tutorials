@@ -240,5 +240,5 @@ Ahora sabes **how to generate barcode** usando Aspose.Barcode en C#. El tutorial
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Cómo generar códigos DataMatrix usando Aspose.BarCode para .NET – Guía paso a paso](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Cómo generar códigos DataMatrix usando Aspose.BarCode para .NET – Guía paso a paso](/barcode/es/net/datamatrix-barcode-configuration/)

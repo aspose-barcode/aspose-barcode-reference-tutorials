@@ -191,6 +191,6 @@ Queste estensioni ti consentono di costruire un servizio di generazione di codic
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare l'immagine del codice a barre PDF417 in C# con Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Come creare PDF417 Barcode con Aspose – Guida completa passo‑passo](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Come generare l'immagine del codice a barre PDF417 in C# con Aspose](/barcode/it/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Come creare PDF417 Barcode con Aspose – Guida completa passo‑passo](/barcode/it/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/it/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

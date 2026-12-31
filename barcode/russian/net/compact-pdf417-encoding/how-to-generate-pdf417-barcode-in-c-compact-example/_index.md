@@ -180,6 +180,6 @@ namespace Pdf417Demo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить штрих‑код в C# – Генерация PDF417 штрих‑кодов](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [регулировка размера штрих‑кода – руководство C# по генерации PDF417 штрих‑кодов](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Генерация PDF417 штрих‑кода в C# – Полное руководство по программированию](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [Как сохранить штрих‑код в C# – Генерация PDF417 штрих‑кодов](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [регулировка размера штрих‑кода – руководство C# по генерации PDF417 штрих‑кодов](/barcode/ru/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Генерация PDF417 штрих‑кода в C# – Полное руководство по программированию](/barcode/ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

@@ -264,6 +264,6 @@ C#에서 **Planet 바코드** 이미지를 만들기 위해 알아야 할 모든
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 설명합니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/ko/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/ko/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to create code128 barcode Java and set bar height](/barcode/ko/java/barcode-configuration/setting-bars-height/)

@@ -203,6 +203,6 @@ Ezután érdemes lehet más szimbólumokat is felfedezni, például QR, Code128 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [planet vonalkód kép létrehozása – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Barcode generator C# – planet vonalkód és RM4SCC példa](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Vonalkód kép létrehozása C#‑ban barcode generator example‑vel](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [planet vonalkód kép létrehozása – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Barcode generator C# – planet vonalkód és RM4SCC példa](/barcode/hu/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Vonalkód kép létrehozása C#‑ban barcode generator example‑vel](/barcode/hu/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

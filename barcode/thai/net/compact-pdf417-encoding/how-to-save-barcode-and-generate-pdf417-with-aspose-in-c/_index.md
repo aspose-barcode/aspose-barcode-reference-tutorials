@@ -182,6 +182,6 @@ Aspose.BarCode เปิดเผยพารามิเตอร์เฉพ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการดำเนินการแบบทางเลือกในโครงการของคุณ.
 
-- [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [วิธีสร้างบาร์โค้ดใน C# ด้วย Aspose.BarCode และเพิ่มเมตาดาต้า](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
+- [วิธีสร้างบาร์โค้ด PDF417 ด้วย Aspose – คู่มือเต็ม](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [วิธีสร้างบาร์โค้ดใน C# ด้วย Aspose.BarCode และเพิ่มเมตาดาต้า](/barcode/th/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)

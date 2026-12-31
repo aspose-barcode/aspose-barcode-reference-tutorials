@@ -257,6 +257,6 @@ Minden
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/hu/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barcode generator – change barcode height](/barcode/hu/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

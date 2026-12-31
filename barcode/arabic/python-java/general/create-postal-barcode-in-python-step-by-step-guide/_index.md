@@ -192,6 +192,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود بريدي في بايثون باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [كيفية إنشاء باركود من سلسلة في بايثون باستخدام Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [كيفية إنشاء صورة باركود في بايثون باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [كيفية إنشاء باركود بريدي في بايثون باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [كيفية إنشاء باركود من سلسلة في بايثون باستخدام Aspose](/barcode/ar/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [كيفية إنشاء صورة باركود في بايثون باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

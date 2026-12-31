@@ -202,5 +202,5 @@ Copia el código en un nuevo proyecto de consola, restaura los paquetes NuGet y 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar una imagen de código de barras en C# – Guía MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-- [Cómo generar un código de barras PDF417 en C# con dimensiones personalizadas](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Cómo generar una imagen de código de barras en C# – Guía MicroPdf417](/barcode/es/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [Cómo generar un código de barras PDF417 en C# con dimensiones personalizadas](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

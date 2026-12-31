@@ -198,6 +198,6 @@ Miłego kodowania i niech Twoje kody będą zawsze ostre i idealnie dopasowane!
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak ustawić szerokość i dostosować wysokość dla kodu GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Tworzenie omni directional databar i obrazu kodu kreskowego w Pythonie](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
-- [.net barcode generator – zmiana wysokości kodu](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Jak ustawić szerokość i dostosować wysokość dla kodu GS1 DataBar Omni‑Directional](/barcode/pl/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Tworzenie omni directional databar i obrazu kodu kreskowego w Pythonie](/barcode/pl/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
+- [.net barcode generator – zmiana wysokości kodu](/barcode/pl/python-java/general/net-barcode-generator-change-barcode-height/)

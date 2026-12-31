@@ -240,6 +240,6 @@ MacroPdf417Terminator: True
 
 以下教學與本篇內容緊密相關，能進一步延伸本指南所示的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索替代實作方式。
 
-- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

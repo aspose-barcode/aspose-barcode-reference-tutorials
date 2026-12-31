@@ -200,6 +200,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [How to create postal barcode images in C# using Aspose.BarCode](/barcode/el/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [How to create postal barcode in C# with custom size and PNG output](/barcode/el/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/el/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

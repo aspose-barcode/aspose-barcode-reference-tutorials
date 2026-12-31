@@ -219,6 +219,6 @@ Aspose.Barcode は `PdfGenerator` クラスを提供しています。画像を�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode を使用したバーコード生成 – Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode を使用したバーコード生成 – Code 39 設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

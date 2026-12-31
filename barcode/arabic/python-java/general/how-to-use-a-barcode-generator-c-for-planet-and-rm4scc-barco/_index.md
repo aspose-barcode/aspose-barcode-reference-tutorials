@@ -230,6 +230,6 @@ foreach (var val in values)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [How to set width and generate a Planet barcode in C#](/barcode/ar/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Barcode generator example in C# – set width and height](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/ar/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

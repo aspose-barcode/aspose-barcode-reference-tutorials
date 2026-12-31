@@ -297,6 +297,6 @@ Ahora que sabes **cómo generar código QR
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Cómo generar un código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cómo crear un codetext extendido de dotcode con Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/es/java/barcode-rendering-techniques/)
+- [Cómo generar un código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/es/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cómo crear un codetext extendido de dotcode con Aspose.BarCode para .NET](/barcode/es/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

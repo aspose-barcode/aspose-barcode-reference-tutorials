@@ -217,6 +217,6 @@ barcode.Parameters.Barcode.Pdf417.Columns = desiredColumns;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ الباركود وتوليد PDF417 باستخدام Aspose في C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [كيفية إنشاء باركود PDF417 في C# مع وضع الضغط](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [كيفية إنشاء باركود PDF417 وحفظه كملف PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [كيفية حفظ الباركود وتوليد PDF417 باستخدام Aspose في C#](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [كيفية إنشاء باركود PDF417 في C# مع وضع الضغط](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [كيفية إنشاء باركود PDF417 وحفظه كملف PNG في C#](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

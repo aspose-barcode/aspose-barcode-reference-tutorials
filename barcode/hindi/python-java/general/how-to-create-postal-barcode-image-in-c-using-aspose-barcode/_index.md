@@ -242,6 +242,6 @@ catch (ArgumentException ex)
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को खोजने में मदद करेंगे।
 
-- [C# में Postal Barcode Image बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [C# में Postal Barcode जनरेट करें – Planet Barcode के साथ पूर्ण गाइड](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [C# में Aspose.BarCode के साथ postal barcode कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [C# में Postal Barcode Image बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [C# में Postal Barcode जनरेट करें – Planet Barcode के साथ पूर्ण गाइड](/barcode/hi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C# में Aspose.BarCode के साथ postal barcode कैसे जनरेट करें](/barcode/hi/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

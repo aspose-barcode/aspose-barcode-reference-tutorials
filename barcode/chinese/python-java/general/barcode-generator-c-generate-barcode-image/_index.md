@@ -206,6 +206,6 @@ colsGenerator.Save(colsFile, BarCodeImageFormat.Png);
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [生成条形码图像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [生成条形码图像 – GS1 Coupon UPC-A Databar](/barcode/zh/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/zh/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

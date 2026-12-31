@@ -253,6 +253,6 @@ Silakan bereksperimen dengan parameter tambahan, dan jangan ragu untuk membagika
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat Barcode – Compact PDF417 dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Menghasilkan Barcode PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Cara Membuat Barcode – Compact PDF417 dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Menghasilkan Barcode PDF417 – Compact PDF417 Encoding](/barcode/id/net/compact-pdf417-encoding/)
+- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)

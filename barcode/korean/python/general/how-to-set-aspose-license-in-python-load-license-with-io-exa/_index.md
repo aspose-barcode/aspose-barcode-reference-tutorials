@@ -254,5 +254,5 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose 바코드 라이선스 튜토리얼 – Python에서 라이선스 설정 및 확인](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Python.NET용 Aspose.BarCode 라이선스 적용 방법](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Aspose 바코드 라이선스 튜토리얼 – Python에서 라이선스 설정 및 확인](/barcode/ko/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Python.NET용 Aspose.BarCode 라이선스 적용 방법](/barcode/ko/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

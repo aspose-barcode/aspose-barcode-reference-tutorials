@@ -291,6 +291,6 @@ Ejecutando este programa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear código de barras con altura personalizada – Códigos de barras unidimensionales](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Crear imagen de código de barras C# – Ejemplo GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Crear código de barras con altura personalizada – Códigos de barras unidimensionales](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Crear imagen de código de barras C# – Ejemplo GS1 DataMatrix](/barcode/es/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/es/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

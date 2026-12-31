@@ -232,6 +232,6 @@ Kísérletezzen különböző paraméterekkel, fedezze fel a további metaadatme
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre PDF417 vonalkódot az Aspose segítségével – Teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Vonalkód generálása szövegből az Aspose.BarCode használatával – C# útmutató](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
-- [Hogyan használjuk az Aspose.BarCode-ot DataMatrix kód szöveg létrehozásához .NET-ben](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Hogyan hozzunk létre PDF417 vonalkódot az Aspose segítségével – Teljes lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Vonalkód generálása szövegből az Aspose.BarCode használatával – C# útmutató](/barcode/hu/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
+- [Hogyan használjuk az Aspose.BarCode-ot DataMatrix kód szöveg létrehozásához .NET-ben](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)

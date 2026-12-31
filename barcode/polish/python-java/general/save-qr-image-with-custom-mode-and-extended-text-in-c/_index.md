@@ -230,6 +230,6 @@ Od tego momentu możesz eksplorować:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać kod kreskowy jako obraz – kompletny przewodnik C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Utwórz obraz kodu kreskowego i zapisz w formacie PNG w C# z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak zapisać kod kreskowy jako obraz – kompletny przewodnik C#](/barcode/pl/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Utwórz obraz kodu kreskowego i zapisz w formacie PNG w C# z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – pełny przewodnik](/barcode/pl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

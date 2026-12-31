@@ -274,9 +274,9 @@ Buona programmazione e goditi l'affidabilità che Aspose.BarCode porta alle tue 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come generare un codice a barre DataMatrix con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Generare codice a barre Java - Impostare il testo del codice usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come generare un codice a barre DataMatrix con Aspose.BarCode per .NET](/barcode/it/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Generare codice a barre Java - Impostare il testo del codice usando Aspose.BarCode](/barcode/it/java/text-and-styling/setting-code-text/)
 
 ---
 

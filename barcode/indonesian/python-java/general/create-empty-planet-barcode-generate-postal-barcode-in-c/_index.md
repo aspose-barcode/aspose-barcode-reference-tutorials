@@ -130,6 +130,6 @@ Pemindai pos sering menentukan lebar modul minimum (mis., 0.013 inci). Jika pr
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat barcode planet PNG dengan C# – panduan langkah demi langkah](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Hasilkan Barcode Pos dalam C# – Panduan Lengkap dengan Barcode Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Cara menghasilkan barcode pos dalam C# dengan Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Cara membuat barcode planet PNG dengan C# – panduan langkah demi langkah](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Hasilkan Barcode Pos dalam C# – Panduan Lengkap dengan Barcode Planet](/barcode/id/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Cara menghasilkan barcode pos dalam C# dengan Aspose.BarCode](/barcode/id/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

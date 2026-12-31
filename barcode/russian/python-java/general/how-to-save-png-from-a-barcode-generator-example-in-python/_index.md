@@ -189,6 +189,6 @@ else:
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/ru/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [How to create barcode PNG with a custom aspect ratio in C#](/barcode/ru/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/ru/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

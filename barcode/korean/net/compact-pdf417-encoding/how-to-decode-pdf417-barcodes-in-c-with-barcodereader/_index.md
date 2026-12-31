@@ -217,6 +217,6 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [C#에서 PDF417 읽는 방법 – 단계별 완전 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [C#에서 PDF417 읽는 방법 – 완전 바코드 리더 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [PDF417 바코드 생성 방법 – 완전 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C#에서 PDF417 읽는 방법 – 단계별 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [C#에서 PDF417 읽는 방법 – 완전 바코드 리더 예제](/barcode/ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [PDF417 바코드 생성 방법 – 완전 프로그래밍 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

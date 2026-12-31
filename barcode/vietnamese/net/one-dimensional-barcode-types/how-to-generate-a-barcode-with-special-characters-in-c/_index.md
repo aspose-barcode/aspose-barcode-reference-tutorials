@@ -222,5 +222,5 @@ namespace BarcodeSpecialCharsDemo
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Barcode with Special Characters – Complete Guide to Generating PDF417 Using](/barcode/vi/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [How to Generate PDF417 Barcode Image in C# with Aspose](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

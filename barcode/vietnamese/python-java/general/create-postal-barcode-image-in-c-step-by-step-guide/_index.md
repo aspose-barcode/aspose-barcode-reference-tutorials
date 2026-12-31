@@ -191,6 +191,6 @@ Tiếp theo, hãy khám phá **tùy chỉnh màu sắc mã vạch**, thêm **vă
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/vi/net/one-dimensional-barcode-types/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/vi/java/barcode-configuration/generating-australia-post-barcode/)

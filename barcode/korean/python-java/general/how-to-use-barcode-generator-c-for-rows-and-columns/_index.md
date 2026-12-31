@@ -236,6 +236,6 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Databar Expanded Stacked 바코드의 열 설정 방법 – 완전한 C# 가이드](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar expanded stacked barcode guide – C#에서 생성 및 크기 조정 방법](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C#에서 Barcode Generator 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Databar Expanded Stacked 바코드의 열 설정 방법 – 완전한 C# 가이드](/barcode/ko/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar expanded stacked barcode guide – C#에서 생성 및 크기 조정 방법](/barcode/ko/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C#에서 Barcode Generator 예제 – 열, 행 설정 및 이미지 내보내기](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

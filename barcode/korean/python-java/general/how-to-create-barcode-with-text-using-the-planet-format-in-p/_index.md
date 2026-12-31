@@ -227,6 +227,6 @@ Feel free to adapt the script to your project’s needs and share your results i
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/ko/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Create barcode PNG in Python – step‑by‑step guide](/barcode/ko/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [How to create planet barcode PNG with Python](/barcode/ko/python-java/general/how-to-create-planet-barcode-png-with-python/)

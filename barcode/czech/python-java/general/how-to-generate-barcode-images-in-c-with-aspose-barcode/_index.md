@@ -287,6 +287,6 @@ Dále prozkoumejte další symbologie (Code128, QR, DataMatrix) a experimentujte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak vytvořit obrázek poštovního čárového kódu v C# pomocí Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Jak vygenerovat poštovní čárový kód v C# s vlastními rozměry](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [Jak vygenerovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Jak vytvořit obrázek poštovního čárového kódu v C# pomocí Aspose.BarCode](/barcode/cs/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Jak vygenerovat poštovní čárový kód v C# s vlastními rozměry](/barcode/cs/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Jak vygenerovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/cs/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

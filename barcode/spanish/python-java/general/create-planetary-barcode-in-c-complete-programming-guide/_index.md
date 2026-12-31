@@ -224,6 +224,6 @@ Pruébalo: cambia la cadena de datos, experimenta con diferentes valores de `XDi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear código de barras con altura personalizada – Códigos de barras unidimensionales](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Crear imagen de código de barras C# – Ejemplo de GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Crear código de barras con altura personalizada – Códigos de barras unidimensionales](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/es/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Crear imagen de código de barras C# – Ejemplo de GS1 DataMatrix](/barcode/es/net/gs1-barcode-encoding/gs1-datamatrix-example/)

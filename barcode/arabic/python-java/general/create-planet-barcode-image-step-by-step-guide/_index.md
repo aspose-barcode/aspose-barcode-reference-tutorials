@@ -298,6 +298,6 @@ namespace PlanetBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لتساعدك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/ar/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/ar/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/ar/net/codablock-f-encoding/codablock-f-row-column-configuration/)

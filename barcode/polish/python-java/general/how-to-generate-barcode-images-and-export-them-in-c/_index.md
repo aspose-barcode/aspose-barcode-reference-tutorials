@@ -193,6 +193,6 @@ Miłego kodowania i niech Twoje kody kreskowe skanują się płynnie!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Utwórz obrazy kodów GS1 w C# – Jak szybko generować kod kreskowy w C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [jak generować obraz kodu kreskowego z Aspose.BarCode w C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Jak generować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – przewodnik krok po kroku](/barcode/pl/net/datamatrix-barcode-configuration/)
+- [Utwórz obrazy kodów GS1 w C# – Jak szybko generować kod kreskowy w C#](/barcode/pl/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [jak generować obraz kodu kreskowego z Aspose.BarCode w C#](/barcode/pl/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

@@ -143,6 +143,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [How to create code128 barcode Java and set bar height](/barcode/ru/java/barcode-configuration/setting-bars-height/)
+- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/ru/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/ru/net/aztec-barcode-encoding/)

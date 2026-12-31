@@ -131,6 +131,6 @@ rm4sccFilled.Save("YOUR_DIRECTORY/PostalRM4SCCFilledBars.png", BarCodeImageForma
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε PNG barcode Planet με C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός με Barcode Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Πώς να δημιουργήσετε PNG barcode Planet με C# – οδηγός βήμα‑βήμα](/barcode/el/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός με Barcode Planet](/barcode/el/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με Aspose.BarCode](/barcode/el/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

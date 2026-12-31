@@ -277,6 +277,6 @@ Artık **create barcode python** konusunda sağlam bir temele sahipsiniz.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java ile barkod oluşturma: Tam Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Java’da code128 barkod oluşturma ve çubuk yüksekliğini ayarlama](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [.NET için Aspose.BarCode ile özelleştirilmiş en-boy oranına sahip Aztec barkod kodlaması](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Java ile barkod oluşturma: Tam Barkod Görüntüsü Oluşturma](/barcode/tr/java/barcode-basics/creating-image-exact-barcode/)
+- [Java’da code128 barkod oluşturma ve çubuk yüksekliğini ayarlama](/barcode/tr/java/barcode-configuration/setting-bars-height/)
+- [.NET için Aspose.BarCode ile özelleştirilmiş en-boy oranına sahip Aztec barkod kodlaması](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

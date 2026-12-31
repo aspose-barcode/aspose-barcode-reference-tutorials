@@ -223,5 +223,5 @@ Viel Spaß beim Coden und beim Erstellen scharfer Barcode‑PNGs für jede Anwen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Wie man PDF417‑Barcode erstellt und PNG in C# exportiert](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [Wie man PDF417‑Barcodes in C# mit Aspose.BarCode generiert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Wie man PDF417‑Barcode erstellt und PNG in C# exportiert](/barcode/de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Wie man PDF417‑Barcodes in C# mit Aspose.BarCode generiert](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

@@ -204,6 +204,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकते हैं।
 
-- [प्लैनेट बारकोड इमेज बनाएं – स्टेप‑बाय‑स्टेप गाइड](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [बारकोड जेनरेटर C# – प्लैनेट बारकोड और RM4SCC उदाहरण](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [बारकोड इमेज C# में बारकोड जेनरेटर उदाहरण के साथ बनाएं](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [प्लैनेट बारकोड इमेज बनाएं – स्टेप‑बाय‑स्टेप गाइड](/barcode/hi/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [बारकोड जेनरेटर C# – प्लैनेट बारकोड और RM4SCC उदाहरण](/barcode/hi/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [बारकोड इमेज C# में बारकोड जेनरेटर उदाहरण के साथ बनाएं](/barcode/hi/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

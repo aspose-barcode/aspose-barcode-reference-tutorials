@@ -180,6 +180,6 @@ Dessa tillägg fördjupar din förståelse för streckkodautomation i .NET och f
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Barcode generator C# – generera streckkodsbild](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Skapa Planet-streckkodsbild i C# – Hur man genererar poststreckkod](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader och exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – generera streckkodsbild](/barcode/sv/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Skapa Planet-streckkodsbild i C# – Hur man genererar poststreckkod](/barcode/sv/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader och exportera bild](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

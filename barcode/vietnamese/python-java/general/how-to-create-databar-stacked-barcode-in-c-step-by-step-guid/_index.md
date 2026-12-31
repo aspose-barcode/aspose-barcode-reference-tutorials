@@ -201,6 +201,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã nguồn đầy đủ hoạt động kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh databar PNG với C# và Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Cách đặt cột cho mã vạch Databar Expanded Stacked – hướng dẫn C# đầy đủ](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Mã vạch databar stacked omnidirectional trong C# – Hướng dẫn đầy đủ](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Cách tạo hình ảnh databar PNG với C# và Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Cách đặt cột cho mã vạch Databar Expanded Stacked – hướng dẫn C# đầy đủ](/barcode/vi/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Mã vạch databar stacked omnidirectional trong C# – Hướng dẫn đầy đủ](/barcode/vi/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

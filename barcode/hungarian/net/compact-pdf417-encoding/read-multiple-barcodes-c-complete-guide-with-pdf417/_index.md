@@ -252,9 +252,9 @@ A: A könyvtár akár **200 MP** (kb. 20 000 × 20 000 pixel) képek
 A: Egyetlen licencfájl használható több szerveren, amennyiben a párhuzamos példányok száma nem haladja meg a megvásárolt ülőhelyek számát.
 
 ## Kapcsolódó cikkek
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/hu/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/hu/net/datamatrix-barcode-reading/)
 
 ---
 

@@ -213,6 +213,6 @@ Next, explore related topics such as **how to adjust width**, **adding human‑r
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [How to Change Barcode Height in C# – Complete Guide](/barcode/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [How to create rm4scc barcode and control its height in C#](/barcode/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

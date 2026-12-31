@@ -186,6 +186,6 @@ Farklı sütun/satır ayarları, renkler veya hatta diğer barkod formatlarıyla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barcode Nasıl Oluşturulur – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 Barcode Nasıl Oluşturulur – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [ITF-14 için Barcode Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET Kullanarak](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Barcode Nasıl Oluşturulur – Compact PDF417 with Aspose.BarCode](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 Barcode Nasıl Oluşturulur – Compact PDF417 Encoding](/barcode/tr/net/compact-pdf417-encoding/)
+- [ITF-14 için Barcode Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET Kullanarak](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

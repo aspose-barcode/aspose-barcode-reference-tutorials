@@ -248,6 +248,6 @@ class Program
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak vytvořit rozšířený kód textu pro dotcode s Aspose.BarCode pro .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Vytvořit obrázek čárového kódu c# – Konfigurace řádků a sloupců Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak vytvořit rozšířený kód textu pro dotcode s Aspose.BarCode pro .NET](/barcode/cs/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Vytvořit obrázek čárového kódu c# – Konfigurace řádků a sloupců Codablock F](/barcode/cs/net/codablock-f-encoding/codablock-f-row-column-configuration/)

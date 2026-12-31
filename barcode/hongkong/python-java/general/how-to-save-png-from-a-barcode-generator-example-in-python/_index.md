@@ -185,6 +185,6 @@ else:
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Barcode Generator C# 儲存條碼影像 – 步驟指南](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [如何在 C# 中使用自訂長寬比建立條碼 PNG](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [如何在 C# 中產生條碼、設定自訂大小並儲存影像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [如何使用 Barcode Generator C# 儲存條碼影像 – 步驟指南](/barcode/zh-hant/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [如何在 C# 中使用自訂長寬比建立條碼 PNG](/barcode/zh-hant/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [如何在 C# 中產生條碼、設定自訂大小並儲存影像](/barcode/zh-hant/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

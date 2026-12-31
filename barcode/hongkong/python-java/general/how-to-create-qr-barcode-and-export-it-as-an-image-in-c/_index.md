@@ -198,6 +198,6 @@ using (MemoryStream ms = new MemoryStream())
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何使用 Aspose.Barcode 在 Python 中產生 QR 代碼圖像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [如何使用 Aspose.BarCode 函式庫在 Java 中產生 QR 代碼](/barcode/english/java/barcode-rendering-techniques/)
-- [如何在 C# 中建立 PDF417 條碼圖像 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [如何使用 Aspose.Barcode 在 Python 中產生 QR 代碼圖像 – 完整指南](/barcode/zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [如何使用 Aspose.BarCode 函式庫在 Java 中產生 QR 代碼](/barcode/zh-hant/java/barcode-rendering-techniques/)
+- [如何在 C# 中建立 PDF417 條碼圖像 – 完整指南](/barcode/zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

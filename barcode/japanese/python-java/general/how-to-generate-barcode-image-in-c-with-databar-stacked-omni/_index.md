@@ -193,6 +193,6 @@ Saved barcode with aspect ratio 30 to: C:\YourPath\Barcodes\DatabarAspectRatio30
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [databar expanded stacked barcode ガイド – C# での生成とサイズ設定方法](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [databar expanded stacked barcode ガイド – C# での生成とサイズ設定方法](/barcode/ja/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/ja/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

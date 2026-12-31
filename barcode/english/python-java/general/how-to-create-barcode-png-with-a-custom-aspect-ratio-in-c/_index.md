@@ -169,6 +169,6 @@ Next, you might explore **how to set aspect ratio** for other barcode types (e.g
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [How to create databar PNG images with C# and Aspose.Barcode](/barcode/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

@@ -209,9 +209,9 @@ A: X‑dimension と列設定を確認し、十分なコントラストを確保
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [DataMatrix C40 を使用した PNG の保存方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [ITF-14 バーコードカスタマイズのためのボーダー設定方法](/barcode/english/net/itf-14-barcode-customization/)
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [DataMatrix C40 を使用した PNG の保存方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [ITF-14 バーコードカスタマイズのためのボーダー設定方法](/barcode/ja/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

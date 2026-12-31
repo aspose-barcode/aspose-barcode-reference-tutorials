@@ -274,9 +274,9 @@ Chúc bạn lập trình vui vẻ, và tận hưởng độ tin cậy mà Aspose
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch – PDF417 nén với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách tạo mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Tạo mã vạch Java - Đặt Code Text bằng Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Cách tạo mã vạch – PDF417 nén với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách tạo mã vạch DataMatrix với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Tạo mã vạch Java - Đặt Code Text bằng Aspose.BarCode](/barcode/vi/java/text-and-styling/setting-code-text/)
 
 ---
 

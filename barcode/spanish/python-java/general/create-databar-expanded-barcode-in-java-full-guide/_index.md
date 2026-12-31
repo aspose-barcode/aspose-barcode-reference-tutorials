@@ -164,6 +164,6 @@ Siéntete libre de experimentar con otros diseños, colores o formatos de salida
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar código de barras java: Crear una imagen de código de barras exacta](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Guía de código de barras databar expanded stacked – cómo generar y dimensionar en C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Cómo crear código de barras Databar omnidireccional en C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Cómo generar código de barras java: Crear una imagen de código de barras exacta](/barcode/es/java/barcode-basics/creating-image-exact-barcode/)
+- [Guía de código de barras databar expanded stacked – cómo generar y dimensionar en C#](/barcode/es/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Cómo crear código de barras Databar omnidireccional en C#](/barcode/es/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

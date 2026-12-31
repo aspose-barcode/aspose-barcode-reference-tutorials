@@ -208,6 +208,6 @@ Console.WriteLine($"Combined Text: {combinedText}");
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนต่อขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการดำเนินการทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีอ่านบาร์โค้ด macro PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [วิธีถอดรหัสบาร์โค้ด PDF417 ใน C# และอ่านภาพบาร์โค้ด C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [สร้างภาพบาร์โค้ด PDF417 ด้วย Aspose.BarCode ใน C# – คู่มือขั้นตอนต่อขั้นตอน](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [วิธีอ่านบาร์โค้ด macro PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [วิธีถอดรหัสบาร์โค้ด PDF417 ใน C# และอ่านภาพบาร์โค้ด C#](/barcode/th/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [สร้างภาพบาร์โค้ด PDF417 ด้วย Aspose.BarCode ใน C# – คู่มือขั้นตอนต่อขั้นตอน](/barcode/th/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

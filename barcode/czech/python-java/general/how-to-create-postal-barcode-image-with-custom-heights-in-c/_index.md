@@ -209,6 +209,6 @@ Dále můžete zkoumat související témata, jako je **generování QR kódů p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit obrázek poštovního čárového kódu v C# – krok za krokem](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Vytvořit obrázky poštovních čárových kódů – snadno změnit výšku čárového kódu](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [Jak vygenerovat poštovní čárový kód v C# s vlastními rozměry](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Vytvořit obrázek poštovního čárového kódu v C# – krok za krokem](/barcode/cs/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Vytvořit obrázky poštovních čárových kódů – snadno změnit výšku čárového kódu](/barcode/cs/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [Jak vygenerovat poštovní čárový kód v C# s vlastními rozměry](/barcode/cs/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

@@ -242,6 +242,6 @@ class PostalBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود كوكب مع أشرطة مملوءة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [كيفية إنشاء باركود RM4SCC وتوليد باركود كوكب في C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [توليد باركود بريدي في C# – دليل كامل مع باركود كوكب](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [كيفية إنشاء باركود كوكب مع أشرطة مملوءة وفارغة](/barcode/ar/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [كيفية إنشاء باركود RM4SCC وتوليد باركود كوكب في C#](/barcode/ar/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [توليد باركود بريدي في C# – دليل كامل مع باركود كوكب](/barcode/ar/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

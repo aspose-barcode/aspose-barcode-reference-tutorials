@@ -188,6 +188,6 @@ Viel Spaß beim Coden und mögen Ihre Scans stets punktgenau sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417‑Barcodes generiert – Kompakte PDF417‑Kodierung](/barcode/english/net/compact-pdf417-encoding/)
-- [Wie man Barcode erstellt – Kompakte PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man DataMatrix‑Barcodes (ECC 200) generiert mit Aspose.BarCode für .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Wie man PDF417‑Barcodes generiert – Kompakte PDF417‑Kodierung](/barcode/de/net/compact-pdf417-encoding/)
+- [Wie man Barcode erstellt – Kompakte PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man DataMatrix‑Barcodes (ECC 200) generiert mit Aspose.BarCode für .NET](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

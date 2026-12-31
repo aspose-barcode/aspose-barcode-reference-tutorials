@@ -209,4 +209,4 @@ PNG ファイルを開き、任意のバーコードスキャナアプリでバ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Barcode を使用して Python で QR コード画像を生成する方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.Barcode を使用して Python で QR コード画像を生成する方法 – 完全ガイド](/barcode/ja/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

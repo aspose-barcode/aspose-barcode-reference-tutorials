@@ -143,6 +143,6 @@ Mở các tệp PNG đã tạo trong bất kỳ trình xem ảnh nào. Bạn s�
 
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, có hướng dẫn từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và điều chỉnh chiều cao mã vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Tạo mã One-Dimensional Databar GS1 Encoding với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Tạo mã Databar Aspose.BarCode bằng .NET API – Cấu hình hàng & cột](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Cách tạo và điều chỉnh chiều cao mã vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Tạo mã One-Dimensional Databar GS1 Encoding với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Tạo mã Databar Aspose.BarCode bằng .NET API – Cấu hình hàng & cột](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

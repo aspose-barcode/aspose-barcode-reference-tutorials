@@ -175,6 +175,6 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 
 以下教程涵盖与本指南技术密切相关的主题，均基于本教程演示的技巧。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中创建条形码图像并调整其宽高比](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [如何在 C# 中生成自定义尺寸的条形码并保存图像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [如何使用 C# 条码生成器创建 DataBar 条码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [如何在 C# 中创建条形码图像并调整其宽高比](/barcode/zh/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [如何在 C# 中生成自定义尺寸的条形码并保存图像](/barcode/zh/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [如何使用 C# 条码生成器创建 DataBar 条码](/barcode/zh/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

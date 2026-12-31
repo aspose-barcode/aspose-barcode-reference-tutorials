@@ -246,6 +246,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/zh/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/zh/net/codablock-f-encoding/codablock-f-row-column-configuration/)

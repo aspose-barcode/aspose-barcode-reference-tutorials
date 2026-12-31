@@ -192,6 +192,6 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Πώς να δημιουργήσετε Aztec barcode με το Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/)
-- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Πώς να δημιουργήσετε Aztec barcode με το Aspose.BarCode για .NET](/barcode/el/net/aztec-barcode-encoding/)
+- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με το Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

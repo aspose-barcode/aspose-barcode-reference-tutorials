@@ -195,6 +195,6 @@ Każdy z tych tematów naturalnie rozszerza wiedzę zdobytą podczas nauki **gen
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Kodowanie bajtów Aztec przy użyciu barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Jak wygenerować kod kreskowy – Konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Kodowanie bajtów Aztec przy użyciu barcode generator .net](/barcode/pl/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Jak wygenerować kod kreskowy – Konfiguracja Code 39 z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

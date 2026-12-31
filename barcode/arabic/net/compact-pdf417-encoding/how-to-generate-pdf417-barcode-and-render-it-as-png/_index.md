@@ -168,6 +168,6 @@ static void Main(string[] args)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء شيفرة PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [كيفية إنشاء شيفرة micro PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [كيفية ضبط مستوى الخطأ في شيفرة PDF417 – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [كيفية إنشاء شيفرة PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [كيفية إنشاء شيفرة micro PDF417 في C# – دليل خطوة بخطوة](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [كيفية ضبط مستوى الخطأ في شيفرة PDF417 – دليل كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

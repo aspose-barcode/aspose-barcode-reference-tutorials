@@ -209,6 +209,6 @@ namespace BarcodeDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Создать изображение штрих‑кода C# – пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Создать изображение DotCode‑штрих‑кода – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Создать изображение штрих‑кода C# – пример GS1 DataMatrix](/barcode/ru/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Создать изображение DotCode‑штрих‑кода – строки и столбцы (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

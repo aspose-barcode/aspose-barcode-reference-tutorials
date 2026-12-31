@@ -224,6 +224,6 @@ dotnet run
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать PNG штрихкода в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Как создать PNG штрихкода с пользовательским соотношением сторон в C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Как использовать генератор штрихкода C# для создания штрихкода Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Как создать PNG штрихкода в C# – пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Как создать PNG штрихкода с пользовательским соотношением сторон в C#](/barcode/ru/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Как использовать генератор штрихкода C# для создания штрихкода Planet](/barcode/ru/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

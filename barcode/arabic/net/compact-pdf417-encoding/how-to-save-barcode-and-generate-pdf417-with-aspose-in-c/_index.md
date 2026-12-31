@@ -182,6 +182,6 @@ Aspose.BarCode يوفّر العديد من المعاملات الخاصة بـ
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [كيفية إنشاء باركود في C# باستخدام Aspose.BarCode وإضافة بيانات ميتا](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
+- [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [كيفية إنشاء باركود في C# باستخدام Aspose.BarCode وإضافة بيانات ميتا](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)

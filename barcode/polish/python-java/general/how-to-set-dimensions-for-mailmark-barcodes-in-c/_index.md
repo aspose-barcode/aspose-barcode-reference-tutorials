@@ -172,6 +172,6 @@ Od tego momentu możesz eksperymentować z różnymi wartościami wymiarów, int
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak ustawić obramowanie dla kodu ITF-14 – dostosowanie](/barcode/english/net/itf-14-barcode-customization/)
-- [Jak skonfigurować kody Patch Code przy użyciu Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
-- [Jak generować kody DataMatrix przy użyciu Aspose.BarCode for .NET – przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Jak ustawić obramowanie dla kodu ITF-14 – dostosowanie](/barcode/pl/net/itf-14-barcode-customization/)
+- [Jak skonfigurować kody Patch Code przy użyciu Aspose.BarCode for .NET](/barcode/pl/net/patch-code-configuration/)
+- [Jak generować kody DataMatrix przy użyciu Aspose.BarCode for .NET – przewodnik krok po kroku](/barcode/pl/net/datamatrix-barcode-configuration/)

@@ -176,6 +176,6 @@ namespace Pdf417Demo
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 C# 中儲存條碼 – 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [調整條碼大小 – C# 產生 PDF417 條碼指南](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [在 C# 中產生 PDF417 條碼 – 完整程式設計指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [如何在 C# 中儲存條碼 – 產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [調整條碼大小 – C# 產生 PDF417 條碼指南](/barcode/zh-hant/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [在 C# 中產生 PDF417 條碼 – 完整程式設計指南](/barcode/zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

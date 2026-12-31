@@ -218,6 +218,6 @@ Compile com `dotnet build` e execute com `dotnet run`. O console imprime os dado
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como gerar código de barras PDF417 – Codificação Compacta PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Como ler códigos de barras PDF417 com caracteres turcos em Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Como usar Aspose para código de barras PDF417 (Chinês) em Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Como gerar código de barras PDF417 – Codificação Compacta PDF417](/barcode/pt/net/compact-pdf417-encoding/)
+- [Como ler códigos de barras PDF417 com caracteres turcos em Java](/barcode/pt/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Como usar Aspose para código de barras PDF417 (Chinês) em Java](/barcode/pt/java/multilingual-support/recognizing-pdf417-chinese-characters/)

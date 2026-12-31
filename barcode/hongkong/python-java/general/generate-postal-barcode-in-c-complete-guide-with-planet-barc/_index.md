@@ -235,6 +235,6 @@ namespace PostalBarcodeDemo
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何產生 Java 條碼 – 使用 Aspose 的澳洲郵政條碼](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [產生條碼影像 – Code 93 使用 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [如何產生條碼 – Code 39 設定使用 Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [如何產生 Java 條碼 – 使用 Aspose 的澳洲郵政條碼](/barcode/zh-hant/java/barcode-configuration/generating-australia-post-barcode/)
+- [產生條碼影像 – Code 93 使用 Aspose.BarCode](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [如何產生條碼 – Code 39 設定使用 Aspose.BarCode](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

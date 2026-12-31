@@ -188,6 +188,6 @@ Veel plezier met coderen, en moge je scans altijd snel zijn!
 
 ## Wat moet je hierna leren?
 
-- [Hoe barcode‑hoogte te genereren en aan te passen voor één-dimensionale Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Genereer één-dimensionale Databar 2D‑barcodes met Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hoe barcode‑hoogte te genereren en aan te passen voor één-dimensionale Databar met Aspose.BarCode voor .NET](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Genereer één-dimensionale Databar 2D‑barcodes met Aspose.BarCode .NET API](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/nl/net/datamatrix-barcode-configuration/)

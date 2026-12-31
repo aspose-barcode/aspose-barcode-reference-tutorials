@@ -238,6 +238,6 @@ För nästa steg, utforska andra post‑symbologier som **POSTNET** eller **Inte
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa tom planet-streckkod, generera postal streckkod i C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Hur man ställer in bredd och genererar en Planet-streckkod i C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generera postal streckkod i C# – Komplett guide med Planet-streckkod](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Skapa tom planet-streckkod, generera postal streckkod i C#](/barcode/sv/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Hur man ställer in bredd och genererar en Planet-streckkod i C#](/barcode/sv/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generera postal streckkod i C# – Komplett guide med Planet-streckkod](/barcode/sv/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

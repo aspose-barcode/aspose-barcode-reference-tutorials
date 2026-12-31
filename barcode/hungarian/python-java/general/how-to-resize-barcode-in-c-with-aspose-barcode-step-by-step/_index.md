@@ -243,6 +243,6 @@ Boldog kódolást, és élvezd a programozott vonalkódgenerálás rugalmasság�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar számára az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar számára az Aspose.BarCode for .NET használatával](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – lépésről‑lépésre útmutató](/barcode/hu/net/datamatrix-barcode-configuration/)

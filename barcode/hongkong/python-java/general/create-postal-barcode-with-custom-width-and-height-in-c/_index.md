@@ -191,6 +191,6 @@ Both postal barcodes have been saved.
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [在 C# 中建立郵政條碼圖像 – 完整逐步指南](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [在 C# 中建立郵政條碼 – 完整產生器範例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [在 C# 中建立郵政條碼圖像 – 完整逐步指南](/barcode/zh-hant/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [在 C# 中建立郵政條碼 – 完整產生器範例](/barcode/zh-hant/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/zh-hant/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

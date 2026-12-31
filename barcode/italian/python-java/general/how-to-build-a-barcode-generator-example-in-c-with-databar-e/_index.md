@@ -217,6 +217,6 @@ Sentiti libero di sperimentare con diverse stringhe di dati, formati immagine e 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/it/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode generator example in C# – set width and height](/barcode/it/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

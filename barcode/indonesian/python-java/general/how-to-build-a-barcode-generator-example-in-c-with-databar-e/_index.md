@@ -216,6 +216,6 @@ Jangan ragu bereksperimen dengan string data yang berbeda, format gambar, dan ko
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Contoh Generator Barcode di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Hasilkan barcode Databar Aspose.BarCode menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Contoh generator barcode di C# – atur lebar dan tinggi](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Contoh Generator Barcode di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/id/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Hasilkan barcode Databar Aspose.BarCode menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Contoh generator barcode di C# – atur lebar dan tinggi](/barcode/id/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

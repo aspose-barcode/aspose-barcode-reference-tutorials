@@ -265,6 +265,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417-barcode te genereren in C# – volledige gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
-- [Hoe micro PDF417-barcode te maken en PNG te genereren in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-- [Hoe macro PDF417-barcode te maken in C# met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hoe PDF417-barcode te genereren in C# – volledige gids](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
+- [Hoe micro PDF417-barcode te maken en PNG te genereren in C#](/barcode/nl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Hoe macro PDF417-barcode te maken in C# met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

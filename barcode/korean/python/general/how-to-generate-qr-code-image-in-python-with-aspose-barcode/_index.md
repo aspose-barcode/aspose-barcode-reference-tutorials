@@ -295,6 +295,6 @@ Now that you know **how to generate QR code
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java에서 Aspose.BarCode으로 바코드 이미지 생성 방법](/barcode/english/java/barcode-rendering-techniques/)
-- [Aspose.BarCode for .NET에서 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [.NET용 Aspose.BarCode으로 dotcode 확장 코드텍스트 구성 방법](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Java에서 Aspose.BarCode으로 바코드 이미지 생성 방법](/barcode/ko/java/barcode-rendering-techniques/)
+- [Aspose.BarCode for .NET에서 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [.NET용 Aspose.BarCode으로 dotcode 확장 코드텍스트 구성 방법](/barcode/ko/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

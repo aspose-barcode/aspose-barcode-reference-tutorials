@@ -141,6 +141,6 @@ X 维度控制最小条形元素的大小。以像素设置可精确控制最终
 
 以下教程涵盖与本指南技术密切相关的主题，进一步扩展您对 API 功能的掌握，并提供可直接在项目中使用的完整代码示例和逐步说明。
 
-- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [使用 Aspose.BarCode 创建一维 Databar GS1 编码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [使用 .NET API 生成 Aspose.BarCode Databar 条码 – 行列配置](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [使用 Aspose.BarCode 创建一维 Databar GS1 编码](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [使用 .NET API 生成 Aspose.BarCode Databar 条码 – 行列配置](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

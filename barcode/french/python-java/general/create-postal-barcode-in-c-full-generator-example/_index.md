@@ -263,6 +263,6 @@ Vous
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une image de code‑barres C# – Exemple GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Comment créer un texte de code étendu dotcode avec Aspose.BarCode pour .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Comment créer un code‑barres Aztec avec correction d’erreur en .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Créer une image de code‑barres C# – Exemple GS1 DataMatrix](/barcode/fr/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Comment créer un texte de code étendu dotcode avec Aspose.BarCode pour .NET](/barcode/fr/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Comment créer un code‑barres Aztec avec correction d’erreur en .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-error-level-example/)

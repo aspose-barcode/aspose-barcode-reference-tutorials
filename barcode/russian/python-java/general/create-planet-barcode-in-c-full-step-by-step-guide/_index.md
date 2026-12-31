@@ -266,6 +266,6 @@ catch (Exception ex)
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/ru/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/ru/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to create code128 barcode Java and set bar height](/barcode/ru/java/barcode-configuration/setting-bars-height/)

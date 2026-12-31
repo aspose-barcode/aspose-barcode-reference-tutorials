@@ -223,6 +223,6 @@ Sonraki adımda, **PDF belgelerine barkod gömme**, **özel renklerle QR kod olu
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/tr/net/compact-pdf417-encoding/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/tr/net/one-dimensional-barcode-types/)

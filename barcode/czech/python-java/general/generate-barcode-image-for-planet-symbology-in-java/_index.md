@@ -192,6 +192,6 @@ Nyní víte, jak **vytvořit obrázek čárového kódu** pro Planet symbologii 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [How to create planet barcode with filled and empty bars](/barcode/cs/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [create planet barcode image – Step‑by‑Step Guide](/barcode/cs/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/cs/java/barcode-basics/creating-image-exact-barcode/)

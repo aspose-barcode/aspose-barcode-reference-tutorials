@@ -215,6 +215,6 @@ Fühlen Sie sich frei, mit verschiedenen Datenstrings, Bildformaten und Layout�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barcode-Generator-Beispiel in C# – Spalten, Zeilen festlegen & Bild exportieren](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Aspose.BarCode Databar‑Barcode mit .NET‑API erzeugen – Zeilen‑ & Spalten‑Konfiguration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Barcode‑Generator‑Beispiel in C# – Breite und Höhe festlegen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode-Generator-Beispiel in C# – Spalten, Zeilen festlegen & Bild exportieren](/barcode/de/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Aspose.BarCode Databar‑Barcode mit .NET‑API erzeugen – Zeilen‑ & Spalten‑Konfiguration](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode‑Generator‑Beispiel in C# – Breite und Höhe festlegen](/barcode/de/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

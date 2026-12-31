@@ -156,6 +156,6 @@ namespace BarcodeDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose を使用した Java でのバーコード寸法カスタマイズ方法](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Aspose.BarCode を使用した Java でのカスタムバーコードサイズ設定方法](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Java でのバーコード余白設定 – Aspose を使用したバーコード画像間隔の調整](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Aspose を使用した Java でのバーコード寸法カスタマイズ方法](/barcode/ja/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Aspose.BarCode を使用した Java でのカスタムバーコードサイズ設定方法](/barcode/ja/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Java でのバーコード余白設定 – Aspose を使用したバーコード画像間隔の調整](/barcode/ja/java/image-manipulation/setting-margins-barcode-image/)

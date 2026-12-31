@@ -202,6 +202,6 @@ Ayarlarla deney yapın, çıktıyı gerçek tarayıcılarda test edin ve kodu ke
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta barcode PNG oluşturma – GS1 Micro PDF417 tam rehberi](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [C#'ta micro pdf417 barkodu oluşturma – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [C#'ta Macro PDF417 seçenekleriyle PDF417 barkod görüntüsü oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C#'ta barcode PNG oluşturma – GS1 Micro PDF417 tam rehberi](/barcode/tr/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [C#'ta micro pdf417 barkodu oluşturma – adım adım rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [C#'ta Macro PDF417 seçenekleriyle PDF417 barkod görüntüsü oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

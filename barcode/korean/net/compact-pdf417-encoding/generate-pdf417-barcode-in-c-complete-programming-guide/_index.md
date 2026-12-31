@@ -253,6 +253,6 @@ C#에서 **PDF417 바코드 생성**에 필요한 모든 내용을 다루었습�
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 관련 주제를 다룹니다. 각 자료는 단계별 설명과 완전한 코드 예제를 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [바코드 만들기 – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 바코드 생성 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Java에서 Aspose.BarCode로 바코드 이미지 생성](/barcode/english/java/barcode-rendering-techniques/)
+- [바코드 만들기 – Compact PDF417 with Aspose.BarCode](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 바코드 생성 – Compact PDF417 Encoding](/barcode/ko/net/compact-pdf417-encoding/)
+- [Java에서 Aspose.BarCode로 바코드 이미지 생성](/barcode/ko/java/barcode-rendering-techniques/)

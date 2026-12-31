@@ -198,5 +198,5 @@ Membuka `ExtPDF417Meta.png` menampilkan barcode Macro PDF417 yang jelas dan siap
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Cara membaca barcode dari gambar menggunakan C# dengan Aspose.BarCode – panduan langkah demi langkah](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Cara membaca barcode dari gambar menggunakan C# dengan Aspose.BarCode – panduan langkah demi langkah](/barcode/id/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

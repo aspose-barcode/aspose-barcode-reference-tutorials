@@ -233,6 +233,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [如何產生與調整單維 DataBar 條碼高度（使用 Aspose.BarCode for .NET）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [使用 Aspose.BarCode .NET API 產生單維 DataBar 2D 條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [使用 .NET API 產生 Aspose.BarCode DataBar 條碼 – 列與欄設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [如何產生與調整單維 DataBar 條碼高度（使用 Aspose.BarCode for .NET）](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [使用 Aspose.BarCode .NET API 產生單維 DataBar 2D 條碼](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [使用 .NET API 產生 Aspose.BarCode DataBar 條碼 – 列與欄設定](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

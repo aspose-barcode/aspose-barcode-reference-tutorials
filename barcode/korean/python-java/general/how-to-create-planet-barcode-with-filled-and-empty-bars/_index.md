@@ -229,6 +229,6 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공합니다.
 
-- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Create planet barcode in C# – complete programming guide](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/ko/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Create planet barcode in C# – complete programming guide](/barcode/ko/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/ko/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

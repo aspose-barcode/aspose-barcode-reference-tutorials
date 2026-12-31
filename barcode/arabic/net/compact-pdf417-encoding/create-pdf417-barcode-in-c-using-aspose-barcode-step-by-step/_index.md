@@ -225,6 +225,6 @@ namespace Pdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء شيفرة pdf417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [كيفية إنشاء شيفرة PDF417 في C# مع وضع مدمج](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [كيفية إنشاء شيفرة macro PDF417 في C# باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [كيفية إنشاء شيفرة pdf417 في C# – دليل خطوة بخطوة](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [كيفية إنشاء شيفرة PDF417 في C# مع وضع مدمج](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [كيفية إنشاء شيفرة macro PDF417 في C# باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

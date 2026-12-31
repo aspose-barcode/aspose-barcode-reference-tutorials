@@ -186,6 +186,6 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每个资源都提供完整可运行的代码示例，并配有逐步解释，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [C# 条码生成器示例 – 设置列、行并导出图像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [创建条码图像 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [条码生成器示例 – 在 C# 中构建 DataBar 图像](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [C# 条码生成器示例 – 设置列、行并导出图像](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [创建条码图像 C# – GS1 DataMatrix 示例](/barcode/zh/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [条码生成器示例 – 在 C# 中构建 DataBar 图像](/barcode/zh/python-java/general/barcode-generator-example-build-databar-image-in-c/)

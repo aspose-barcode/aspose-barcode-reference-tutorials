@@ -238,6 +238,6 @@ Siap untuk langkah selanjutnya? Coba ganti format gambar ke SVG, bereksperimen d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Mengenali Barcode PDF417 dengan Karakter Cina dalam Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Mengenali Barcode PDF417 dengan Karakter Turki dalam Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Mengenali Barcode PDF417 dengan Karakter Cina dalam Java](/barcode/id/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Mengenali Barcode PDF417 dengan Karakter Turki dalam Java](/barcode/id/java/multilingual-support/recognizing-pdf417-turkish-characters/)

@@ -222,6 +222,6 @@ Voel je vrij om te experimenteren met staafdikte, kleuren en afbeeldingsresoluti
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/nl/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/nl/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

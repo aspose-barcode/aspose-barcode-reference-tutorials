@@ -227,6 +227,6 @@ namespace BarcodeDemo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 작동 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [DataMatrix C40를 사용해 PNG 저장 방법 (Aspose.BarCode)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Aspose.BarCode for .NET을 사용해 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
+- [DataMatrix C40를 사용해 PNG 저장 방법 (Aspose.BarCode)](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Aspose.BarCode for .NET을 사용해 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/ko/net/one-dimensional-barcode-types/)

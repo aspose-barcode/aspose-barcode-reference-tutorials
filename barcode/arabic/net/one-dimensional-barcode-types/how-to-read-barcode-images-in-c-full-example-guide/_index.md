@@ -252,6 +252,6 @@ Terminator:END
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [قراءة الباركود من صورة C# – دليل كامل مع Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [كيفية إنشاء باركود macro PDF417 في C# باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [قراءة الباركود من صورة C# – دليل كامل مع Macro PDF417](/barcode/ar/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [كيفية إنشاء باركود macro PDF417 في C# باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)

@@ -194,6 +194,6 @@ namespace StackedDataBarDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία stacked databar barcode σε C# – βήμα‑βήμα οδηγός](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [stacked omnidirectional databar barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Πώς να δημιουργήσετε εικόνες databar PNG με C# και Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Δημιουργία stacked databar barcode σε C# – βήμα‑βήμα οδηγός](/barcode/el/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [stacked omnidirectional databar barcode σε C# – Πλήρης Οδηγός](/barcode/el/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Πώς να δημιουργήσετε εικόνες databar PNG με C# και Aspose.BarCode](/barcode/el/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

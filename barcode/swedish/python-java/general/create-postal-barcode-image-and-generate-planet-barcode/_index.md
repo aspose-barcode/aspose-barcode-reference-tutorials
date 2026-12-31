@@ -166,6 +166,6 @@ Kopiera koden nedan till ett nytt C#‑konsolprojekt. Den kompileras med .NET 
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar poststreckkodbild med anpassade höjder i C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [Hur man skapar RM4SCC‑streckkod och genererar planet‑streckkod i C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Skapa poststreckkodbild i C# – steg‑för‑steg‑guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Hur man skapar poststreckkodbild med anpassade höjder i C#](/barcode/sv/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [Hur man skapar RM4SCC‑streckkod och genererar planet‑streckkod i C#](/barcode/sv/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Skapa poststreckkodbild i C# – steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

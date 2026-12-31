@@ -225,6 +225,6 @@ Selamat coding, dan nikmati fleksibilitas menghasilkan PNG barcode PDF417 berkua
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat barcode PDF417 di C# dan menyimpannya sebagai PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
-- [Cara menghasilkan barcode PDF417 di C# – panduan langkah‑demi‑langkah](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cara membuat barcode micro pdf417 di C# dan menyimpannya sebagai PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Cara membuat barcode PDF417 di C# dan menyimpannya sebagai PNG](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Cara menghasilkan barcode PDF417 di C# – panduan langkah‑demi‑langkah](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cara membuat barcode micro pdf417 di C# dan menyimpannya sebagai PNG](/barcode/id/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)

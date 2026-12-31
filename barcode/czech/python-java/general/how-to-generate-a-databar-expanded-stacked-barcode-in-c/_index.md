@@ -297,6 +297,6 @@ namespace DatabarExpandedStackedDemo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit sloupce pro Databar Expanded Stacked čárový kód – kompletní C# návod](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Jak vytvořit příklad generátoru čárových kódů v C# s DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
-- [databar expanded stacked čárový kód – jak jej vygenerovat a nastavit velikost v C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Jak nastavit sloupce pro Databar Expanded Stacked čárový kód – kompletní C# návod](/barcode/cs/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Jak vytvořit příklad generátoru čárových kódů v C# s DataBar Expanded Stacked](/barcode/cs/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
+- [databar expanded stacked čárový kód – jak jej vygenerovat a nastavit velikost v C#](/barcode/cs/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)

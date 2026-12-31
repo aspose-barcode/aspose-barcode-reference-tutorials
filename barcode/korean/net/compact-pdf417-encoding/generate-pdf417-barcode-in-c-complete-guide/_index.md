@@ -193,9 +193,9 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 ## 다음에 배울 내용은?
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](./barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Java에서 Aspose.BarCode로 바코드 이미지 생성 방법](./barcode/english/java/barcode-rendering-techniques/)
-- [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](./barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Java에서 Aspose.BarCode로 바코드 이미지 생성 방법](/barcode/ko/java/barcode-rendering-techniques/)
+- [Java 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/ko/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## 자주 묻는 질문
 

@@ -131,6 +131,6 @@ Poštovní skenery často uvádějí minimální šířku modulu (např. 0.013�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit planet barcode PNG v C# – krok za krokem průvodce](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Generování poštovního čárového kódu v C# – kompletní průvodce s Planet barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Jak generovat poštovní čárový kód v C# s Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Jak vytvořit planet barcode PNG v C# – krok za krokem průvodce](/barcode/cs/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Generování poštovního čárového kódu v C# – kompletní průvodce s Planet barcode](/barcode/cs/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Jak generovat poštovní čárový kód v C# s Aspose.BarCode](/barcode/cs/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

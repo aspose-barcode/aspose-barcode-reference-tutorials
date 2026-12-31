@@ -249,6 +249,6 @@ print(f"Barcode saved to {output_file}")
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中使用的其他實作方式。
 
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Create barcode aspose .net - Configuring DataMatrix Code Text](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Create barcode aspose .net - Configuring DataMatrix Code Text](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

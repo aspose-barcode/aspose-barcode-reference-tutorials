@@ -197,6 +197,6 @@ Känn dig fri att experimentera med parametrarna och dela dina resultat i kommen
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera streckkod C# med Macro PDF417 – fullständigt exempel](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
-- [Hur man genererar PDF417-streckkod – komplett programmeringsguide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [Hur man genererar PDF417-streckkod i C# med anpassade dimensioner](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Generera streckkod C# med Macro PDF417 – fullständigt exempel](/barcode/sv/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
+- [Hur man genererar PDF417-streckkod – komplett programmeringsguide](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Hur man genererar PDF417-streckkod i C# med anpassade dimensioner](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

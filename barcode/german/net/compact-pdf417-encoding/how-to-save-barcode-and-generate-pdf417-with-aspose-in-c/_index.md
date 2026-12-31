@@ -183,6 +183,6 @@ In diesem Tutorial haben Sie **how to save barcode** mit Aspose.BarCode, **how t
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417 Barcode mit Aspose generiert – Vollständige Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Wie man PDF417 Barcode‑Bild in C# mit Aspose generiert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Wie man Barcode in C# mit Aspose.BarCode generiert und Metadaten hinzufügt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
+- [Wie man PDF417 Barcode mit Aspose generiert – Vollständige Anleitung](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Wie man PDF417 Barcode‑Bild in C# mit Aspose generiert](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Wie man Barcode in C# mit Aspose.BarCode generiert und Metadaten hinzufügt](/barcode/de/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)

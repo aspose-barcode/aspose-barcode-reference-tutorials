@@ -242,6 +242,6 @@ PDF417 text: 0987654321
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.BarCode for .NET で DataMatrix バーコードを読む方法](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix バーコード C# で読み取る – DataMatrix モード（自動）を生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [画像からバーコードを読み取る – Java で Aspose.BarCode を使用したバーコード領域抽出のマスター](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.BarCode for .NET で DataMatrix バーコードを読む方法](/barcode/ja/net/datamatrix-barcode-reading/)
+- [DataMatrix バーコード C# で読み取る – DataMatrix モード（自動）を生成](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [画像からバーコードを読み取る – Java で Aspose.BarCode を使用したバーコード領域抽出のマスター](/barcode/ja/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

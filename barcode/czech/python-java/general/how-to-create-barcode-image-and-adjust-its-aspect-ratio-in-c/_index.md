@@ -201,6 +201,6 @@ Neváhejte upravit ukázkový kód, sdílet své výsledky nebo klást doplňuj�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit databar stacked čárový kód v C# s Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Jak upravit velikost čárového kódu – poměr stran Codablock F s Aspose.BarCode pro .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Jak vytvořit databar stacked čárový kód v C# s Aspose.Barcode](/barcode/cs/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/cs/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Jak upravit velikost čárového kódu – poměr stran Codablock F s Aspose.BarCode pro .NET](/barcode/cs/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

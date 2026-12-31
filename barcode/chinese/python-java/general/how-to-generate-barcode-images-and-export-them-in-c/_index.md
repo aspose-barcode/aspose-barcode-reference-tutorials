@@ -189,6 +189,6 @@ foreach (var value in values)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方案。每篇资源都提供完整的可运行代码示例和逐步说明。
 
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
-- [在 C# 中创建 GS1 条码图像 – 快速生成条码的指南](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [在 C# 中使用 Aspose.BarCode 生成条码图像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/zh/net/datamatrix-barcode-configuration/)
+- [在 C# 中创建 GS1 条码图像 – 快速生成条码的指南](/barcode/zh/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [在 C# 中使用 Aspose.BarCode 生成条码图像](/barcode/zh/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

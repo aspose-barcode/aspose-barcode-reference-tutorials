@@ -163,6 +163,6 @@ namespace BarcodeDemo
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как настроить размеры штрих‑кода в Java с Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Как задать пользовательский размер штрих‑кода в Java с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Установка отступов штрих‑кода в Java – регулировка расстояния изображения штрих‑кода с Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Как настроить размеры штрих‑кода в Java с Aspose](/barcode/ru/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Как задать пользовательский размер штрих‑кода в Java с Aspose.BarCode](/barcode/ru/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Установка отступов штрих‑кода в Java – регулировка расстояния изображения штрих‑кода с Aspose](/barcode/ru/java/image-manipulation/setting-margins-barcode-image/)

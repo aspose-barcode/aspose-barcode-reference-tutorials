@@ -234,6 +234,6 @@ Voel je vrij om te experimenteren met verschillende rij‑/kolomcombinaties, en 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe kolommen in te stellen voor een Databar Expanded Stacked barcode – volledige C# gids](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar expanded stacked barcode gids – hoe te genereren en te dimensioneren in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Barcode Generator voorbeeld in C# – Kolommen, rijen instellen & afbeelding exporteren](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Hoe kolommen in te stellen voor een Databar Expanded Stacked barcode – volledige C# gids](/barcode/nl/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar expanded stacked barcode gids – hoe te genereren en te dimensioneren in C#](/barcode/nl/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Barcode Generator voorbeeld in C# – Kolommen, rijen instellen & afbeelding exporteren](/barcode/nl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

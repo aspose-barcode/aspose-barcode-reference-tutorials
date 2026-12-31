@@ -165,6 +165,6 @@ Skopiuj poniższy kod do nowego projektu konsolowego C#. Kompiluje się z .NET�
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć obraz kodu kreskowego pocztowego z niestandardowymi wysokościami w C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [Jak utworzyć kod RM4SCC i wygenerować kod Planet w C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Utwórz obraz kodu kreskowego pocztowego w C# – przewodnik krok po kroku](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Jak utworzyć obraz kodu kreskowego pocztowego z niestandardowymi wysokościami w C#](/barcode/pl/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [Jak utworzyć kod RM4SCC i wygenerować kod Planet w C#](/barcode/pl/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Utwórz obraz kodu kreskowego pocztowego w C# – przewodnik krok po kroku](/barcode/pl/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

@@ -198,6 +198,6 @@ Voel je vrij om te experimenteren met verschillende X‑dimensie‑waarden, kleu
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een postbarcode‑afbeelding te maken in C# met Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Postbarcode maken in C# – Volledig generator‑voorbeeld](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Hoe een barcode van aangepaste grootte te genereren en afbeelding op te slaan in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Hoe een postbarcode‑afbeelding te maken in C# met Aspose.BarCode](/barcode/nl/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Postbarcode maken in C# – Volledig generator‑voorbeeld](/barcode/nl/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Hoe een barcode van aangepaste grootte te genereren en afbeelding op te slaan in C#](/barcode/nl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

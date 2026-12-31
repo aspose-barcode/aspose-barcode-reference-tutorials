@@ -252,9 +252,9 @@ A: ไลบรารีสามารถประมวลผลภาพไ�
 A: ไฟล์ไลเซนส์เดียวสามารถใช้ได้บนหลายเซิร์ฟเวอร์ ตราบใดที่จำนวนอินสแตนซ์พร้อมกันไม่เกินจำนวนที่ซื้อไว้
 
 ## บทความที่เกี่ยวข้อง
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/th/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/th/net/datamatrix-barcode-reading/)
 
 ---
 

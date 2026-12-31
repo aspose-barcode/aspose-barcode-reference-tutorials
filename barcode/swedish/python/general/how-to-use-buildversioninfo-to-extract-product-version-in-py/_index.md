@@ -194,5 +194,5 @@ Lycka till med kodandet, och håll dina applikationer versionsmedvetna!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skriver ut version av Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Hur man ställer in licens i Aspose.BarCode för Python – Komplett guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Hur man skriver ut version av Aspose.Barcode (Python)](/barcode/sv/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Hur man ställer in licens i Aspose.BarCode för Python – Komplett guide](/barcode/sv/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

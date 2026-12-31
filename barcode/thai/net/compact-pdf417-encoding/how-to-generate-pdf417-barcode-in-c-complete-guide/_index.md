@@ -159,6 +159,6 @@ dotnet run
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [สร้างบาร์โค้ด PDF417 ด้วย C# – คู่มือฉบับสมบูรณ์พร้อมการจัดวางคอมแพคท์](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [ตัวอย่างบาร์โค้ด Aspose: สร้าง Macro PDF417 ด้วย C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [วิธีบันทึกบาร์โค้ดใน C# – สร้างบาร์โค้ด PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [สร้างบาร์โค้ด PDF417 ด้วย C# – คู่มือฉบับสมบูรณ์พร้อมการจัดวางคอมแพคท์](/barcode/th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [ตัวอย่างบาร์โค้ด Aspose: สร้าง Macro PDF417 ด้วย C#](/barcode/th/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [วิธีบันทึกบาร์โค้ดใน C# – สร้างบาร์โค้ด PDF417](/barcode/th/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

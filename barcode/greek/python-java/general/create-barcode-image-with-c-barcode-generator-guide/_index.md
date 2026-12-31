@@ -213,6 +213,6 @@ foreach (int ratio in ratios)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [barcode generator tutorial c# – Προσαρμογή Aspect Ratios Barcode Code 16K με Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο aspect ratio χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Δημιουργία Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [barcode generator tutorial c# – Προσαρμογή Aspect Ratios Barcode Code 16K με Aspose.BarCode for .NET](/barcode/el/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο aspect ratio χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

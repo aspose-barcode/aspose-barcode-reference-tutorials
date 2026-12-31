@@ -225,6 +225,6 @@ Ezekkel a variációkkal kísérletezve elsajátítja a **hogyan generáljon von
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan készítsünk postai vonalkódot C#-ban az Aspose használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [Hogyan generáljunk postai vonalkódot C#-ban – planet példa](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [Hogyan készítsünk postai vonalkódot C#-ban egyedi mérettel és PNG kimenettel](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Hogyan készítsünk postai vonalkódot C#-ban az Aspose használatával](/barcode/hu/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [Hogyan generáljunk postai vonalkódot C#-ban – planet példa](/barcode/hu/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [Hogyan készítsünk postai vonalkódot C#-ban egyedi mérettel és PNG kimenettel](/barcode/hu/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

@@ -186,6 +186,6 @@ else:
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [बारकोड इमेज को Barcode Generator C# के साथ कैसे सहेजें – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [C# में कस्टम aspect ratio के साथ बारकोड PNG कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [C# में बारकोड सेट को कस्टम साइज में जेनरेट करें और इमेज सहेजें](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [बारकोड इमेज को Barcode Generator C# के साथ कैसे सहेजें – चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C# में कस्टम aspect ratio के साथ बारकोड PNG कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [C# में बारकोड सेट को कस्टम साइज में जेनरेट करें और इमेज सहेजें](/barcode/hi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

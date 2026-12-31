@@ -170,6 +170,6 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโครงการของคุณ.
 
-- [วิธีสร้างภาพบาร์โค้ดใน C# ด้วยความสูงที่ปรับได้](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [วิธีเปลี่ยนความสูงบาร์โค้ดใน C# – คู่มือฉบับสมบูรณ์](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย barcode generator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [วิธีสร้างภาพบาร์โค้ดใน C# ด้วยความสูงที่ปรับได้](/barcode/th/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [วิธีเปลี่ยนความสูงบาร์โค้ดใน C# – คู่มือฉบับสมบูรณ์](/barcode/th/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย barcode generator](/barcode/th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

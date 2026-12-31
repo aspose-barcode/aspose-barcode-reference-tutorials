@@ -215,6 +215,6 @@ Siéntete libre de experimentar con la configuración, reemplazar el texto de ej
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear micro PDF417 barcode y convertirlo a PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-- [Crear PNG de código de barras en C# – guía completa de GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Cómo crear micro PDF417 barcode en C# – guía paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cómo crear micro PDF417 barcode y convertirlo a PNG en C#](/barcode/es/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
+- [Crear PNG de código de barras en C# – guía completa de GS1 Micro PDF417](/barcode/es/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Cómo crear micro PDF417 barcode en C# – guía paso a paso](/barcode/es/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)

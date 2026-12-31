@@ -220,6 +220,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **embedding barcod
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować kody kreskowe PDF417 – kompaktowe kodowanie PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Jak generować kody kreskowe – jednowymiarowe typy kodów kreskowych](/barcode/english/net/one-dimensional-barcode-types/)
+- [Jak generować kody kreskowe PDF417 – kompaktowe kodowanie PDF417](/barcode/pl/net/compact-pdf417-encoding/)
+- [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Jak generować kody kreskowe – jednowymiarowe typy kodów kreskowych](/barcode/pl/net/one-dimensional-barcode-types/)

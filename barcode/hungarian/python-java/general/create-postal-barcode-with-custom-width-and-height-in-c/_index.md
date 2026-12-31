@@ -194,6 +194,6 @@ Kísérletezzen különböző méretekkel, kódolásokkal és kimeneti formátum
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, és a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
-- [Postai vonalkód kép létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Vonalkód generátor példa C#‑ban – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Postai vonalkód kép létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/hu/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Vonalkód generátor példa C#‑ban – szélesség és magasság beállítása](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

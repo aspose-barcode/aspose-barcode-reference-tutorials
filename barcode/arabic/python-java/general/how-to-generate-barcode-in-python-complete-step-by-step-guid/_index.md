@@ -239,6 +239,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [كيفية إنشاء باركود جافا – دليل التكوين الكامل](/barcode/english/java/barcode-configuration/)
-- [كيفية إنشاء صور باركود code128 في جافا باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [كيفية إنشاء صورة باركود في جافا باستخدام Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)
+- [كيفية إنشاء باركود جافا – دليل التكوين الكامل](/barcode/ar/java/barcode-configuration/)
+- [كيفية إنشاء صور باركود code128 في جافا باستخدام Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

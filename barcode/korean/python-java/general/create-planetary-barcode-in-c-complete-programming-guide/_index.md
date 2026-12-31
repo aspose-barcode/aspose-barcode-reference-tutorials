@@ -221,6 +221,6 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [바코드 맞춤 높이 만들기 – 일차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Aspose.BarCode for .NET를 사용해 맞춤 종횡비로 Aztec 바코드 생성하는 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [바코드 이미지 생성 C# – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [바코드 맞춤 높이 만들기 – 일차원 바코드](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Aspose.BarCode for .NET를 사용해 맞춤 종횡비로 Aztec 바코드 생성하는 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [바코드 이미지 생성 C# – GS1 DataMatrix 예제](/barcode/ko/net/gs1-barcode-encoding/gs1-datamatrix-example/)

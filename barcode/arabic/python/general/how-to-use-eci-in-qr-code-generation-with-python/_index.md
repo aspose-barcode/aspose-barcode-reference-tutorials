@@ -240,5 +240,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود مع ECI باستخدام Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [كيفية إنشاء صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [كيفية إنشاء باركود مع ECI باستخدام Aspose.Barcode Python](/barcode/ar/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [كيفية إنشاء صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

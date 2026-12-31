@@ -250,9 +250,9 @@ A: 此函式庫可在不將整張位圖載入記憶體的情況下處理最高 *
 A: 只要同時執行的實例數未超過購買的授權座位數量，一份授權檔即可在多台伺服器上使用。
 
 ## 相關文章
-- [如何產生 PDF417 條碼 – 緊湊 PDF417 編碼](/barcode/english/net/compact-pdf417-encoding/)
-- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-reading/)
+- [如何產生 PDF417 條碼 – 緊湊 PDF417 編碼](/barcode/zh-hant/net/compact-pdf417-encoding/)
+- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/zh-hant/net/datamatrix-barcode-reading/)
 
 ---
 

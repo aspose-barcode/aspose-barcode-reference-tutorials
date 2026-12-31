@@ -218,6 +218,6 @@ Lycka till med kodandet, och må dina skanningar alltid vara felfria!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man skapar en streckkod – PDF417 kompakt med Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man använder Aspose.BarCode för att skapa kompakt PDF417‑streckkod](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

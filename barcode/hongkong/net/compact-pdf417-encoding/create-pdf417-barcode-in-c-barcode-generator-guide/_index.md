@@ -246,6 +246,6 @@ class Program
 
 以下教學與本指南的技巧密切相關，提供完整的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 建立 dotcode 擴充編碼文字](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [建立條碼影像 C# – 設定 Codablock F 的列與欄](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 建立 dotcode 擴充編碼文字](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [建立條碼影像 C# – 設定 Codablock F 的列與欄](/barcode/zh-hant/net/codablock-f-encoding/codablock-f-row-column-configuration/)

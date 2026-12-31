@@ -219,6 +219,6 @@ Níže je samostatný program, který můžete zkopírovat do nového konzolové
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Vytvořit jednorozměrný Databar GS1 kódování s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Jak vytvořit tichou zónu čárového kódu .NET pro Code 16K pomocí Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/cs/java/barcode-configuration/generating-australia-post-barcode/)
+- [Vytvořit jednorozměrný Databar GS1 kódování s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Jak vytvořit tichou zónu čárového kódu .NET pro Code 16K pomocí Aspose.BarCode](/barcode/cs/net/code-16k-encoding/code-16k-quiet-zone-settings/)

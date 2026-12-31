@@ -220,6 +220,6 @@ Miłego kodowania i śmiało modyfikuj przykład, aby dopasować go do potrzeb s
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować kod kreskowy w Javie – Kompletny przewodnik konfiguracji](/barcode/english/java/barcode-configuration/)
-- [Jak dodać podpis do kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Jak wygenerować obraz kodu kreskowego w Javie z Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Jak wygenerować kod kreskowy w Javie – Kompletny przewodnik konfiguracji](/barcode/pl/java/barcode-configuration/)
+- [Jak dodać podpis do kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/pl/java/text-and-styling/adding-caption-barcode/)
+- [Jak wygenerować obraz kodu kreskowego w Javie z Aspose.BarCode](/barcode/pl/java/barcode-rendering-techniques/)

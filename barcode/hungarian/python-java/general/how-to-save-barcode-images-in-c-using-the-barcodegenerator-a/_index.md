@@ -236,5 +236,5 @@ Boldog kódolást, és engedje, hogy alkalmazásai azonnal szkennelhető vonalk�
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre vonalkód képet és állítsuk be annak képarányát C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Hogyan használjunk egy barcode generator C#-t DataBar vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Hogyan hozzunk létre vonalkód képet és állítsuk be annak képarányát C#-ban](/barcode/hu/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Hogyan használjunk egy barcode generator C#-t DataBar vonalkódok létrehozásához](/barcode/hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

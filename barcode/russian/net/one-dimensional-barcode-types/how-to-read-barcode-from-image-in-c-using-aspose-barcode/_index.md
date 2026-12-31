@@ -292,6 +292,6 @@ dotnet run
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
 
-- [Считать штрих‑код с изображения C# – полное руководство с Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Как создать штрих‑код macro PDF417 в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Как считать PDF417 штрих‑код в C# – полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Считать штрих‑код с изображения C# – полное руководство с Macro PDF417](/barcode/ru/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Как создать штрих‑код macro PDF417 в C# с использованием Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Как считать PDF417 штрих‑код в C# – полное пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

@@ -240,6 +240,6 @@ output_path = os.path.join(output_dir, "extended
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 자료에는 완전한 동작 코드 예제와 단계별 설명이 포함되어 있어, 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/ko/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/ko/java/barcode-rendering-techniques/)
+- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

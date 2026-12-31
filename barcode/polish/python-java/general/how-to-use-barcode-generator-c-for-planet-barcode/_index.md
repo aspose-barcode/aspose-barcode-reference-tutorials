@@ -182,6 +182,6 @@ Te rozszerzenia pogłębią Twoją wiedzę o automatyzacji kodów kreskowych w .
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki zaprezentowane w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generator kodów kreskowych C# – generowanie obrazu kodu](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Tworzenie obrazu kodu Planet w C# – Jak wygenerować kod pocztowy](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generator kodów kreskowych C# – generowanie obrazu kodu](/barcode/pl/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Tworzenie obrazu kodu Planet w C# – Jak wygenerować kod pocztowy](/barcode/pl/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

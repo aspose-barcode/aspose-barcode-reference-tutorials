@@ -241,6 +241,6 @@ Veel programmeerplezier, en geniet van de flexibiliteit die programmatische barc
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode‑hoogte genereren en aanpassen voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hoe een barcode genereren – Code 39‑configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Hoe DataMatrix‑barcodes genereren met Aspose.BarCode voor .NET – stapsgewijze handleiding](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hoe een barcode‑hoogte genereren en aanpassen voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hoe een barcode genereren – Code 39‑configuratie met Aspose.BarCode](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hoe DataMatrix‑barcodes genereren met Aspose.BarCode voor .NET – stapsgewijze handleiding](/barcode/nl/net/datamatrix-barcode-configuration/)

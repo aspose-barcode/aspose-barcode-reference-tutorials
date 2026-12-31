@@ -131,6 +131,6 @@ A postai szkennerek gyakran meghatároznak egy minimális modul szélességet (p
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre planet vonalkód PNG-t C#-ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Postai vonalkód generálása C#-ban – Teljes útmutató Planet vonalkóddal](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Hogyan hozzunk létre planet vonalkód PNG-t C#-ban – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Postai vonalkód generálása C#-ban – Teljes útmutató Planet vonalkóddal](/barcode/hu/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

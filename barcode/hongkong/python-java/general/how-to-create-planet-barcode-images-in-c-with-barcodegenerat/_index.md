@@ -203,6 +203,6 @@ class PlanetBarcodeDemo
 
 以下教學與本指南緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/zh-hant/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/zh-hant/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/zh-hant/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

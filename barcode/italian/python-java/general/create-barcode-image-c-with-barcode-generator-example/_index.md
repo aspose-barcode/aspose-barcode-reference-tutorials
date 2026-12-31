@@ -189,6 +189,6 @@ Buon coding e goditi la flessibilità che C# offre per la creazione di immagini 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esempio di Generatore di Barcode in C# – Imposta Colonne, Righe & Esporta Immagine](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Crea immagine barcode C# – Esempio GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Esempio di Generatore di Barcode – Costruisci Immagine DataBar in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Esempio di Generatore di Barcode in C# – Imposta Colonne, Righe & Esporta Immagine](/barcode/it/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Crea immagine barcode C# – Esempio GS1 DataMatrix](/barcode/it/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Esempio di Generatore di Barcode – Costruisci Immagine DataBar in C#](/barcode/it/python-java/general/barcode-generator-example-build-databar-image-in-c/)

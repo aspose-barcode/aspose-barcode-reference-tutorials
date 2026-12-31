@@ -202,6 +202,6 @@ N’hésitez pas à laisser un commentaire si vous rencontrez des problèmes, ou
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer une zone silencieuse de code‑barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Comment créer une zone silencieuse de code‑barres pour ITF‑14 avec Aspose.BarCode pour .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Comment générer un code‑barres – Configuration Code 39 avec Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Comment créer une zone silencieuse de code‑barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/fr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Comment créer une zone silencieuse de code‑barres pour ITF‑14 avec Aspose.BarCode pour .NET](/barcode/fr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Comment générer un code‑barres – Configuration Code 39 avec Aspose.BarCode](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

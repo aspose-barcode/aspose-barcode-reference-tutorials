@@ -245,5 +245,5 @@ Dále můžete prozkoumat související témata, jako je **jak číst assembly**
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak vytisknout verzi Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Jak nastavit licenci v Aspose.Barcode pro Python – Kompletní průvodce](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Jak vytisknout verzi Aspose.Barcode (Python)](/barcode/cs/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Jak nastavit licenci v Aspose.Barcode pro Python – Kompletní průvodce](/barcode/cs/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

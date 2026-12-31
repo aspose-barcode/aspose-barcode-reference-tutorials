@@ -210,4 +210,4 @@ Selanjutnya, jelajahi symbology lain (`EncodeTypes.Code128`, `EncodeTypes.QR`) a
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/id/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)

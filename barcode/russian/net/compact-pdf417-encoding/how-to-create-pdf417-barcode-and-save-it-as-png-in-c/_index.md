@@ -249,6 +249,6 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать pdf417 barcode в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Как сгенерировать micro pdf417 barcode в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Как создать PDF417 barcode в C# с компактным режимом](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Как создать pdf417 barcode в C# – пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Как сгенерировать micro pdf417 barcode в C# – пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Как создать PDF417 barcode в C# с компактным режимом](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

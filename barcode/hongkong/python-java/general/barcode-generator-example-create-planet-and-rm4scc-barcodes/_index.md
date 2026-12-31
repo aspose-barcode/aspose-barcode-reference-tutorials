@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並提供其他實作方式的範例：
 
-- [如何在 Python 中從條碼產生器範例儲存 PNG](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [如何使用 Python 產生 Planet 條碼 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [如何使用 C# 條碼產生器建立 Planet 條碼](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [如何在 Python 中從條碼產生器範例儲存 PNG](/barcode/zh-hant/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [如何使用 Python 產生 Planet 條碼 PNG](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [如何使用 C# 條碼產生器建立 Planet 條碼](/barcode/zh-hant/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

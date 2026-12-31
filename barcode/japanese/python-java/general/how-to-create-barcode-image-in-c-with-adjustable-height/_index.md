@@ -207,6 +207,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [C#でGS1バーコード画像を作成 – バーコードC#を素早く生成する方法](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [.NET 用 Aspose.BarCode で一次元Databarのバーコード高さを生成・調整する方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C#でバーコード画像を生成 – MicroPdf417 ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [C#でGS1バーコード画像を作成 – バーコードC#を素早く生成する方法](/barcode/ja/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [.NET 用 Aspose.BarCode で一次元Databarのバーコード高さを生成・調整する方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C#でバーコード画像を生成 – MicroPdf417 ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

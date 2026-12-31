@@ -270,8 +270,8 @@ Aspose.BarCode может обрабатывать файлы до 10 МБ н�
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрих‑код — Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java библиотека штрих‑кодов — Добавить штрих‑код в PDF с помощью Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Как создать штрих‑код — Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java библиотека штрих‑кодов — Добавить штрих‑код в PDF с помощью Aspose](/barcode/ru/java/barcode-basics/adding-barcode-to-pdf-document/)
 - [Как создать штрих‑код — Компактный PDF417 с Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---

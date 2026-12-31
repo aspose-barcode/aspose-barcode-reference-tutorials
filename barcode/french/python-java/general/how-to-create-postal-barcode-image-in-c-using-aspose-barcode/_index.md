@@ -251,6 +251,6 @@ Dans ce tutoriel, vous avez appris à **créer des fichiers d'image de code-barr
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/fr/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/fr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/fr/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

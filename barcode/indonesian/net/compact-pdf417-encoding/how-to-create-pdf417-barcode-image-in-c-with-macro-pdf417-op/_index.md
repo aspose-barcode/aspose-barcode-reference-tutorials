@@ -245,6 +245,6 @@ namespace Pdf417BarcodeDemo
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Barcode PDF417 di C# – Panduan Langkah demi Langkah Lengkap](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Buat Metadata Barcode PDF417 di C# – Panduan Langkah demi Langkah Lengkap](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Hasilkan barcode dengan teks – Panduan Lengkap PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Buat Barcode PDF417 di C# – Panduan Langkah demi Langkah Lengkap](/barcode/id/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Buat Metadata Barcode PDF417 di C# – Panduan Langkah demi Langkah Lengkap](/barcode/id/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Hasilkan barcode dengan teks – Panduan Lengkap PDF417 Macro](/barcode/id/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)

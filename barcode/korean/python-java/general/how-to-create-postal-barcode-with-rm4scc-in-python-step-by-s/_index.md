@@ -190,6 +190,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 동작 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 맞는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Python에서 Aspose.BarCode로 우편 바코드 생성하기](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Python에서 바코드 PNG 생성 – 완전 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [Python으로 플래닛 바코드 PNG 생성하기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Python에서 Aspose.BarCode로 우편 바코드 생성하기](/barcode/ko/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Python에서 바코드 PNG 생성 – 완전 가이드](/barcode/ko/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [Python으로 플래닛 바코드 PNG 생성하기](/barcode/ko/python-java/general/how-to-create-planet-barcode-png-with-python/)

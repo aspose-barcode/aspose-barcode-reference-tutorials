@@ -213,6 +213,6 @@ class Program
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何在 C# 中產生 PDF417 條碼並設定條碼尺寸](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-- [如何在 C# 中產生 PDF417 條碼 – 步驟說明](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [如何在 C# 中產生微型 PDF417 條碼 – 步驟說明](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何在 C# 中產生 PDF417 條碼並設定條碼尺寸](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [如何在 C# 中產生 PDF417 條碼 – 步驟說明](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何在 C# 中產生微型 PDF417 條碼 – 步驟說明](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)

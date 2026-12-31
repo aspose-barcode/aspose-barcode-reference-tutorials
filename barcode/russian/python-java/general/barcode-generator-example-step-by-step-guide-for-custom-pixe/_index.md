@@ -272,6 +272,6 @@ namespace BarcodeDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как генерировать штрихкод Java: создать точное изображение штрихкода](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Как генерировать штрихкод в Java: создать и задать размер для полного изображения штрихкода](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [Как создать штрихкод Code128 в Java и задать высоту полос](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Как генерировать штрихкод Java: создать точное изображение штрихкода](/barcode/ru/java/barcode-basics/creating-image-exact-barcode/)
+- [Как генерировать штрихкод в Java: создать и задать размер для полного изображения штрихкода](/barcode/ru/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [Как создать штрихкод Code128 в Java и задать высоту полос](/barcode/ru/java/barcode-configuration/setting-bars-height/)

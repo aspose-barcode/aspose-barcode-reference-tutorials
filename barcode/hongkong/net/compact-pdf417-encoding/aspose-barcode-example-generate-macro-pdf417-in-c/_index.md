@@ -237,9 +237,9 @@ namespace MacroPdf417Demo
 
 以下教學與本指南所示技術緊密相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何建立條碼 – 緊湊型 PDF417（使用 Aspose.BarCode）](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [如何建立條碼 – 緊湊型 PDF417（使用 Aspose.BarCode）](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼靜區](/barcode/zh-hant/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
 ---
 

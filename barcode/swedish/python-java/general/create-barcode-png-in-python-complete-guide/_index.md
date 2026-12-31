@@ -184,6 +184,6 @@ Lycka till med kodandet, och må dina skanningar alltid vara felfria!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerades i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar code128-streckkod i Java och sätter stapelhöjd](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Hur man genererar streckkod java: Skapa en exakt streckkodsbild](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Skapa streckkod PNG – DataMatrix-aspektförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Hur man skapar code128-streckkod i Java och sätter stapelhöjd](/barcode/sv/java/barcode-configuration/setting-bars-height/)
+- [Hur man genererar streckkod java: Skapa en exakt streckkodsbild](/barcode/sv/java/barcode-basics/creating-image-exact-barcode/)
+- [Skapa streckkod PNG – DataMatrix-aspektförhållande – Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

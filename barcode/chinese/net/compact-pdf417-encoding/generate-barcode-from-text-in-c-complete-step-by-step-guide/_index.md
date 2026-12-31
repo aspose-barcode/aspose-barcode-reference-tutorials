@@ -256,9 +256,9 @@ class Program
 ## 接下来应该学习什么？
 以下教程涵盖与本指南技术密切相关的主题。每个资源均包含完整的可运行代码示例和分步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.BarCode 创建条形码 – 紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何生成条形码 – 使用 Aspose.BarCode 配置 Code 39](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [如何生成条形码 - 一维条形码类型](/barcode/english/net/one-dimensional-barcode-types/)
+- [如何使用 Aspose.BarCode 创建条形码 – 紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何生成条形码 – 使用 Aspose.BarCode 配置 Code 39](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [如何生成条形码 - 一维条形码类型](/barcode/zh/net/one-dimensional-barcode-types/)
 
 ## 常见问题
 

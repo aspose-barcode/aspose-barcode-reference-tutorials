@@ -150,6 +150,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีสร้างบาร์โค้ด ITF-14 .NET – บทเรียน Aspose.BarCode อย่างครอบคลุม](/barcode/english/net/)
-- [วิธีสร้าง Quiet Zone สำหรับบาร์โค้ด ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [วิธีสร้าง Quiet Zone ของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [วิธีสร้างบาร์โค้ด ITF-14 .NET – บทเรียน Aspose.BarCode อย่างครอบคลุม](/barcode/th/net/)
+- [วิธีสร้าง Quiet Zone สำหรับบาร์โค้ด ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [วิธีสร้าง Quiet Zone ของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode](/barcode/th/net/code-16k-encoding/code-16k-quiet-zone-settings/)

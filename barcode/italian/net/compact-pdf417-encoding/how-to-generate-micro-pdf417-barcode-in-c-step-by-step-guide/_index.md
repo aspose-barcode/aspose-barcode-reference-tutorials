@@ -206,6 +206,6 @@ Buon coding e goditi la flessibilità che la libreria Aspose.BarCode offre per l
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Tutorial Generatore di Codice a Barre: Come Generare un Codice a Barre PDF417 in C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Come Salvare un Codice a Barre in C# – Generare Codici a Barre PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Come Generare un Codice a Barre PDF417 – Guida Completa di Programmazione](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Tutorial Generatore di Codice a Barre: Come Generare un Codice a Barre PDF417 in C#](/barcode/it/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Come Salvare un Codice a Barre in C# – Generare Codici a Barre PDF417](/barcode/it/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Come Generare un Codice a Barre PDF417 – Guida Completa di Programmazione](/barcode/it/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

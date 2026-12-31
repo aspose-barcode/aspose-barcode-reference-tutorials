@@ -181,5 +181,5 @@ Veel programmeerplezier, en geniet van de flexibiliteit die Aspose.Barcode biedt
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Hoe een barcode van een string te maken in Python met Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Hoe een QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – volledige gids](/barcode/nl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hoe een barcode van een string te maken in Python met Aspose](/barcode/nl/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)

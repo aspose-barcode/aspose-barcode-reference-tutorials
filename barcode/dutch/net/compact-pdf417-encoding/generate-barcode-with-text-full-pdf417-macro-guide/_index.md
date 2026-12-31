@@ -226,6 +226,6 @@ Probeer het, pas de parameters aan, en laat de barcode werken voor jouw bedrijfs
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417 barcodes te genereren – Compacte PDF417 codering](/barcode/english/net/compact-pdf417-encoding/)
-- [Hoe DataMatrix barcode te genereren met Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Hoe barcode te genereren – Eén-dimensionale barcode types](/barcode/english/net/one-dimensional-barcode-types/)
+- [Hoe PDF417 barcodes te genereren – Compacte PDF417 codering](/barcode/nl/net/compact-pdf417-encoding/)
+- [Hoe DataMatrix barcode te genereren met Aspose.BarCode for .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Hoe barcode te genereren – Eén-dimensionale barcode types](/barcode/nl/net/one-dimensional-barcode-types/)

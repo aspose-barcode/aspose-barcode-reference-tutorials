@@ -244,6 +244,6 @@ Jeśli napotkasz problemy, sprawdź ponownie ścieżkę, upewnij się, że używ
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/pl/net/datamatrix-barcode-reading/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to create Aztec barcode with error correction in .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-error-level-example/)

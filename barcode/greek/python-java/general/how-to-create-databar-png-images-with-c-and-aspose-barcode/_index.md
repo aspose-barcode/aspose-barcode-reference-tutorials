@@ -144,6 +144,6 @@ namespace DatabarPngDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του Barcode για One‑Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Δημιουργία One‑Dimensional Databar κωδικοποίησης GS1 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Δημιουργία Databar barcode με Aspose.BarCode χρησιμοποιώντας .NET API – Ρύθμιση γραμμής & στήλης](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του Barcode για One‑Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Δημιουργία One‑Dimensional Databar κωδικοποίησης GS1 με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Δημιουργία Databar barcode με Aspose.BarCode χρησιμοποιώντας .NET API – Ρύθμιση γραμμής & στήλης](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

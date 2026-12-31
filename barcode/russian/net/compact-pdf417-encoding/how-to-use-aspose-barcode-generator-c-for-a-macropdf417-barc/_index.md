@@ -206,6 +206,6 @@ namespace MacroPdf417Demo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как создать macro PDF417 штрихкод в C# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Как сгенерировать PDF417 штрихкод в C# с помощью Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-- [Пример Aspose barcode: генерация Macro PDF417 в C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Как создать macro PDF417 штрихкод в C# с использованием Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Как сгенерировать PDF417 штрихкод в C# с помощью Barcode Generator](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
+- [Пример Aspose barcode: генерация Macro PDF417 в C#](/barcode/ru/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)

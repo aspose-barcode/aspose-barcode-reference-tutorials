@@ -263,6 +263,6 @@ catch (Exception ex)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose 创建条形码 - 在 Java 中设置 X 与 Y 维度](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [如何在 Java 中使用 Aspose.BarCode 创建 code128 条形码图像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [如何在 Java 中创建 code128 条码并设置条高](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [使用 Aspose 创建条形码 - 在 Java 中设置 X 与 Y 维度](/barcode/zh/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [如何在 Java 中使用 Aspose.BarCode 创建 code128 条形码图像](/barcode/zh/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [如何在 Java 中创建 code128 条码并设置条高](/barcode/zh/java/barcode-configuration/setting-bars-height/)

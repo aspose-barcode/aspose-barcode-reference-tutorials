@@ -203,4 +203,4 @@ Van kérdésed egy adott felhasználási esettel kapcsolatban, vagy hibába ütk
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy megismerd a további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Vonalkód kép generálása – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Vonalkód kép generálása – GS1 Coupon UPC-A Databar](/barcode/hu/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

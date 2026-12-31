@@ -175,6 +175,6 @@ Em seguida, explore tópicos relacionados como **c# barcode generator performanc
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar código de barras em C# – Gerar códigos PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Tutorial do Gerador de Código de Barras: Como gerar código de barras PDF417 em C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Como definir nível de erro no código de barras PDF417 – Guia completo](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Como salvar código de barras em C# – Gerar códigos PDF417](/barcode/pt/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Tutorial do Gerador de Código de Barras: Como gerar código de barras PDF417 em C#](/barcode/pt/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Como definir nível de erro no código de barras PDF417 – Guia completo](/barcode/pt/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

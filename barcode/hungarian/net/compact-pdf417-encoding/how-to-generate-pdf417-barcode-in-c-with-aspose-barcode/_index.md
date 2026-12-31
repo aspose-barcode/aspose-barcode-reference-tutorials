@@ -218,6 +218,6 @@ Nyugodtan kísérletezz különböző hibajavítási szintekkel, képformátumok
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel a saját projektjeidben.
 
-- [PDF417 vonalkód generálása C#-ban az Aspose.BarCode BarcodeGenerator-rel](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [PDF417 vonalkód generálása és PNG-ként megjelenítése](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [PDF417 vonalkód generálása C#-ban és a vonalkód méretének beállítása](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [PDF417 vonalkód generálása C#-ban az Aspose.BarCode BarcodeGenerator-rel](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [PDF417 vonalkód generálása és PNG-ként megjelenítése](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [PDF417 vonalkód generálása C#-ban és a vonalkód méretének beállítása](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

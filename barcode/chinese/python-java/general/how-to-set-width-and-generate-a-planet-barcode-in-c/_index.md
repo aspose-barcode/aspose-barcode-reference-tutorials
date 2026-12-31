@@ -173,6 +173,6 @@ Both barcodes generated successfully.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试不同实现方式。每篇资源都提供完整的可运行代码示例和逐步说明。
 
-- [在 C# 中创建 Planet 条形码图像 – 如何生成邮政条形码](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [如何在 Java 中创建带空白条的 Code128 条形码](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [如何使用 Aspose.BarCode 在 Java 中生成条形码图像](/barcode/english/java/barcode-rendering-techniques/)
+- [在 C# 中创建 Planet 条形码图像 – 如何生成邮政条形码](/barcode/zh/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [如何在 Java 中创建带空白条的 Code128 条形码](/barcode/zh/java/image-manipulation/generating-barcode-empty-bars/)
+- [如何使用 Aspose.BarCode 在 Java 中生成条形码图像](/barcode/zh/java/barcode-rendering-techniques/)

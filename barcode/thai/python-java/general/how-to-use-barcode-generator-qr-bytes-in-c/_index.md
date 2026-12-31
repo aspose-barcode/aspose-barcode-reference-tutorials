@@ -236,6 +236,6 @@ namespace QrBytesExample
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีเข้ารหัส Aztec Bytes ด้วย Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [วิธีใช้การสร้างบาร์โค้ด Aspose เพื่อปรับขนาดบาร์โค้ดใน C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [บทแนะนำ Barcode generator: สร้างและปรับแต่งบาร์โค้ด](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [วิธีเข้ารหัส Aztec Bytes ด้วย Barcode Generator .NET](/barcode/th/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [วิธีใช้การสร้างบาร์โค้ด Aspose เพื่อปรับขนาดบาร์โค้ดใน C#](/barcode/th/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [บทแนะนำ Barcode generator: สร้างและปรับแต่งบาร์โค้ด](/barcode/th/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

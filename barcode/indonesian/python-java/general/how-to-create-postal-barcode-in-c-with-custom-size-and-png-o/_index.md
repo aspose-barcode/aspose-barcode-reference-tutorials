@@ -196,6 +196,6 @@ Silakan bereksperimen dengan nilai X‑dimension yang berbeda, warna, dan opsi l
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat gambar postal barcode di C# menggunakan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Buat Postal Barcode di C# – Contoh Generator Lengkap](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cara membuat gambar postal barcode di C# menggunakan Aspose.BarCode](/barcode/id/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Buat Postal Barcode di C# – Contoh Generator Lengkap](/barcode/id/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/id/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

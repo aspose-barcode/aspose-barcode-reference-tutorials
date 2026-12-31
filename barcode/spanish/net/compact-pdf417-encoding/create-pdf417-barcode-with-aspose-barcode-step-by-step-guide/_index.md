@@ -213,6 +213,6 @@ Siéntase libre de experimentar con el número de columnas, valores de X‑dimen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo generar código de barras PDF417 – Codificación PDF417 compacto](/barcode/english/net/compact-pdf417-encoding/)
-- [Cómo leer código de barras de PDF en Java usando Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo generar código de barras PDF417 – Codificación PDF417 compacto](/barcode/es/net/compact-pdf417-encoding/)
+- [Cómo leer código de barras de PDF en Java usando Aspose.BarCode](/barcode/es/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

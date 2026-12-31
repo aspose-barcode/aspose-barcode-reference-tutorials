@@ -203,6 +203,6 @@ Experimentujte s různými hodnotami `XDimension` a příznakem `FilledBars`, ab
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Planet Barcode v C# – Kompletní krok‑za‑krokem průvodce](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Barcode generator C# – vytvořit Planet barcode a RM4SCC příklad](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Generovat poštovní čárový kód v C# – Kompletní průvodce s Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Vytvořit Planet Barcode v C# – Kompletní krok‑za‑krokem průvodce](/barcode/cs/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – vytvořit Planet barcode a RM4SCC příklad](/barcode/cs/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Generovat poštovní čárový kód v C# – Kompletní průvodce s Planet Barcode](/barcode/cs/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

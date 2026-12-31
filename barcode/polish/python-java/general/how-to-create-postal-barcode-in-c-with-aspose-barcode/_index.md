@@ -227,6 +227,6 @@ Eksperymentując z tymi wariacjami, opanujesz **jak generować rozwiązania barc
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy pocztowy w C# przy użyciu Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [Jak wygenerować kod kreskowy pocztowy w C# – przykład Planet](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [Jak utworzyć kod kreskowy pocztowy w C# z niestandardowym rozmiarem i wyjściem PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Jak utworzyć kod kreskowy pocztowy w C# przy użyciu Aspose](/barcode/pl/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [Jak wygenerować kod kreskowy pocztowy w C# – przykład Planet](/barcode/pl/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [Jak utworzyć kod kreskowy pocztowy w C# z niestandardowym rozmiarem i wyjściem PNG](/barcode/pl/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

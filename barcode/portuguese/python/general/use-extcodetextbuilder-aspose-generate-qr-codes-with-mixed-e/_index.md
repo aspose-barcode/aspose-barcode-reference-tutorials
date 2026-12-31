@@ -224,6 +224,6 @@ Feliz codificação, e sinta‑se à vontade para deixar um comentário se encon
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código totalmente funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Gerar código de barras Java – Definir texto do código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Criar código de barras aspose .net – Configurando texto do DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Codificação de texto de código Aztec com Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Gerar código de barras Java – Definir texto do código usando Aspose.BarCode](/barcode/pt/java/text-and-styling/setting-code-text/)
+- [Criar código de barras aspose .net – Configurando texto do DataMatrix](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Codificação de texto de código Aztec com Aspose.BarCode para .NET](/barcode/pt/net/aztec-barcode-encoding/aztec-code-text-encoding/)

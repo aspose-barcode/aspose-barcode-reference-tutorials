@@ -194,6 +194,6 @@ class Program
 
 以下教學與本指南的技術緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/zh-hant/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

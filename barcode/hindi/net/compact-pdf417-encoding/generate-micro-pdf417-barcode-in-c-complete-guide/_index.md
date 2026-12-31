@@ -250,6 +250,6 @@ namespace MicroPdf417Demo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DotCode बारकोड इमेज बनाएं – रो और कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [DataMatrix बारकोड जेनरेट करें – प्रो गाइड Aspose.BarCode के साथ](/barcode/english/net/datamatrix-barcode-configuration/)
+- [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DotCode बारकोड इमेज बनाएं – रो और कॉलम (Aspose.BarCode)](/barcode/hi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [DataMatrix बारकोड जेनरेट करें – प्रो गाइड Aspose.BarCode के साथ](/barcode/hi/net/datamatrix-barcode-configuration/)

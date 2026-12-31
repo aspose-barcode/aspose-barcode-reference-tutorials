@@ -208,6 +208,6 @@ Dále prozkoumejte související témata, jako je **generování standardních P
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
-- [Vytvořit obrázek čárového kódu C# – Příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/cs/net/compact-pdf417-encoding/)
+- [Vytvořit obrázek čárového kódu C# – Příklad GS1 DataMatrix](/barcode/cs/net/gs1-barcode-encoding/gs1-datamatrix-example/)

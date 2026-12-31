@@ -221,6 +221,6 @@ Nedan finns ett fristående program som du kan kopiera in i ett nytt konsolproje
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkod java – Australia Post Barcode med Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Skapa endimensionell Databar GS1‑kodning med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Hur man skapar tyst zon‑inställningar .NET för Code 16K med Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hur man genererar streckkod java – Australia Post Barcode med Aspose](/barcode/sv/java/barcode-configuration/generating-australia-post-barcode/)
+- [Skapa endimensionell Databar GS1‑kodning med Aspose.BarCode](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Hur man skapar tyst zon‑inställningar .NET för Code 16K med Aspose.BarCode](/barcode/sv/net/code-16k-encoding/code-16k-quiet-zone-settings/)

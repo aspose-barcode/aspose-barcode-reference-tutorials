@@ -183,6 +183,6 @@ Anda kini tahu cara **membuat micro PDF417 barcode** dalam C# dan **mengonversi 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat micro pdf417 barcode di C# dan menyimpannya sebagai PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [Buat barcode PNG di C# – panduan lengkap untuk GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Hasilkan Micro PDF417 Barcode di C# – Panduan Lengkap](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [Cara membuat micro pdf417 barcode di C# dan menyimpannya sebagai PNG](/barcode/id/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Buat barcode PNG di C# – panduan lengkap untuk GS1 Micro PDF417](/barcode/id/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Hasilkan Micro PDF417 Barcode di C# – Panduan Lengkap](/barcode/id/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

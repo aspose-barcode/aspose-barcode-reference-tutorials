@@ -297,6 +297,6 @@ namespace PlanetBarcodeDemo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 적용할 수 있는 다양한 구현 방법을 단계별 예제로 제공합니다.
 
-- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [C# 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [C# 바코드 이미지 생성 – Codablock F 행 및 열 구성](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [C# 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/ko/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [C# 바코드 이미지 생성 – Codablock F 행 및 열 구성](/barcode/ko/net/codablock-f-encoding/codablock-f-row-column-configuration/)

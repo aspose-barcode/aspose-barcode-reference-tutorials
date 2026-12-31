@@ -208,6 +208,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で RM4SCC バーコードを作成 – 高さ設定の完全ガイド](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [C# 用バーコードジェネレータ – Planet バーコードと RM4SCC の例を作成](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [C# で郵便バーコードを生成 – Planet バーコードを含む完全ガイド](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C# で RM4SCC バーコードを作成 – 高さ設定の完全ガイド](/barcode/ja/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [C# 用バーコードジェネレータ – Planet バーコードと RM4SCC の例を作成](/barcode/ja/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [C# で郵便バーコードを生成 – Planet バーコードを含む完全ガイド](/barcode/ja/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

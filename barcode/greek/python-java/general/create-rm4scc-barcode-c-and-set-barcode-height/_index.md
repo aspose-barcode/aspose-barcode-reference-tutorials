@@ -145,6 +145,6 @@ Copy the following code into `Program.cs`. Build and run the project; three PNG 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [How to create code128 barcode Java and set bar height](/barcode/el/java/barcode-configuration/setting-bars-height/)
+- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/el/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/)

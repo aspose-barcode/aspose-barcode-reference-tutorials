@@ -193,6 +193,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε ταχυδρομικό barcode σε Python με το Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Πώς να δημιουργήσετε barcode από συμβολοσειρά σε Python χρησιμοποιώντας το Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [Πώς να δημιουργήσετε εικόνα barcode σε Python με το Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Πώς να δημιουργήσετε ταχυδρομικό barcode σε Python με το Aspose.BarCode](/barcode/el/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Πώς να δημιουργήσετε barcode από συμβολοσειρά σε Python χρησιμοποιώντας το Aspose](/barcode/el/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Πώς να δημιουργήσετε εικόνα barcode σε Python με το Aspose.BarCode](/barcode/el/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

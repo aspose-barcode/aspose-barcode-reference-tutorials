@@ -254,6 +254,6 @@ Terminator:END
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [इमेज से बारकोड पढ़ें C# – Macro PDF417 के साथ पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [C# में Aspose.BarCode का उपयोग करके मैक्रो PDF417 बारकोड कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड रीडर उदाहरण](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [इमेज से बारकोड पढ़ें C# – Macro PDF417 के साथ पूर्ण गाइड](/barcode/hi/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [C# में Aspose.BarCode का उपयोग करके मैक्रो PDF417 बारकोड कैसे बनाएं](/barcode/hi/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड रीडर उदाहरण](/barcode/hi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)

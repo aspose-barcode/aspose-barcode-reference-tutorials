@@ -246,6 +246,6 @@ Se encontrar algum obstáculo, sinta‑se à vontade para deixar um comentário 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar imagem de código de barras c# – Configurar Linhas & Colunas Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Como Criar Zona Silenciosa de Código de Barras para ITF-14 Usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Criar imagem de código de barras c# – Configurar Linhas & Colunas Codablock F](/barcode/pt/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/pt/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Como Criar Zona Silenciosa de Código de Barras para ITF-14 Usando Aspose.BarCode para .NET](/barcode/pt/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

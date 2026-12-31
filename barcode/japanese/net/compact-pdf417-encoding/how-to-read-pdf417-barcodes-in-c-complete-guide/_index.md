@@ -215,6 +215,6 @@ namespace Pdf417ReaderDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [Java でトルコ文字を含む PDF417 バーコードを読む方法](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Java で Aspose を使用した PDF417 バーコード（中国語）](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [Java でトルコ文字を含む PDF417 バーコードを読む方法](/barcode/ja/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Java で Aspose を使用した PDF417 バーコード（中国語）](/barcode/ja/java/multilingual-support/recognizing-pdf417-chinese-characters/)

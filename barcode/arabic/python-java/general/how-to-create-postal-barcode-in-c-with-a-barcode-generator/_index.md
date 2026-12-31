@@ -194,6 +194,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صور باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [كيفية إنشاء باركود بريدي في C# بحجم مخصص وإخراج PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [إنشاء صور باركود بريدي – تغيير ارتفاع الباركود بسهولة](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [كيفية إنشاء صور باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [كيفية إنشاء باركود بريدي في C# بحجم مخصص وإخراج PNG](/barcode/ar/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [إنشاء صور باركود بريدي – تغيير ارتفاع الباركود بسهولة](/barcode/ar/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

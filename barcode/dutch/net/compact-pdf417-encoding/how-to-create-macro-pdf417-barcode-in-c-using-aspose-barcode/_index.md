@@ -201,6 +201,6 @@ Je weet nu hoe je een **macro PDF417 barcode** kunt **maken** in C# met Aspose.B
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode genereren met tekst – Volledige PDF417 Macro Gids](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [PDF417 Barcode‑metadata maken in C# – Complete stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Barcode genereren met tekst – Volledige PDF417 Macro Gids](/barcode/nl/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [PDF417 Barcode‑metadata maken in C# – Complete stap‑voor‑stap gids](/barcode/nl/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

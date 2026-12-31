@@ -271,9 +271,9 @@ Je weet nu **hoe pdf417 te genereren** voor de MacroPdf417‑symbologie, aangepa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hoe DataMatrix barcode te genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Barcode genereren Java - Code‑tekst instellen met Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Hoe barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe DataMatrix barcode te genereren met Aspose.BarCode voor .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Barcode genereren Java - Code‑tekst instellen met Aspose.BarCode](/barcode/nl/java/text-and-styling/setting-code-text/)
 
 ---
 

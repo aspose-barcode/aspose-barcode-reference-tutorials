@@ -212,6 +212,6 @@ Voel je vrij om met de parameters te experimenteren en dit patroon te integreren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [How to create barcode image in C# with adjustable height](/barcode/nl/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [How to generate barcode set custom size and save image in C#](/barcode/nl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Create barcode image C# with barcode generator example](/barcode/nl/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

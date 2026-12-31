@@ -242,6 +242,6 @@ Neváhejte zanechat komentář, pokud narazíte na problémy, nebo sdílet své 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód – typy jednorozměrných čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
-- [Jak vytvořit obrázky kódu 128 v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Jak barevně upravit obrázky čárových kódů v Javě s Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [Jak generovat čárový kód – typy jednorozměrných čárových kódů](/barcode/cs/net/one-dimensional-barcode-types/)
+- [Jak vytvořit obrázky kódu 128 v Javě s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Jak barevně upravit obrázky čárových kódů v Javě s Aspose.BarCode](/barcode/cs/java/image-manipulation/colorizing-barcode-image/)

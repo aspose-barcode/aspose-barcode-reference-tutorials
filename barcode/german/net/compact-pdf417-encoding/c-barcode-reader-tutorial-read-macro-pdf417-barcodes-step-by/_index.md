@@ -180,6 +180,6 @@ Sie besitzen nun die Grundlagen von **barcode scanning in C#** für macro‑akti
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417 in C# liest – Komplettes Barcode‑Reader‑Beispiel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Wie man einen Macro PDF417 Barcode in C# mit Aspose.BarCode erstellt](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Wie man einen PDF417 Barcode in C# mit Macro‑PDF417‑Einstellungen erzeugt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
+- [Wie man PDF417 in C# liest – Komplettes Barcode‑Reader‑Beispiel](/barcode/de/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Wie man einen Macro PDF417 Barcode in C# mit Aspose.BarCode erstellt](/barcode/de/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Wie man einen PDF417 Barcode in C# mit Macro‑PDF417‑Einstellungen erzeugt](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)

@@ -243,6 +243,6 @@ output_path = os.path.join(output_dir, "extended
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.BarCode ile Ekstra Boşluk Özelleştirmesi Kullanarak Barkod Görüntüsü Oluşturma](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Aspose.BarCode ile Java’da Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-rendering-techniques/)
-- [.NET için Aspose.BarCode ile DataMatrix barkodu oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Aspose.BarCode ile Ekstra Boşluk Özelleştirmesi Kullanarak Barkod Görüntüsü Oluşturma](/barcode/tr/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Aspose.BarCode ile Java’da Barkod Görüntüsü Oluşturma](/barcode/tr/java/barcode-rendering-techniques/)
+- [.NET için Aspose.BarCode ile DataMatrix barkodu oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

@@ -206,6 +206,6 @@ Voel je vrij om te experimenteren met verschillende beeldverhoudingen en afbeeld
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [How to save barcode images in C# using the BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [How to generate barcode image in C# with DataBar Stacked Omni‑Directional](/barcode/nl/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [How to create barcode image and adjust its aspect ratio in C#](/barcode/nl/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [How to save barcode images in C# using the BarcodeGenerator API](/barcode/nl/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

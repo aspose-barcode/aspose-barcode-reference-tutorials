@@ -180,6 +180,6 @@ Barcode saved to: C:\Users\YourName\Desktop\PlanetEmptyBars.png
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полные рабочие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Генератор штрихкодов C# – создание изображения штрихкода](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Создание изображения штрихкода Planet в C# – Как генерировать почтовый штрихкод](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Пример генератора штрихкодов в C# – Установка столбцов, строк и экспорт изображения](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Генератор штрихкодов C# – создание изображения штрихкода](/barcode/ru/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Создание изображения штрихкода Planet в C# – Как генерировать почтовый штрихкод](/barcode/ru/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Пример генератора штрихкодов в C# – Установка столбцов, строк и экспорт изображения](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

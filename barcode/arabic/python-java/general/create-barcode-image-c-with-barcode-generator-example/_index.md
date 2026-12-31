@@ -186,6 +186,6 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مثال مولد باركود في C# – تعيين الأعمدة والصفوف وتصدير الصورة](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [مثال مولد باركود – بناء صورة DataBar في C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [مثال مولد باركود في C# – تعيين الأعمدة والصفوف وتصدير الصورة](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/ar/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [مثال مولد باركود – بناء صورة DataBar في C#](/barcode/ar/python-java/general/barcode-generator-example-build-databar-image-in-c/)

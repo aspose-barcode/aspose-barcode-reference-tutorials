@@ -182,4 +182,4 @@ C:\Path\To\Your\App\output\GS1MicroPdf417.png
 
 以下教程与本指南紧密相关，进一步扩展所示技术。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Create GS1 Barcode Images in C# – How to Generate Barcode C# Quickly](/barcode/zh/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)

@@ -203,4 +203,4 @@ Har du frågor om ett specifikt användningsfall eller stöter på ett fel? Läm
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera streckkod bild – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Generera streckkod bild – GS1 Coupon UPC-A Databar](/barcode/sv/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

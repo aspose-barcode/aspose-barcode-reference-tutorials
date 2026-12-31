@@ -203,6 +203,6 @@ Experimenteer met de instellingen, test de output op echte scanners, en pas de c
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak barcode PNG in C# – volledige gids voor GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Hoe micro pdf417 barcode te genereren in C# – stapsgewijze gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hoe PDF417 barcode‑afbeelding te maken in C# met Macro PDF417 opties](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Maak barcode PNG in C# – volledige gids voor GS1 Micro PDF417](/barcode/nl/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Hoe micro pdf417 barcode te genereren in C# – stapsgewijze gids](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hoe PDF417 barcode‑afbeelding te maken in C# met Macro PDF417 opties](/barcode/nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

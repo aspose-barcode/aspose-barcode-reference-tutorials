@@ -218,6 +218,6 @@ Bon codage, et n’hésitez pas à expérimenter d’autres symbologies de code-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir les colonnes et les lignes d’un code-barres avec C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Comment générer un code-barres, définir une taille personnalisée et enregistrer l’image en C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Comment créer une image de code-barres avec Aspose.Barcode en C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Comment définir les colonnes et les lignes d’un code-barres avec C# BarcodeGenerator](/barcode/fr/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Comment générer un code-barres, définir une taille personnalisée et enregistrer l’image en C#](/barcode/fr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Comment créer une image de code-barres avec Aspose.Barcode en C#](/barcode/fr/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

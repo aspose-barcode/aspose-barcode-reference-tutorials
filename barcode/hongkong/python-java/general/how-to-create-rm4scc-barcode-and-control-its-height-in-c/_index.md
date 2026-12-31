@@ -241,6 +241,6 @@ namespace PostalBarcodeDemo
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中以自訂尺寸產生郵政條碼](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [如何在 C# 中建立 planet 條碼 PNG – 步驟指南](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [如何設定寬度並在 C# 中產生 Planet 條碼](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [如何在 C# 中以自訂尺寸產生郵政條碼](/barcode/zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [如何在 C# 中建立 planet 條碼 PNG – 步驟指南](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [如何設定寬度並在 C# 中產生 Planet 條碼](/barcode/zh-hant/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

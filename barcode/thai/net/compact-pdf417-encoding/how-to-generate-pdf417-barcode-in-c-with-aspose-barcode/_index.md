@@ -216,6 +216,6 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [วิธีสร้างบาร์โค้ด PDF417 และแสดงผลเป็น PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [วิธีสร้างบาร์โค้ด PDF417 ใน C# และตั้งค่าขนาดบาร์โค้ด](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วย Aspose.BarCode BarcodeGenerator](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [วิธีสร้างบาร์โค้ด PDF417 และแสดงผลเป็น PNG](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [วิธีสร้างบาร์โค้ด PDF417 ใน C# และตั้งค่าขนาดบาร์โค้ด](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

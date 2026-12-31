@@ -175,6 +175,6 @@ Next, explore related topics such as **how to add QR codes to the same label**, 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [How to Create Code128 Barcode with Empty Bars in Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [How to Create Code128 Barcode with Empty Bars in Java](/barcode/java/image-manipulation/generating-barcode-empty-bars/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)

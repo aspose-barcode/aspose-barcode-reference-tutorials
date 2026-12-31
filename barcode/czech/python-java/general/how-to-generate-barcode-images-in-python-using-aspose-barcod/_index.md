@@ -220,4 +220,4 @@ Nyní víte, jak v Pythonu generovat obrázky čárových kódů pomocí Aspose.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

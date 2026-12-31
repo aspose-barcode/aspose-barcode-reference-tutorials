@@ -222,6 +222,6 @@ Känn dig fri att experimentera med stapelns tjocklek, färger och bildupplösni
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Planet‑streckkod bild i C# – Hur man genererar poststreckkod](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Skapa Planet‑streckkod i C# – Fullständig steg‑för‑steg‑guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Generera PNG‑streckkod med Aspose.BarCode för .NET: En‑dimensionella fyllda staplar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Skapa Planet‑streckkod bild i C# – Hur man genererar poststreckkod](/barcode/sv/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Skapa Planet‑streckkod i C# – Fullständig steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Generera PNG‑streckkod med Aspose.BarCode för .NET: En‑dimensionella fyllda staplar](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

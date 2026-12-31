@@ -205,6 +205,6 @@ namespace BarcodeDemo
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать изображение штрихкода с Aspose.Barcode в C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Пример генератора штрихкода в C# – Установка столбцов, строк и экспорт изображения](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Как создать почтовый штрихкод в C# с помощью Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Как создать изображение штрихкода с Aspose.Barcode в C#](/barcode/ru/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Пример генератора штрихкода в C# – Установка столбцов, строк и экспорт изображения](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Как создать почтовый штрихкод в C# с помощью Aspose.BarCode](/barcode/ru/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)

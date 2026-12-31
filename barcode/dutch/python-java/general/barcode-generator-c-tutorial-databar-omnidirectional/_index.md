@@ -178,6 +178,6 @@ Voel je vrij om het voorbeeld aan te passen, extra balkhoogtes te proberen of he
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [How to set barcode height, generate DataBar barcode in C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/nl/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [How to set barcode height, generate DataBar barcode in C#](/barcode/nl/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [How to create omnidirectional Databar barcode in C#](/barcode/nl/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

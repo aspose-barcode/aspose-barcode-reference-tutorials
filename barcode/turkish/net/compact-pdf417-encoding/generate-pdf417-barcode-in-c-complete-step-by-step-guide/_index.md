@@ -41,7 +41,7 @@ Ever needed to **PDF417 barkod oluştur** but weren’t sure which settings to t
 
 In this tutorial we’ll walk through how to **metinden barkod oluştur**, adjust the barcode size, and set custom barcode dimensions — all using the popular Aspose.BarCode library. By the end you’ll have a ready‑to‑run sample you can drop into any .NET project.
 
-[PDF417 barkod örneği oluştur](https://example.com/og-image.png "PDF417 barkod örneği oluştur")
+[PDF417 barkod örneği oluştur](og-image.png "PDF417 barkod örneği oluştur")
 
 ## Hızlı cevaplar
 - **PDF417 barkodlarını .NET'te oluşturan kütüphane hangisidir?** Aspose.BarCode for .NET.
@@ -210,9 +210,9 @@ A: `BarcodeGenerator` `IDisposable` uygular. Bir `using` bloğu içinde kullanı
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
-- [DataMatrix Barkod Oluştur – Aspose.BarCode ile Profesyonel Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/tr/net/one-dimensional-barcode-types/)
+- [DataMatrix Barkod Oluştur – Aspose.BarCode ile Profesyonel Kılavuz](/barcode/tr/net/datamatrix-barcode-configuration/)
 
 ---
 

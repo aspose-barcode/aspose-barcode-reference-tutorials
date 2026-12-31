@@ -204,6 +204,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [إنشاء صور باركود بريدي – تغيير ارتفاع الباركود بسهولة](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [كيفية توليد باركود بريدي في C# بأبعاد مخصصة](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة](/barcode/ar/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [إنشاء صور باركود بريدي – تغيير ارتفاع الباركود بسهولة](/barcode/ar/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [كيفية توليد باركود بريدي في C# بأبعاد مخصصة](/barcode/ar/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

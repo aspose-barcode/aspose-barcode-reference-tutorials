@@ -221,6 +221,6 @@ Bạn có thể thoải mái thử nghiệm các cài đặt khác của PDF417 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Đặt Mức Sửa Lỗi trong Mã Vạch PDF417 – Hướng Dẫn Đầy Đủ](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [Cách Lưu Mã Vạch trong C# – Tạo Mã Vạch PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Tạo Mã Vạch PDF417 trong C# – Hướng Dẫn Đầy Đủ](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Cách Đặt Mức Sửa Lỗi trong Mã Vạch PDF417 – Hướng Dẫn Đầy Đủ](/barcode/vi/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Cách Lưu Mã Vạch trong C# – Tạo Mã Vạch PDF417](/barcode/vi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Tạo Mã Vạch PDF417 trong C# – Hướng Dẫn Đầy Đủ](/barcode/vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

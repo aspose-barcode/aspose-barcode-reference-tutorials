@@ -237,6 +237,6 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
-- [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [如何在 Java 中使用 Aspose.BarCode 為條碼影像上色](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [如何產生條碼 - 一維條碼類型](/barcode/zh-hant/net/one-dimensional-barcode-types/)
+- [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/zh-hant/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [如何在 Java 中使用 Aspose.BarCode 為條碼影像上色](/barcode/zh-hant/java/image-manipulation/colorizing-barcode-image/)

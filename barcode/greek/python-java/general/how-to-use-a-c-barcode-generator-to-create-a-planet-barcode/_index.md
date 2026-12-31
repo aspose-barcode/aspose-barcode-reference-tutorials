@@ -172,6 +172,6 @@ BarcodeGenerator planetBarcode = new BarcodeGenerator(EncodeTypes.Planet, "98765
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε το πλάτος και να δημιουργήσετε έναν κώδικα Planet σε C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Πώς να αποθηκεύσετε εικόνες barcode με Barcode Generator C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Πώς να χρησιμοποιήσετε τον δημιουργό barcode C# για κώδικα Planet](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
+- [Πώς να ορίσετε το πλάτος και να δημιουργήσετε έναν κώδικα Planet σε C#](/barcode/el/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Πώς να αποθηκεύσετε εικόνες barcode με Barcode Generator C# – οδηγός βήμα‑βήμα](/barcode/el/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Πώς να χρησιμοποιήσετε τον δημιουργό barcode C# για κώδικα Planet](/barcode/el/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)

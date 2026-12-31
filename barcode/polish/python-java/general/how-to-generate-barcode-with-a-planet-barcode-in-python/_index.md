@@ -233,6 +233,6 @@ Miłego kodowania i niech Twoje skany zawsze będą perfekcyjne!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy Planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Jak utworzyć kod kreskowy z tekstem używając formatu Planet w Pythonie](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Jak utworzyć kod kreskowy Planet z wypełnionymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Jak utworzyć kod kreskowy Planet PNG w Pythonie](/barcode/pl/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak utworzyć kod kreskowy z tekstem używając formatu Planet w Pythonie](/barcode/pl/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Jak utworzyć kod kreskowy Planet z wypełnionymi i pustymi paskami](/barcode/pl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

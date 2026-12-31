@@ -255,6 +255,6 @@ catch (Exception ex)
 
 以下教學與本指南所示技巧緊密相關，並以相同的技術為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.BarCode 產生具補充空間自訂的條碼影像](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [建立 DotCode 條碼影像 – 行與列（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode 產生具補充空間自訂的條碼影像](/barcode/zh-hant/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [建立 DotCode 條碼影像 – 行與列（Aspose.BarCode）](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

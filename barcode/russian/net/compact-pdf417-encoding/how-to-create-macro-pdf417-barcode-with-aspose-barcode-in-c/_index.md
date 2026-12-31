@@ -254,6 +254,6 @@ Macro PDF417 barcode saved to YOUR_DIRECTORY/ExtPDF417Meta.png
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать изображение PDF417 штрих‑кода в C# с опциями Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Считывание штрих‑кода с изображения C# – полное руководство с Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Как создать PDF417 штрих‑код с Aspose – полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Как создать изображение PDF417 штрих‑кода в C# с опциями Macro PDF417](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Считывание штрих‑кода с изображения C# – полное руководство с Macro PDF417](/barcode/ru/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Как создать PDF417 штрих‑код с Aspose – полное пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

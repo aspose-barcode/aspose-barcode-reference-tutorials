@@ -228,6 +228,6 @@ Bạn có thể thoải mái thử nghiệm các tham số và tích hợp mã v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Mã Vạch Planet trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Tạo mã vạch planet trong C# – hướng dẫn lập trình đầy đủ](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Trình tạo mã vạch C# – tạo mã vạch Planet và ví dụ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Tạo Mã Vạch Planet trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/vi/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Tạo mã vạch planet trong C# – hướng dẫn lập trình đầy đủ](/barcode/vi/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Trình tạo mã vạch C# – tạo mã vạch Planet và ví dụ RM4SCC](/barcode/vi/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

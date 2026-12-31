@@ -216,6 +216,6 @@ Barcode image creation complete.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية ضبط أعمدة الصفوف للباركود باستخدام C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [كيفية إنشاء باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode في C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [كيفية ضبط أعمدة الصفوف للباركود باستخدام C# BarcodeGenerator](/barcode/ar/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [كيفية إنشاء باركود بحجم مخصص وحفظ الصورة في C#](/barcode/ar/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [كيفية إنشاء صورة باركود باستخدام Aspose.Barcode في C#](/barcode/ar/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

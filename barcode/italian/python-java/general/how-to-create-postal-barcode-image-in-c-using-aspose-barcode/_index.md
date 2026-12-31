@@ -249,6 +249,6 @@ In questo tutorial hai imparato a **creare file di immagine di codice a barre po
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea immagine di codice a barre postale in C# – Guida completa passo‑passo](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Genera codice a barre postale in C# – Guida completa con codice a barre Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Come generare un codice a barre postale in C# con Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Crea immagine di codice a barre postale in C# – Guida completa passo‑passo](/barcode/it/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Genera codice a barre postale in C# – Guida completa con codice a barre Planet](/barcode/it/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Come generare un codice a barre postale in C# con Aspose.BarCode](/barcode/it/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

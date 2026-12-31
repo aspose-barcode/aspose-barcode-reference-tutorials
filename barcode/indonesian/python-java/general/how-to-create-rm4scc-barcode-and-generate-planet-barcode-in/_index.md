@@ -211,6 +211,6 @@ Dengan mengikuti panduan ini, Anda kini tahu cara **membuat kode batang RM4SCC**
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Kode Batang RM4SCC dalam C# – Panduan Lengkap untuk Mengatur Tinggi](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [Generator Kode Batang C# – contoh membuat kode batang Planet dan RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Hasilkan Kode Batang Pos dalam C# – Panduan Lengkap dengan Kode Batang Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Buat Kode Batang RM4SCC dalam C# – Panduan Lengkap untuk Mengatur Tinggi](/barcode/id/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [Generator Kode Batang C# – contoh membuat kode batang Planet dan RM4SCC](/barcode/id/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Hasilkan Kode Batang Pos dalam C# – Panduan Lengkap dengan Kode Batang Planet](/barcode/id/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

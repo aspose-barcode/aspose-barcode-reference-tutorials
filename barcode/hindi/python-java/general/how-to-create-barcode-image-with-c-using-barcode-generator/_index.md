@@ -177,6 +177,6 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [C# में बारकोड इमेज बनाना और उसका एस्पेक्ट रेशियो समायोजित करना](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [C# में कस्टम साइज सेट करके बारकोड जेनरेट करना और इमेज सेव करना](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [C# में बारकोड जेनरेटर का उपयोग करके DataBar बारकोड बनाना](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [C# में बारकोड इमेज बनाना और उसका एस्पेक्ट रेशियो समायोजित करना](/barcode/hi/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [C# में कस्टम साइज सेट करके बारकोड जेनरेट करना और इमेज सेव करना](/barcode/hi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [C# में बारकोड जेनरेटर का उपयोग करके DataBar बारकोड बनाना](/barcode/hi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

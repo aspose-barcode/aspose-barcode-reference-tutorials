@@ -237,6 +237,6 @@ Pro další krok prozkoumejte další poštovní symbologie, jako jsou **POSTNET
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit prázdný Planet barcode, generovat poštovní barcode v C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Jak nastavit šířku a generovat Planet barcode v C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generovat poštovní barcode v C# – Kompletní průvodce s Planet barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Vytvořit prázdný Planet barcode, generovat poštovní barcode v C#](/barcode/cs/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Jak nastavit šířku a generovat Planet barcode v C#](/barcode/cs/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generovat poštovní barcode v C# – Kompletní průvodce s Planet barcode](/barcode/cs/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

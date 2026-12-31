@@ -213,6 +213,6 @@ namespace BarcodeHeightDemo
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [C#에서 바코드 높이 변경하기 – 완전 가이드](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [바코드 생성기 예제 – Planet 및 RM4SCC 바코드를 사용자 지정 높이로 만들기](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [C#에서 rm4scc 바코드 생성 및 높이 제어 방법](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [C#에서 바코드 높이 변경하기 – 완전 가이드](/barcode/ko/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [바코드 생성기 예제 – Planet 및 RM4SCC 바코드를 사용자 지정 높이로 만들기](/barcode/ko/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [C#에서 rm4scc 바코드 생성 및 높이 제어 방법](/barcode/ko/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

@@ -263,9 +263,9 @@ A: Aspose.PDF を使用して生成した PNG または SVG 画像を PDF ペー
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [バーコード作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [.NET 用 Aspose.BarCode で DataMatrix バーコードを生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Java でバーコード生成 – Aspose.BarCode を使用してコードテキストを設定する](/barcode/english/java/text-and-styling/setting-code-text/)
+- [バーコード作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [.NET 用 Aspose.BarCode で DataMatrix バーコードを生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Java でバーコード生成 – Aspose.BarCode を使用してコードテキストを設定する](/barcode/ja/java/text-and-styling/setting-code-text/)
 
 ---
 

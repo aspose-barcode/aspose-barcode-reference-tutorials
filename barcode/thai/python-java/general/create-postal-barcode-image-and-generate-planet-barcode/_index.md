@@ -166,6 +166,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีสร้างภาพบาร์โค้ดไปรษณีย์ด้วยความสูงกำหนดเองใน C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [วิธีสร้างบาร์โค้ด RM4SCC และสร้างบาร์โค้ด Planet ใน C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือทีละขั้นตอน](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [วิธีสร้างภาพบาร์โค้ดไปรษณีย์ด้วยความสูงกำหนดเองใน C#](/barcode/th/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [วิธีสร้างบาร์โค้ด RM4SCC และสร้างบาร์โค้ด Planet ใน C#](/barcode/th/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือทีละขั้นตอน](/barcode/th/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

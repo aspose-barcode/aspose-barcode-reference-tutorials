@@ -256,6 +256,6 @@ generator.CodeText = "https://example.com";
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать Aztec‑штрихкод с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Как генерировать штрихкоды — одноразмерные типы штрихкодов](/barcode/english/net/one-dimensional-barcode-types/)
-- [Как генерировать DataMatrix‑штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как сгенерировать Aztec‑штрихкод с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как генерировать штрихкоды — одноразмерные типы штрихкодов](/barcode/ru/net/one-dimensional-barcode-types/)
+- [Как генерировать DataMatrix‑штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

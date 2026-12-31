@@ -165,6 +165,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ  
 
-- [สร้างภาพ Planet Barcode ใน C# – วิธีสร้างรหัสไปรษณีย์](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)  
-- [Barcode generator C# – ตัวอย่างการสร้าง Planet barcode และ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)  
-- [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอนต่อขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [สร้างภาพ Planet Barcode ใน C# – วิธีสร้างรหัสไปรษณีย์](/barcode/th/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)  
+- [Barcode generator C# – ตัวอย่างการสร้าง Planet barcode และ RM4SCC](/barcode/th/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)  
+- [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอนต่อขั้นตอน](/barcode/th/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

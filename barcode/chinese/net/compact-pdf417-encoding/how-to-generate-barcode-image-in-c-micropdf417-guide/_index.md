@@ -253,6 +253,6 @@ generator.CodeText = "https://example.com";
 
 以下教程与本指南紧密相关，帮助你在实际项目中进一步掌握 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.BarCode for .NET 为 Aztec 条码自定义宽高比](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [如何生成一维条码 – 各种条码类型](/barcode/english/net/one-dimensional-barcode-types/)
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码（ECC 200）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何使用 Aspose.BarCode for .NET 为 Aztec 条码自定义宽高比](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何生成一维条码 – 各种条码类型](/barcode/zh/net/one-dimensional-barcode-types/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码（ECC 200）](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

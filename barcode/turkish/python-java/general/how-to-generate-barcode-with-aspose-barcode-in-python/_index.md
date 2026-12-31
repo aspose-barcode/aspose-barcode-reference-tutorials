@@ -243,6 +243,6 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan veya kendi varyasyo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [How to Colorize Barcode Images in Java with Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/tr/net/one-dimensional-barcode-types/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/tr/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to Colorize Barcode Images in Java with Aspose.BarCode](/barcode/tr/java/image-manipulation/colorizing-barcode-image/)

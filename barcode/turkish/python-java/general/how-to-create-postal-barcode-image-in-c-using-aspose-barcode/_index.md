@@ -245,6 +245,6 @@ Bu öğreticide, Aspose.BarCode ile C#'ta **posta barkodu görüntüsü** dosyal
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [C# ile Posta Barkodu Görüntüsü Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [C# ile Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [C# ile Aspose.BarCode Kullanarak posta barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [C# ile Posta Barkodu Görüntüsü Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/tr/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [C# ile Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/tr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C# ile Aspose.BarCode Kullanarak posta barkodu nasıl oluşturulur](/barcode/tr/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

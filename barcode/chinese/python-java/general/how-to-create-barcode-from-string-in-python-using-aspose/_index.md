@@ -206,4 +206,4 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助您掌握更多 API 功能并探索替代实现方式。
 
-- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/zh/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)

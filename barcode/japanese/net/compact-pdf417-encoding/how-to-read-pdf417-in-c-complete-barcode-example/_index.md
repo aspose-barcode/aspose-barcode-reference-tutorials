@@ -250,6 +250,6 @@ Decoding complete. Press any key to exit.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [PDF417バーコードの生成方法 – コンパクトPDF417エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクトPDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET で DataMatrix バーコードを読む方法](/barcode/english/net/datamatrix-barcode-reading/)
+- [PDF417バーコードの生成方法 – コンパクトPDF417エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクトPDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET で DataMatrix バーコードを読む方法](/barcode/ja/net/datamatrix-barcode-reading/)

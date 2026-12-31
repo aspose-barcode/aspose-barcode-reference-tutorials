@@ -221,6 +221,6 @@ else:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [توليد باركود Java - ضبط نص الكود باستخدام Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [إنشاء باركود باستخدام Aspose - ضبط أبعاد X و Y في Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)
+- [توليد باركود Java - ضبط نص الكود باستخدام Aspose.BarCode](/barcode/ar/java/text-and-styling/setting-code-text/)
+- [إنشاء باركود باستخدام Aspose - ضبط أبعاد X و Y في Java](/barcode/ar/java/barcode-configuration/managing-x-y-dimension-barcode/)

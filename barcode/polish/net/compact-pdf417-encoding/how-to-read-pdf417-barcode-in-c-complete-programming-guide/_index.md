@@ -234,6 +234,6 @@ Miłego kodowania i śmiało dostosowuj przykład do własnego przepływu pracy!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odczytać makro PDF417 barcode w C# z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Jak odczytać kod PDF417 w C# – pełny przewodnik po czytniku kodów](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-- [Jak utworzyć kod PDF417 przy użyciu Aspose – kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Jak odczytać makro PDF417 barcode w C# z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Jak odczytać kod PDF417 w C# – pełny przewodnik po czytniku kodów](/barcode/pl/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
+- [Jak utworzyć kod PDF417 przy użyciu Aspose – kompletny przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

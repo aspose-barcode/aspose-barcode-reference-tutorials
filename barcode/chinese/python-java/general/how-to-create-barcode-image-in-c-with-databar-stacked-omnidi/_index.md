@@ -192,6 +192,6 @@ namespace BarcodeDemo
 
 以下教程涵盖与本指南技术密切相关的主题，构建在所示技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 barcode generator C# 创建 DataBar 条形码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [如何使用 barcode generator C# 创建 DataBar 全向条形码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [如何在 C# 中创建堆叠 DataBar 条形码 – 步骤指南](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [如何使用 barcode generator C# 创建 DataBar 条形码](/barcode/zh/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [如何使用 barcode generator C# 创建 DataBar 全向条形码](/barcode/zh/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [如何在 C# 中创建堆叠 DataBar 条形码 – 步骤指南](/barcode/zh/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

@@ -194,6 +194,6 @@ Viel Spaß beim Coden und möge Ihr Barcode immer beim ersten Versuch scannen!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode generiert – Ein‑dimensionaler Barcode‑Typen](/barcode/english/net/one-dimensional-barcode-types/)
-- [Barcode‑Bild in C# erstellen – GS1 DataMatrix Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET generiert](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Wie man Barcode generiert – Ein‑dimensionaler Barcode‑Typen](/barcode/de/net/one-dimensional-barcode-types/)
+- [Barcode‑Bild in C# erstellen – GS1 DataMatrix Beispiel](/barcode/de/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET generiert](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

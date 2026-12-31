@@ -286,6 +286,6 @@ J: Tidak secara dapat diandalkan. Tanpa ECI, barcode mengasumsikan enkoding defa
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Membuat barcode CODE_128 dengan satuan ukuran](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/id/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Membuat barcode CODE_128 dengan satuan ukuran](/barcode/id/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

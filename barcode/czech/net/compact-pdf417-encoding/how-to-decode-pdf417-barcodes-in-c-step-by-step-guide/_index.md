@@ -278,6 +278,6 @@ Feel free to experiment with different image sources, error‑handling strategie
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak číst PDF417 v C# – kompletní průvodce čtečkou čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
-- [Jak generovat PDF417 čárový kód s Aspose – kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Jak vytvořit PDF417 čárový kód s Aspose – kompletní krok‑za‑krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Jak číst PDF417 v C# – kompletní průvodce čtečkou čárových kódů](/barcode/cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
+- [Jak generovat PDF417 čárový kód s Aspose – kompletní průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Jak vytvořit PDF417 čárový kód s Aspose – kompletní krok‑za‑krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

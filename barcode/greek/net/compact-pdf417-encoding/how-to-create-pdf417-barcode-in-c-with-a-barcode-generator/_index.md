@@ -266,6 +266,6 @@ generator.Parameters.ImageResolution.DpiY = 300;
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-- [Πώς να δημιουργήσετε κωδικό PDF417 σε C# – πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
-- [Πώς να δημιουργήσετε μικρο‑PDF417 κωδικό και να δημιουργήσετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-- [Πώς να δημιουργήσετε macro PDF417 κωδικό σε C# χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Πώς να δημιουργήσετε κωδικό PDF417 σε C# – πλήρης οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
+- [Πώς να δημιουργήσετε μικρο‑PDF417 κωδικό και να δημιουργήσετε PNG σε C#](/barcode/el/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Πώς να δημιουργήσετε macro PDF417 κωδικό σε C# χρησιμοποιώντας Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

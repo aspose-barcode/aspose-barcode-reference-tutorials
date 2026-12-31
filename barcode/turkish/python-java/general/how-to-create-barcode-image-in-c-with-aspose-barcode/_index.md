@@ -217,6 +217,6 @@ Kodlamaktan keyif alın ve diğer barkod sembolojileri ve görüntü ayarlarıyl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [C# BarcodeGenerator ile barkod sütunlarını ve satırlarını ayarlama](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [C# içinde barkod oluşturma, özel boyut ayarlama ve resmi kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [C# içinde Aspose.Barcode ile barkod resmi oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [C# BarcodeGenerator ile barkod sütunlarını ve satırlarını ayarlama](/barcode/tr/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [C# içinde barkod oluşturma, özel boyut ayarlama ve resmi kaydetme](/barcode/tr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [C# içinde Aspose.Barcode ile barkod resmi oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

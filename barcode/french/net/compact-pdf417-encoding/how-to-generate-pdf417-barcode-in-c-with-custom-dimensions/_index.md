@@ -222,6 +222,6 @@ N’hésitez pas à expérimenter d’autres paramètres PDF417 tels que la corr
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir le niveau d’erreur dans le code-barres PDF417 – Guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [Comment enregistrer un code-barres en C# – Générer des codes-barres PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Générer un code-barres PDF417 en C# – Guide complet](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Comment définir le niveau d’erreur dans le code-barres PDF417 – Guide complet](/barcode/fr/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Comment enregistrer un code-barres en C# – Générer des codes-barres PDF417](/barcode/fr/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Générer un code-barres PDF417 en C# – Guide complet](/barcode/fr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

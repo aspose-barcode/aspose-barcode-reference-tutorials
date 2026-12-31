@@ -241,6 +241,6 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg saját változataidat. 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot – egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hogyan hozzunk létre code128 vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Hogyan színezhetünk be vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [Hogyan generáljunk vonalkódot – egydimenziós vonalkód típusok](/barcode/hu/net/one-dimensional-barcode-types/)
+- [Hogyan hozzunk létre code128 vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/hu/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hogyan színezhetünk be vonalkód képeket Java-ban az Aspose.BarCode segítségével](/barcode/hu/java/image-manipulation/colorizing-barcode-image/)

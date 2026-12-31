@@ -265,6 +265,6 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla den officiella 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa streckkod med Aspose – Ställ in X‑ och Y‑dimensioner i Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Hur man skapar code128‑streckkods bilder i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Hur man skapar code128‑streckkod i Java och ställer in stapelhöjd](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Skapa streckkod med Aspose – Ställ in X‑ och Y‑dimensioner i Java](/barcode/sv/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hur man skapar code128‑streckkods bilder i Java med Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hur man skapar code128‑streckkod i Java och ställer in stapelhöjd](/barcode/sv/java/barcode-configuration/setting-bars-height/)

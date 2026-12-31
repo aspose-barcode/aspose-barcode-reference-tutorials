@@ -179,6 +179,6 @@ Nästa steg är att utforska relaterade ämnen såsom **generate barcode image**
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder en streckkodsgenerator C# för att skapa DataBar Omni‑directional streckkoder](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [databar stacked omnidirectional streckkod i C# – Komplett guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Hur man genererar streckkod i C# – skapa streckkodsbild c# med DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [Hur man använder en streckkodsgenerator C# för att skapa DataBar Omni‑directional streckkoder](/barcode/sv/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [databar stacked omnidirectional streckkod i C# – Komplett guide](/barcode/sv/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Hur man genererar streckkod i C# – skapa streckkodsbild c# med DataBar Expanded](/barcode/sv/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

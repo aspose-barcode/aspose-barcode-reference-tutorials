@@ -163,6 +163,6 @@ namespace BarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to customize barcode dimensions in Java with Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [How to set custom barcode size java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [How to customize barcode dimensions in Java with Aspose](/barcode/el/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to set custom barcode size java with Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/el/java/image-manipulation/setting-margins-barcode-image/)

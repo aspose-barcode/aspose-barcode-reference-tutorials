@@ -222,6 +222,6 @@ else:
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/ru/java/barcode-rendering-techniques/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/ru/java/text-and-styling/setting-code-text/)
+- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/ru/java/barcode-configuration/managing-x-y-dimension-barcode/)

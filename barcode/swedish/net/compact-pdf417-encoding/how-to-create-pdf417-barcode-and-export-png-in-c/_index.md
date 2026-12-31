@@ -190,6 +190,6 @@ Dessa tillägg låter dig bygga en fullständigt utrustad streckkodsgenereringst
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man genererar PDF417 streckkodsbild i C# med Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Hur man skapar PDF417 streckkod med Aspose – komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Hur man sparar streckkod i C# – generera PDF417 streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Hur man genererar PDF417 streckkodsbild i C# med Aspose](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Hur man skapar PDF417 streckkod med Aspose – komplett steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Hur man sparar streckkod i C# – generera PDF417 streckkoder](/barcode/sv/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

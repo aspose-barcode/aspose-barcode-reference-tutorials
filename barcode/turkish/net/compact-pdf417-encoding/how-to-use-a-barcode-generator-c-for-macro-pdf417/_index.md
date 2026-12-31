@@ -210,6 +210,6 @@ Programı çalıştırmak, projenin çalışma dizininde **MacroPdf417.png** adl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Java’da Aspose.BarCode Kullanarak PDF’den Barkod Okuma](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [Aspose.Barcode ile Codabar Barkodu Oluşturma – Üreteç ve Okuyucu API](/barcode/english/)
+- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Java’da Aspose.BarCode Kullanarak PDF’den Barkod Okuma](/barcode/tr/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Aspose.Barcode ile Codabar Barkodu Oluşturma – Üreteç ve Okuyucu API](/barcode/tr/)

@@ -214,6 +214,6 @@ Ezzel az útmutatóval már tudod, hogyan **hozz létre RM4SCC vonalkódot** és
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create RM4SCC Barcode in C# – Full Guide to Set Height](/barcode/hu/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/hu/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/hu/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

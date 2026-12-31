@@ -181,6 +181,6 @@ foreach (var ratio in ratios)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C# 바코드 생성기를 사용해 DataBar 전방향 바코드 생성 방법](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [C#에서 databar stacked omnidirectional 바코드 – 완전 가이드](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [C#에서 바코드 생성 방법 – DataBar Expanded로 바코드 이미지 생성](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [C# 바코드 생성기를 사용해 DataBar 전방향 바코드 생성 방법](/barcode/ko/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C#에서 databar stacked omnidirectional 바코드 – 완전 가이드](/barcode/ko/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [C#에서 바코드 생성 방법 – DataBar Expanded로 바코드 이미지 생성](/barcode/ko/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

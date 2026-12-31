@@ -270,8 +270,8 @@ Próbáld ki, módosítsd az értékeket, és nézd meg, hogyan reagálnak a szk
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java vonalkód könyvtár – Vonalkód hozzáadása PDF-hez Aspose használatával](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java vonalkód könyvtár – Vonalkód hozzáadása PDF-hez Aspose használatával](/barcode/hu/java/barcode-basics/adding-barcode-to-pdf-document/)
 - [Hogyan készítsünk vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---

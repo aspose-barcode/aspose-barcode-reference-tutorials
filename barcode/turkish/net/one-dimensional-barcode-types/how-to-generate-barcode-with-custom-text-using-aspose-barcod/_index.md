@@ -235,6 +235,6 @@ Farklı parametrelerle deney yapın, ek meta veri alanlarını keşfedin ve bark
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose ile PDF417 Barkodu Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Aspose.BarCode ile Metinden Barkod Oluşturma – C# Kılavuzu](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
-- [Aspose.BarCode kullanarak .NET'te DataMatrix kod metni oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aspose ile PDF417 Barkodu Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Aspose.BarCode ile Metinden Barkod Oluşturma – C# Kılavuzu](/barcode/tr/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
+- [Aspose.BarCode kullanarak .NET'te DataMatrix kod metni oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)

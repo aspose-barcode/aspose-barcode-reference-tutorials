@@ -277,6 +277,6 @@ Most már egy szilárd alapod van a **create barcode python**-hoz.
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generálj vonalkódot Java‑ban: pontos vonalkód kép létrehozása](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Hogyan hozz létre code128 vonalkódot Java‑ban és állítsd be a vonalmagasságot](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Hogyan generálj Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generálj vonalkódot Java‑ban: pontos vonalkód kép létrehozása](/barcode/hu/java/barcode-basics/creating-image-exact-barcode/)
+- [Hogyan hozz létre code128 vonalkódot Java‑ban és állítsd be a vonalmagasságot](/barcode/hu/java/barcode-configuration/setting-bars-height/)
+- [Hogyan generálj Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

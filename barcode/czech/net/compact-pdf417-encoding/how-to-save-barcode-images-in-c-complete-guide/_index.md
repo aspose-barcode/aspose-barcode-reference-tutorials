@@ -222,6 +222,6 @@ Dále prozkoumejte související témata, jako je **vkládání čárových kód
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
+- [Jak generovat PDF417 čárové kódy – Kompaktní PDF417 kódování](/barcode/cs/net/compact-pdf417-encoding/)
+- [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/cs/net/one-dimensional-barcode-types/)

@@ -258,6 +258,6 @@ class PostalBarcodeDemo
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
 
-- [C# में पोस्टल बारकोड बनाएं – पूर्ण जेनरेटर उदाहरण](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net बारकोड जेनरेटर – बारकोड की ऊँचाई बदलें](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [बारकोड कस्टम ऊँचाई बनाएं – एक-आयामी बारकोड](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [C# में पोस्टल बारकोड बनाएं – पूर्ण जेनरेटर उदाहरण](/barcode/hi/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net बारकोड जेनरेटर – बारकोड की ऊँचाई बदलें](/barcode/hi/python-java/general/net-barcode-generator-change-barcode-height/)
+- [बारकोड कस्टम ऊँचाई बनाएं – एक-आयामी बारकोड](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

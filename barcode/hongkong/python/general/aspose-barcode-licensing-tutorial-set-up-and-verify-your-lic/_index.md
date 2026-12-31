@@ -183,6 +183,6 @@ def apply_aspose_license(path_or_stream):
 
 以下教學與本指南所示技術緊密相關，能協助您深入掌握其他 API 功能，並在自己的專案中探索替代實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何在 Aspose.BarCode for Python 中設定授權 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [如何列印 Aspose.Barcode 版本（Python）](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [如何使用 Aspose.Barcode 在 Python 中產生 QR Code 圖片 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [如何在 Aspose.BarCode for Python 中設定授權 – 完整指南](/barcode/zh-hant/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [如何列印 Aspose.Barcode 版本（Python）](/barcode/zh-hant/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [如何使用 Aspose.Barcode 在 Python 中產生 QR Code 圖片 – 完整指南](/barcode/zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

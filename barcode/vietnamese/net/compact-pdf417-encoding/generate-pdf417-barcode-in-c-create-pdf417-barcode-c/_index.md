@@ -209,6 +209,6 @@ Sau khi lưu, bạn có thể mở PNG bằng bất kỳ trình xem ảnh nào. 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Thư viện mã vạch java – Thêm mã vạch vào PDF bằng Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Thư viện mã vạch java – Thêm mã vạch vào PDF bằng Aspose](/barcode/vi/java/barcode-basics/adding-barcode-to-pdf-document/)

@@ -226,6 +226,6 @@ Bonne programmation, et n'hésitez pas à expérimenter d'autres symbologies, co
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer un PNG en utilisant DataMatrix C40 avec Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Comment générer un code-barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Comment générer un code-barres - Types de codes-barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
+- [Comment enregistrer un PNG en utilisant DataMatrix C40 avec Aspose.BarCode](/barcode/fr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Comment générer un code-barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Comment générer un code-barres - Types de codes-barres unidimensionnels](/barcode/fr/net/one-dimensional-barcode-types/)

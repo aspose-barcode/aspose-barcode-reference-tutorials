@@ -197,6 +197,6 @@ Decoding finished. Press any key to exit.
 
 以下教學與本指南緊密相關，能在您已掌握的技巧之上，進一步學習 API 功能與其他實作方式，皆附有完整可執行的程式碼範例與逐步說明。
 
-- [How to Read PDF417 in C# – Complete Barcode Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [How to Read PDF417 in C# – Complete Barcode Example](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [How to Set Error Level in PDF417 Barcode – Complete Guide](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

@@ -172,6 +172,6 @@ Desde aquí puedes experimentar con diferentes valores de dimensión, integrar e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer borde para la personalización del código de barras ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-- [Cómo configurar códigos Patch con Aspose.BarCode para .NET](/barcode/english/net/patch-code-configuration/)
-- [Cómo generar códigos de barras DataMatrix usando Aspose.BarCode para .NET – Guía paso a paso](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Cómo establecer borde para la personalización del código de barras ITF-14](/barcode/es/net/itf-14-barcode-customization/)
+- [Cómo configurar códigos Patch con Aspose.BarCode para .NET](/barcode/es/net/patch-code-configuration/)
+- [Cómo generar códigos de barras DataMatrix usando Aspose.BarCode para .NET – Guía paso a paso](/barcode/es/net/datamatrix-barcode-configuration/)

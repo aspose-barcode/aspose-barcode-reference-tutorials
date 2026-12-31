@@ -208,6 +208,6 @@ Sonra, **POSTNET** veya **USPS Intelligent Mail** gibi diğer posta sembollerini
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod oluşturucu C# – Planet barkodu ve RM4SCC örneği oluştur](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [RM4SCC barkod C# oluştur ve barkod yüksekliğini ayarla](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [C# ile Planet Barkod Oluştur – Tam Adım Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barkod oluşturucu C# – Planet barkodu ve RM4SCC örneği oluştur](/barcode/tr/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [RM4SCC barkod C# oluştur ve barkod yüksekliğini ayarla](/barcode/tr/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [C# ile Planet Barkod Oluştur – Tam Adım Adım Kılavuz](/barcode/tr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

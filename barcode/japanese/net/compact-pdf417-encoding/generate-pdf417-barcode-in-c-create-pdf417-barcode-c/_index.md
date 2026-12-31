@@ -208,6 +208,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Compact PDF417 を Aspose.BarCode で作成する方法](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [java barcode library – Aspose を使用して PDF にバーコードを追加する](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Compact PDF417 を Aspose.BarCode で作成する方法](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [java barcode library – Aspose を使用して PDF にバーコードを追加する](/barcode/ja/java/barcode-basics/adding-barcode-to-pdf-document/)

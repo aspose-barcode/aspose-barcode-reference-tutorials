@@ -180,6 +180,6 @@ A: 產生 PNG 後，可使用 PDF 函式庫（如 iText7 或 Aspose.PDF）載入
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
 
-- [在 C# 中建立 PDF417 條碼中繼資料 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [如何在 C# 中讀取 PDF417 – 完整條碼範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [在 C# 中建立 PDF417 條碼 – 完整程式設計指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [在 C# 中建立 PDF417 條碼中繼資料 – 完整步驟指南](/barcode/zh-hant/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [如何在 C# 中讀取 PDF417 – 完整條碼範例](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [在 C# 中建立 PDF417 條碼 – 完整程式設計指南](/barcode/zh-hant/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

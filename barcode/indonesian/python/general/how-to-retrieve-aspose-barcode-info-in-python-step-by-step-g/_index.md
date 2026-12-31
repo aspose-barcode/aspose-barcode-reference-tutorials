@@ -162,5 +162,5 @@ Selanjutnya, jelajahi topik terkait seperti **membuat barcode dengan Aspose.Barc
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [How to print library version in Python using Aspose.Barcode](/barcode/id/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/id/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

@@ -226,6 +226,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz – a visszajel
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Generálj vonalkódot Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Készíts vonalkódot aspose .net - DataMatrix kódszöveg konfigurálása](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aztec kódszöveg kódolása Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Generálj vonalkódot Java - Kód szöveg beállítása az Aspose.BarCode használatával](/barcode/hu/java/text-and-styling/setting-code-text/)
+- [Készíts vonalkódot aspose .net - DataMatrix kódszöveg konfigurálása](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aztec kódszöveg kódolása Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-code-text-encoding/)

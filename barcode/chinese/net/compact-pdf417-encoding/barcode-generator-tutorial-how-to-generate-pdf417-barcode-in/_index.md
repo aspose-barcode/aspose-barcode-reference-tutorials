@@ -194,6 +194,6 @@ namespace Pdf417Generator
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每个资源都提供完整的可运行代码示例和逐步说明。
 
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [使用 .NET 条形码生成器进行 Aztec 字节编码](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [如何使用 Aspose.BarCode 生成 Code 39 条码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [使用 .NET 条形码生成器进行 Aztec 字节编码](/barcode/zh/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [如何使用 Aspose.BarCode 生成 Code 39 条码](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

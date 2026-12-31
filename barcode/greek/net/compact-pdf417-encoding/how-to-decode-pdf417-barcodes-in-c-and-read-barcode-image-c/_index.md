@@ -226,6 +226,6 @@ namespace Pdf417Decoder
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποκωδικοποιήσετε PDF417 σε C# με παράδειγμα barcode reader](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Πώς να δημιουργήσετε PDF417 barcodes σε C# με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Πώς να διαβάσετε barcode από εικόνα c# χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Πώς να αποκωδικοποιήσετε PDF417 σε C# με παράδειγμα barcode reader](/barcode/el/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Πώς να δημιουργήσετε PDF417 barcodes σε C# με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Πώς να διαβάσετε barcode από εικόνα c# χρησιμοποιώντας Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

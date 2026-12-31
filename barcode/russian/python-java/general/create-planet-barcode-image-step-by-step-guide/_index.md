@@ -299,6 +299,6 @@ namespace PlanetBarcodeDemo
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать изображение штрихкода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Создать изображение штрихкода C# – пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Создать изображение штрихкода c# – настройка строк и столбцов Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Создать изображение штрихкода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Создать изображение штрихкода C# – пример GS1 DataMatrix](/barcode/ru/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Создать изображение штрихкода c# – настройка строк и столбцов Codablock F](/barcode/ru/net/codablock-f-encoding/codablock-f-row-column-configuration/)

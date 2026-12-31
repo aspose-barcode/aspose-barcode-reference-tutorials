@@ -211,6 +211,6 @@ foreach (var product in productList)
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [如何在 C# 中创建微型 PDF417 条码并将其转换为 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-- [在 C# 中创建条码 PNG – GS1 微型 PDF417 完整指南](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [如何在 C# 中创建微型 PDF417 条码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何在 C# 中创建微型 PDF417 条码并将其转换为 PNG](/barcode/zh/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
+- [在 C# 中创建条码 PNG – GS1 微型 PDF417 完整指南](/barcode/zh/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [如何在 C# 中创建微型 PDF417 条码 – 步骤指南](/barcode/zh/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)

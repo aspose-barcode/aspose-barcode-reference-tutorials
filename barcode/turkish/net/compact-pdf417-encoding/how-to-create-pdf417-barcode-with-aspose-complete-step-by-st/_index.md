@@ -250,6 +250,6 @@ Aspose ile **PDF417 barkod nasıl oluşturulur** konusunu baştan sona kapsadık
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod Nasıl Oluşturulur – Compact PDF417 (Aspose.BarCode)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET kullanarak](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Barkod PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Barkod Nasıl Oluşturulur – Compact PDF417 (Aspose.BarCode)](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET kullanarak](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Barkod PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

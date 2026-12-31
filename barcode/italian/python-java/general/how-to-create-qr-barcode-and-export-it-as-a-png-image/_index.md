@@ -228,6 +228,6 @@ Sentiti libero di sperimentare con moduli più grandi, formati alternativi o sor
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [How to create micro pdf417 barcode and generate PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/it/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/it/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [How to create micro pdf417 barcode and generate PNG in C#](/barcode/it/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

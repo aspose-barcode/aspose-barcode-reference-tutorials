@@ -203,6 +203,6 @@ Experimentera med olika `XDimension`‑värden och `FilledBars`‑flaggan för a
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Planet Barcode i C# – Fullständig steg‑för‑steg‑guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Barcode generator C# – skapa Planet barcode och RM4SCC‑exempel](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Generera poststreckkod i C# – Komplett guide med Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Skapa Planet Barcode i C# – Fullständig steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – skapa Planet barcode och RM4SCC‑exempel](/barcode/sv/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Generera poststreckkod i C# – Komplett guide med Planet Barcode](/barcode/sv/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

@@ -187,6 +187,6 @@ Prošli jsme celý proces vytváření souborů **create barcode PNG** v Pythonu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit code128 čárový kód v Java a nastavit výšku čáry](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Jak generovat čárový kód v Java: Vytvořit přesný obrázek čárového kódu](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Vytvořit Barcode PNG – Poměr stran DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Jak vytvořit code128 čárový kód v Java a nastavit výšku čáry](/barcode/cs/java/barcode-configuration/setting-bars-height/)
+- [Jak generovat čárový kód v Java: Vytvořit přesný obrázek čárového kódu](/barcode/cs/java/barcode-basics/creating-image-exact-barcode/)
+- [Vytvořit Barcode PNG – Poměr stran DataMatrix – Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

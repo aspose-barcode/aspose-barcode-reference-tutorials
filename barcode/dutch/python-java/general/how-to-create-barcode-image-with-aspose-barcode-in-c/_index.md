@@ -259,6 +259,6 @@ Veel programmeerplezier, en geniet van de flexibiliteit die de Aspose.Barcode **
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode‑afbeelding te genereren met aangepaste aanvullende ruimte met behulp van Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met behulp van Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe een barcode‑afbeelding te genereren met aangepaste aanvullende ruimte met behulp van Aspose.BarCode](/barcode/nl/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met behulp van Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

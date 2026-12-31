@@ -245,6 +245,6 @@ Typowe błędy to brak odpowiednich uprawnień do zapisu lub nieobsługiwany for
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wygenerować kod kreskowy PDF417 przy użyciu Aspose – Kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Generowanie kodu PDF417 z ustawieniami kompaktowymi w C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-- [Jak zapisać kod kreskowy i wygenerować PDF417 przy użyciu Aspose w C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Jak wygenerować kod kreskowy PDF417 przy użyciu Aspose – Kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Generowanie kodu PDF417 z ustawieniami kompaktowymi w C#](/barcode/pl/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Jak zapisać kod kreskowy i wygenerować PDF417 przy użyciu Aspose w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)

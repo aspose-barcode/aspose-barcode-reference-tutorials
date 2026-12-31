@@ -160,6 +160,6 @@ Sẵn sàng khám phá thêm? Hãy thử thay đổi `EncodeTypes` để tạo Q
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tùy chỉnh kích thước mã vạch trong Java với Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Cách đặt kích thước mã vạch tùy chỉnh trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Đặt lề cho mã vạch Java – Điều chỉnh khoảng cách ảnh mã vạch với Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Cách tùy chỉnh kích thước mã vạch trong Java với Aspose](/barcode/vi/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Cách đặt kích thước mã vạch tùy chỉnh trong Java với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Đặt lề cho mã vạch Java – Điều chỉnh khoảng cách ảnh mã vạch với Aspose](/barcode/vi/java/image-manipulation/setting-margins-barcode-image/)

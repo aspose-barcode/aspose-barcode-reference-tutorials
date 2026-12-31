@@ -197,6 +197,6 @@ Lycka till med kodningen, och håll dina streckkoder skarpa och perfekt dimensio
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in bredd och justerar höjd för en GS1 DataBar Omni‑Directional streckkod](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Skapa omni‑directional databar och streckkodsbild i Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
-- [.net streckkodsgenerator – ändra streckkodshöjd](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Hur man ställer in bredd och justerar höjd för en GS1 DataBar Omni‑Directional streckkod](/barcode/sv/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Skapa omni‑directional databar och streckkodsbild i Python](/barcode/sv/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
+- [.net streckkodsgenerator – ändra streckkodshöjd](/barcode/sv/python-java/general/net-barcode-generator-change-barcode-height/)

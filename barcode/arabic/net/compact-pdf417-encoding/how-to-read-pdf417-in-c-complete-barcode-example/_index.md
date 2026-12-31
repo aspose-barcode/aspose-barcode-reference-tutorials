@@ -252,6 +252,6 @@ Decoding complete. Press any key to exit.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركودات PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
-- [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [كيفية إنشاء باركودات PDF417 – ترميز PDF417 المدمج](/barcode/ar/net/compact-pdf417-encoding/)
+- [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-reading/)

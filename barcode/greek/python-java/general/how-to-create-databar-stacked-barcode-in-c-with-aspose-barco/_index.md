@@ -238,6 +238,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη, λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Barcode Generator C# – Create DataBar Expanded Stacked Images](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)  
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)  
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode Generator C# – Create DataBar Expanded Stacked Images](/barcode/el/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)  
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/el/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)  
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

@@ -203,6 +203,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/ar/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [How to create postal barcode image in C# using Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)

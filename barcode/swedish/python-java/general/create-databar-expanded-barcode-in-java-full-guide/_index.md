@@ -163,6 +163,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkod java: Skapa en exakt streckkodbild](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [databar expanded stacked streckkodsguide – hur man genererar och dimensionerar den i C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Hur man skapar omnidirektionell Databar-streckkod i C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Hur man genererar streckkod java: Skapa en exakt streckkodbild](/barcode/sv/java/barcode-basics/creating-image-exact-barcode/)
+- [databar expanded stacked streckkodsguide – hur man genererar och dimensionerar den i C#](/barcode/sv/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Hur man skapar omnidirektionell Databar-streckkod i C#](/barcode/sv/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

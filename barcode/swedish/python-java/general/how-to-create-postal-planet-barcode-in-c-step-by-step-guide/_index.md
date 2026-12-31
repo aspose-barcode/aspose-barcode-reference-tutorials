@@ -165,6 +165,6 @@ Redo att utforska mer? Prova att generera andra post‑symbologier (t.ex. **Post
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Planet‑streckkodbild i C# – Hur man genererar post‑streckkod](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode‑generator C# – skapa Planet‑streckkod och RM4SCC‑exempel](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Skapa Planet‑streckkod i C# – Full steg‑för‑steg‑guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Skapa Planet‑streckkodbild i C# – Hur man genererar post‑streckkod](/barcode/sv/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode‑generator C# – skapa Planet‑streckkod och RM4SCC‑exempel](/barcode/sv/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Skapa Planet‑streckkod i C# – Full steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

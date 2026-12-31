@@ -259,6 +259,6 @@ Každý
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořte poštovní čárový kód v C# – kompletní příklad generátoru](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net generátor čárových kódů – změna výšky čárového kódu](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Vytvořte čárový kód s vlastní výškou – jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Vytvořte poštovní čárový kód v C# – kompletní příklad generátoru](/barcode/cs/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net generátor čárových kódů – změna výšky čárového kódu](/barcode/cs/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Vytvořte čárový kód s vlastní výškou – jednorozměrné čárové kódy](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

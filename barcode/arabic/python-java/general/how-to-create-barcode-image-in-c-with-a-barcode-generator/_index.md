@@ -199,6 +199,6 @@ class Program
 
 ### ما الذي يمكنك استكشافه لاحقًا
 
-- [كيفية إنشاء صورة باركود في C# بارتفاع قابل للتعديل](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [إنشاء صورة باركود C# مع مثال مولد الباركود](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [كيفية إنشاء صورة باركود في C# بارتفاع قابل للتعديل](/barcode/ar/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/ar/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [إنشاء صورة باركود C# مع مثال مولد الباركود](/barcode/ar/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

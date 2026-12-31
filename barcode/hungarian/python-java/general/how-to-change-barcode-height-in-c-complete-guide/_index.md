@@ -223,6 +223,6 @@ Van kérdésed a szélsőséges esetekkel vagy könyvtáralternatívákkal kapcs
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan változtassuk meg a szegélyt – ITF-14 vonalkód szegélytípus generálás](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan változtassuk meg a szegélyt – ITF-14 vonalkód szegélytípus generálás](/barcode/hu/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/hu/net/one-dimensional-barcode-types/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

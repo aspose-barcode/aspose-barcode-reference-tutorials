@@ -262,6 +262,6 @@ print("Python:", sys.version.split()[0])
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη Python barcode – οδηγός βήμα‑βήμα](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Πώς να δημιουργήσετε Barcode σε C# – Πλήρης Οδηγός Aspose.Barcode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη Python barcode – οδηγός βήμα‑βήμα](/barcode/el/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/el/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Πώς να δημιουργήσετε Barcode σε C# – Πλήρης Οδηγός Aspose.Barcode](/barcode/el/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

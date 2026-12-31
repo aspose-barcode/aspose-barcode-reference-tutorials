@@ -198,6 +198,6 @@ QR code saved to output/qr_extended.png
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Python में Aspose.Barcode के साथ QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Aspose.Barcode Python के साथ Code128 बारकोड जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Python बारकोड लाइब्रेरी का उपयोग करके प्रोडक्ट नाम दिखाएँ – चरण-दर-चरण गाइड](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Python में Aspose.Barcode के साथ QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.Barcode Python के साथ Code128 बारकोड जनरेट करें – पूर्ण गाइड](/barcode/hi/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Python बारकोड लाइब्रेरी का उपयोग करके प्रोडक्ट नाम दिखाएँ – चरण-दर-चरण गाइड](/barcode/hi/python/general/display-product-name-using-python-barcode-library-step-by-st/)

@@ -168,6 +168,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，進一步延伸所示技巧。每個資源皆提供完整可執行的程式碼範例，並以步驟說明協助您精通其他 API 功能，或在自己的專案中探索替代實作方式。
 
-- [建立條碼自訂高度 – 一維條碼](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [建立條碼 PNG – DataMatrix 長寬比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [建立條碼圖像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [建立條碼自訂高度 – 一維條碼](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [建立條碼 PNG – DataMatrix 長寬比 – Aspose.BarCode](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [建立條碼圖像 C# – GS1 DataMatrix 範例](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-datamatrix-example/)

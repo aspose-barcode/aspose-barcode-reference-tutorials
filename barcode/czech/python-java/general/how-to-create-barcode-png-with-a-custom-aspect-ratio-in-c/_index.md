@@ -167,6 +167,6 @@ Dále můžete prozkoumat **jak nastavit poměr stran** pro jiné typy čárový
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit PNG obrázky databar s C# a Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Jak vytvořit vrstvený databar čárový kód v C# s Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Přizpůsobení poměru stran vrstveného omnidirekcionálního databar v .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Jak vytvořit PNG obrázky databar s C# a Aspose.Barcode](/barcode/cs/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Jak vytvořit vrstvený databar čárový kód v C# s Aspose.Barcode](/barcode/cs/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Přizpůsobení poměru stran vrstveného omnidirekcionálního databar v .NET](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

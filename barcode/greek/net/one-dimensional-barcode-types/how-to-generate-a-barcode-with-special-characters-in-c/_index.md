@@ -222,5 +222,5 @@ namespace BarcodeSpecialCharsDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Barcode με ειδικούς χαρακτήρες – Πλήρης οδηγός για τη δημιουργία PDF417 χρησιμοποιώντας](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Πώς να δημιουργήσετε εικόνα PDF417 Barcode σε C# με Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Barcode με ειδικούς χαρακτήρες – Πλήρης οδηγός για τη δημιουργία PDF417 χρησιμοποιώντας](/barcode/el/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [Πώς να δημιουργήσετε εικόνα PDF417 Barcode σε C# με Aspose](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

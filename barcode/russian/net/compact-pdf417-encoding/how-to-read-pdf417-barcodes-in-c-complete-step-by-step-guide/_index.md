@@ -244,6 +244,6 @@ MacroPdf417Terminator: True
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как сохранить штрихкод в C# – генерировать PDF417 штрихкоды](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Как читать PDF417 в C# – полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [Как установить уровень ошибки в PDF417 штрихкоде – полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Как сохранить штрихкод в C# – генерировать PDF417 штрихкоды](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Как читать PDF417 в C# – полное пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Как установить уровень ошибки в PDF417 штрихкоде – полное руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

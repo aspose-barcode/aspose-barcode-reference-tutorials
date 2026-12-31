@@ -167,6 +167,6 @@ new BarcodeGenerator(EncodeTypes.Pdf417, "Line1\nLine2\nLine3");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 다양한 구현 방식을 탐색할 수 있습니다.
 
-- [바코드 만들기 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [.NET에서 오류 보정이 포함된 Aztec 바코드 만들기](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-- [Aspose.BarCode for .NET를 사용해 DataMatrix 바코드(ECC 200) 생성](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [바코드 만들기 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [.NET에서 오류 보정이 포함된 Aztec 바코드 만들기](/barcode/ko/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Aspose.BarCode for .NET를 사용해 DataMatrix 바코드(ECC 200) 생성](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

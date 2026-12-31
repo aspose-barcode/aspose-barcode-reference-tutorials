@@ -208,6 +208,6 @@ Dále můžete zkoumat další poštovní symbologie, jako jsou **POSTNET** nebo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Create RM4SCC barcode C# and set barcode height](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/cs/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Create RM4SCC barcode C# and set barcode height](/barcode/cs/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/cs/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

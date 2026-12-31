@@ -144,6 +144,6 @@ Copiez le code suivant dans `Program.cs`. Compilez et exécutez le projet ; tr
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code‑barres code128 Java et définir la hauteur des barres](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Comment créer une zone silencieuse de code‑barres .NET pour Code 16K avec Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Comment créer un code‑barres Aztec avec Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [Comment créer un code‑barres code128 Java et définir la hauteur des barres](/barcode/fr/java/barcode-configuration/setting-bars-height/)
+- [Comment créer une zone silencieuse de code‑barres .NET pour Code 16K avec Aspose.BarCode](/barcode/fr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Comment créer un code‑barres Aztec avec Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/)

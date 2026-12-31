@@ -191,6 +191,6 @@ Barcodes/
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/english/net/one-dimensional-barcode-types/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε barcode java – Australia Post Barcode με Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/el/net/one-dimensional-barcode-types/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε barcode java – Australia Post Barcode με Aspose](/barcode/el/java/barcode-configuration/generating-australia-post-barcode/)

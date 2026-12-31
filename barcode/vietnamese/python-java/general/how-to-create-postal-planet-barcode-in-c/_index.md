@@ -239,6 +239,6 @@ Trong bước tiếp theo, hãy khám phá các ký hiệu bưu chính khác nh�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/vi/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to set width and generate a Planet barcode in C#](/barcode/vi/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/vi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

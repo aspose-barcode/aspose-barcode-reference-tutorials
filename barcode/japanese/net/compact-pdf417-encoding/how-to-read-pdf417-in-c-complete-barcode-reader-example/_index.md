@@ -265,6 +265,6 @@ Happy coding, and may your scans always be clean!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く学べるよう構成されています。各リソースには、ステップバイステップの解説と完全なコード例が含まれています。
 
-- [Aspose.BarCode for .NET で DataMatrix バーコードを読み取る方法](/barcode/english/net/datamatrix-barcode-reading/)
-- [Aspose.BarCode で Compact PDF417 を作成する方法](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET で Code 16K の静寂領域（quiet zone）を設定する方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET で DataMatrix バーコードを読み取る方法](/barcode/ja/net/datamatrix-barcode-reading/)
+- [Aspose.BarCode で Compact PDF417 を作成する方法](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET で Code 16K の静寂領域（quiet zone）を設定する方法](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)

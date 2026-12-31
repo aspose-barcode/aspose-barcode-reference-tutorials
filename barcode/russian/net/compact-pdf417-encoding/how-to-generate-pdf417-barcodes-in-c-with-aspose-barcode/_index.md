@@ -243,6 +243,6 @@ generator.Save("MacroPdf417.png", BarCodeImageFormat.Png);
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать штрихкод с текстом – Полное руководство по PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [регулировка размера штрихкода – Руководство C# по генерации штрихкодов PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Как сгенерировать штрихкод PDF417 – Полное программное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Создать штрихкод с текстом – Полное руководство по PDF417 Macro](/barcode/ru/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [регулировка размера штрихкода – Руководство C# по генерации штрихкодов PDF417](/barcode/ru/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Как сгенерировать штрихкод PDF417 – Полное программное руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

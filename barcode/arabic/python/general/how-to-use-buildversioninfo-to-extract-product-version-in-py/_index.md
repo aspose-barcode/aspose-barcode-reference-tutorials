@@ -194,5 +194,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية طباعة نسخة Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [كيفية تعيين الترخيص في Aspose.BarCode للـ Python – دليل كامل](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [كيفية طباعة نسخة Aspose.Barcode (Python)](/barcode/ar/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [كيفية تعيين الترخيص في Aspose.BarCode للـ Python – دليل كامل](/barcode/ar/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

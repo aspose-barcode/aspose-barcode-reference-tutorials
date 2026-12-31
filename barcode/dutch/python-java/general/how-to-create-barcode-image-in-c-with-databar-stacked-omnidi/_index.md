@@ -193,6 +193,6 @@ Voel je vrij om met de parameters te experimenteren, en laat de code dienen als 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [Hoe een barcode‑generator C# te gebruiken om DataBar Omni‑directionele barcodes te maken](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [Hoe een gestapelde databar‑barcode te maken in C# – stap‑voor‑stap gids](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [Hoe een barcode‑generator C# te gebruiken om DataBar‑barcodes te maken](/barcode/nl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Hoe een barcode‑generator C# te gebruiken om DataBar Omni‑directionele barcodes te maken](/barcode/nl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Hoe een gestapelde databar‑barcode te maken in C# – stap‑voor‑stap gids](/barcode/nl/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

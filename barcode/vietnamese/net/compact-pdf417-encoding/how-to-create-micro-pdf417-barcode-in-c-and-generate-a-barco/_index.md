@@ -213,6 +213,6 @@ Hãy thoải mái thử nghiệm các cài đặt, thay thế văn bản mẫu, 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo micro PDF417 barcode và chuyển nó sang PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-- [Tạo barcode PNG trong C# – hướng dẫn đầy đủ về GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Cách tạo micro PDF417 barcode trong C# – hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cách tạo micro PDF417 barcode và chuyển nó sang PNG trong C#](/barcode/vi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
+- [Tạo barcode PNG trong C# – hướng dẫn đầy đủ về GS1 Micro PDF417](/barcode/vi/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Cách tạo micro PDF417 barcode trong C# – hướng dẫn chi tiết từng bước](/barcode/vi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)

@@ -232,6 +232,6 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Πώς να δημιουργήσετε κωδικό 128 barcode με GS1 χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Πώς να δημιουργήσετε ITF-14 Barcode .NET – Πλήρη tutorials Aspose.BarCode](/barcode/english/net/)
+- [Πώς να δημιουργήσετε κωδικό 128 barcode με GS1 χρησιμοποιώντας Aspose.BarCode](/barcode/el/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Πώς να δημιουργήσετε ζώνη σιωπής Barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Πώς να δημιουργήσετε ITF-14 Barcode .NET – Πλήρη tutorials Aspose.BarCode](/barcode/el/net/)

@@ -240,6 +240,6 @@ Haben Sie Fragen oder möchten Sie Ihre eigenen Barcode‑Tricks teilen? Hinterl
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barcode mit benutzerdefinierter Höhe erstellen – Eindimensionale Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Barcode‑Bild in C# erstellen – GS1 DataMatrix‑Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Barcode mit benutzerdefinierter Höhe erstellen – Eindimensionale Barcodes](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Barcode‑Bild in C# erstellen – GS1 DataMatrix‑Beispiel](/barcode/de/net/gs1-barcode-encoding/gs1-datamatrix-example/)

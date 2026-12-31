@@ -148,9 +148,9 @@ Deze variaties laten je de barcode afstemmen op specifieke apparaten of merkrich
 Nu je een PDF417‑barcode kunt genereren en opslaan, kun je gerelateerde mogelijkheden verkennen, zoals het genereren van QR‑codes, het insluiten van barcodes in PDF‑documenten, of het aanpassen van kleuren voor merkaanpassing. Al deze functionaliteiten gebruiken dezelfde `BarcodeGenerator`‑API, zodat je het voorbeeld met minimale inspanning kunt uitbreiden.
 
 ## Gerelateerde handleidingen
-- [Hoe een barcode maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hoe DataMatrix‑barcodes (ECC 200) genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hoe een Aztec‑barcode genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe een barcode maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe DataMatrix‑barcodes (ECC 200) genereren met Aspose.BarCode voor .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hoe een Aztec‑barcode genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Veelgestelde vragen
 

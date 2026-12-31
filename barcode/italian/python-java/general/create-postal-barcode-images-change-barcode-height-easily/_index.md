@@ -208,6 +208,6 @@ Se hai incontrato qualche strano comportamento o hai idee per estensioni, sentit
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea codice a barre altezza personalizzata – Codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Come creare zona silenziosa per il codice 16K usando Aspose.BarCode per .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Come creare zona silenziosa per ITF-14 usando Aspose.BarCode per .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Crea codice a barre altezza personalizzata – Codici a barre unidimensionali](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Come creare zona silenziosa per il codice 16K usando Aspose.BarCode per .NET](/barcode/it/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Come creare zona silenziosa per ITF-14 usando Aspose.BarCode per .NET](/barcode/it/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

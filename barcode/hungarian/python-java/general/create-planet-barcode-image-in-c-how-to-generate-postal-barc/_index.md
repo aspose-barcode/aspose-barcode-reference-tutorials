@@ -268,6 +268,6 @@ Ha bármilyen problémába ütköztél vagy van ötleted a bővítésre, hagyj e
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan mentsünk PNG‑t DataMatrix C40‑val az Aspose.BarCode használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K‑hoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Vonalkód kép generálása – Code 93 az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Hogyan mentsünk PNG‑t DataMatrix C40‑val az Aspose.BarCode használatával](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K‑hoz az Aspose.BarCode for .NET használatával](/barcode/hu/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Vonalkód kép generálása – Code 93 az Aspose.BarCode segítségével](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

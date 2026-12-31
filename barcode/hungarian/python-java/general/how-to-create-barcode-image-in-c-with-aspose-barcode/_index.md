@@ -219,6 +219,6 @@ Jó kódolást, és nyugodtan kísérletezzen más vonalkód szimbólumokkal és
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási módok felfedezését saját projektjeiben.
 
-- [Hogyan állítsuk be a vonalkód oszlopokat és sorokat C# BarcodeGenerator-rel](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Hogyan generáljunk egyéni méretű vonalkódot és mentsük el a képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode használatával C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Hogyan állítsuk be a vonalkód oszlopokat és sorokat C# BarcodeGenerator-rel](/barcode/hu/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Hogyan generáljunk egyéni méretű vonalkódot és mentsük el a képet C#-ban](/barcode/hu/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode használatával C#-ban](/barcode/hu/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

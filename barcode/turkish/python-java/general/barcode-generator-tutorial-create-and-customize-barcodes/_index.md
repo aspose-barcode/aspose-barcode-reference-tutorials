@@ -179,6 +179,6 @@ Sonra, toplu işleme için **create barcode aspose** gibi ilgili konuları keşf
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose.BarCode ile Barkod Metni Oluşturma ve Konumlandırma – Metni ve Stili Özelleştirme](/barcode/english/java/text-and-styling/)
-- [Java'da Aspose.BarCode ile code128 barkod görüntüleri oluşturma](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Java'da Aspose.BarCode ile Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-rendering-techniques/)
+- [Java'da Aspose.BarCode ile Barkod Metni Oluşturma ve Konumlandırma – Metni ve Stili Özelleştirme](/barcode/tr/java/text-and-styling/)
+- [Java'da Aspose.BarCode ile code128 barkod görüntüleri oluşturma](/barcode/tr/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Java'da Aspose.BarCode ile Barkod Görüntüsü Oluşturma](/barcode/tr/java/barcode-rendering-techniques/)

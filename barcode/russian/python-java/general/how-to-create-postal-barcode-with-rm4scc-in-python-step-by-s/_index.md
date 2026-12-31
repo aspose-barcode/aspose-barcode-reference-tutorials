@@ -190,6 +190,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать почтовый штрих‑код в Python с Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Создать PNG штрих‑кода в Python – Полное руководство](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [Как создать PNG штрих‑кода Planet с Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Как создать почтовый штрих‑код в Python с Aspose.BarCode](/barcode/ru/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Создать PNG штрих‑кода в Python – Полное руководство](/barcode/ru/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [Как создать PNG штрих‑кода Planet с Python](/barcode/ru/python-java/general/how-to-create-planet-barcode-png-with-python/)

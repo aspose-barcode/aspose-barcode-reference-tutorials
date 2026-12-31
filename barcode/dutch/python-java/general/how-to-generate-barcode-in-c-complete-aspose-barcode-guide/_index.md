@@ -243,6 +243,6 @@ Heb je vragen of wil je een specifieke barcode‑stijl zien? Laat een reactie ac
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aztec‑barcode te genereren met aangepaste aspectratio met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hoe Barcode aan te passen - Codablock F aspectratio met Aspose.BarCode voor .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Hoe DataMatrix‑barcodes (ECC 200) te genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hoe Aztec‑barcode te genereren met aangepaste aspectratio met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe Barcode aan te passen - Codablock F aspectratio met Aspose.BarCode voor .NET](/barcode/nl/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Hoe DataMatrix‑barcodes (ECC 200) te genereren met Aspose.BarCode voor .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

@@ -247,6 +247,6 @@ catch (ArgumentException ex)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة كامل](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [توليد باركود بريدي في C# – دليل كامل مع باركود Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [كيفية توليد باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة كامل](/barcode/ar/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [توليد باركود بريدي في C# – دليل كامل مع باركود Planet](/barcode/ar/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [كيفية توليد باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

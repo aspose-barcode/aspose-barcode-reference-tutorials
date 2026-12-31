@@ -233,6 +233,6 @@ Nyugodtan adaptáld a példát, oszd meg az eredményeidet, vagy tegyél fel ké
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban és állítsuk be a vonalkód méretét](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban a Barcode Generator használatával](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban és állítsuk be a vonalkód méretét](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban a Barcode Generator használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)

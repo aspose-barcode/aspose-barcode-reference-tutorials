@@ -181,6 +181,6 @@ Most már tudod, hogyan **hozz létre micro PDF417 vonalkódot** C#-ban, és hog
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre micro pdf417 vonalkódot C#-ban és mentsük PNG-ként](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [Vonalkód PNG létrehozása C#-ban – teljes útmutató a GS1 Micro PDF417-hez](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Micro PDF417 vonalkód generálása C#-ban – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [Hogyan hozzunk létre micro pdf417 vonalkódot C#-ban és mentsük PNG-ként](/barcode/hu/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Vonalkód PNG létrehozása C#-ban – teljes útmutató a GS1 Micro PDF417-hez](/barcode/hu/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Micro PDF417 vonalkód generálása C#-ban – Teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

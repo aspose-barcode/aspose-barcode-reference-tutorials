@@ -218,6 +218,6 @@ Fühlen Sie sich frei, mit verschiedenen Spaltenzahlen, X‑Dimensionen und Bild
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode speichert und PDF417 mit Aspose in C# erzeugt](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [Wie man PDF417‑Barcode in C# mit kompaktem Modus erstellt](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [Wie man PDF417‑Barcode erstellt und als PNG in C# speichert](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Wie man Barcode speichert und PDF417 mit Aspose in C# erzeugt](/barcode/de/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Wie man PDF417‑Barcode in C# mit kompaktem Modus erstellt](/barcode/de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Wie man PDF417‑Barcode erstellt und als PNG in C# speichert](/barcode/de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

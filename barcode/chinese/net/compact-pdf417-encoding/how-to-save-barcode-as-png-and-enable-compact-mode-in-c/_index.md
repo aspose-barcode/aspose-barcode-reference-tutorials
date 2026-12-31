@@ -215,6 +215,6 @@ barcode.Parameters.Barcode.Pdf417.Columns = desiredColumns;
 
 以下教程涵盖与本指南技术密切相关的主题，构建在已演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中使用 Aspose 保存条码并生成 PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [如何在 C# 中使用紧凑模式创建 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [如何在 C# 中创建 PDF417 条码并保存为 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [如何在 C# 中使用 Aspose 保存条码并生成 PDF417](/barcode/zh/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [如何在 C# 中使用紧凑模式创建 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [如何在 C# 中创建 PDF417 条码并保存为 PNG](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

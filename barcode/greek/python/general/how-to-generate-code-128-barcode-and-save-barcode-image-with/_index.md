@@ -161,6 +161,6 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία γραμμωτού κώδικα Code128 με Aspose.Barcode Python – Πλήρης Οδηγός](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα σε Python – πλήρης οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Δημιουργία γραμμωτού κώδικα Code128 με Aspose.Barcode Python – Πλήρης Οδηγός](/barcode/el/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα σε Python – πλήρης οδηγός βήμα‑βήμα](/barcode/el/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/el/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

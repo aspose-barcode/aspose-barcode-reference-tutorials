@@ -241,6 +241,6 @@ Có câu hỏi hoặc muốn xem một kiểu mã vạch cụ thể? Hãy để 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cách Tùy Chỉnh Tỷ Lệ Khung Hình cho Codablock F bằng Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Cách Tạo Mã Vạch DataMatrix (ECC 200) bằng Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode for .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách Tùy Chỉnh Tỷ Lệ Khung Hình cho Codablock F bằng Aspose.BarCode for .NET](/barcode/vi/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Cách Tạo Mã Vạch DataMatrix (ECC 200) bằng Aspose.BarCode for .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

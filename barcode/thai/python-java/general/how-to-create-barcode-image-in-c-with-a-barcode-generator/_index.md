@@ -198,6 +198,6 @@ class Program
 
 ### สิ่งที่ควรสำรวจต่อไป
 
-- [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [How to create barcode image in C# with adjustable height](/barcode/th/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [How to generate barcode set custom size and save image in C#](/barcode/th/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Create barcode image C# with barcode generator example](/barcode/th/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

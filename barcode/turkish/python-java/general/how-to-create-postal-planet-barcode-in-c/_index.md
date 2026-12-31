@@ -239,6 +239,6 @@ Bir sonraki adımda, aynı Aspose.BarCode API'sini kullanarak **POSTNET** veya *
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta boş planet barkodu oluşturma, posta barkodu oluşturma](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C#'ta Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C#'ta boş planet barkodu oluşturma, posta barkodu oluşturma](/barcode/tr/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/tr/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C#'ta Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/tr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

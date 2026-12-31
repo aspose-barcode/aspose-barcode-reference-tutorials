@@ -193,9 +193,9 @@ Feliz codificação, e que seus códigos de barras sempre sejam lidos na primeir
 ## O que você deve aprender a seguir?
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Como gerar imagem de código de barras em Java com Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Gerar código de barras Java – Definir resolução de imagem com Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como gerar imagem de código de barras em Java com Aspose.BarCode](/barcode/pt/java/barcode-rendering-techniques/)
+- [Gerar código de barras Java – Definir resolução de imagem com Aspose.BarCode](/barcode/pt/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Perguntas frequentes
 

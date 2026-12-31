@@ -187,6 +187,6 @@ foreach (var gtin in gtins)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 的条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [使用 Aspose.BarCode .NET API 生成一维 Databar 2D 条码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 的条码高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [使用 Aspose.BarCode .NET API 生成一维 Databar 2D 条码](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/zh/net/datamatrix-barcode-configuration/)

@@ -256,6 +256,6 @@ Each
 
 以下教學與本指南緊密相關，能進一步深化您對本技術的掌握。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
 
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/zh-hant/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barcode generator – change barcode height](/barcode/zh-hant/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

@@ -178,6 +178,6 @@ namespace Pdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ الباركود في C# – إنشاء باركودات PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [ضبط حجم الباركود – دليل C# لإنشاء باركودات PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [إنشاء باركود PDF417 في C# – دليل برمجة كامل](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [كيفية حفظ الباركود في C# – إنشاء باركودات PDF417](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [ضبط حجم الباركود – دليل C# لإنشاء باركودات PDF417](/barcode/ar/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [إنشاء باركود PDF417 في C# – دليل برمجة كامل](/barcode/ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

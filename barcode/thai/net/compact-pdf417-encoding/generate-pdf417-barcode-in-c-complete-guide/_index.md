@@ -190,9 +190,9 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 ขอให้เขียนโค้ดอย่างสนุกสนานและบาร์โค้ดของคุณอ่านได้เสมอในการสแกนครั้งแรก!
 
 ## คุณควรเรียนรู้อะไรต่อไป?
-- [วิธีสร้างบาร์โค้ด – PDF417 กะทัดรัดด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [สร้างบาร์โค้ด Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [วิธีสร้างบาร์โค้ด – PDF417 กะทัดรัดด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/th/java/barcode-rendering-techniques/)
+- [สร้างบาร์โค้ด Java – ตั้งค่าความละเอียดภาพด้วย Aspose.BarCode](/barcode/th/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## คำถามที่พบบ่อย
 

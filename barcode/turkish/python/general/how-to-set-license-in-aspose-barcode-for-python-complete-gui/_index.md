@@ -222,6 +222,6 @@ Her şeyi bir araya getirerek, hemen çalıştırabileceğiniz tek bir betik bur
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode ile Java'da Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/java/barcode-rendering-techniques/)
-- [Java'da Barkod Oluştur - Aspose.BarCode ile Kod Metni Ayarlama](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Aspose ile Barkod Oluştur - Java'da X & Y Boyutlarını Ayarlama](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Aspose.BarCode ile Java'da Barkod Görüntüsü Nasıl Oluşturulur](/barcode/tr/java/barcode-rendering-techniques/)
+- [Java'da Barkod Oluştur - Aspose.BarCode ile Kod Metni Ayarlama](/barcode/tr/java/text-and-styling/setting-code-text/)
+- [Aspose ile Barkod Oluştur - Java'da X & Y Boyutlarını Ayarlama](/barcode/tr/java/barcode-configuration/managing-x-y-dimension-barcode/)

@@ -189,6 +189,6 @@ Silakan bereksperimen dengan dimensi, warna, atau format file yang berbeda untuk
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat barcode pos di Python dengan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Buat barcode PNG di Python – Panduan Lengkap](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [Cara membuat barcode planet PNG dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cara membuat barcode pos di Python dengan Aspose.BarCode](/barcode/id/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Buat barcode PNG di Python – Panduan Lengkap](/barcode/id/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [Cara membuat barcode planet PNG dengan Python](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-python/)

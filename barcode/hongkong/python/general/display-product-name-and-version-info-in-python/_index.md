@@ -236,6 +236,6 @@ if __name__ == "__main__":
 
 以下教學與本指南緊密相關，能在此基礎上進一步擴展技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並探索在專案中實作的其他方式。
 
-- [使用 Python barcode 套件顯示產品名稱 – 步驟說明指南](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [如何在 Python 中列印 Aspose.Barcode 版本](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [如何在 Python 中使用 Aspose.BarCode 產生條碼](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [使用 Python barcode 套件顯示產品名稱 – 步驟說明指南](/barcode/zh-hant/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [如何在 Python 中列印 Aspose.Barcode 版本](/barcode/zh-hant/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [如何在 Python 中使用 Aspose.BarCode 產生條碼](/barcode/zh-hant/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -40,7 +40,7 @@ url: /ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 В этом руководстве мы пройдемся по тому, как **создать штрих‑код из текста**, настроить размер штрих‑кода и задать пользовательские размеры штрих‑кода — все с использованием популярной библиотеки Aspose.BarCode. К концу у вас будет готовый пример, который можно добавить в любой проект .NET.
 
-[Пример генерации штрих‑кода PDF417](https://example.com/og-image.png "Пример генерации штрих‑кода PDF417")
+[Пример генерации штрих‑кода PDF417](og-image.png "Пример генерации штрих‑кода PDF417")
 
 ## Быстрые ответы
 - **Какая библиотека создает штрих‑коды PDF417 в .NET?** Aspose.BarCode for .NET.
@@ -207,9 +207,9 @@ A: `BarcodeGenerator` реализует `IDisposable`. Оберните его 
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Как генерировать штрих‑коды — типы одноразмерных штрих‑кодов](/barcode/english/net/one-dimensional-barcode-types/)
-- [Генерация DataMatrix штрих‑кода — профессиональное руководство с Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как генерировать штрих‑коды — типы одноразмерных штрих‑кодов](/barcode/ru/net/one-dimensional-barcode-types/)
+- [Генерация DataMatrix штрих‑кода — профессиональное руководство с Aspose.BarCode](/barcode/ru/net/datamatrix-barcode-configuration/)
 
 ---
 

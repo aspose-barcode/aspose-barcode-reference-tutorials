@@ -239,6 +239,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη Python barcode – οδηγός βήμα‑βήμα](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Πώς να Εκτυπώσετε την Έκδοση του Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Πώς να δημιουργήσετε barcode με το Aspose.BarCode σε Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη Python barcode – οδηγός βήμα‑βήμα](/barcode/el/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Πώς να Εκτυπώσετε την Έκδοση του Aspose.Barcode (Python)](/barcode/el/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Πώς να δημιουργήσετε barcode με το Aspose.BarCode σε Python](/barcode/el/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

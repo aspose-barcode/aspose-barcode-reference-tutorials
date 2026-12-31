@@ -215,6 +215,6 @@ namespace Pdf417ReaderDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何生成 PDF417 条码 – 紧凑 PDF417 编码](/barcode/english/net/compact-pdf417-encoding/)
-- [如何在 Java 中读取带有土耳其字符的 PDF417 条码](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [如何在 Java 中使用 Aspose 读取 PDF417 条码（中文）](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [如何生成 PDF417 条码 – 紧凑 PDF417 编码](/barcode/zh/net/compact-pdf417-encoding/)
+- [如何在 Java 中读取带有土耳其字符的 PDF417 条码](/barcode/zh/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [如何在 Java 中使用 Aspose 读取 PDF417 条码（中文）](/barcode/zh/java/multilingual-support/recognizing-pdf417-chinese-characters/)

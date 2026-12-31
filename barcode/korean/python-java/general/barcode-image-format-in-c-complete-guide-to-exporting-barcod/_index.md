@@ -208,6 +208,6 @@ Happy coding, and may your scans always be green!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성하기](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [C#에서 바코드 이미지 만들기 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성하기](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [C#에서 바코드 이미지 만들기 – GS1 DataMatrix 예제](/barcode/ko/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

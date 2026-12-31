@@ -181,6 +181,6 @@ Feel free to drop a comment if you hit any snags, or share your own variations. 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーンの作成方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーンの作成方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Aspose.BarCode を使用したバーコード生成 – Code 39 の設定方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーンの作成方法](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーンの作成方法](/barcode/ja/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode を使用したバーコード生成 – Code 39 の設定方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

@@ -296,6 +296,6 @@ namespace PlanetBarcodeDemo
 
 以下教學與本篇內容密切相關，能進一步深化你對 API 功能的掌握，並探索在專案中實作的其他方式。
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/zh-hant/net/codablock-f-encoding/codablock-f-row-column-configuration/)

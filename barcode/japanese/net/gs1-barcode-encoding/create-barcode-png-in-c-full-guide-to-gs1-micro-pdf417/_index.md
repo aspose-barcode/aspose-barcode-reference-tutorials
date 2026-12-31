@@ -227,6 +227,6 @@ Happy coding, and let your applications speak the language of machines with cris
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [バーコード作成 – コンパクト PDF417 (Aspose.BarCode)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DataMatrix C40 を使用して PNG を保存する方法 (Aspose.BarCode)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [バーコード生成 – Code 39 設定 (Aspose.BarCode)](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [バーコード作成 – コンパクト PDF417 (Aspose.BarCode)](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DataMatrix C40 を使用して PNG を保存する方法 (Aspose.BarCode)](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [バーコード生成 – Code 39 設定 (Aspose.BarCode)](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

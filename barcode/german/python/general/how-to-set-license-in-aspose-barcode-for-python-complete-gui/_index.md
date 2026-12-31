@@ -224,6 +224,6 @@ Wenn wir alles zusammenfügen, hier ein einzelnes Skript, das Sie sofort ausfüh
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode‑Bild in Java mit Aspose.BarCode erzeugt](/barcode/english/java/barcode-rendering-techniques/)
-- [Barcode in Java generieren – Code‑Text setzen mit Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Barcode mit Aspose erstellen – X‑ und Y‑Dimensionen in Java setzen](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Wie man Barcode‑Bild in Java mit Aspose.BarCode erzeugt](/barcode/de/java/barcode-rendering-techniques/)
+- [Barcode in Java generieren – Code‑Text setzen mit Aspose.BarCode](/barcode/de/java/text-and-styling/setting-code-text/)
+- [Barcode mit Aspose erstellen – X‑ und Y‑Dimensionen in Java setzen](/barcode/de/java/barcode-configuration/managing-x-y-dimension-barcode/)

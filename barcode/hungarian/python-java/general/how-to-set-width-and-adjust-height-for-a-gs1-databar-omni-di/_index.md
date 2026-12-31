@@ -237,6 +237,6 @@ Boldog kódolást, és legyenek a vonalkódjaid mindig tisztán olvashatóak!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [How to Change Barcode Height in C# – Complete Guide](/barcode/hu/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator example in C# – set width and height](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

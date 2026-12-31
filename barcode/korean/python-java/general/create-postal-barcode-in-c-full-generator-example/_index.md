@@ -261,6 +261,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어, 추가 API 기능을 숙달하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C# 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Aspose.BarCode for .NET으로 dotcode 확장 코드텍스트 생성 방법](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [.NET에서 오류 보정이 포함된 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [C# 바코드 이미지 생성 – GS1 DataMatrix 예제](/barcode/ko/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Aspose.BarCode for .NET으로 dotcode 확장 코드텍스트 생성 방법](/barcode/ko/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [.NET에서 오류 보정이 포함된 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-error-level-example/)

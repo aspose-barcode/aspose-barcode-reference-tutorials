@@ -199,5 +199,5 @@ Barcode image saved to: C:/Barcodes/CompactPdf417.png
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 C# 中创建 PDF417 条形码图像 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [如何在 C# 中使用 Macro PDF417 选项创建 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [如何在 C# 中创建 PDF417 条形码图像 – 完整指南](/barcode/zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [如何在 C# 中使用 Macro PDF417 选项创建 PDF417 条形码图像](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

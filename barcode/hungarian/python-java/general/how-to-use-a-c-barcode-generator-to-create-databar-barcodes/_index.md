@@ -247,6 +247,6 @@ Ezek a témák mind a itt lefektetett alapokra épülnek, és segítenek gazdaga
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be vonalkód oszlopokat és sorokat C# BarcodeGenerator-rel](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Hogyan használj egy C# vonalkódgenerátort DataBar vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Hogyan állíts be vonalkód oszlopokat és sorokat C# BarcodeGenerator-rel](/barcode/hu/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Hogyan használj egy C# vonalkódgenerátort DataBar vonalkódok létrehozásához](/barcode/hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

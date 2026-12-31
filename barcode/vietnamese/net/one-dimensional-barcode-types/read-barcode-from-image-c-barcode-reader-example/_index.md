@@ -263,6 +263,6 @@ Bạn sẽ cần triển khai `AssembleSegments` và `VerifyChecksum` dựa trê
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ hoạt động cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [DataMatrix Reader Programming with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-- [DotCode Reader Initialization with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [DataMatrix Reader Programming with Aspose.BarCode for .NET](/barcode/vi/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
+- [DotCode Reader Initialization with Aspose.BarCode for .NET](/barcode/vi/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/vi/net/datamatrix-barcode-reading/)

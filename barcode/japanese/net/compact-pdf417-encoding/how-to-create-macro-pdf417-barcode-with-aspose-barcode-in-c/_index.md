@@ -252,6 +252,6 @@ CCITT‑16 チェックサム（`MacroPdf417Checksum`）は追加のエラーチ
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Macro PDF417 オプションを使用した PDF417 バーコード画像の作成方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [C# で画像からバーコードを読み取る – Macro PDF417 を使用した完全ガイド](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Aspose を使用した PDF417 バーコードの作成方法 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [C# で Macro PDF417 オプションを使用した PDF417 バーコード画像の作成方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C# で画像からバーコードを読み取る – Macro PDF417 を使用した完全ガイド](/barcode/ja/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Aspose を使用した PDF417 バーコードの作成方法 – 完全ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

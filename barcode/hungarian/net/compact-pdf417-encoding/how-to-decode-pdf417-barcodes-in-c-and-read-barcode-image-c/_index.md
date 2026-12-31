@@ -225,6 +225,6 @@ Nyugodtan kísérletezz különböző képforrásokkal, állítsd be a konzol ki
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan dekódoljuk a PDF417-et C#-ban egy vonalkódolvasó példával](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Hogyan generáljunk PDF417 vonalkódokat C#-ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Hogyan olvassunk vonalkódot képről C#-ban az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Hogyan dekódoljuk a PDF417-et C#-ban egy vonalkódolvasó példával](/barcode/hu/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Hogyan generáljunk PDF417 vonalkódokat C#-ban az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Hogyan olvassunk vonalkódot képről C#-ban az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

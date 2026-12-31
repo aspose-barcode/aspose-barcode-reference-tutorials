@@ -246,5 +246,5 @@ Release date: 2023-11-15
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [How to Set License in Aspose.Barcode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [How to Print Version of Aspose.Barcode (Python)](/barcode/ar/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [How to Set License in Aspose.Barcode for Python – Complete Guide](/barcode/ar/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

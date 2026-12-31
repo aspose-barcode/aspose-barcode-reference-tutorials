@@ -215,9 +215,9 @@ Aspose.BarCode は **30 以上のバーコードタイプ** をデコードで�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.BarCode for .NET で DataMatrix バーコードを読み取る方法](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix バーコード C# 読み取り – DataMatrix モード（自動）を生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [画像からバーコードを読み取る – Aspose.BarCode を使用した Java のバーコード領域抽出マスター](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.BarCode for .NET で DataMatrix バーコードを読み取る方法](/barcode/ja/net/datamatrix-barcode-reading/)
+- [DataMatrix バーコード C# 読み取り – DataMatrix モード（自動）を生成](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [画像からバーコードを読み取る – Aspose.BarCode を使用した Java のバーコード領域抽出マスター](/barcode/ja/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## よくある質問
 

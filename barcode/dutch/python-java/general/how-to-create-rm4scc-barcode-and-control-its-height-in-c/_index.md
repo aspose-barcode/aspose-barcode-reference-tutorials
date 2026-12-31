@@ -243,6 +243,6 @@ Voel je vrij om te experimenteren met verschillende `XDimension`‑waarden, kleu
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [How to generate postal barcode in C# with custom dimensions](/barcode/nl/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/nl/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [How to set width and generate a Planet barcode in C#](/barcode/nl/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

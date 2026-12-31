@@ -190,6 +190,6 @@ public class PlanetBarcodeDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [How to create planet barcode with filled and empty bars](/barcode/ar/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [create planet barcode image – Step‑by‑Step Guide](/barcode/ar/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/ar/java/barcode-basics/creating-image-exact-barcode/)

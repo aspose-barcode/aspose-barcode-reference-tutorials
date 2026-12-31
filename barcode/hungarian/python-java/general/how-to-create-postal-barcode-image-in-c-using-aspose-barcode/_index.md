@@ -243,6 +243,6 @@ Ebben a tutorialban megtanulta, hogyan **create postal barcode image** fájlokat
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Postai vonalkód kép létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Postai vonalkód generálása C#‑ban – Teljes útmutató Planet vonalkóddal](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Hogyan generáljunk postai vonalkódot C#‑ban az Aspose.BarCode segítségével](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Postai vonalkód kép létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Postai vonalkód generálása C#‑ban – Teljes útmutató Planet vonalkóddal](/barcode/hu/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Hogyan generáljunk postai vonalkódot C#‑ban az Aspose.BarCode segítségével](/barcode/hu/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

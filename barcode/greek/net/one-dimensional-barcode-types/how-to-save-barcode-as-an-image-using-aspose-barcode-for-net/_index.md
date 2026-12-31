@@ -223,4 +223,4 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Πώς να δημιουργήσετε barcode PDF417 και να το αποθηκεύσετε ως PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Πώς να δημιουργήσετε barcode PDF417 και να το αποθηκεύσετε ως PNG σε C#](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

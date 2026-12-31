@@ -242,6 +242,6 @@ Ovládnutím těchto technik budete schopni **generovat planet čárové kódy**
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak vytvořit planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Jak vytvořit RM4SCC čárový kód a generovat planet čárový kód v C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Generovat poštovní čárový kód v C# – Kompletní průvodce s Planet čárovým kódem](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Jak vytvořit planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/cs/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Jak vytvořit RM4SCC čárový kód a generovat planet čárový kód v C#](/barcode/cs/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Generovat poštovní čárový kód v C# – Kompletní průvodce s Planet čárovým kódem](/barcode/cs/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

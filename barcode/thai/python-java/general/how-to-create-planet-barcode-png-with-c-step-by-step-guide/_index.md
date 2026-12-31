@@ -221,6 +221,6 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [สร้างภาพ Planet Barcode ใน C# – วิธีสร้าง Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [สร้าง PNG Barcode ด้วย Aspose.BarCode for .NET: แถบเต็มแบบมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [สร้างภาพ Planet Barcode ใน C# – วิธีสร้าง Postal Barcode](/barcode/th/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอน](/barcode/th/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [สร้าง PNG Barcode ด้วย Aspose.BarCode for .NET: แถบเต็มแบบมิติเดียว](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

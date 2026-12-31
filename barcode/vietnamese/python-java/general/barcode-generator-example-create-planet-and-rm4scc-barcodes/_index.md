@@ -221,6 +221,6 @@ Hãy tự do điều chỉnh kịch bản, chia sẻ kết quả và cho chúng 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to use a C# barcode generator to create a Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [How to save PNG from a barcode generator example in Python](/barcode/vi/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/vi/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to use a C# barcode generator to create a Planet barcode](/barcode/vi/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

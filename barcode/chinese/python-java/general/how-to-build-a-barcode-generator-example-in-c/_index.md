@@ -257,6 +257,6 @@ namespace BarcodeDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，每篇都提供完整可运行的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [条形码生成器示例 – 在 C# 中构建 DataBar 图像](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C# 条形码生成器示例 – 设置宽度和高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [条形码生成器示例 – 在 C# 中构建 DataBar 图像](/barcode/zh/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C# 条形码生成器示例 – 设置宽度和高度](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

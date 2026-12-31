@@ -215,6 +215,6 @@ Następnie poznaj powiązane tematy, takie jak **jak dostosować szerokość**, 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zmienić wysokość kodu kreskowego w C# – Kompletny przewodnik](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Przykład generatora kodów kreskowych – tworzenie kodów Planet i RM4SCC z niestandardową wysokością](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [Jak utworzyć kod rm4scc i kontrolować jego wysokość w C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [Jak zmienić wysokość kodu kreskowego w C# – Kompletny przewodnik](/barcode/pl/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Przykład generatora kodów kreskowych – tworzenie kodów Planet i RM4SCC z niestandardową wysokością](/barcode/pl/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [Jak utworzyć kod rm4scc i kontrolować jego wysokość w C#](/barcode/pl/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

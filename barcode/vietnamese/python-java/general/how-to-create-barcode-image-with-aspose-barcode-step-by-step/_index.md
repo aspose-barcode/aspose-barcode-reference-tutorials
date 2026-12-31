@@ -204,6 +204,6 @@ Bây giờ bạn đã biết cách **create barcode image** với kiểm soát �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch với Aspose.Barcode trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Tạo hình ảnh mã bưu chính trong C# – hướng dẫn từng bước](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Cách tạo hình ảnh mã vạch với Aspose.Barcode trong C#](/barcode/vi/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Tạo hình ảnh mã bưu chính trong C# – hướng dẫn từng bước](/barcode/vi/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

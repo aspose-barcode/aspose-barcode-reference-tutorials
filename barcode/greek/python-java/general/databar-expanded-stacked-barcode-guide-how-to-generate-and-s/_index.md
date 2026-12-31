@@ -289,6 +289,6 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία εικόνας barcode – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Πώς να Δημιουργήσετε Barcode Java – Πλήρης Οδηγός Διαμόρφωσης](/barcode/english/java/barcode-configuration/)
-- [Δημιουργία Barcode με Aspose - Ορισμός Διαστάσεων X & Y σε Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Δημιουργία εικόνας barcode – GS1 Coupon UPC‑A Databar](/barcode/el/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Πώς να Δημιουργήσετε Barcode Java – Πλήρης Οδηγός Διαμόρφωσης](/barcode/el/java/barcode-configuration/)
+- [Δημιουργία Barcode με Aspose - Ορισμός Διαστάσεων X & Y σε Java](/barcode/el/java/barcode-configuration/managing-x-y-dimension-barcode/)

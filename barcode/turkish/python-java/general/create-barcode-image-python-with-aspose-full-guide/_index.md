@@ -181,5 +181,5 @@ Kodlamaktan keyif alın ve Aspose.Barcode'un Python barkod projelerinize getirdi
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Barcode ile Python’da QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Aspose kullanarak Python’da dizeden barkod oluşturma](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Aspose.Barcode ile Python’da QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose kullanarak Python’da dizeden barkod oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)

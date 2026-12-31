@@ -190,6 +190,6 @@ Chúc lập trình vui vẻ, và để mã vạch của bạn được quét m�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Tạo hình ảnh mã GS1 trong C# – Cách tạo mã vạch C# nhanh chóng](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Cách tạo mã DataMatrix bằng Aspose.BarCode cho .NET – Hướng dẫn từng bước](/barcode/vi/net/datamatrix-barcode-configuration/)
+- [Tạo hình ảnh mã GS1 trong C# – Cách tạo mã vạch C# nhanh chóng](/barcode/vi/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

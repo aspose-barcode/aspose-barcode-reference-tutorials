@@ -282,6 +282,6 @@ Jalankan program dengan `dotnet run`. Setelah eksekusi Anda akan menemukan tiga 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Cara Menghasilkan Barcode di Java Membuat dan Menetapkan Ukuran untuk Gambar Utuh](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [Cara membuat barcode code128 di Java dan mengatur tinggi bar](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/id/java/barcode-basics/creating-image-exact-barcode/)
+- [Cara Menghasilkan Barcode di Java Membuat dan Menetapkan Ukuran untuk Gambar Utuh](/barcode/id/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [Cara membuat barcode code128 di Java dan mengatur tinggi bar](/barcode/id/java/barcode-configuration/setting-bars-height/)

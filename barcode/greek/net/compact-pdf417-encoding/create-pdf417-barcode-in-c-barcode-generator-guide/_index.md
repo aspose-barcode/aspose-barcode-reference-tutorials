@@ -250,6 +250,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Πώς να δημιουργήσετε εκτεταμένο codetext dotcode με Aspose.BarCode για .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Δημιουργία εικόνας barcode c# – Διαμόρφωση Γραμμών & Στηλών Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε εκτεταμένο codetext dotcode με Aspose.BarCode για .NET](/barcode/el/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Δημιουργία εικόνας barcode c# – Διαμόρφωση Γραμμών & Στηλών Codablock F](/barcode/el/net/codablock-f-encoding/codablock-f-row-column-configuration/)

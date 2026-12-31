@@ -188,6 +188,6 @@ Je weet nu hoe je **PDF417‑streepjescodes** kunt **genereren** in C# met de **
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417‑streepjescodes genereren – Compacte PDF417‑codering](/barcode/english/net/compact-pdf417-encoding/)
-- [Hoe een streepjescodes maken – Compacte PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java barcode library – Streepjescodes toevoegen aan PDF met Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Hoe PDF417‑streepjescodes genereren – Compacte PDF417‑codering](/barcode/nl/net/compact-pdf417-encoding/)
+- [Hoe een streepjescodes maken – Compacte PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java barcode library – Streepjescodes toevoegen aan PDF met Aspose](/barcode/nl/java/barcode-basics/adding-barcode-to-pdf-document/)

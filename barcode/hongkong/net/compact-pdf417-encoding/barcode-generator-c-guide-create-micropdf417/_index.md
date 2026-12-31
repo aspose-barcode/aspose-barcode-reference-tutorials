@@ -198,5 +198,5 @@ namespace MicroPdf417Demo
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在專案中實作的其他方式。
 
-- [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-- [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [How to generate PDF417 barcode in C# with custom dimensions](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

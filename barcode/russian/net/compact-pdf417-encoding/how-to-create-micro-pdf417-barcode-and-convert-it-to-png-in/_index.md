@@ -184,6 +184,6 @@ You now know how to **create micro PDF417 barcode** in C# and **convert barcode 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как создать micro pdf417 barcode в C# и сохранить его как PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [Создать barcode PNG в C# – полное руководство по GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Генерировать Micro PDF417 Barcode в C# – Полное руководство](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [Как создать micro pdf417 barcode в C# и сохранить его как PNG](/barcode/ru/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Создать barcode PNG в C# – полное руководство по GS1 Micro PDF417](/barcode/ru/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Генерировать Micro PDF417 Barcode в C# – Полное руководство](/barcode/ru/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

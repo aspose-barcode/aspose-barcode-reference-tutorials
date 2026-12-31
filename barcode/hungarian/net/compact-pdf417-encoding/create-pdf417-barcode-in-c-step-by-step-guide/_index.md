@@ -145,9 +145,9 @@ Különböző forgatókönyvekhez a generátor beállításainak módosítása s
 Most, hogy képes PDF417 vonalkódot generálni és menteni, felfedezheti a kapcsolódó lehetőségeket, például QR‑kódok generálását, vonalkódok beágyazását PDF‑dokumentumokba, vagy a színek testreszabását a márka egységesítése érdekében. Mindegyik ugyanazt a `BarcodeGenerator` API‑t használja, így a mintát minimális erőfeszítéssel bővítheti.
 
 ## Kapcsolódó útmutatók
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Gyakran ismételt kérdések
 

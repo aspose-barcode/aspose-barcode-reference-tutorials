@@ -238,6 +238,6 @@ Feel free to experiment with different output formats or extend the script to wr
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [display product name using Python barcode library – step‑by‑step guide](/barcode/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [How to Print Version of Aspose.Barcode (Python)](/barcode/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [How to generate barcode with Aspose.BarCode in Python](/barcode/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

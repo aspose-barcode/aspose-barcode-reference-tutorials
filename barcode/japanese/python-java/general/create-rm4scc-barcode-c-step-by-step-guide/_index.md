@@ -238,6 +238,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Barcode generator C# – Planet バーコードと RM4SCC の作成例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [RM4SCC バーコード C# の作成とバーコード高さの設定](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [C# で Planet バーコードを作成 – 完全ステップバイステップガイド](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – Planet バーコードと RM4SCC の作成例](/barcode/ja/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [RM4SCC バーコード C# の作成とバーコード高さの設定](/barcode/ja/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [C# で Planet バーコードを作成 – 完全ステップバイステップガイド](/barcode/ja/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

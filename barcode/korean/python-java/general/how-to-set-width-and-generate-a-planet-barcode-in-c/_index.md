@@ -175,6 +175,6 @@ Both barcodes generated successfully.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 Planet 바코드 이미지 만들기 – 우편 바코드 생성 방법](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Java에서 빈 바를 가진 Code128 바코드 만들기](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Java에서 Aspose.BarCode를 사용해 바코드 이미지 생성](/barcode/english/java/barcode-rendering-techniques/)
+- [C#에서 Planet 바코드 이미지 만들기 – 우편 바코드 생성 방법](/barcode/ko/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Java에서 빈 바를 가진 Code128 바코드 만들기](/barcode/ko/java/image-manipulation/generating-barcode-empty-bars/)
+- [Java에서 Aspose.BarCode를 사용해 바코드 이미지 생성](/barcode/ko/java/barcode-rendering-techniques/)

@@ -202,6 +202,6 @@ Kodları kendi iş akışınıza uyacak şekilde özgürce uyarlayın—her ür�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [C# ile Aspose.Barcode kullanarak barkod resmi oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [C#'ta Barkod Jeneratör Örneği – Sütunları, Satırları Ayarla ve Görüntüyü Dışa Aktar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [C# ile Aspose.BarCode kullanarak posta barkodu resmi oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [C# ile Aspose.Barcode kullanarak barkod resmi oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [C#'ta Barkod Jeneratör Örneği – Sütunları, Satırları Ayarla ve Görüntüyü Dışa Aktar](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [C# ile Aspose.BarCode kullanarak posta barkodu resmi oluşturma](/barcode/tr/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)

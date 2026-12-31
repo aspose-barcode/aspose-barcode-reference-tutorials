@@ -206,6 +206,6 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء باركود كوكب فارغ، توليد باركود بريدي في C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [كيفية إنشاء باركود كوكب بأشرطة صلبة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [كيفية توليد باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [إنشاء باركود كوكب فارغ، توليد باركود بريدي في C#](/barcode/ar/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [كيفية إنشاء باركود كوكب بأشرطة صلبة وفارغة](/barcode/ar/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [كيفية توليد باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

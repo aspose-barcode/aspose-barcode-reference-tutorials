@@ -218,6 +218,6 @@ license.SetLicense("Aspose.BarCode.lic");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode を使用した DataMatrix C40 の PNG 保存方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [バーコードの生成方法 – 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
+- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [Aspose.BarCode を使用した DataMatrix C40 の PNG 保存方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [バーコードの生成方法 – 1 次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)

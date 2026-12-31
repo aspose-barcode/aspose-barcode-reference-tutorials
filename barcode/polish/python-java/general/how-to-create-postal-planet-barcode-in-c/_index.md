@@ -241,6 +241,6 @@ W kolejnym kroku, zapoznaj się z innymi symbologiami pocztowymi, takimi jak **P
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz pusty kod kreskowy Planet, wygeneruj kod pocztowy w C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Jak ustawić szerokość i wygenerować kod kreskowy Planet w C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generowanie kodu pocztowego w C# – Kompletny przewodnik z kodem Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Utwórz pusty kod kreskowy Planet, wygeneruj kod pocztowy w C#](/barcode/pl/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Jak ustawić szerokość i wygenerować kod kreskowy Planet w C#](/barcode/pl/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generowanie kodu pocztowego w C# – Kompletny przewodnik z kodem Planet](/barcode/pl/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

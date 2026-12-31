@@ -223,6 +223,6 @@ Barcode images generated successfully.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방법을 탐색하도록 돕습니다.
 
-- [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 생성하기 – 단계별 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose.BarCode for .NET을 사용하여 1차원 Databar 바코드 높이 생성 및 조정하기](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Aspose.BarCode for .NET을 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성하기](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 생성하기 – 단계별 가이드](/barcode/ko/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET을 사용하여 1차원 Databar 바코드 높이 생성 및 조정하기](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Aspose.BarCode for .NET을 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성하기](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

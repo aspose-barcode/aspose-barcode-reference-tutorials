@@ -192,6 +192,6 @@ namespace StackedDataBarDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود DataBar مكدس في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [باركود DataBar مكدس متعدد الاتجاهات في C# – دليل كامل](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [كيفية إنشاء صور PNG لباركود DataBar باستخدام C# و Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [إنشاء باركود DataBar مكدس في C# – دليل خطوة بخطوة](/barcode/ar/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [باركود DataBar مكدس متعدد الاتجاهات في C# – دليل كامل](/barcode/ar/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [كيفية إنشاء صور PNG لباركود DataBar باستخدام C# و Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

@@ -179,5 +179,5 @@ Ten samouczek pokazał, jak **create databar stacked barcode** obrazy w C# przy 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Regulacja wysokości jednowymiarowego kodu Databar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generowanie obrazu kodu kreskowego – Kupon GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Regulacja wysokości jednowymiarowego kodu Databar](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generowanie obrazu kodu kreskowego – Kupon GS1 UPC-A Databar](/barcode/pl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

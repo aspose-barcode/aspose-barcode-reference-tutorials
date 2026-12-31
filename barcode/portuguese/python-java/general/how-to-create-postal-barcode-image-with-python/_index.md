@@ -211,6 +211,6 @@ Em seguida, você pode explorar **generate planet barcode** para listas de ender
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar código de barras postal em Python com Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Como criar PNG de código de barras planet com Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Como criar imagem de código de barras em Python com Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Como criar código de barras postal em Python com Aspose.BarCode](/barcode/pt/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Como criar PNG de código de barras planet com Python](/barcode/pt/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Como criar imagem de código de barras em Python com Aspose.BarCode](/barcode/pt/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

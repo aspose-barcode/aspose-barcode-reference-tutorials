@@ -225,6 +225,6 @@ ASP.NET Core, Windows Forms, Xamarin 프로젝트에 코드를 자유롭게 적�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방법을 탐색할 수 있습니다.
 
-- [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [C# 바코드 이미지 만들기 – Codablock F 행 및 열 구성](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Aspose.BarCode for .NET으로 DotCode 확장 코드 텍스트 만들기](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [C# 바코드 이미지 만들기 – Codablock F 행 및 열 구성](/barcode/ko/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Aspose.BarCode for .NET으로 DotCode 확장 코드 텍스트 만들기](/barcode/ko/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

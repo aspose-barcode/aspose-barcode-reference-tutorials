@@ -193,9 +193,9 @@ Kodlamaktan keyif alın ve barkodlarınızın her zaman ilk denemede taranmasın
 ## Sonra ne öğrenmelisiniz?
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Java ile Aspose.BarCode Kullanarak Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/java/barcode-rendering-techniques/)
-- [Java’da Barkod Oluşturma – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Java ile Aspose.BarCode Kullanarak Barkod Görüntüsü Nasıl Oluşturulur](/barcode/tr/java/barcode-rendering-techniques/)
+- [Java’da Barkod Oluşturma – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/tr/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Sıkça sorulan sorular
 

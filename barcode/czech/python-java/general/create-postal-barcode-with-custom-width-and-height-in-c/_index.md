@@ -194,6 +194,6 @@ Neváhejte experimentovat s různými rozměry, kódováními a výstupními for
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/cs/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/cs/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Barcode generator example in C# – set width and height](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

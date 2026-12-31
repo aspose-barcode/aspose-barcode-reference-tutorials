@@ -245,6 +245,6 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [C# で pdf417 バーコードを作成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [C# でマイクロ pdf417 バーコードを生成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [C# でコンパクトモード付き PDF417 バーコードを作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [C# で pdf417 バーコードを作成する方法 – ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [C# でマイクロ pdf417 バーコードを生成する方法 – ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [C# でコンパクトモード付き PDF417 バーコードを作成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

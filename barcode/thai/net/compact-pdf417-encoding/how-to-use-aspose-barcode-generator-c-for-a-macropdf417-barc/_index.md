@@ -205,6 +205,6 @@ namespace MacroPdf417Demo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีสร้างบาร์โค้ด macro PDF417 ด้วย C# โดยใช้ Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [วิธีสร้างบาร์โค้ด PDF417 ด้วย C# ด้วย Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-- [ตัวอย่าง Aspose barcode: สร้าง Macro PDF417 ด้วย C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [วิธีสร้างบาร์โค้ด macro PDF417 ด้วย C# โดยใช้ Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [วิธีสร้างบาร์โค้ด PDF417 ด้วย C# ด้วย Barcode Generator](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
+- [ตัวอย่าง Aspose barcode: สร้าง Macro PDF417 ด้วย C#](/barcode/th/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)

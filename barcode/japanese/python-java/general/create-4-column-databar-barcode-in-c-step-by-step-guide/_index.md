@@ -226,6 +226,6 @@ class FullExample
 
 以下のチュートリアルは、このガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [C# でバーコード画像を作成 – Codablock F の行と列を設定](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [.NET 用 Aspose.BarCode で dotcode 拡張コードテキストを作成する方法](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/ja/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [C# でバーコード画像を作成 – Codablock F の行と列を設定](/barcode/ja/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [.NET 用 Aspose.BarCode で dotcode 拡張コードテキストを作成する方法](/barcode/ja/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

@@ -262,6 +262,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [wyświetlanie nazwy produktu przy użyciu biblioteki Python barcode – przewodnik krok po kroku](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Jak wygenerować obraz kodu QR w Pythonie przy użyciu Aspose.Barcode – pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Jak wygenerować kod kreskowy w C# – kompletny przewodnik Aspose.Barcode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [wyświetlanie nazwy produktu przy użyciu biblioteki Python barcode – przewodnik krok po kroku](/barcode/pl/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Jak wygenerować obraz kodu QR w Pythonie przy użyciu Aspose.Barcode – pełny przewodnik](/barcode/pl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak wygenerować kod kreskowy w C# – kompletny przewodnik Aspose.Barcode](/barcode/pl/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

@@ -196,6 +196,6 @@ Probrali jsme, jak **generovat čárový kód** obrázky pomocí **.net barcode 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Jak vytvořit rozšířený kódový text pro dotcode pomocí Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Jak generovat DataMatrix čárové kódy (ECC 200) pomocí Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode for .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak vytvořit rozšířený kódový text pro dotcode pomocí Aspose.BarCode for .NET](/barcode/cs/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Jak generovat DataMatrix čárové kódy (ECC 200) pomocí Aspose.BarCode for .NET](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

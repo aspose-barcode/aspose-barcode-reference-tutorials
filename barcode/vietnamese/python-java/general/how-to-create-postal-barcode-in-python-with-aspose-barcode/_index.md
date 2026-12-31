@@ -187,6 +187,6 @@ Bây giờ bạn đã biết cách **tạo mã vạch bưu chính** trong Python
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch trong Python với Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [Cách tạo mã vạch với Aspose.BarCode trong Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [Cách tạo mã vạch Planet PNG với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cách tạo hình ảnh mã vạch trong Python với Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Cách tạo mã vạch với Aspose.BarCode trong Python](/barcode/vi/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Cách tạo mã vạch Planet PNG với Python](/barcode/vi/python-java/general/how-to-create-planet-barcode-png-with-python/)

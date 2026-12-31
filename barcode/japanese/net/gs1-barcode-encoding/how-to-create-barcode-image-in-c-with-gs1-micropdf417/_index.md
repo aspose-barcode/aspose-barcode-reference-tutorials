@@ -211,4 +211,4 @@ namespace BarcodeDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でPDF417バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [C#でPDF417バーコード画像を作成する方法 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

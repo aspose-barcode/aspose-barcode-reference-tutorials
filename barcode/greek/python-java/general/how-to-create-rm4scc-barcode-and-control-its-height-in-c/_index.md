@@ -246,6 +246,6 @@ namespace PostalBarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε ταχυδρομικό γραμμωτό κώδικα σε C# με προσαρμοσμένες διαστάσεις](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [Πώς να δημιουργήσετε PNG γραμμωτού κώδικα Planet με C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Πώς να ορίσετε πλάτος και να δημιουργήσετε γραμμωτό κώδικα Planet σε C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Πώς να δημιουργήσετε ταχυδρομικό γραμμωτό κώδικα σε C# με προσαρμοσμένες διαστάσεις](/barcode/el/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Πώς να δημιουργήσετε PNG γραμμωτού κώδικα Planet με C# – οδηγός βήμα‑βήμα](/barcode/el/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Πώς να ορίσετε πλάτος και να δημιουργήσετε γραμμωτό κώδικα Planet σε C#](/barcode/el/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

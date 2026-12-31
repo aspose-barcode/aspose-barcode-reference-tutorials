@@ -235,6 +235,6 @@ namespace BarcodeDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [C# में बारकोड ऊँचाई बदलने का पूरा गाइड](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [C# में बारकोड जेनरेटर का उपयोग करके DataBar Omni‑directional बारकोड बनाना](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C# में बारकोड ऊँचाई बदलने का पूरा गाइड](/barcode/hi/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करें](/barcode/hi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# में बारकोड जेनरेटर का उपयोग करके DataBar Omni‑directional बारकोड बनाना](/barcode/hi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

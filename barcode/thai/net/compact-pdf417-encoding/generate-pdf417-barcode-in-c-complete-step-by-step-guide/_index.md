@@ -39,7 +39,7 @@ url: /th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 ในบทแนะนำนี้ เราจะอธิบายขั้นตอนการ **สร้างบาร์โค้ดจากข้อความ**, ปรับขนาดบาร์โค้ด, และกำหนดมิติของบาร์โค้ดแบบกำหนดเอง — ทั้งหมดโดยใช้ไลบรารี Aspose.BarCode ที่เป็นที่นิยม เมื่อเสร็จคุณจะได้ตัวอย่างที่พร้อมใช้งานซึ่งสามารถนำไปใส่ในโครงการ .NET ใดก็ได้
 
-[Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
+[Generate PDF417 barcode example](og-image.png "Generate PDF417 barcode example")
 
 ## คำตอบสั้น
 - **ไลบรารีใดสร้างบาร์โค้ด PDF417 ใน .NET?** Aspose.BarCode for .NET.
@@ -196,9 +196,9 @@ A: `BarcodeGenerator` implements `IDisposable`. ใช้บล็อก `using`
 ## คุณควรเรียนรู้อะไรต่อไป?
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณสมบัติเพิ่มเติมของ API และสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/)
-- [สร้างบาร์โค้ด DataMatrix – คู่มือระดับมืออาชีพกับ Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/th/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดมิติเดียว](/barcode/th/net/one-dimensional-barcode-types/)
+- [สร้างบาร์โค้ด DataMatrix – คู่มือระดับมืออาชีพกับ Aspose.BarCode](/barcode/th/net/datamatrix-barcode-configuration/)
 
 ---
 

@@ -212,6 +212,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как генерировать штрихкоды – одноразмерные типы штрихкодов](/barcode/english/net/one-dimensional-barcode-types/)
-- [Как установить границу для настройки штрихкода ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-- [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как генерировать штрихкоды – одноразмерные типы штрихкодов](/barcode/ru/net/one-dimensional-barcode-types/)
+- [Как установить границу для настройки штрихкода ITF-14](/barcode/ru/net/itf-14-barcode-customization/)
+- [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode for .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

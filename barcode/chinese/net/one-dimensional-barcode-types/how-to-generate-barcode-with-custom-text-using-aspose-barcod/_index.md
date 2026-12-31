@@ -230,6 +230,6 @@ catch (Exception ex)
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose 创建 PDF417 条形码 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [使用 Aspose.BarCode 从文本生成条形码 – C# 指南](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
-- [如何在 .NET 中使用 Aspose.BarCode 创建 DataMatrix 代码文本](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [如何使用 Aspose 创建 PDF417 条形码 – 完整分步指南](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [使用 Aspose.BarCode 从文本生成条形码 – C# 指南](/barcode/zh/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
+- [如何在 .NET 中使用 Aspose.BarCode 创建 DataMatrix 代码文本](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)

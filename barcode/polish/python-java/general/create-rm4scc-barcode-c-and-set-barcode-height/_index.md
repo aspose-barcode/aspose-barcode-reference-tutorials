@@ -144,6 +144,6 @@ Skopiuj poniższy kod do pliku `Program.cs`. Zbuduj i uruchom projekt; trzy plik
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy code128 w Java i ustawić wysokość pasków](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Jak utworzyć strefę ciszy kodu kreskowego .NET dla Code 16K przy użyciu Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Jak utworzyć kod kreskowy Aztec z Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [Jak utworzyć kod kreskowy code128 w Java i ustawić wysokość pasków](/barcode/pl/java/barcode-configuration/setting-bars-height/)
+- [Jak utworzyć strefę ciszy kodu kreskowego .NET dla Code 16K przy użyciu Aspose.BarCode](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak utworzyć kod kreskowy Aztec z Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/)

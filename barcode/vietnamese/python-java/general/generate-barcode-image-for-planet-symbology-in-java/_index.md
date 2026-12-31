@@ -190,6 +190,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Tạo hình ảnh mã vạch planet – Hướng dẫn từng bước](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/vi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Tạo hình ảnh mã vạch planet – Hướng dẫn từng bước](/barcode/vi/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/vi/java/barcode-basics/creating-image-exact-barcode/)

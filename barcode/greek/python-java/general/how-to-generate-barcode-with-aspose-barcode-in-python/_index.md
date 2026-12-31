@@ -243,6 +243,6 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε Barcode - Τύποι One-Dimensional Barcode](/barcode/english/net/one-dimensional-barcode-types/)
-- [Πώς να δημιουργήσετε εικόνες code128 barcode σε Java με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Πώς να χρωματίσετε εικόνες Barcode σε Java με Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [Πώς να δημιουργήσετε Barcode - Τύποι One-Dimensional Barcode](/barcode/el/net/one-dimensional-barcode-types/)
+- [Πώς να δημιουργήσετε εικόνες code128 barcode σε Java με Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Πώς να χρωματίσετε εικόνες Barcode σε Java με Aspose.BarCode](/barcode/el/java/image-manipulation/colorizing-barcode-image/)

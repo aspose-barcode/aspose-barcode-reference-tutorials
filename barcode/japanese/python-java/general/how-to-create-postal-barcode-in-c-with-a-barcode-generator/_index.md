@@ -195,6 +195,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C# で Aspose.BarCode を使用して郵便バーコード画像を作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [カスタムサイズと PNG 出力で C# に郵便バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [郵便バーコード画像の作成 – バーコード高さを簡単に変更](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [C# で Aspose.BarCode を使用して郵便バーコード画像を作成する方法](/barcode/ja/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [カスタムサイズと PNG 出力で C# に郵便バーコードを作成する方法](/barcode/ja/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [郵便バーコード画像の作成 – バーコード高さを簡単に変更](/barcode/ja/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

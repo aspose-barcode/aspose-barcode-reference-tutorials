@@ -221,6 +221,6 @@ namespace BarcodeHeightDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как изменить границу – Генерация типа границы штрих‑кода ITF-14](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Как генерировать штрих‑код — Одномерные типы штрих‑кодов](/barcode/english/net/one-dimensional-barcode-types/)
-- [Как генерировать Aztec‑штрих‑код с пользовательским соотношением сторон с помощью Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как изменить границу – Генерация типа границы штрих‑кода ITF-14](/barcode/ru/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Как генерировать штрих‑код — Одномерные типы штрих‑кодов](/barcode/ru/net/one-dimensional-barcode-types/)
+- [Как генерировать Aztec‑штрих‑код с пользовательским соотношением сторон с помощью Aspose.BarCode for .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

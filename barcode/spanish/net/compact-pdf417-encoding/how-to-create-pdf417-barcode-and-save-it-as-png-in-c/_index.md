@@ -249,6 +249,6 @@ Ahora sabes cómo **crear un código de barras PDF417** en C# y **generar archiv
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un código de barras pdf417 en C# – guía paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cómo generar un código de barras micro pdf417 en C# – guía paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cómo crear un código de barras PDF417 en C# con modo compacto](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Cómo crear un código de barras pdf417 en C# – guía paso a paso](/barcode/es/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cómo generar un código de barras micro pdf417 en C# – guía paso a paso](/barcode/es/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cómo crear un código de barras PDF417 en C# con modo compacto](/barcode/es/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

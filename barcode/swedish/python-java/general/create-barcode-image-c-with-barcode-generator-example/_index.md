@@ -186,6 +186,6 @@ Lycka till med kodandet, och njut av den flexibilitet som C# erbjuder för skapa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Barcode Generator Example i C# – Ställ in kolumner, rader och exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Skapa streckkodbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Barcode Generator Example – Bygg DataBar‑bild i C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Barcode Generator Example i C# – Ställ in kolumner, rader och exportera bild](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Skapa streckkodbild C# – GS1 DataMatrix‑exempel](/barcode/sv/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Barcode Generator Example – Bygg DataBar‑bild i C#](/barcode/sv/python-java/general/barcode-generator-example-build-databar-image-in-c/)

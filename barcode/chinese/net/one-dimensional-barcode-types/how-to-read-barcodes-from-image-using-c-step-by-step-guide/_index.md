@@ -255,6 +255,6 @@ using (BarCodeReader reader = new BarCodeReader(fs, DecodeType.MacroPdf417))
 
 以下教程涵盖与本指南紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中解码 PDF417 条码并读取条码图像](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [如何使用 Aspose.BarCode 从图像读取条码（C#）](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-- [从图像读取条码 C# – 包含 Macro PDF417 的完整指南](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [如何在 C# 中解码 PDF417 条码并读取条码图像](/barcode/zh/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [如何使用 Aspose.BarCode 从图像读取条码（C#）](/barcode/zh/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [从图像读取条码 C# – 包含 Macro PDF417 的完整指南](/barcode/zh/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

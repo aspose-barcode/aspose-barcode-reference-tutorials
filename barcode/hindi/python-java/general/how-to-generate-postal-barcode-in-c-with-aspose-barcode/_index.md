@@ -198,6 +198,6 @@ class Program
 
 यहाँ कुछ ट्यूटोरियल्स हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं और अतिरिक्त API फीचर्स को मास्टर करने में मदद करेंगे:
 
-- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/hi/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

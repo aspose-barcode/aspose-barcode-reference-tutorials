@@ -171,6 +171,6 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية ضبط الحد لباركود ITF-14 (تخصيص)](/barcode/english/net/itf-14-barcode-customization/)
-- [كيفية تكوين باركودات Patch Code باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/patch-code-configuration/)
-- [كيفية إنشاء باركودات DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
+- [كيفية ضبط الحد لباركود ITF-14 (تخصيص)](/barcode/ar/net/itf-14-barcode-customization/)
+- [كيفية تكوين باركودات Patch Code باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/patch-code-configuration/)
+- [كيفية إنشاء باركودات DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/ar/net/datamatrix-barcode-configuration/)

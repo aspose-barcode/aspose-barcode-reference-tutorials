@@ -278,6 +278,6 @@ Har du frågor eller vill dela dina egna justeringar? Lämna en kommentar nedan 
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hur man skapar streckkod Aspose Java – justera bildkvalitet](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Hur man genererar streckkodsbilder i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hur man skapar streckkod Aspose Java – justera bildkvalitet](/barcode/sv/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Hur man genererar streckkodsbilder i Java med Aspose.BarCode](/barcode/sv/java/barcode-rendering-techniques/)

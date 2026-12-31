@@ -258,9 +258,9 @@ Sentiti libero di sperimentare con diverse dimensioni, impostazioni di colonna e
 ## Cosa dovresti imparare dopo?
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come generare barcode – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Come generare barcode - Tipi di barcode unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
+- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come generare barcode – Configurazione Code 39 con Aspose.BarCode](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Come generare barcode - Tipi di barcode unidimensionali](/barcode/it/net/one-dimensional-barcode-types/)
 
 ## Domande frequenti
 

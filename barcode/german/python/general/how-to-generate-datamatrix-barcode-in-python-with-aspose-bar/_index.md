@@ -235,6 +235,6 @@ Viel Spaß beim Coden und genießen Sie die Möglichkeiten der mehrsprachigen Ba
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/datamatrix-barcode-configuration/)
-- [DataMatrix‑Barcode im ASCII‑Modus mit Aspose.BarCode für .NET (C#) generieren](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET generiert](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/datamatrix-barcode-configuration/)
+- [DataMatrix‑Barcode im ASCII‑Modus mit Aspose.BarCode für .NET (C#) generieren](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
+- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET generiert](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

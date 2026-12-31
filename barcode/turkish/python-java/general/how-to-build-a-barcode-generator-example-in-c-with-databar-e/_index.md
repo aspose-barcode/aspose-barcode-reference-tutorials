@@ -215,6 +215,6 @@ Farklı veri dizeleri, görüntü formatları ve düzen kombinasyonlarıyla dene
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [C#'ta Barkod Oluşturucu Örneği – Sütunları, Satırları Ayarla ve Görüntüyü Dışa Aktar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [.NET API Kullanarak Aspose.BarCode Databar Barkodu Oluştur – Satır ve Sütun Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [C#'ta Barkod Oluşturucu Örneği – Genişlik ve Yükseklik Ayarla](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C#'ta Barkod Oluşturucu Örneği – Sütunları, Satırları Ayarla ve Görüntüyü Dışa Aktar](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [.NET API Kullanarak Aspose.BarCode Databar Barkodu Oluştur – Satır ve Sütun Yapılandırması](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [C#'ta Barkod Oluşturucu Örneği – Genişlik ve Yükseklik Ayarla](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

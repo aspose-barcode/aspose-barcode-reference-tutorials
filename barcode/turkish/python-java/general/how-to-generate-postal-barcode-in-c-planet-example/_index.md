@@ -230,6 +230,6 @@ namespace PostalBarcodeDemo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Dolu ve boş çubuklarla planet barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Dolu ve boş çubuklarla planet barkodu nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/tr/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/tr/python-java/general/create-postal-barcode-in-c-full-generator-example/)

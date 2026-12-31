@@ -204,6 +204,6 @@ Berikut adalah program lengkap yang dapat Anda salin, tempel, dan jalankan tanpa
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Contoh barcode Aspose: menghasilkan Macro PDF417 dalam C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [Buat Metadata Barcode PDF417 dalam C# – Panduan Lengkap Langkah‑per‑Langkah](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Cara Menghasilkan Gambar Barcode PDF417 dalam C# dengan Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Contoh barcode Aspose: menghasilkan Macro PDF417 dalam C#](/barcode/id/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Buat Metadata Barcode PDF417 dalam C# – Panduan Lengkap Langkah‑per‑Langkah](/barcode/id/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Cara Menghasilkan Gambar Barcode PDF417 dalam C# dengan Aspose](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

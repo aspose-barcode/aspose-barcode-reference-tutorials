@@ -209,6 +209,6 @@ A continuación, explore temas relacionados como **generar código QR en C#**, *
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Generar código de barras PDF417 en C# – Crear código de barras PDF417 C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
-- [Cómo generar código de barras PDF417 con Aspose.BarCode en C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-- [Cómo crear imagen de código de barras PDF417 en C# – guía completa](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Generar código de barras PDF417 en C# – Crear código de barras PDF417 C#](/barcode/es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
+- [Cómo generar código de barras PDF417 con Aspose.BarCode en C#](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
+- [Cómo crear imagen de código de barras PDF417 en C# – guía completa](/barcode/es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

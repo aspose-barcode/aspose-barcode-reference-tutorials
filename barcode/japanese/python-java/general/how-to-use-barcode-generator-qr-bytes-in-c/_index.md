@@ -236,6 +236,6 @@ namespace QrBytesExample
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Barcode Generator .NET を使用した Aztec バイトのエンコード方法](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Aspose バーコード生成を使用して C# でバーコードサイズをカスタマイズする方法](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [バーコードジェネレーターチュートリアル：バーコードの作成とカスタマイズ](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [Barcode Generator .NET を使用した Aztec バイトのエンコード方法](/barcode/ja/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Aspose バーコード生成を使用して C# でバーコードサイズをカスタマイズする方法](/barcode/ja/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [バーコードジェネレーターチュートリアル：バーコードの作成とカスタマイズ](/barcode/ja/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

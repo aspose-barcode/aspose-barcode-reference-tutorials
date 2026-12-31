@@ -161,6 +161,6 @@ Selanjutnya, coba pengaturan lanjutan **pdf417 barcode generator C#** seperti ko
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Hasilkan barcode PDF417 di C# – panduan lengkap dengan tata letak kompak](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Contoh barcode Aspose: hasilkan Macro PDF417 di C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [Cara Menyimpan Barcode di C# – Hasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Hasilkan barcode PDF417 di C# – panduan lengkap dengan tata letak kompak](/barcode/id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Contoh barcode Aspose: hasilkan Macro PDF417 di C#](/barcode/id/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Cara Menyimpan Barcode di C# – Hasilkan Barcode PDF417](/barcode/id/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

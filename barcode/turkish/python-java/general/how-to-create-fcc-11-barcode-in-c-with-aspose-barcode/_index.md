@@ -219,6 +219,6 @@ Aşağıda, yeni bir konsol projesine (`dotnet new console`) kopyalayıp değiş
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile barkod oluşturma – Aspose ile Australia Post Barkodu](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Aspose.BarCode ile Tek Boyutlu Databar GS1 Kodlaması Oluşturma](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Code 16K için .NET'te barkod sessiz bölgesi oluşturma – Aspose.BarCode kullanarak](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Java ile barkod oluşturma – Aspose ile Australia Post Barkodu](/barcode/tr/java/barcode-configuration/generating-australia-post-barcode/)
+- [Aspose.BarCode ile Tek Boyutlu Databar GS1 Kodlaması Oluşturma](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Code 16K için .NET'te barkod sessiz bölgesi oluşturma – Aspose.BarCode kullanarak](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)

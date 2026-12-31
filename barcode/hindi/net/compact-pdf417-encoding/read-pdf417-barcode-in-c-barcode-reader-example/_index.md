@@ -217,9 +217,9 @@ Aspose.BarCode **30+ बारकोड प्रकार** डिकोड क
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधी विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix बारकोड पढ़ें C# – DataMatrix मोड (ऑटो) जनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [इमेज से बारकोड पढ़ें – Java में Aspose.BarCode के साथ बारकोड रीजन एक्सट्रैक्शन में महारत](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/hi/net/datamatrix-barcode-reading/)
+- [DataMatrix बारकोड पढ़ें C# – DataMatrix मोड (ऑटो) जनरेट करें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [इमेज से बारकोड पढ़ें – Java में Aspose.BarCode के साथ बारकोड रीजन एक्सट्रैक्शन में महारत](/barcode/hi/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

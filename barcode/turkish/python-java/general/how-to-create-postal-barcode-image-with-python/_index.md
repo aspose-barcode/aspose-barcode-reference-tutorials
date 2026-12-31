@@ -211,6 +211,6 @@ Sonraki adımda, toplu adres listeleri için **generate planet barcode** keşfed
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Python ile Aspose.BarCode kullanarak posta barkodu oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Python ile planet barkodu PNG oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Python ile Aspose.BarCode kullanarak barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Python ile Aspose.BarCode kullanarak posta barkodu oluşturma](/barcode/tr/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Python ile planet barkodu PNG oluşturma](/barcode/tr/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Python ile Aspose.BarCode kullanarak barkod görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

@@ -190,6 +190,6 @@ Hãy thoải mái thử nghiệm các kích thước, màu sắc hoặc định 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch bưu chính trong Python với Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Tạo mã vạch PNG trong Python – Hướng dẫn toàn diện](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [Cách tạo mã vạch planet PNG với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cách tạo mã vạch bưu chính trong Python với Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Tạo mã vạch PNG trong Python – Hướng dẫn toàn diện](/barcode/vi/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [Cách tạo mã vạch planet PNG với Python](/barcode/vi/python-java/general/how-to-create-planet-barcode-png-with-python/)

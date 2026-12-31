@@ -194,6 +194,6 @@ Kodlamaktan keyif alın ve Aspose.BarCode'un C# barkod projelerinize sağladığ
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta yığılmış databar barkodu oluşturma – adım adım rehber](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [C#'ta yığılmış çok yönlü databar barkodu – Tam Kılavuz](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [C# ve Aspose.BarCode ile databar PNG görüntüleri nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [C#'ta yığılmış databar barkodu oluşturma – adım adım rehber](/barcode/tr/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [C#'ta yığılmış çok yönlü databar barkodu – Tam Kılavuz](/barcode/tr/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [C# ve Aspose.BarCode ile databar PNG görüntüleri nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

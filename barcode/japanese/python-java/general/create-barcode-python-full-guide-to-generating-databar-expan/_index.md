@@ -271,6 +271,6 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは、ステップバイステップの解説付きの完全なコード例を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java でバーコードを生成する方法：正確なバーコード画像の作成](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Java で Code128 バーコードを作成し、バーの高さを設定する方法](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [.NET 用 Aspose.BarCode でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Java でバーコードを生成する方法：正確なバーコード画像の作成](/barcode/ja/java/barcode-basics/creating-image-exact-barcode/)
+- [Java で Code128 バーコードを作成し、バーの高さを設定する方法](/barcode/ja/java/barcode-configuration/setting-bars-height/)
+- [.NET 用 Aspose.BarCode でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

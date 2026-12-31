@@ -199,6 +199,6 @@ Passen Sie die Code‑Snippets gern an die Architektur Ihres Projekts an und las
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit schrittweisen Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Barcode‑Größe anpasst – Codablock F Seitenverhältnis mit Aspose.BarCode für .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Wie man die Barcode‑Höhe für eindimensionale Databar anpasst mit Aspose.BarCode für .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Wie man die Barcode‑Größe anpasst – Codablock F Seitenverhältnis mit Aspose.BarCode für .NET](/barcode/de/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man die Barcode‑Höhe für eindimensionale Databar anpasst mit Aspose.BarCode für .NET](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

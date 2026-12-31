@@ -192,6 +192,6 @@ Kísérletezz különböző X‑dimenzió értékekkel és képformátumokkal, h
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [How to create postal barcode in Python with Aspose.BarCode](/barcode/hu/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [How to create barcode from string in Python using Aspose](/barcode/hu/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [How to create barcode image in Python with Aspose.BarCode](/barcode/hu/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

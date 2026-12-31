@@ -190,6 +190,6 @@ dotnet run
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [PDF417 바코드 생성 방법 – Compact PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
-- [바코드 만들기 – Aspose.BarCode와 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DataMatrix 바코드 (ECC 200) 생성 방법 – Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [PDF417 바코드 생성 방법 – Compact PDF417 인코딩](/barcode/ko/net/compact-pdf417-encoding/)
+- [바코드 만들기 – Aspose.BarCode와 Compact PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DataMatrix 바코드 (ECC 200) 생성 방법 – Aspose.BarCode for .NET](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

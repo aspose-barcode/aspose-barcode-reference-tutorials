@@ -205,6 +205,6 @@ Nyní víte, jak **vytvořit obrázek čárového kódu** s plnou kontrolou nad 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit obrázek čárového kódu pomocí Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Jak vygenerovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Vytvořit obrázek poštovního čárového kódu v C# – krok za krokem](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Jak vytvořit obrázek čárového kódu pomocí Aspose.Barcode v C#](/barcode/cs/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Jak vygenerovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/cs/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Vytvořit obrázek poštovního čárového kódu v C# – krok za krokem](/barcode/cs/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

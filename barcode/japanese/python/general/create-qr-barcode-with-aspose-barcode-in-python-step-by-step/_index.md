@@ -247,6 +247,6 @@ print(f"Barcode saved to {output_file}")
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.BarCode for .NETでdotcode拡張コードテキストを作成する方法](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Aspose .NETでDataMatrixコードテキストを設定してバーコードを作成する](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aspose.BarCode for .NETでITF-14のバーコードクワイエットゾーンを作成する方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode for .NETでdotcode拡張コードテキストを作成する方法](/barcode/ja/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Aspose .NETでDataMatrixコードテキストを設定してバーコードを作成する](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aspose.BarCode for .NETでITF-14のバーコードクワイエットゾーンを作成する方法](/barcode/ja/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

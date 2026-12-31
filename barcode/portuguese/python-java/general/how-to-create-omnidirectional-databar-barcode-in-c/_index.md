@@ -181,6 +181,6 @@ Em seguida, explore tópicos relacionados como **gerar imagem de código de barr
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como usar um gerador de código de barras C# para criar códigos de barras DataBar omnidirecional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [Databar stacked omnidirectional barcode em C# – Guia completo](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Como gerar código de barras em C# – criar imagem de código de barras c# com DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [Como usar um gerador de código de barras C# para criar códigos de barras DataBar omnidirecional](/barcode/pt/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Databar stacked omnidirectional barcode em C# – Guia completo](/barcode/pt/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Como gerar código de barras em C# – criar imagem de código de barras c# com DataBar Expanded](/barcode/pt/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

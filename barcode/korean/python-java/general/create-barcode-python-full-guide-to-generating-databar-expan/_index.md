@@ -275,6 +275,6 @@ You now have a solid foundation to **create barcode python**
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java에서 바코드 생성 방법: 정확한 바코드 이미지 만들기](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Java에서 code128 바코드 생성 및 바 높이 설정](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [.NET용 Aspose.BarCode를 사용해 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Java에서 바코드 생성 방법: 정확한 바코드 이미지 만들기](/barcode/ko/java/barcode-basics/creating-image-exact-barcode/)
+- [Java에서 code128 바코드 생성 및 바 높이 설정](/barcode/ko/java/barcode-configuration/setting-bars-height/)
+- [.NET용 Aspose.BarCode를 사용해 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

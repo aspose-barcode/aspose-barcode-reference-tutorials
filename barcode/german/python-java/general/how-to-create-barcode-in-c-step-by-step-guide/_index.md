@@ -172,6 +172,6 @@ Ab hier können Sie weitere Symboliken erkunden, die Bilder in Berichte integrie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode‑Bild in C# mit einstellbarer Höhe erstellt](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Wie man Barcode‑Höhe in C# ändert – Komplettanleitung](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Wie man PDF417‑Barcode in C# mit einem Barcode‑Generator erstellt](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Wie man Barcode‑Bild in C# mit einstellbarer Höhe erstellt](/barcode/de/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Wie man Barcode‑Höhe in C# ändert – Komplettanleitung](/barcode/de/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Wie man PDF417‑Barcode in C# mit einem Barcode‑Generator erstellt](/barcode/de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

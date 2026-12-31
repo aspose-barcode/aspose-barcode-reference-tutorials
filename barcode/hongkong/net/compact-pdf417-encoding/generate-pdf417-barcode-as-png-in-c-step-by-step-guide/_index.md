@@ -171,6 +171,6 @@ class Program
 
 以下教學與本指南緊密相關，能在您已掌握的技巧上再進一步。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，或在專案中探索替代實作方式。
 
-- [如何產生 PDF417 條碼 – 完整程式設計指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [如何在 C# 中產生 PDF417 條碼並設定條碼大小](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-- [如何使用 Aspose 產生 PDF417 條碼 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [如何產生 PDF417 條碼 – 完整程式設計指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [如何在 C# 中產生 PDF417 條碼並設定條碼大小](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [如何使用 Aspose 產生 PDF417 條碼 – 完整指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

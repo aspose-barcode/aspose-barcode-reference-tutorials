@@ -208,6 +208,6 @@ Experimente, ajuste a contagem de colunas, experimente cores, e deixe o código 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Como criar código de barras – PDF417 compacto com Aspose.BarCode (Hindi)](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Como criar código de barras – PDF417 compacto com Aspose.BarCode (Chinês)](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

@@ -250,6 +250,6 @@ class Program
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come creare codetext esteso per dotcode con Aspose.BarCode per .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Crea immagine di codice a barre c# – Configura righe e colonne di Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come creare codetext esteso per dotcode con Aspose.BarCode per .NET](/barcode/it/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Crea immagine di codice a barre c# – Configura righe e colonne di Codablock F](/barcode/it/net/codablock-f-encoding/codablock-f-row-column-configuration/)

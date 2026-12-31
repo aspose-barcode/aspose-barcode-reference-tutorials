@@ -186,6 +186,6 @@ Lycka till med kodandet, och njut av flexibiliteten i programmatisk streckkodssk
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar streckkodsbilder med Barcode Generator C# – steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Hur man skapar streckkod PNG med ett anpassat bildförhållande i C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Hur man sparar streckkodsbilder med Barcode Generator C# – steg‑för‑steg‑guide](/barcode/sv/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Hur man skapar streckkod PNG med ett anpassat bildförhållande i C#](/barcode/sv/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/sv/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

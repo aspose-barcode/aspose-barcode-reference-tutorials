@@ -214,6 +214,6 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中读取 PDF417 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [如何在 C# 中读取 PDF417 – 完整条码读取器示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [如何生成 PDF417 条码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [如何在 C# 中读取 PDF417 – 完整分步指南](/barcode/zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [如何在 C# 中读取 PDF417 – 完整条码读取器示例](/barcode/zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [如何生成 PDF417 条码 – 完整编程指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

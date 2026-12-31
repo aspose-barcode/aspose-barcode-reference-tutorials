@@ -245,6 +245,6 @@ class Program
 
 ## 次に学ぶべきことは？
 
-- [バーコード作成方法 – コンパクト PDF417（Aspose.BarCode）](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET を使用した Code 16K の静音領域の作成方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [バーコード PNG 作成 – DataMatrix アスペクト比（Aspose.BarCode）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [バーコード作成方法 – コンパクト PDF417（Aspose.BarCode）](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET を使用した Code 16K の静音領域の作成方法](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [バーコード PNG 作成 – DataMatrix アスペクト比（Aspose.BarCode）](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

@@ -221,6 +221,6 @@ Australia Post определяет три таблицы кодирования
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как генерировать штрихкод java – штрихкод Australia Post с Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Создание одноразмерного Databar GS1 Encoding с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Как создать тихую зону штрихкода .NET для Code 16K с помощью Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Как генерировать штрихкод java – штрихкод Australia Post с Aspose](/barcode/ru/java/barcode-configuration/generating-australia-post-barcode/)
+- [Создание одноразмерного Databar GS1 Encoding с Aspose.BarCode](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Как создать тихую зону штрихкода .NET для Code 16K с помощью Aspose.BarCode](/barcode/ru/net/code-16k-encoding/code-16k-quiet-zone-settings/)

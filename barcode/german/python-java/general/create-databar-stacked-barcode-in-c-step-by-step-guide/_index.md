@@ -179,5 +179,5 @@ Dieses Tutorial zeigte, wie man **create databar stacked barcode**‑Bilder in C
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Ein‑dimensionaler Databar‑Barcode-Höhenanpassung](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Barcode‑Bild erzeugen – GS1‑Coupon‑UPC‑A‑Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Ein‑dimensionaler Databar‑Barcode-Höhenanpassung](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Barcode‑Bild erzeugen – GS1‑Coupon‑UPC‑A‑Databar](/barcode/de/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

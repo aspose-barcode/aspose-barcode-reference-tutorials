@@ -192,6 +192,6 @@ namespace Pdf417Generator
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [バーコード作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [バーコードジェネレーター .net を使用した Aztec バイトエンコーディング](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [バーコード作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [バーコードジェネレーター .net を使用した Aztec バイトエンコーディング](/barcode/ja/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

@@ -203,6 +203,6 @@ namespace Pdf417Demo
 
 以下教學涵蓋與本指南緊密相關的主題，並以相同技術為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 C# 中產生 PDF417 條碼 – 建立 PDF417 條碼 C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
-- [如何在 C# 中使用 Aspose.BarCode 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-- [如何在 C# 中建立 PDF417 條碼影像 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [在 C# 中產生 PDF417 條碼 – 建立 PDF417 條碼 C#](/barcode/zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
+- [如何在 C# 中使用 Aspose.BarCode 產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
+- [如何在 C# 中建立 PDF417 條碼影像 – 完整指南](/barcode/zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

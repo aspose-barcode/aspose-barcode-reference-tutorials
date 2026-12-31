@@ -170,6 +170,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [バーコード カスタム高さの作成 – 1 次元バーコード](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [バーコード画像 C# の作成 – GS1 DataMatrix の例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [バーコード カスタム高さの作成 – 1 次元バーコード](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [バーコード PNG の作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [バーコード画像 C# の作成 – GS1 DataMatrix の例](/barcode/ja/net/gs1-barcode-encoding/gs1-datamatrix-example/)

@@ -221,6 +221,6 @@ namespace Pdf417Decoder
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [C# でバーコードリーダーの例を使用して PDF417 をデコードする方法](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Aspose.BarCode を使用して C# で PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Aspose.BarCode を使用して C# で画像からバーコードを読み取る方法](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [C# でバーコードリーダーの例を使用して PDF417 をデコードする方法](/barcode/ja/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Aspose.BarCode を使用して C# で PDF417 バーコードを生成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Aspose.BarCode を使用して C# で画像からバーコードを読み取る方法](/barcode/ja/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

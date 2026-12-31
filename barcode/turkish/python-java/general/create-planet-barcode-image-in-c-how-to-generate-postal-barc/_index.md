@@ -269,6 +269,6 @@ Herhangi bir sorunla karşılaşırsanız veya genişletme fikirleriniz varsa, a
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [DataMatrix C40 ile PNG Kaydetme Nasıl Yapılır – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Barkod görüntüsü oluşturma – Code 93 Aspose.BarCode ile](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [DataMatrix C40 ile PNG Kaydetme Nasıl Yapılır – Aspose.BarCode](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Code 16K için barkod sessiz bölgesi nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Barkod görüntüsü oluşturma – Code 93 Aspose.BarCode ile](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

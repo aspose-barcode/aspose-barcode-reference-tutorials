@@ -242,6 +242,6 @@ class PostalBarcodeDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [채워진 바와 빈 바를 가진 Planet 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [RM4SCC 바코드 생성 및 C#에서 Planet 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [C#에서 우편 바코드 생성 – Planet 바코드 포함 완전 가이드](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [채워진 바와 빈 바를 가진 Planet 바코드 생성 방법](/barcode/ko/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [RM4SCC 바코드 생성 및 C#에서 Planet 바코드 생성 방법](/barcode/ko/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [C#에서 우편 바코드 생성 – Planet 바코드 포함 완전 가이드](/barcode/ko/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

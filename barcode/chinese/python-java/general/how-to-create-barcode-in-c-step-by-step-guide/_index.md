@@ -168,6 +168,6 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均包含完整可运行的代码示例和逐步解释。
 
-- [如何在 C# 中创建可调高度的条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [如何在 C# 中更改条形码高度 – 完整指南](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [如何在 C# 中使用条形码生成器创建 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [如何在 C# 中创建可调高度的条形码图像](/barcode/zh/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [如何在 C# 中更改条形码高度 – 完整指南](/barcode/zh/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [如何在 C# 中使用条形码生成器创建 PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

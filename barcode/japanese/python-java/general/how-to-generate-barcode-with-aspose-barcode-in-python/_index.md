@@ -241,6 +241,6 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能をマスターしたり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [バーコード生成方法 - 1次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-- [Java で Aspose.BarCode を使用して code128 バーコード画像を作成する方法](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Java で Aspose.BarCode を使用してバーコード画像にカラーを付ける方法](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [バーコード生成方法 - 1次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)
+- [Java で Aspose.BarCode を使用して code128 バーコード画像を作成する方法](/barcode/ja/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Java で Aspose.BarCode を使用してバーコード画像にカラーを付ける方法](/barcode/ja/java/image-manipulation/colorizing-barcode-image/)

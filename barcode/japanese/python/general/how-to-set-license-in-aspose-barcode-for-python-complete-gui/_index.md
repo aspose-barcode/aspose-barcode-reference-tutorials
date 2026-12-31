@@ -218,6 +218,6 @@ else:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.BarCode を使用した Java でのバーコード画像生成方法](/barcode/english/java/barcode-rendering-techniques/)
-- [Java でバーコード生成 - Aspose.BarCode を使用したコードテキストの設定](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Aspose でバーコード作成 - Java における X & Y 次元の設定](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Aspose.BarCode を使用した Java でのバーコード画像生成方法](/barcode/ja/java/barcode-rendering-techniques/)
+- [Java でバーコード生成 - Aspose.BarCode を使用したコードテキストの設定](/barcode/ja/java/text-and-styling/setting-code-text/)
+- [Aspose でバーコード作成 - Java における X & Y 次元の設定](/barcode/ja/java/barcode-configuration/managing-x-y-dimension-barcode/)

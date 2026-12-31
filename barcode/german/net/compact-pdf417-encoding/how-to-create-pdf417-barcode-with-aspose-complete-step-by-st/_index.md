@@ -249,6 +249,6 @@ Wir haben gerade **wie man PDF417‑Barcode mit Aspose** von Anfang bis Ende beh
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man die Ruhezone für Code 16K mit Aspose.BarCode für .NET erstellt](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Wie man einen Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man die Ruhezone für Code 16K mit Aspose.BarCode für .NET erstellt](/barcode/de/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

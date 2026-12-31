@@ -250,6 +250,6 @@ Bom código, e que seus escaneamentos sejam sempre sem erros!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Criar Código de Barras – Compact PDF417 com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Gerar Código de Barras DataMatrix – Guia Pro com Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Como Criar Código de Barras – Compact PDF417 com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/pt/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Gerar Código de Barras DataMatrix – Guia Pro com Aspose.BarCode](/barcode/pt/net/datamatrix-barcode-configuration/)

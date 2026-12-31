@@ -179,9 +179,9 @@ class Program
 
 Nu je weet **hoe barcode te genereren**, **hoe parameters in te stellen**, en **hoe afbeelding op te slaan**, wil je misschien verkennen:
 
-- [Hoe barcode maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hoe barcode stille zone maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hoe Aztec-barcode maken met foutcorrectie in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Hoe barcode maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe barcode stille zone maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hoe Aztec-barcode maken met foutcorrectie in .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-error-level-example/)
 
 ---
 

@@ -206,6 +206,6 @@ Viel Spaß beim Coden, und mögen Ihre Barcodes beim ersten Versuch immer lesbar
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode for .NET erzeugt](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Wie man einen Barcode – Compact PDF417 – mit Aspose.BarCode erstellt](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man einen Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt using Aspose.BarCode for .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode for .NET erzeugt](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Wie man einen Barcode – Compact PDF417 – mit Aspose.BarCode erstellt](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

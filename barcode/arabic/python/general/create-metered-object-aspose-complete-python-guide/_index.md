@@ -278,6 +278,6 @@ python aspose_metered_demo.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود Codabar باستخدام Aspose.Barcode – مولد & قارئ API](/barcode/english/)
-- [إنشاء باركود Java - ضبط نص الكود باستخدام Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [إنشاء باركود Java – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [إنشاء باركود Codabar باستخدام Aspose.Barcode – مولد & قارئ API](/barcode/ar/)
+- [إنشاء باركود Java - ضبط نص الكود باستخدام Aspose.BarCode](/barcode/ar/java/text-and-styling/setting-code-text/)
+- [إنشاء باركود Java – ضبط دقة الصورة باستخدام Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

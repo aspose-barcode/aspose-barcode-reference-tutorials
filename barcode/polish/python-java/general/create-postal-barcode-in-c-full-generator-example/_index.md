@@ -262,6 +262,6 @@ Ty
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz obraz kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Jak utworzyć rozszerzony kod tekstowy dotcode przy użyciu Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Jak utworzyć kod Aztec z korekcją błędów w .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Utwórz obraz kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/pl/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Jak utworzyć rozszerzony kod tekstowy dotcode przy użyciu Aspose.BarCode for .NET](/barcode/pl/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Jak utworzyć kod Aztec z korekcją błędów w .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-error-level-example/)

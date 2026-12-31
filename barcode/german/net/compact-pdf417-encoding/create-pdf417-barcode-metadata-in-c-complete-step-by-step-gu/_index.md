@@ -270,8 +270,8 @@ Probieren Sie es aus, passen Sie die Werte an und sehen Sie, wie Scanner reagier
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Kompaktes PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java Barcode‑Bibliothek – Barcode zu PDF mit Aspose hinzufügen](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Wie man Barcode erstellt – Kompaktes PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java Barcode‑Bibliothek – Barcode zu PDF mit Aspose hinzufügen](/barcode/de/java/barcode-basics/adding-barcode-to-pdf-document/)
 - [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---

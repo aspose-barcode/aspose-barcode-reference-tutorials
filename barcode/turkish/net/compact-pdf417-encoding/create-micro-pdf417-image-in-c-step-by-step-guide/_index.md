@@ -208,6 +208,6 @@ Sonra, **standart PDF417 barkodları oluşturma**, **barkodları PDF raporların
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 Barkodları Oluşturma – Compact PDF417 Kodlama](/barcode/english/net/compact-pdf417-encoding/)
-- [Barkod Görüntüsü Oluşturma C# – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 Barkodları Oluşturma – Compact PDF417 Kodlama](/barcode/tr/net/compact-pdf417-encoding/)
+- [Barkod Görüntüsü Oluşturma C# – GS1 DataMatrix Örneği](/barcode/tr/net/gs1-barcode-encoding/gs1-datamatrix-example/)

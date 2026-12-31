@@ -229,6 +229,6 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूरी कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लेनैशन है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [PDF417 बारकोड कैसे जेनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [बारकोड जेनरेट कैसे करें - वन‑डायमेंशनल बारकोड टाइप्स](/barcode/english/net/one-dimensional-barcode-types/)
+- [PDF417 बारकोड कैसे जेनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/hi/net/compact-pdf417-encoding/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे जेनरेट करें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [बारकोड जेनरेट कैसे करें - वन‑डायमेंशनल बारकोड टाइप्स](/barcode/hi/net/one-dimensional-barcode-types/)

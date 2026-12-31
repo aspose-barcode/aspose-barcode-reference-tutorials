@@ -236,6 +236,6 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจคของคุณ
 
-- [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดมิติเดียว](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนกำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/th/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/th/net/gs1-barcode-encoding/gs1-datamatrix-example/)

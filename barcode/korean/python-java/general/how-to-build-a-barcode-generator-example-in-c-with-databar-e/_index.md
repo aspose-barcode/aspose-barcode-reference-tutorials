@@ -213,6 +213,6 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 예제 코드를 제공합니다.
 
-- [C# 바코드 생성기 예제 – 컬럼, 행 설정 및 이미지 내보내기](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [.NET API로 Aspose.BarCode Databar 바코드 생성 – 행 및 컬럼 구성](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# 바코드 생성기 예제 – 컬럼, 행 설정 및 이미지 내보내기](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [.NET API로 Aspose.BarCode Databar 바코드 생성 – 행 및 컬럼 구성](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

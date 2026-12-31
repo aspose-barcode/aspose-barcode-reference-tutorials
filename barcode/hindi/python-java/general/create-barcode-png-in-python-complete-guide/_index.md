@@ -186,6 +186,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [कोड128 barcode Java कैसे बनाएं और बार की ऊँचाई सेट करें](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [barcode java कैसे जेनरेट करें: एक सटीक barcode इमेज बनाएं](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Create Barcode PNG – DataMatrix आस्पेक्ट रेशियो – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [कोड128 barcode Java कैसे बनाएं और बार की ऊँचाई सेट करें](/barcode/hi/java/barcode-configuration/setting-bars-height/)
+- [barcode java कैसे जेनरेट करें: एक सटीक barcode इमेज बनाएं](/barcode/hi/java/barcode-basics/creating-image-exact-barcode/)
+- [Create Barcode PNG – DataMatrix आस्पेक्ट रेशियो – Aspose.BarCode](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

@@ -176,6 +176,6 @@ Sonraki adımda, **aynı etikete QR kod ekleme**, **barkod renklerini özelleşt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [How to Create Code128 Barcode with Empty Bars in Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/tr/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [How to Create Code128 Barcode with Empty Bars in Java](/barcode/tr/java/image-manipulation/generating-barcode-empty-bars/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/tr/java/barcode-rendering-techniques/)

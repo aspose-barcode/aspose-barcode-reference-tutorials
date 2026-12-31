@@ -289,6 +289,6 @@ dotnet run
 
 以下教程涵盖与本指南紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [从图像读取条形码 C# – 包含 Macro PDF417 的完整指南](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [如何在 C# 中使用 Aspose.BarCode 创建 Macro PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [如何读取 PDF417 条形码 C# – 完整的分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [从图像读取条形码 C# – 包含 Macro PDF417 的完整指南](/barcode/zh/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [如何在 C# 中使用 Aspose.BarCode 创建 Macro PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [如何读取 PDF417 条形码 C# – 完整的分步指南](/barcode/zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

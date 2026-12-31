@@ -241,6 +241,6 @@ Genom att behärska dessa tekniker kan du **generera planet‑streckkoder** och 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar planet‑streckkod med fyllda och tomma staplar](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Hur man skapar RM4SCC‑streckkod och genererar planet‑streckkod i C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Generera poststreckkod i C# – Komplett guide med planet‑streckkod](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Hur man skapar planet‑streckkod med fyllda och tomma staplar](/barcode/sv/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hur man skapar RM4SCC‑streckkod och genererar planet‑streckkod i C#](/barcode/sv/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Generera poststreckkod i C# – Komplett guide med planet‑streckkod](/barcode/sv/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

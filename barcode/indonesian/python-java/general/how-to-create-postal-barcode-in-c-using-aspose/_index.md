@@ -152,6 +152,6 @@ Siap menjelajahi lebih lanjut? Coba tambahkan QR code ke dokumen yang sama, atau
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat Barcode ITF-14 .NET – Tutorial Komprehensif Aspose.BarCode](/barcode/english/net/)
-- [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cara membuat zona tenang barcode .NET untuk Code 16K menggunakan Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cara Membuat Barcode ITF-14 .NET – Tutorial Komprehensif Aspose.BarCode](/barcode/id/net/)
+- [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cara membuat zona tenang barcode .NET untuk Code 16K menggunakan Aspose.BarCode](/barcode/id/net/code-16k-encoding/code-16k-quiet-zone-settings/)

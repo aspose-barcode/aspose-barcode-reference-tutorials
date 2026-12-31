@@ -235,6 +235,6 @@ Aspose 会自动对 Unicode 字符进行编码，正如 `"Åspóse.Barcóde©"` 
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.BarCode 创建条形码 – 紧凑型 PDF417]( /barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码]( /barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/ )
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 (ECC 200)]( /barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/ )
+- [如何使用 Aspose.BarCode 创建条形码 – 紧凑型 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/ )
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 (ECC 200)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/ )

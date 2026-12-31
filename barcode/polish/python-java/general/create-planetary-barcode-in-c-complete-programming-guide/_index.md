@@ -224,6 +224,6 @@ Masz pytania lub chcesz podzielić się własnymi trikami dotyczącymi kodów kr
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz kod kreskowy o niestandardowej wysokości – Kody jednowymiarowe](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Utwórz obraz kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Utwórz kod kreskowy o niestandardowej wysokości – Kody jednowymiarowe](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Utwórz obraz kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/pl/net/gs1-barcode-encoding/gs1-datamatrix-example/)

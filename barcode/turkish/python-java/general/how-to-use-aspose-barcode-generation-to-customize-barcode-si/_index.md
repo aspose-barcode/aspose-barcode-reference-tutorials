@@ -162,6 +162,6 @@ Daha fazlasını keşfetmeye hazır mısınız? `EncodeTypes` değerini değişt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile Aspose'da barkod boyutlarını özelleştirme](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Java ile Aspose.BarCode kullanarak özel barkod boyutu ayarlama](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Java’da Barkod Kenar Boşluklarını Ayarlama – Aspose ile Barkod Görüntüsü Boşluğunu Düzenleme](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Java ile Aspose'da barkod boyutlarını özelleştirme](/barcode/tr/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Java ile Aspose.BarCode kullanarak özel barkod boyutu ayarlama](/barcode/tr/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Java’da Barkod Kenar Boşluklarını Ayarlama – Aspose ile Barkod Görüntüsü Boşluğunu Düzenleme](/barcode/tr/java/image-manipulation/setting-margins-barcode-image/)

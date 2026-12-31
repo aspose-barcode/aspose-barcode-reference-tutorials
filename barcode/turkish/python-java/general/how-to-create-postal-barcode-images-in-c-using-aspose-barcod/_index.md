@@ -242,6 +242,6 @@ Bu teknikleri ustalaştığınızda, **generate planet barcode** görüntüleri 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [How to create planet barcode with filled and empty bars](/barcode/tr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/tr/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/tr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

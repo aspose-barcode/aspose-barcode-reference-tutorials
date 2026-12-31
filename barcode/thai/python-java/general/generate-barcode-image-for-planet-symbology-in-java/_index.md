@@ -188,6 +188,6 @@ public class PlanetBarcodeDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีสร้างบาร์โค้ด Planet ด้วยบาร์เต็มและบาร์ว่าง](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [สร้างภาพบาร์โค้ด Planet – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [วิธีสร้างบาร์โค้ด Java: สร้างภาพบาร์โค้ดที่แม่นยำ](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [วิธีสร้างบาร์โค้ด Planet ด้วยบาร์เต็มและบาร์ว่าง](/barcode/th/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [สร้างภาพบาร์โค้ด Planet – คู่มือขั้นตอนโดยละเอียด](/barcode/th/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [วิธีสร้างบาร์โค้ด Java: สร้างภาพบาร์โค้ดที่แม่นยำ](/barcode/th/java/barcode-basics/creating-image-exact-barcode/)

@@ -182,6 +182,6 @@ using (var generator = new BarcodeGenerator(...))
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [如何为 Databar Expanded Stacked 条形码设置列数 – 完整 C# 指南](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [如何在 C# 中使用 DataBar Stacked 更改条形码大小](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked：在 C# 中生成条形码图像](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [如何为 Databar Expanded Stacked 条形码设置列数 – 完整 C# 指南](/barcode/zh/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [如何在 C# 中使用 DataBar Stacked 更改条形码大小](/barcode/zh/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked：在 C# 中生成条形码图像](/barcode/zh/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

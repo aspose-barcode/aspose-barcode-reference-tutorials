@@ -229,6 +229,6 @@ Nyugodtan igazítsd a szkriptet a projekted igényeihez, és oszd meg az eredmé
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot Pythonban – komplett lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Vonalkód PNG létrehozása Pythonban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hogyan generáljunk vonalkódot Pythonban – komplett lépésről‑lépésre útmutató](/barcode/hu/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Vonalkód PNG létrehozása Pythonban – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/hu/python-java/general/how-to-create-planet-barcode-png-with-python/)

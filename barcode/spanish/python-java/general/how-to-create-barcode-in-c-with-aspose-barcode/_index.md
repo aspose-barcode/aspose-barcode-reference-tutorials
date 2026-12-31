@@ -263,6 +263,6 @@ A partir de aquí podría explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Cómo crear un archivo PNG de código de barras con altura ajustable en C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [Cómo generar códigos de barras en C# – Guía completa de Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Cómo crear un archivo PNG de código de barras con altura ajustable en C#](/barcode/es/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [Cómo generar códigos de barras en C# – Guía completa de Aspose.BarCode](/barcode/es/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

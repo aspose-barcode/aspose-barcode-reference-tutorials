@@ -179,6 +179,6 @@ Sentiti libero di sperimentare con diversi valori di `XDimension`, rapporti d'as
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un'immagine di codice a barre e regolare il suo rapporto d'aspetto in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Come generare un set di codici a barre con dimensione personalizzata e salvare l'immagine in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Come usare un generatore di codici a barre C# per creare codici DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Come creare un'immagine di codice a barre e regolare il suo rapporto d'aspetto in C#](/barcode/it/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Come generare un set di codici a barre con dimensione personalizzata e salvare l'immagine in C#](/barcode/it/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Come usare un generatore di codici a barre C# per creare codici DataBar](/barcode/it/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

@@ -217,6 +217,6 @@ Zkompilujte pomocí `dotnet build` a spusťte pomocí `dotnet run`. Konzole vyp�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak generovat PDF417 čárový kód – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak číst PDF417 čárové kódy s tureckými znaky v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Jak používat Aspose pro PDF417 čárový kód (čínština) v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Jak generovat PDF417 čárový kód – Kompaktní PDF417 kódování](/barcode/cs/net/compact-pdf417-encoding/)
+- [Jak číst PDF417 čárové kódy s tureckými znaky v Javě](/barcode/cs/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Jak používat Aspose pro PDF417 čárový kód (čínština) v Javě](/barcode/cs/java/multilingual-support/recognizing-pdf417-chinese-characters/)

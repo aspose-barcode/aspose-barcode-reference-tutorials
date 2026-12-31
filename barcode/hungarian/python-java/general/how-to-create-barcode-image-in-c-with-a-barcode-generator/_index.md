@@ -213,6 +213,6 @@ Nyugodtan kísérletezz a paraméterekkel, és integráld ezt a mintát a készl
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkód képet C#-ban állítható magassággal](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Hogyan generáljunk vonalkód készletet egyedi mérettel és mentsünk képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Vonalkód kép létrehozása C#-ban vonalkód generátor példával](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Hogyan hozzunk létre vonalkód képet C#-ban állítható magassággal](/barcode/hu/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Hogyan generáljunk vonalkód készletet egyedi mérettel és mentsünk képet C#-ban](/barcode/hu/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Vonalkód kép létrehozása C#-ban vonalkód generátor példával](/barcode/hu/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

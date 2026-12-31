@@ -176,6 +176,6 @@ Sonraki adım olarak, özel bir logo eklemeyi veya SVG olarak dışa aktarmayı 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Python ile Aspose.Barcode kullanarak QR Kod Resmi Nasıl Oluşturulur – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Aspose.BarCode ile C#'ta barkod resmi nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [C#'ta barkodun özel boyutunu ayarlama ve resmi kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Python ile Aspose.Barcode kullanarak QR Kod Resmi Nasıl Oluşturulur – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.BarCode ile C#'ta barkod resmi nasıl oluşturulur](/barcode/tr/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [C#'ta barkodun özel boyutunu ayarlama ve resmi kaydetme](/barcode/tr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

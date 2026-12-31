@@ -212,6 +212,6 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء رمز شريطي – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية توليد رمز شريطي PDF417 – ترميز PDF417 مضغوط](/barcode/english/net/compact-pdf417-encoding/)
-- [كيفية قراءة رمز شريطي من PDF في Java باستخدام Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [كيفية إنشاء رمز شريطي – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية توليد رمز شريطي PDF417 – ترميز PDF417 مضغوط](/barcode/ar/net/compact-pdf417-encoding/)
+- [كيفية قراءة رمز شريطي من PDF في Java باستخدام Aspose.BarCode](/barcode/ar/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

@@ -220,6 +220,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **embedding barcodes in
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Mã Vạch PDF417 – Mã Hoá PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Cách Lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Cách Tạo Mã Vạch - Các Loại Mã Vạch Một Chiều](/barcode/english/net/one-dimensional-barcode-types/)
+- [Cách Tạo Mã Vạch PDF417 – Mã Hoá PDF417 Compact](/barcode/vi/net/compact-pdf417-encoding/)
+- [Cách Lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Cách Tạo Mã Vạch - Các Loại Mã Vạch Một Chiều](/barcode/vi/net/one-dimensional-barcode-types/)

@@ -235,6 +235,6 @@ foreach (int h in heights)
 
 以下教學與本指南緊密相關，提供完整的程式碼範例與逐步說明，協助您深入掌握其他 API 功能，並探索在專案中實作的不同方式。
 
-- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [使用 Aspose.BarCode 在 C# 中調整條碼大小 – 步驟說明](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [使用條碼產生器 C# 儲存條碼圖像 – 步驟說明](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/zh-hant/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [使用 Aspose.BarCode 在 C# 中調整條碼大小 – 步驟說明](/barcode/zh-hant/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [使用條碼產生器 C# 儲存條碼圖像 – 步驟說明](/barcode/zh-hant/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

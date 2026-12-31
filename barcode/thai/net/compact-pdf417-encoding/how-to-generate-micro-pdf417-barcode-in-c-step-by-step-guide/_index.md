@@ -204,6 +204,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ
 
-- [บทแนะนำตัวสร้างบาร์โค้ด: วิธีสร้าง PDF417 Barcode ใน C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [วิธีบันทึกบาร์โค้ดใน C# – สร้าง PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [วิธีสร้าง PDF417 Barcode – คู่มือการเขียนโปรแกรมแบบครบถ้วน](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [บทแนะนำตัวสร้างบาร์โค้ด: วิธีสร้าง PDF417 Barcode ใน C#](/barcode/th/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [วิธีบันทึกบาร์โค้ดใน C# – สร้าง PDF417 Barcodes](/barcode/th/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [วิธีสร้าง PDF417 Barcode – คู่มือการเขียนโปรแกรมแบบครบถ้วน](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

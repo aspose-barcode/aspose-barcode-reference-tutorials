@@ -225,6 +225,6 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 추가 API 기능을 익히고, 다양한 구현 방식을 탐색할 수 있도록 도와줍니다. 모든 예제는 완전한 코드와 단계별 설명을 포함하고 있습니다.
 
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

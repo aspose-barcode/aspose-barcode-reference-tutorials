@@ -222,6 +222,6 @@ Lycka till med kodningen, och känn dig fri att lämna en kommentar om du stöte
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Generera streckkod Java – Ställ in kodtext med Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Skapa streckkod aspose .net – Konfigurera DataMatrix kodtext](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aztec kodtextkodning med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Generera streckkod Java – Ställ in kodtext med Aspose.BarCode](/barcode/sv/java/text-and-styling/setting-code-text/)
+- [Skapa streckkod aspose .net – Konfigurera DataMatrix kodtext](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aztec kodtextkodning med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-code-text-encoding/)

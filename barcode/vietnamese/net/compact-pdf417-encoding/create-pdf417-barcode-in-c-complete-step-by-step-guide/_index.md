@@ -178,6 +178,6 @@ class Program
 
 Bây giờ bạn đã biết **how to generate barcode**, **how to set parameters**, và **how to save image**, bạn có thể muốn khám phá:
 
-- [Cách Tạo Mã Vạch – Compact PDF417 với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách Tạo Vùng Yên Tĩnh cho Mã Vạch ITF-14 Sử Dụng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cách Tạo Mã Vạch Aztec với Sửa Lỗi trong .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Cách Tạo Mã Vạch – Compact PDF417 với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách Tạo Vùng Yên Tĩnh cho Mã Vạch ITF-14 Sử Dụng Aspose.BarCode cho .NET](/barcode/vi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cách Tạo Mã Vạch Aztec với Sửa Lỗi trong .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-error-level-example/)

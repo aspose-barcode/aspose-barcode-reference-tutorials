@@ -197,6 +197,6 @@ namespace Pdf417MacroDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [生成 C# 条码（Macro PDF417）– 完整示例](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
-- [如何生成 PDF417 条码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [如何在 C# 中使用自定义尺寸生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [生成 C# 条码（Macro PDF417）– 完整示例](/barcode/zh/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
+- [如何生成 PDF417 条码 – 完整编程指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [如何在 C# 中使用自定义尺寸生成 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

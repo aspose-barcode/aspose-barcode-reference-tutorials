@@ -207,6 +207,6 @@ Boldog kódolást, és élvezze a vonalkódok .NET megoldásaiba való integrál
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [PDF417 vonalkód generálása C#‑ban – PDF417 vonalkód létrehozása C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
-- [Hogyan generáljunk PDF417 vonalkódot az Aspose.BarCode segítségével C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-- [Hogyan hozzunk létre PDF417 vonalkód képet C#‑ban – teljes útmutató](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [PDF417 vonalkód generálása C#‑ban – PDF417 vonalkód létrehozása C#](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
+- [Hogyan generáljunk PDF417 vonalkódot az Aspose.BarCode segítségével C#‑ban](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
+- [Hogyan hozzunk létre PDF417 vonalkód képet C#‑ban – teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

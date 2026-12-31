@@ -223,6 +223,6 @@ Bar kalınlığı, renkler ve görüntü çözünürlükleriyle denemeler yapmak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Oluşturulur](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [C#'ta Planet Barkod Oluşturma – Tam Adım Adım Rehber](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Aspose.BarCode for .NET ile PNG Barkod Oluşturma: Tek Boyutlu Dolu Çubuklar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [C#'ta Planet Barkod Görüntüsü Oluşturma – Posta Barkodu Nasıl Oluşturulur](/barcode/tr/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [C#'ta Planet Barkod Oluşturma – Tam Adım Adım Rehber](/barcode/tr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Aspose.BarCode for .NET ile PNG Barkod Oluşturma: Tek Boyutlu Dolu Çubuklar](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

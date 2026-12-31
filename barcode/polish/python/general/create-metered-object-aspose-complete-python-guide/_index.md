@@ -297,6 +297,6 @@ Miłego kodowania i niech Twoje projekty z kodami kreskowymi będą zawsze wolne
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz kod kreskowy Codabar z Aspose.Barcode – Generator i API czytnika](/barcode/english/)
-- [Generowanie kodu kreskowego w Javie – Ustaw tekst kodu przy użyciu Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Generowanie kodu kreskowego w Javie – Ustaw rozdzielczość obrazu przy użyciu Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Utwórz kod kreskowy Codabar z Aspose.Barcode – Generator i API czytnika](/barcode/pl/)
+- [Generowanie kodu kreskowego w Javie – Ustaw tekst kodu przy użyciu Aspose.BarCode](/barcode/pl/java/text-and-styling/setting-code-text/)
+- [Generowanie kodu kreskowego w Javie – Ustaw rozdzielczość obrazu przy użyciu Aspose.BarCode](/barcode/pl/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

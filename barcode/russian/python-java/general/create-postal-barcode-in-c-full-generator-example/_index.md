@@ -265,6 +265,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создание изображения штрихкода C# – пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Как создать расширенный codetext для dotcode с Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Как создать Aztec‑штрихкод с коррекцией ошибок в .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Создание изображения штрихкода C# – пример GS1 DataMatrix](/barcode/ru/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Как создать расширенный codetext для dotcode с Aspose.BarCode for .NET](/barcode/ru/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Как создать Aztec‑штрихкод с коррекцией ошибок в .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-error-level-example/)

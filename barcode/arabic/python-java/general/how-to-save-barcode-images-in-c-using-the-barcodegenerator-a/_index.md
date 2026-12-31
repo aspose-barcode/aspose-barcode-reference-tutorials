@@ -236,5 +236,5 @@ Aspose.BarCode متعدد المنصات. نفس الكود يعمل على Linu
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود وضبط نسبة الأبعاد في C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [كيفية استخدام مولّد باركود C# لإنشاء باركودات DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [كيفية إنشاء صورة باركود وضبط نسبة الأبعاد في C#](/barcode/ar/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [كيفية استخدام مولّد باركود C# لإنشاء باركودات DataBar](/barcode/ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

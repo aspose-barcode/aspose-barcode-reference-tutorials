@@ -231,6 +231,6 @@ Miłego kodowania i ciesz się elastycznością, jaką **aspose barcode generato
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać kod kreskowy i wygenerować PDF417 przy użyciu Aspose w C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [Jak wygenerować kod kreskowy PDF417 i renderować go jako PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [Jak wygenerować kod kreskowy PDF417 w C# i ustawić rozmiar kodu](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Jak zapisać kod kreskowy i wygenerować PDF417 przy użyciu Aspose w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Jak wygenerować kod kreskowy PDF417 i renderować go jako PNG](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [Jak wygenerować kod kreskowy PDF417 w C# i ustawić rozmiar kodu](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

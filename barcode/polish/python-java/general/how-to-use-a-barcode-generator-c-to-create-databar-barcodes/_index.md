@@ -191,6 +191,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generuj kod kreskowy C# – Utwórz kod DataBar](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
-- [Przykład generatora kodów kreskowych – Tworzenie obrazu DataBar w C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generuj kod kreskowy C# – Utwórz kod DataBar](/barcode/pl/python-java/general/generate-barcode-c-create-databar-barcode/)
+- [Przykład generatora kodów kreskowych – Tworzenie obrazu DataBar w C#](/barcode/pl/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

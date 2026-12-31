@@ -219,6 +219,6 @@ Kompilasi dengan `dotnet build` dan jalankan dengan `dotnet run`. Konsol akan me
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Kode Bar PDF417 – Enkoding PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
-- [Cara Membaca Kode Bar PDF417 dengan Karakter Turki di Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Cara Menggunakan Aspose untuk Kode Bar PDF417 (Cina) di Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Cara Membuat Kode Bar PDF417 – Enkoding PDF417 Kompak](/barcode/id/net/compact-pdf417-encoding/)
+- [Cara Membaca Kode Bar PDF417 dengan Karakter Turki di Java](/barcode/id/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Cara Menggunakan Aspose untuk Kode Bar PDF417 (Cina) di Java](/barcode/id/java/multilingual-support/recognizing-pdf417-chinese-characters/)

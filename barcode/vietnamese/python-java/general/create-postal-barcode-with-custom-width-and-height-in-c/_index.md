@@ -194,6 +194,6 @@ Bạn tự do thử nghiệm với các kích thước, mã hoá và định d�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Hình Ảnh Mã Vạch Bưu Chính trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Tạo Mã Vạch Bưu Chính trong C# – Ví Dụ Trình Tạo Đầy Đủ](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Ví dụ Trình Tạo Mã Vạch trong C# – đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Tạo Hình Ảnh Mã Vạch Bưu Chính trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/vi/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Tạo Mã Vạch Bưu Chính trong C# – Ví Dụ Trình Tạo Đầy Đủ](/barcode/vi/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Ví dụ Trình Tạo Mã Vạch trong C# – đặt chiều rộng và chiều cao](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

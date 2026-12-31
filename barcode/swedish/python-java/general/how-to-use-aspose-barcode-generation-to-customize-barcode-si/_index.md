@@ -161,6 +161,6 @@ Redo att utforska mer? Prova att ändra `EncodeTypes` för att skapa QR‑koder,
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur du anpassar streckkodsdimensioner i Java med Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Hur du ställer in anpassad streckkodsstorlek i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Ställ in streckkodsmarginaler i Java – Justera streckkodsbildens avstånd med Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Hur du anpassar streckkodsdimensioner i Java med Aspose](/barcode/sv/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hur du ställer in anpassad streckkodsstorlek i Java med Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Ställ in streckkodsmarginaler i Java – Justera streckkodsbildens avstånd med Aspose](/barcode/sv/java/image-manipulation/setting-margins-barcode-image/)

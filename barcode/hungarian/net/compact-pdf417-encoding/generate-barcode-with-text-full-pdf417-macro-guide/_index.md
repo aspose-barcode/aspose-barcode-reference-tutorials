@@ -211,6 +211,6 @@ Próbáld ki, finomítsd a paramétereket, és hagyd, hogy a vonalkód a te üzl
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
+- [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/hu/net/one-dimensional-barcode-types/)

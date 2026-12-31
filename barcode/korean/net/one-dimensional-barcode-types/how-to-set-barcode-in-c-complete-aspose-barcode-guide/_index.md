@@ -147,6 +147,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.BarCode for .NET를 사용하여 Code 16K용 바코드 조용 영역 만들기](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode for .NET를 사용하여 dotcode 확장 코드텍스트 만들기](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [ITF-14 바코드 사용자 정의를 위한 테두리 설정 방법](/barcode/english/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET를 사용하여 Code 16K용 바코드 조용 영역 만들기](/barcode/ko/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET를 사용하여 dotcode 확장 코드텍스트 만들기](/barcode/ko/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [ITF-14 바코드 사용자 정의를 위한 테두리 설정 방법](/barcode/ko/net/itf-14-barcode-customization/)

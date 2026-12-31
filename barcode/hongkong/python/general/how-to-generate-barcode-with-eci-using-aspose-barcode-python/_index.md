@@ -238,6 +238,6 @@ output_path = os.path.join(output_dir, "extended
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.BarCode 產生帶有補充空間自訂的條碼影像](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [如何在 Java 中使用 Aspose.BarCode 產生條碼影像](/barcode/english/java/barcode-rendering-techniques/)
-- [如何在 .NET 中使用 Aspose.BarCode 產生 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [如何使用 Aspose.BarCode 產生帶有補充空間自訂的條碼影像](/barcode/zh-hant/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [如何在 Java 中使用 Aspose.BarCode 產生條碼影像](/barcode/zh-hant/java/barcode-rendering-techniques/)
+- [如何在 .NET 中使用 Aspose.BarCode 產生 DataMatrix 條碼](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

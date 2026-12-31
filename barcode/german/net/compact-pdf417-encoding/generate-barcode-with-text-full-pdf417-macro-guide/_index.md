@@ -208,6 +208,6 @@ Probieren Sie es aus, passen Sie die Parameter an und lassen Sie den Barcode fü
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417‑Barcodes generiert – Kompakte PDF417‑Kodierung](/barcode/english/net/compact-pdf417-encoding/)
-- [Wie man DataMatrix‑Barcode mit Aspose.BarCode für .NET generiert](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Wie man Barcode generiert – Ein‑dimensionalen Barcode‑Typen](/barcode/english/net/one-dimensional-barcode-types/)
+- [Wie man PDF417‑Barcodes generiert – Kompakte PDF417‑Kodierung](/barcode/de/net/compact-pdf417-encoding/)
+- [Wie man DataMatrix‑Barcode mit Aspose.BarCode für .NET generiert](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Wie man Barcode generiert – Ein‑dimensionalen Barcode‑Typen](/barcode/de/net/one-dimensional-barcode-types/)

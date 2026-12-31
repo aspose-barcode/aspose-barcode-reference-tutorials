@@ -242,6 +242,6 @@ PDF417 text: 0987654321
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 읽는 방법](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix 바코드 C# 읽기 – DataMatrix 모드 자동 생성](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [이미지에서 바코드 읽기 – Aspose.BarCode와 함께 Java에서 바코드 영역 추출 마스터하기](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.BarCode for .NET을 사용하여 DataMatrix 바코드 읽는 방법](/barcode/ko/net/datamatrix-barcode-reading/)
+- [DataMatrix 바코드 C# 읽기 – DataMatrix 모드 자동 생성](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [이미지에서 바코드 읽기 – Aspose.BarCode와 함께 Java에서 바코드 영역 추출 마스터하기](/barcode/ko/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

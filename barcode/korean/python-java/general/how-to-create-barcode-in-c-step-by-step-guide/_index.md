@@ -170,6 +170,6 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [조정 가능한 높이로 C#에서 바코드 이미지 생성하기](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [C#에서 바코드 높이 변경 – 완전 가이드](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [바코드 생성기로 C#에서 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [조정 가능한 높이로 C#에서 바코드 이미지 생성하기](/barcode/ko/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [C#에서 바코드 높이 변경 – 완전 가이드](/barcode/ko/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [바코드 생성기로 C#에서 PDF417 바코드 생성하기](/barcode/ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

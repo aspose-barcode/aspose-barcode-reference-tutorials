@@ -216,6 +216,6 @@ Barcode image creation complete.
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供了完整可运行的代码示例和逐步说明。
 
-- [如何使用 C# BarcodeGenerator 设置条形码列和行](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [如何生成条形码、设置自定义尺寸并在 C# 中保存图像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [如何在 C# 中使用 Aspose.Barcode 创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [如何使用 C# BarcodeGenerator 设置条形码列和行](/barcode/zh/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [如何生成条形码、设置自定义尺寸并在 C# 中保存图像](/barcode/zh/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [如何在 C# 中使用 Aspose.Barcode 创建条形码图像](/barcode/zh/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

@@ -206,9 +206,9 @@ C: X‑dimension ve sütun ayarlarını doğrulayın, yeterli kontrastı sağlay
 ## Sonra ne öğrenmelisiniz?
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode ile DataMatrix C40 kullanarak PNG kaydetme](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [ITF-14 Barkod Özelleştirme için Kenar Ayarlama](/barcode/english/net/itf-14-barcode-customization/)
-- [Aspose.BarCode for .NET ile özel en‑boy oranı kullanarak Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode ile DataMatrix C40 kullanarak PNG kaydetme](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [ITF-14 Barkod Özelleştirme için Kenar Ayarlama](/barcode/tr/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET ile özel en‑boy oranı kullanarak Aztec barkod oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

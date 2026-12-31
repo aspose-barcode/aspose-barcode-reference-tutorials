@@ -175,6 +175,6 @@ A continuación, explora temas relacionados como **how to add QR codes to the sa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear imagen de código de barras Planet en C# – Cómo generar código de barras postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Cómo crear código de barras Code128 con barras vacías en Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Cómo generar imagen de código de barras en Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Crear imagen de código de barras Planet en C# – Cómo generar código de barras postal](/barcode/es/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Cómo crear código de barras Code128 con barras vacías en Java](/barcode/es/java/image-manipulation/generating-barcode-empty-bars/)
+- [Cómo generar imagen de código de barras en Java con Aspose.BarCode](/barcode/es/java/barcode-rendering-techniques/)

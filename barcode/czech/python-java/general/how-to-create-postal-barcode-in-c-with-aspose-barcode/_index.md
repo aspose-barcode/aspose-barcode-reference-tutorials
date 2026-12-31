@@ -227,6 +227,6 @@ Experimentováním s těmito variantami zvládnete **jak generovat čárový kó
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak vytvořit poštovní čárový kód v C# pomocí Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [Jak generovat poštovní čárový kód v C# – příklad Planet](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [Jak vytvořit poštovní čárový kód v C# s vlastní velikostí a výstupem PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Jak vytvořit poštovní čárový kód v C# pomocí Aspose](/barcode/cs/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [Jak generovat poštovní čárový kód v C# – příklad Planet](/barcode/cs/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [Jak vytvořit poštovní čárový kód v C# s vlastní velikostí a výstupem PNG](/barcode/cs/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

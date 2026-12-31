@@ -187,6 +187,6 @@ Nyní víte, jak **vytvořit obrázek čárového kódu C#** pomocí praktickéh
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Příklad generátoru čárových kódů v C# – nastavení sloupců, řádků a export obrázku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Vytvoření obrázku čárového kódu C# – příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Příklad generátoru čárových kódů – vytvoření DataBar obrázku v C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Příklad generátoru čárových kódů v C# – nastavení sloupců, řádků a export obrázku](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Vytvoření obrázku čárového kódu C# – příklad GS1 DataMatrix](/barcode/cs/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Příklad generátoru čárových kódů – vytvoření DataBar obrázku v C#](/barcode/cs/python-java/general/barcode-generator-example-build-databar-image-in-c/)

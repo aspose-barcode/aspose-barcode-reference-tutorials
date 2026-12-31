@@ -184,4 +184,4 @@ Sentiti libero di sperimentare con altri Identificatori di Applicazione GS1, div
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea immagini barcode GS1 in C# – Come generare barcode C# rapidamente](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Crea immagini barcode GS1 in C# – Come generare barcode C# rapidamente](/barcode/it/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)

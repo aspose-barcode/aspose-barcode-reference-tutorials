@@ -233,6 +233,6 @@ Nyní můžete tuto základnu rozšířit na:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit Planet čárový kód PNG v Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Jak vytvořit čárový kód s textem pomocí formátu Planet v Pythonu](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Jak vytvořit Planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Jak vytvořit Planet čárový kód PNG v Pythonu](/barcode/cs/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak vytvořit čárový kód s textem pomocí formátu Planet v Pythonu](/barcode/cs/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Jak vytvořit Planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/cs/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

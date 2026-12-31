@@ -203,6 +203,6 @@ namespace BarcodeDemo
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-- [Πώς να δημιουργήσετε εικόνες PNG databar με C# και Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Πώς να ορίσετε στήλες για ένα Databar Expanded Stacked barcode – πλήρης οδηγός C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar stacked omnidirectional barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Πώς να δημιουργήσετε εικόνες PNG databar με C# και Aspose.BarCode](/barcode/el/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Πώς να ορίσετε στήλες για ένα Databar Expanded Stacked barcode – πλήρης οδηγός C#](/barcode/el/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar stacked omnidirectional barcode σε C# – Πλήρης Οδηγός](/barcode/el/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

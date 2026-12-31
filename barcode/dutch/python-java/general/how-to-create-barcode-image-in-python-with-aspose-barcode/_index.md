@@ -214,6 +214,6 @@ Veel plezier met coderen, en geniet van de flexibiliteit die programmatische bar
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – Volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Hoe DataMatrix‑barcode te genereren in Python met Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [Code128‑barcode genereren met Aspose.Barcode Python – Volledige gids](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – Volledige gids](/barcode/nl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hoe DataMatrix‑barcode te genereren in Python met Aspose.BarCode](/barcode/nl/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [Code128‑barcode genereren met Aspose.Barcode Python – Volledige gids](/barcode/nl/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

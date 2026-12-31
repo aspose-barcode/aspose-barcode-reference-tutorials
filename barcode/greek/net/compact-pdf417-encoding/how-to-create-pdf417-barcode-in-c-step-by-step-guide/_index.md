@@ -183,6 +183,6 @@ namespace Pdf417Demo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία μεταδεδομένων PDF417 Barcode σε C# – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα γραμμωτού κώδικα](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Δημιουργία PDF417 Barcode σε C# – Πλήρης προγραμματιστικός οδηγός](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [Δημιουργία μεταδεδομένων PDF417 Barcode σε C# – Πλήρης οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα γραμμωτού κώδικα](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Δημιουργία PDF417 Barcode σε C# – Πλήρης προγραμματιστικός οδηγός](/barcode/el/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

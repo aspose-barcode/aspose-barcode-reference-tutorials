@@ -244,6 +244,6 @@ Nyní už víte, jak **číst čárový kód z obrázku** v C# pomocí `BarCodeR
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak číst DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Číst DataMatrix čárový kód v C# – Generovat DataMatrix režim (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Číst čárový kód z obrázku – Mistrovství extrakce oblasti čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Jak číst DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-reading/)
+- [Číst DataMatrix čárový kód v C# – Generovat DataMatrix režim (Auto)](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Číst čárový kód z obrázku – Mistrovství extrakce oblasti čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

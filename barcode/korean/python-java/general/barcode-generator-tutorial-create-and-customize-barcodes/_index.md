@@ -177,6 +177,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.BarCode를 사용한 Java에서 바코드 텍스트 생성 및 위치 지정 방법 배우기 – 텍스트 및 스타일 맞춤 설정](/barcode/english/java/text-and-styling/)
-- [Aspose.BarCode를 사용한 Java에서 code128 바코드 이미지 생성 방법](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Aspose.BarCode를 사용한 Java에서 바코드 이미지 생성 방법](/barcode/english/java/barcode-rendering-techniques/)
+- [Aspose.BarCode를 사용한 Java에서 바코드 텍스트 생성 및 위치 지정 방법 배우기 – 텍스트 및 스타일 맞춤 설정](/barcode/ko/java/text-and-styling/)
+- [Aspose.BarCode를 사용한 Java에서 code128 바코드 이미지 생성 방법](/barcode/ko/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Aspose.BarCode를 사용한 Java에서 바코드 이미지 생성 방법](/barcode/ko/java/barcode-rendering-techniques/)

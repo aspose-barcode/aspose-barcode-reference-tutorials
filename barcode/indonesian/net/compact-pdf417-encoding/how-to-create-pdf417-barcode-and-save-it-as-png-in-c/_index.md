@@ -249,6 +249,6 @@ Selamat mengoding!
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat barcode pdf417 di C# – panduan langkah‑per‑langkah](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cara menghasilkan barcode micro pdf417 di C# – panduan langkah‑per‑langkah](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cara membuat barcode PDF417 di C# dengan mode kompak](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Cara membuat barcode pdf417 di C# – panduan langkah‑per‑langkah](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cara menghasilkan barcode micro pdf417 di C# – panduan langkah‑per‑langkah](/barcode/id/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cara membuat barcode PDF417 di C# dengan mode kompak](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

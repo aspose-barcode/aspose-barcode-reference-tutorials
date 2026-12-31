@@ -211,6 +211,6 @@ foreach (var product in productList)
 
 以下教學與本指南示範的技術緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [How to create micro PDF417 barcode and convert it to PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-- [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [How to create micro PDF417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [How to create micro PDF417 barcode and convert it to PNG in C#](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
+- [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/zh-hant/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [How to create micro PDF417 barcode in C# – step‑by‑step guide](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)

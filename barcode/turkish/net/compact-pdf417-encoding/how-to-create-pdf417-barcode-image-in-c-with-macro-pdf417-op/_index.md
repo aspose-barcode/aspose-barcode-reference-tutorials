@@ -246,6 +246,6 @@ namespace Pdf417BarcodeDemo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#’ta PDF417 Barkod Oluşturma – Tam Adım Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [C#’ta PDF417 Barkod Meta Verileri – Tam Adım Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Metin ile barkod oluşturma – Tam PDF417 Macro Kılavuzu](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [C#’ta PDF417 Barkod Oluşturma – Tam Adım Adım Kılavuz](/barcode/tr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [C#’ta PDF417 Barkod Meta Verileri – Tam Adım Adım Kılavuz](/barcode/tr/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Metin ile barkod oluşturma – Tam PDF417 Macro Kılavuzu](/barcode/tr/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)

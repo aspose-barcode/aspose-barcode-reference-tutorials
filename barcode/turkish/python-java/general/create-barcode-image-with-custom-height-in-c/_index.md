@@ -215,6 +215,6 @@ Sonra, **genişliği ayarlama**, **insan tarafından okunabilir metin ekleme** v
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barkod jeneratör örneği – Planet ve RM4SCC barkodlarını özel yükseklikle oluşturma](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [C#'ta rm4scc barkodu oluşturma ve yüksekliğini kontrol etme](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [C#'ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/tr/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barkod jeneratör örneği – Planet ve RM4SCC barkodlarını özel yükseklikle oluşturma](/barcode/tr/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [C#'ta rm4scc barkodu oluşturma ve yüksekliğini kontrol etme](/barcode/tr/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

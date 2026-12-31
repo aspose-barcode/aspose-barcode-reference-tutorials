@@ -215,6 +215,6 @@ Dále prozkoumejte související témata, jako je **úprava šířky**, **přid�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [How to Change Barcode Height in C# – Complete Guide](/barcode/cs/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/cs/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [How to create rm4scc barcode and control its height in C#](/barcode/cs/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

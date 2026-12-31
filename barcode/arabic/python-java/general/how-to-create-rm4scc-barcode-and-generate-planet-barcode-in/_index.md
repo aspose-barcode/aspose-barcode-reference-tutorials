@@ -212,6 +212,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء رمز شريطي RM4SCC في C# – دليل كامل لتعيين الارتفاع](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [مولد الرموز الشريطية C# – إنشاء مثال رمز شريطي Planet وRM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [توليد رمز شريطي بريدي في C# – دليل كامل مع رمز شريطي Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [إنشاء رمز شريطي RM4SCC في C# – دليل كامل لتعيين الارتفاع](/barcode/ar/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [مولد الرموز الشريطية C# – إنشاء مثال رمز شريطي Planet وRM4SCC](/barcode/ar/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [توليد رمز شريطي بريدي في C# – دليل كامل مع رمز شريطي Planet](/barcode/ar/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

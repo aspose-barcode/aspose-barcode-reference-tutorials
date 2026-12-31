@@ -222,6 +222,6 @@ Innen tovább felfedezheted a kötegelt dekódolást, az aszinkron feldolgozást
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz komplett, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Olvasd be a vonalkódot képről C# – komplett útmutató Macro PDF417‑vel](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Hogyan hozz létre macro PDF417 vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Hogyan olvassuk be a PDF417 vonalkódot C#-ban az Aspose‑val – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
+- [Olvasd be a vonalkódot képről C# – komplett útmutató Macro PDF417‑vel](/barcode/hu/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Hogyan hozz létre macro PDF417 vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hogyan olvassuk be a PDF417 vonalkódot C#-ban az Aspose‑val – lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)

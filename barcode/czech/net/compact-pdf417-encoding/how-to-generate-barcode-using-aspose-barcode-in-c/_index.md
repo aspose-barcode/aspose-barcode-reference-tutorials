@@ -238,5 +238,5 @@ Připraveni na další průzkum? Vyzkoušejte generování QR kódů pro zkracov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat PDF417 čárový kód s Aspose – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Jak generovat PDF417 čárový kód s Aspose – Kompletní průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Krok za krokem průvodce](/barcode/cs/net/datamatrix-barcode-configuration/)

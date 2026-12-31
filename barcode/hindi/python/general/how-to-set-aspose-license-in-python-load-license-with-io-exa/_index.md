@@ -203,5 +203,5 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Aspose बारकोड लाइसेंसिंग ट्यूटोरियल – Python में लाइसेंस सेट अप और सत्यापित करें](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Python.NET के लिए Aspose.BarCode में लाइसेंस कैसे लागू करें](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Aspose बारकोड लाइसेंसिंग ट्यूटोरियल – Python में लाइसेंस सेट अप और सत्यापित करें](/barcode/hi/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Python.NET के लिए Aspose.BarCode में लाइसेंस कैसे लागू करें](/barcode/hi/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

@@ -228,6 +228,6 @@ A partir de aquí, prueba a cambiar `eci_encoding=3` por otros identificadores d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Crear código de barras aspose .net - Configuración del texto de código DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Codificación de texto de código Aztec con Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/es/java/text-and-styling/setting-code-text/)
+- [Crear código de barras aspose .net - Configuración del texto de código DataMatrix](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Codificación de texto de código Aztec con Aspose.BarCode para .NET](/barcode/es/net/aztec-barcode-encoding/aztec-code-text-encoding/)

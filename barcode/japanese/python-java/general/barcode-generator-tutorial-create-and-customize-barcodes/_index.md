@@ -180,6 +180,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [Aspose.BarCode を使用した Java でのバーコードテキストの生成と配置方法 – テキストとスタイリングのカスタマイズ](/barcode/english/java/text-and-styling/)
-- [Aspose.BarCode を使用した Java での code128 バーコード画像の作成方法](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Aspose.BarCode を使用した Java でのバーコード画像の生成方法](/barcode/english/java/barcode-rendering-techniques/)
+- [Aspose.BarCode を使用した Java でのバーコードテキストの生成と配置方法 – テキストとスタイリングのカスタマイズ](/barcode/ja/java/text-and-styling/)
+- [Aspose.BarCode を使用した Java での code128 バーコード画像の作成方法](/barcode/ja/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Aspose.BarCode を使用した Java でのバーコード画像の生成方法](/barcode/ja/java/barcode-rendering-techniques/)

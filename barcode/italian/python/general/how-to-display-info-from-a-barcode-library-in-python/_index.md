@@ -264,6 +264,6 @@ Sentiti libero di sperimentare con il codice, integrarlo nei tuoi strumenti e co
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [visualizzare il nome del prodotto usando la libreria Python barcode – guida passo‑passo](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Come generare un'immagine QR Code in Python con Aspose.Barcode – Guida completa](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Come generare un barcode in C# – Guida completa Aspose.Barcode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [visualizzare il nome del prodotto usando la libreria Python barcode – guida passo‑passo](/barcode/it/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Come generare un'immagine QR Code in Python con Aspose.Barcode – Guida completa](/barcode/it/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Come generare un barcode in C# – Guida completa Aspose.Barcode](/barcode/it/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

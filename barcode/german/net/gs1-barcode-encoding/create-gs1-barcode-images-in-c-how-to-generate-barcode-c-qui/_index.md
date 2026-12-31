@@ -201,6 +201,6 @@ Feel free to drop a comment if you hit any snags, or share your own variations. 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Wie man die Ruhezone für Barcode Code 16K mit Aspose.BarCode für .NET erstellt](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Wie man die Ruhezone für Barcode ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Wie man Barcode generiert – Code 39‑Konfiguration mit Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Wie man die Ruhezone für Barcode Code 16K mit Aspose.BarCode für .NET erstellt](/barcode/de/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Wie man die Ruhezone für Barcode ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/de/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Wie man Barcode generiert – Code 39‑Konfiguration mit Aspose.BarCode](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

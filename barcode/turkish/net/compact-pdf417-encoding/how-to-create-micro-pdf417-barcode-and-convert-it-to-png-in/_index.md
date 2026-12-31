@@ -181,6 +181,6 @@ Artık C#'ta **micro PDF417 barkod oluşturmayı** ve hem standart hem de GS1‑
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla eksiksiz çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [C#'ta micro pdf417 barkod oluşturma ve PNG olarak kaydetme](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [C#'ta barkod PNG oluşturma – GS1 Micro PDF417 tam rehberi](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [C#'ta Micro PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [C#'ta micro pdf417 barkod oluşturma ve PNG olarak kaydetme](/barcode/tr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [C#'ta barkod PNG oluşturma – GS1 Micro PDF417 tam rehberi](/barcode/tr/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [C#'ta Micro PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/tr/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

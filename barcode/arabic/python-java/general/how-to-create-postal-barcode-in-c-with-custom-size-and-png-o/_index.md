@@ -198,6 +198,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [إنشاء باركود بريدي في C# – مثال كامل للمولد](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [كيفية توليد باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [إنشاء باركود بريدي في C# – مثال كامل للمولد](/barcode/ar/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [كيفية توليد باركود بحجم مخصص وحفظ الصورة في C#](/barcode/ar/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

@@ -186,6 +186,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود code128 في جافا وتحديد ارتفاع الخط](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [كيفية إنشاء باركود جافا: إنشاء صورة باركود دقيقة](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [إنشاء صورة PNG للباركود – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [كيفية إنشاء باركود code128 في جافا وتحديد ارتفاع الخط](/barcode/ar/java/barcode-configuration/setting-bars-height/)
+- [كيفية إنشاء باركود جافا: إنشاء صورة باركود دقيقة](/barcode/ar/java/barcode-basics/creating-image-exact-barcode/)
+- [إنشاء صورة PNG للباركود – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

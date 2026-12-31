@@ -198,6 +198,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 
 ## 次に学ぶべきことは？
 
-- [Planet バーコード画像作成 – ステップバイステップガイド](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Barcode generator C# – Planet バーコードと RM4SCC の例作成](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [C# でバーコード画像を作成 – barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Planet バーコード画像作成 – ステップバイステップガイド](/barcode/ja/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Barcode generator C# – Planet バーコードと RM4SCC の例作成](/barcode/ja/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [C# でバーコード画像を作成 – barcode generator example](/barcode/ja/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

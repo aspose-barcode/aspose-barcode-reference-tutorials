@@ -200,6 +200,6 @@ A partir de aquí puede experimentar con otras alturas, diferentes tamaños de m
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo establecer el ancho y ajustar la altura para un código de barras GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Crear databar omnidireccional e imagen de código de barras en Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
-- [Generador de códigos de barras .net – cambiar la altura del código de barras](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Cómo establecer el ancho y ajustar la altura para un código de barras GS1 DataBar Omni‑Directional](/barcode/es/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Crear databar omnidireccional e imagen de código de barras en Python](/barcode/es/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
+- [Generador de códigos de barras .net – cambiar la altura del código de barras](/barcode/es/python-java/general/net-barcode-generator-change-barcode-height/)

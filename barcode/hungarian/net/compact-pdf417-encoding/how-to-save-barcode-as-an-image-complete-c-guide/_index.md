@@ -212,9 +212,9 @@ V: Ellenőrizze az X‑dimenziót és az oszlopszámot, biztosítsa a megfelelő
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse PNG formátumban a DataMatrix C40-et az Aspose.BarCode használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hogyan állítson be szegélyt az ITF-14 vonalkód testreszabásához](/barcode/english/net/itf-14-barcode-customization/)
-- [Hogyan generáljon Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan mentse PNG formátumban a DataMatrix C40-et az Aspose.BarCode használatával](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hogyan állítson be szegélyt az ITF-14 vonalkód testreszabásához](/barcode/hu/net/itf-14-barcode-customization/)
+- [Hogyan generáljon Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

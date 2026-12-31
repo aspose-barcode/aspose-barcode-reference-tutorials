@@ -244,6 +244,6 @@ En maîtrisant ces techniques, vous pourrez **générer des images de code‑bar
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code‑barres planet avec des barres pleines et vides](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Comment créer un code‑barres RM4SCC et générer un code‑barres planet en C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Générer un code‑barres postal en C# – Guide complet avec le code‑barres Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Comment créer un code‑barres planet avec des barres pleines et vides](/barcode/fr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Comment créer un code‑barres RM4SCC et générer un code‑barres planet en C#](/barcode/fr/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Générer un code‑barres postal en C# – Guide complet avec le code‑barres Planet](/barcode/fr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

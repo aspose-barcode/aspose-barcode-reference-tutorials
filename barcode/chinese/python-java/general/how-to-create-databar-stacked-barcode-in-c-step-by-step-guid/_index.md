@@ -200,6 +200,6 @@ namespace BarcodeDemo
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 C# 和 Aspose.BarCode 创建 databar PNG 图像](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [如何为 Databar Expanded Stacked 条形码设置列 – 完整 C# 指南](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [C# 中的 databar stacked omnidirectional 条形码 – 完整指南](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [如何使用 C# 和 Aspose.BarCode 创建 databar PNG 图像](/barcode/zh/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [如何为 Databar Expanded Stacked 条形码设置列 – 完整 C# 指南](/barcode/zh/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [C# 中的 databar stacked omnidirectional 条形码 – 完整指南](/barcode/zh/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

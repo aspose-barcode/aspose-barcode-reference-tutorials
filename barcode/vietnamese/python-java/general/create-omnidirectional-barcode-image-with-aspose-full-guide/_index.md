@@ -278,6 +278,6 @@ Có câu hỏi hoặc muốn chia sẻ cách tùy chỉnh của bạn? Để l�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cách tạo Barcode Aspose Java - Điều chỉnh chất lượng hình ảnh](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo Barcode Aspose Java - Điều chỉnh chất lượng hình ảnh](/barcode/vi/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)

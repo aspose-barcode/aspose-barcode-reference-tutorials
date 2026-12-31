@@ -188,6 +188,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南技術緊密相關的主題，提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 Python 中使用 Aspose.BarCode 建立郵政條碼](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [在 Python 中產生條碼 PNG – 完整指南](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [如何在 Python 中建立 Planet 條碼 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [如何在 Python 中使用 Aspose.BarCode 建立郵政條碼](/barcode/zh-hant/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [在 Python 中產生條碼 PNG – 完整指南](/barcode/zh-hant/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [如何在 Python 中建立 Planet 條碼 PNG](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-png-with-python/)

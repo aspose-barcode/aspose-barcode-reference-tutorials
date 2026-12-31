@@ -229,6 +229,6 @@ PNG सहेजने के बाद, आप कोई भी फ्री �
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Python के साथ Planet बारकोड PNG कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Python में Planet फ़ॉर्मेट का उपयोग करके टेक्स्ट के साथ बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [भरे और खाली बार्स के साथ Planet बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Python के साथ Planet बारकोड PNG कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Python में Planet फ़ॉर्मेट का उपयोग करके टेक्स्ट के साथ बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [भरे और खाली बार्स के साथ Planet बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

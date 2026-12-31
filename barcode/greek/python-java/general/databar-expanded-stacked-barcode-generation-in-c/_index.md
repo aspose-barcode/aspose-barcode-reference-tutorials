@@ -182,6 +182,6 @@ using (var generator = new BarcodeGenerator(...))
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε στήλες για ένα barcode Databar Expanded Stacked – πλήρης οδηγός C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Πώς να αλλάξετε το μέγεθος του barcode σε C# με DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: δημιουργία εικόνας barcode σε C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [Πώς να ορίσετε στήλες για ένα barcode Databar Expanded Stacked – πλήρης οδηγός C#](/barcode/el/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Πώς να αλλάξετε το μέγεθος του barcode σε C# με DataBar Stacked](/barcode/el/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: δημιουργία εικόνας barcode σε C#](/barcode/el/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

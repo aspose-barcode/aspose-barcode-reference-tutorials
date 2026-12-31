@@ -203,6 +203,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صور PNG لشريط البيانات باستخدام C# و Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [كيفية ضبط الأعمدة لشريط بيانات موسع مكدس – دليل كامل C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [شريط بيانات مكدس متعدد الاتجاهات في C# – دليل كامل](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [كيفية إنشاء صور PNG لشريط البيانات باستخدام C# و Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [كيفية ضبط الأعمدة لشريط بيانات موسع مكدس – دليل كامل C#](/barcode/ar/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [شريط بيانات مكدس متعدد الاتجاهات في C# – دليل كامل](/barcode/ar/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

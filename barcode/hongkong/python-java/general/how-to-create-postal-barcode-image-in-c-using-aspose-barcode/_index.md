@@ -239,6 +239,6 @@ catch (ArgumentException ex)
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 C# 中建立郵政條碼圖像 – 完整逐步指南](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [在 C# 中產生郵政條碼 – 完整指南（含 Planet 條碼）](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [如何在 C# 中使用 Aspose.BarCode 產生郵政條碼](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [在 C# 中建立郵政條碼圖像 – 完整逐步指南](/barcode/zh-hant/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [在 C# 中產生郵政條碼 – 完整指南（含 Planet 條碼）](/barcode/zh-hant/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [如何在 C# 中使用 Aspose.BarCode 產生郵政條碼](/barcode/zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

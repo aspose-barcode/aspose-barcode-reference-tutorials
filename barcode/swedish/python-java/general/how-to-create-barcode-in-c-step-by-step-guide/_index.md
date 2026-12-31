@@ -172,6 +172,6 @@ Härifrån kan du utforska andra symboliker, integrera bilderna i rapporter elle
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkodsbild i C# med justerbar höjd](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Hur man ändrar streckkodshöjd i C# – komplett guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Hur man skapar PDF417‑streckkod i C# med en streckkodsgenerator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Hur man skapar streckkodsbild i C# med justerbar höjd](/barcode/sv/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Hur man ändrar streckkodshöjd i C# – komplett guide](/barcode/sv/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Hur man skapar PDF417‑streckkod i C# med en streckkodsgenerator](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

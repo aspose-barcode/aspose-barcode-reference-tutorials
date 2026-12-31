@@ -222,6 +222,6 @@ Vad blir nästa steg? Prova att lägga till textetiketter under streckkoden, exp
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa Barcode PNG – DataMatrix‑aspektförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hur man skapar code128‑streckkods‑bilder i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Skapa Barcode PNG – DataMatrix‑aspektförhållande – Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hur man skapar code128‑streckkods‑bilder i Java med Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

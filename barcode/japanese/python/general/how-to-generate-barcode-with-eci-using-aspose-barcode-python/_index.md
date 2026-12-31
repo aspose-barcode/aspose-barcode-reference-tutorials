@@ -239,6 +239,6 @@ output_path = os.path.join(output_dir, "extended
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.BarCode を使用した補足スペースカスタマイズ付きバーコード画像の生成方法](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Aspose.BarCode を使用した Java でのバーコード画像生成方法](/barcode/english/java/barcode-rendering-techniques/)
-- [.NET 用 Aspose.BarCode で DataMatrix バーコードを生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Aspose.BarCode を使用した補足スペースカスタマイズ付きバーコード画像の生成方法](/barcode/ja/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Aspose.BarCode を使用した Java でのバーコード画像生成方法](/barcode/ja/java/barcode-rendering-techniques/)
+- [.NET 用 Aspose.BarCode で DataMatrix バーコードを生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

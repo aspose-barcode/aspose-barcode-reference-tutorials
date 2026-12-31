@@ -212,6 +212,6 @@ public IActionResult GetPdf417([FromQuery] string data)
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [C# में PDF417 बारकोड जेनरेट करने का तरीका – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [C# में बारकोड सहेजने का तरीका – PDF417 बारकोड जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [PDF417 बारकोड जेनरेट करने का तरीका – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C# में PDF417 बारकोड जेनरेट करने का तरीका – चरण‑दर‑चरण गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [C# में बारकोड सहेजने का तरीका – PDF417 बारकोड जेनरेट करें](/barcode/hi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417 बारकोड जेनरेट करने का तरीका – पूर्ण प्रोग्रामिंग गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

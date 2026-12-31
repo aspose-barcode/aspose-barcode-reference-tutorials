@@ -206,6 +206,6 @@ class Program
 
 以下教學與本指南的技術緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
-- [如何為 ITF-14 條碼設定邊框](/barcode/english/net/itf-14-barcode-customization/)
-- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼（ECC 200）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何產生條碼 - 一維條碼類型](/barcode/zh-hant/net/one-dimensional-barcode-types/)
+- [如何為 ITF-14 條碼設定邊框](/barcode/zh-hant/net/itf-14-barcode-customization/)
+- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼（ECC 200）](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

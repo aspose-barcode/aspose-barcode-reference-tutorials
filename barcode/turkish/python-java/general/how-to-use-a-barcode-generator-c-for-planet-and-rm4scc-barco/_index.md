@@ -234,6 +234,6 @@ Farklı X‑boyutları, renkler ve çıktı formatlarıyla deneyler yaparak **ba
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C# barcode generator örneği – genişlik ve yükseklik ayarlama](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Barcode Generator C# ile barkod görüntülerini kaydetme – adım adım rehber](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C#'ta genişlik ayarlama ve Planet barkodu oluşturma](/barcode/tr/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C# barcode generator örneği – genişlik ve yükseklik ayarlama](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator C# ile barkod görüntülerini kaydetme – adım adım rehber](/barcode/tr/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

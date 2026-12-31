@@ -172,6 +172,6 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как создать изображение штрих‑кода в C# с регулируемой высотой](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Как изменить высоту штрих‑кода в C# – полное руководство](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Как создать штрих‑код PDF417 в C# с генератором штрих‑кодов](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Как создать изображение штрих‑кода в C# с регулируемой высотой](/barcode/ru/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Как изменить высоту штрих‑кода в C# – полное руководство](/barcode/ru/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Как создать штрих‑код PDF417 в C# с генератором штрих‑кодов](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

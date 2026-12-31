@@ -40,7 +40,7 @@ Pernah perlu **menghasilkan barcode PDF417** tetapi tidak yakin pengaturan mana 
 
 Dalam tutorial ini kami akan menunjukkan cara **menghasilkan barcode dari teks**, menyesuaikan ukuran barcode, dan mengatur dimensi barcode khusus — semua menggunakan pustaka Aspose.BarCode yang populer. Pada akhir tutorial Anda akan memiliki contoh siap‑jalankan yang dapat Anda masukkan ke proyek .NET mana pun.
 
-[Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
+[Generate PDF417 barcode example](og-image.png "Generate PDF417 barcode example")
 
 ## Jawaban Cepat
 - **Perpustakaan apa yang membuat barcode PDF417 di .NET?** Aspose.BarCode untuk .NET.
@@ -207,9 +207,9 @@ J: `BarcodeGenerator` mengimplementasikan `IDisposable`. Bungkus dalam blok `usi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cara Menghasilkan Barcode - Jenis Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hasilkan Barcode DataMatrix – Panduan Pro dengan Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cara Menghasilkan Barcode - Jenis Barcode Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/)
+- [Hasilkan Barcode DataMatrix – Panduan Pro dengan Aspose.BarCode](/barcode/id/net/datamatrix-barcode-configuration/)
 
 ---
 

@@ -221,6 +221,6 @@ else:
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/english/java/barcode-rendering-techniques/)
-- [在 Java 中生成条码 - 使用 Aspose.BarCode 设置代码文本](/barcode/english/java/text-and-styling/setting-code-text/)
-- [使用 Aspose 创建条码 - 在 Java 中设置 X 与 Y 维度](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/zh/java/barcode-rendering-techniques/)
+- [在 Java 中生成条码 - 使用 Aspose.BarCode 设置代码文本](/barcode/zh/java/text-and-styling/setting-code-text/)
+- [使用 Aspose 创建条码 - 在 Java 中设置 X 与 Y 维度](/barcode/zh/java/barcode-configuration/managing-x-y-dimension-barcode/)

@@ -191,6 +191,6 @@ Probieren Sie verschiedene X‑Dimensionen, Spaltenzahlen und Datenpayloads aus.
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Wie man die Quiet‑Zone für ITF‑14 mit Aspose.BarCode for .NET erstellt](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Wie man einen Aztec‑Barcode mit Aspose.BarCode for .NET erstellt](/barcode/english/net/aztec-barcode-encoding/)
-- [Wie man einen kompakten PDF417‑Barcode mit Aspose.BarCode erstellt](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man die Quiet‑Zone für ITF‑14 mit Aspose.BarCode for .NET erstellt](/barcode/de/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Wie man einen Aztec‑Barcode mit Aspose.BarCode for .NET erstellt](/barcode/de/net/aztec-barcode-encoding/)
+- [Wie man einen kompakten PDF417‑Barcode mit Aspose.BarCode erstellt](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

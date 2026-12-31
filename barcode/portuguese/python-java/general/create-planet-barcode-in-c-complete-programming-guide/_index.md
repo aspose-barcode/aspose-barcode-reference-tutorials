@@ -209,6 +209,6 @@ Sinta‑se à vontade para experimentar diferentes valores de dimensão X, cadei
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar zona silenciosa de código de barras para Code 16K usando Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Como criar código de barras Aztec com correção de erro em .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Como criar zona silenciosa de código de barras para Code 16K usando Aspose.BarCode for .NET](/barcode/pt/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode for .NET](/barcode/pt/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Como criar código de barras Aztec com correção de erro em .NET](/barcode/pt/net/aztec-barcode-encoding/aztec-error-level-example/)

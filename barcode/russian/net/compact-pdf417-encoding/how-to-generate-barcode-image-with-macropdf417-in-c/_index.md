@@ -183,6 +183,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создать изображение штрих‑кода PDF417 с Aspose.BarCode в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Как сгенерировать штрих‑код с пользовательским текстом, используя Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [Как считывать штрих‑коды из изображения на C# с Aspose.BarCode – пошаговое руководство](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Создать изображение штрих‑кода PDF417 с Aspose.BarCode в C# – пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Как сгенерировать штрих‑код с пользовательским текстом, используя Aspose.BarCode for .NET](/barcode/ru/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [Как считывать штрих‑коды из изображения на C# с Aspose.BarCode – пошаговое руководство](/barcode/ru/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

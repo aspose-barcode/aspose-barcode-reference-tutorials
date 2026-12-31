@@ -196,6 +196,6 @@ Boldog kódolást, és élvezd a nyers vonalkódok hasznos adatokra való átala
 
 ## Mit érdemes még megtanulni?
 
-- [Hogyan olvassuk a PDF417-et C#-ban – Teljes vonalkód példa](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Hogyan generáljunk PDF417 vonalkódot Aspose-szal – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Hogyan állítsuk be a hibaszintet a PDF417 vonalkódban – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Hogyan olvassuk a PDF417-et C#-ban – Teljes vonalkód példa](/barcode/hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Hogyan generáljunk PDF417 vonalkódot Aspose-szal – Teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Hogyan állítsuk be a hibaszintet a PDF417 vonalkódban – Teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

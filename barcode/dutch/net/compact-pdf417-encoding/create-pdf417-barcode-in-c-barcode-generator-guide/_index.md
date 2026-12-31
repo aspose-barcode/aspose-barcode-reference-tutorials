@@ -250,6 +250,6 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hoe dotcode‑uitgebreide codetext te maken met Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Barcode‑afbeelding maken c# – Codablock F‑rijen & kolommen configureren](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe dotcode‑uitgebreide codetext te maken met Aspose.BarCode for .NET](/barcode/nl/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Barcode‑afbeelding maken c# – Codablock F‑rijen & kolommen configureren](/barcode/nl/net/codablock-f-encoding/codablock-f-row-column-configuration/)

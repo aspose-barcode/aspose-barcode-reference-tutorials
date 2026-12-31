@@ -234,6 +234,6 @@ Expérimentez avec différents paramètres, explorez des champs de métadonnées
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code-barres PDF417 avec Aspose – Guide complet étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Générer un code-barres à partir du texte avec Aspose.BarCode – Guide C#](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
-- [Comment utiliser Aspose.BarCode pour créer du texte de code DataMatrix en .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Comment créer un code-barres PDF417 avec Aspose – Guide complet étape par étape](/barcode/fr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Générer un code-barres à partir du texte avec Aspose.BarCode – Guide C#](/barcode/fr/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
+- [Comment utiliser Aspose.BarCode pour créer du texte de code DataMatrix en .NET](/barcode/fr/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)

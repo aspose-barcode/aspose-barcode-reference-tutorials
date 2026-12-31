@@ -149,6 +149,6 @@ Bon codage, et n'hésitez pas à expérimenter avec différentes valeurs macro, 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer une zone silencieuse de code-barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Comment créer un texte de code étendu dotcode avec Aspose.BarCode pour .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Comment définir la bordure pour la personnalisation du code-barres ITF-14](/barcode/english/net/itf-14-barcode-customization/)
+- [Comment créer une zone silencieuse de code-barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/fr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Comment créer un texte de code étendu dotcode avec Aspose.BarCode pour .NET](/barcode/fr/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Comment définir la bordure pour la personnalisation du code-barres ITF-14](/barcode/fr/net/itf-14-barcode-customization/)

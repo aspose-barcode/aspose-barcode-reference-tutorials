@@ -281,6 +281,6 @@ Hai domande o vuoi condividere le tue personalizzazioni? Lascia un commento qui 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Come creare un codice a barre Aspose Java - Regolare la qualità dell'immagine](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Come generare un'immagine di codice a barre in Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Come creare un codice a barre Aspose Java - Regolare la qualità dell'immagine](/barcode/it/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Come generare un'immagine di codice a barre in Java con Aspose.BarCode](/barcode/it/java/barcode-rendering-techniques/)

@@ -179,6 +179,6 @@ Selamat coding, dan semoga barcode Anda selalu dapat dipindai pada percobaan per
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [menyesuaikan ukuran barcode – panduan C# untuk menghasilkan barcode PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Menghasilkan Barcode PDF417 di C# – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/id/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [menyesuaikan ukuran barcode – panduan C# untuk menghasilkan barcode PDF417](/barcode/id/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Menghasilkan Barcode PDF417 di C# – Panduan Pemrograman Lengkap](/barcode/id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

@@ -245,6 +245,6 @@ Tipikus hibák közé tartozik a nem elegendő írási jogosultság vagy egy nem
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Hogyan generáljunk PDF417 vonalkódot az Aspose segítségével – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [PDF417 vonalkód generálása kompakt beállításokkal C#-ban](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-- [Hogyan mentsünk vonalkódot és generáljunk PDF417-et az Aspose segítségével C#-ban](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Hogyan generáljunk PDF417 vonalkódot az Aspose segítségével – Teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [PDF417 vonalkód generálása kompakt beállításokkal C#-ban](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Hogyan mentsünk vonalkódot és generáljunk PDF417-et az Aspose segítségével C#-ban](/barcode/hu/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)

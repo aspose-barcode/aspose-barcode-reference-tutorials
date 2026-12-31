@@ -265,6 +265,6 @@ A: यह एक स्टैंडर्ड PDF417 बारकोड होग
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का पता लगा सकें।
 
-- [C# में PDF417 बारकोड जेनरेट करने के लिए – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
-- [C# में माइक्रो PDF417 बारकोड बनाना और PNG जेनरेट करना](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-- [Aspose.BarCode का उपयोग करके C# में मैक्रो PDF417 बारकोड बनाना](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [C# में PDF417 बारकोड जेनरेट करने के लिए – पूर्ण गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
+- [C# में माइक्रो PDF417 बारकोड बनाना और PNG जेनरेट करना](/barcode/hi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Aspose.BarCode का उपयोग करके C# में मैक्रो PDF417 बारकोड बनाना](/barcode/hi/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

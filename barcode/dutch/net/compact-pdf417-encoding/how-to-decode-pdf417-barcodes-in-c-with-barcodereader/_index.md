@@ -217,6 +217,6 @@ Veel programmeerplezier, en voel je vrij om te experimenteren met verschillende 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417 te lezen in C# – Complete stap‑voor‑stap‑gids](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [Hoe PDF417 te lezen in C# – Volledig Barcode Reader‑voorbeeld](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Hoe PDF417 Barcode te genereren – Complete programmeergids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Hoe PDF417 te lezen in C# – Complete stap‑voor‑stap‑gids](/barcode/nl/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Hoe PDF417 te lezen in C# – Volledig Barcode Reader‑voorbeeld](/barcode/nl/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Hoe PDF417 Barcode te genereren – Complete programmeergids](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

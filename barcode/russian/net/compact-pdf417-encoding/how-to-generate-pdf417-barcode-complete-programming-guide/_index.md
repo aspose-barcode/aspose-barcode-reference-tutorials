@@ -190,6 +190,6 @@ dotnet run
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать PDF417 штрих‑коды — компактное кодирование PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Как создать штрих‑код — компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как сгенерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как сгенерировать PDF417 штрих‑коды — компактное кодирование PDF417](/barcode/ru/net/compact-pdf417-encoding/)
+- [Как создать штрих‑код — компактный PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как сгенерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode for .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

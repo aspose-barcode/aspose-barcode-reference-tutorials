@@ -299,6 +299,6 @@ Masz trudny scenariusz, co do którego nie jesteś pewien? Dodaj komentarz poni�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz obraz kodu kreskowego DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Utwórz obraz kodu kreskowego C# – przykład GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Utwórz obraz kodu kreskowego c# – konfiguracja wierszy i kolumn Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Utwórz obraz kodu kreskowego DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/pl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Utwórz obraz kodu kreskowego C# – przykład GS1 DataMatrix](/barcode/pl/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Utwórz obraz kodu kreskowego c# – konfiguracja wierszy i kolumn Codablock F](/barcode/pl/net/codablock-f-encoding/codablock-f-row-column-configuration/)

@@ -194,6 +194,6 @@ Most már rendelkezik egy **barcode generator C#** megoldással, amely képes **
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [PNG mentése DataMatrix C40 használatával az Aspose.BarCode segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [barcode generator tutorial c# – Code 16K vonalkód képarányainak testreszabása az Aspose.BarCode for .NET segítségével](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Barcode PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [PNG mentése DataMatrix C40 használatával az Aspose.BarCode segítségével](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [barcode generator tutorial c# – Code 16K vonalkód képarányainak testreszabása az Aspose.BarCode for .NET segítségével](/barcode/hu/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

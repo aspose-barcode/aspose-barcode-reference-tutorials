@@ -190,6 +190,6 @@ Nyní víte, jak **vytvořit poštovní čárový kód** v Pythonu pomocí Aspos
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Jak vytvořit obrázek čárového kódu v Pythonu s Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [Jak generovat čárový kód s Aspose.BarCode v Pythonu](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [Jak vytvořit Planet čárový kód PNG v Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak vytvořit obrázek čárového kódu v Pythonu s Aspose.BarCode](/barcode/cs/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Jak generovat čárový kód s Aspose.BarCode v Pythonu](/barcode/cs/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Jak vytvořit Planet čárový kód PNG v Pythonu](/barcode/cs/python-java/general/how-to-create-planet-barcode-png-with-python/)

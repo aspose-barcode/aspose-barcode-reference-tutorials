@@ -221,9 +221,9 @@ Aspose.BarCode dokáže dekódovat **30+ typů čárových kódů** a zpracováv
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Číst DataMatrix čárový kód C# – Generovat DataMatrix režim (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Číst čárový kód z obrázku – Ovládání extrakce oblasti čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-reading/)
+- [Číst DataMatrix čárový kód C# – Generovat DataMatrix režim (Auto)](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Číst čárový kód z obrázku – Ovládání extrakce oblasti čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Často kladené otázky
 

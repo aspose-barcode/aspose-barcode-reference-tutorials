@@ -207,6 +207,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 Aspose.Barcode로 바코드 이미지 생성하기](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [C#에서 바코드 맞춤 크기 설정 및 이미지 저장하기](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [C#에서 우편 바코드 이미지 생성 – 단계별 가이드](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [C#에서 Aspose.Barcode로 바코드 이미지 생성하기](/barcode/ko/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [C#에서 바코드 맞춤 크기 설정 및 이미지 저장하기](/barcode/ko/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [C#에서 우편 바코드 이미지 생성 – 단계별 가이드](/barcode/ko/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

@@ -237,6 +237,6 @@ Viel Spaß beim Coden und möge jeder Scan erfolgreich sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barcode‑Generator C# – DataBar Expanded Stacked Bilder erstellen](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [Databar Expanded Stacked Barcode‑Leitfaden – Wie man ihn in C# generiert und dimensioniert](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Aspose.BarCode Databar Barcode mit .NET‑API erzeugen – Zeilen‑ & Spalten‑Konfiguration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode‑Generator C# – DataBar Expanded Stacked Bilder erstellen](/barcode/de/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [Databar Expanded Stacked Barcode‑Leitfaden – Wie man ihn in C# generiert und dimensioniert](/barcode/de/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Aspose.BarCode Databar Barcode mit .NET‑API erzeugen – Zeilen‑ & Spalten‑Konfiguration](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

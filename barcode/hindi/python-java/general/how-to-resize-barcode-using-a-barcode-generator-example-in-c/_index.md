@@ -233,6 +233,6 @@ foreach (int h in heights)
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Aspose.BarCode के साथ C# में बारकोड का आकार बदलें – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [बारकोड जेनरेटर C# के साथ बारकोड इमेजेज़ सहेजें – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करें](/barcode/hi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Aspose.BarCode के साथ C# में बारकोड का आकार बदलें – चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [बारकोड जेनरेटर C# के साथ बारकोड इमेजेज़ सहेजें – चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

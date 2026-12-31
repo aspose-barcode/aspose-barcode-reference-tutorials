@@ -243,6 +243,6 @@ Happy coding!
 
 以下教程涵盖与本指南技术密切相关的主题，构建在所示技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.BarCode for .NET 生成和调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [如何使用 Aspose.BarCode for .NET 调整 Codablock F 条码尺寸 – 纵横比](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 生成和调整一维 Databar 条码高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何使用 Aspose.BarCode for .NET 调整 Codablock F 条码尺寸 – 纵横比](/barcode/zh/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

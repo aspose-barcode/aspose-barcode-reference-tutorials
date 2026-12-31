@@ -203,6 +203,6 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 以下教學涵蓋與本指南技術緊密相關的主題，並以相同的技巧為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [建立空的 Planet 條碼，於 C# 產生郵政條碼](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [如何建立具有實心與空白條的 Planet 條碼](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [如何於 C# 使用 Aspose.BarCode 產生郵政條碼](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [建立空的 Planet 條碼，於 C# 產生郵政條碼](/barcode/zh-hant/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [如何建立具有實心與空白條的 Planet 條碼](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [如何於 C# 使用 Aspose.BarCode 產生郵政條碼](/barcode/zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

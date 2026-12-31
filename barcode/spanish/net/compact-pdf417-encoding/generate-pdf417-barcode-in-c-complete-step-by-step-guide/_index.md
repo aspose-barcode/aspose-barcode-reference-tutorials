@@ -40,7 +40,7 @@ url: /es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 En este tutorial recorreremos cómo **generar un código de barras a partir de texto**, ajustar el tamaño del código y establecer dimensiones personalizadas — todo usando la popular biblioteca Aspose.BarCode. Al final tendrás un ejemplo listo para ejecutar que puedes incorporar a cualquier proyecto .NET.
 
-[Ejemplo de generación de código de barras PDF417](https://example.com/og-image.png "Ejemplo de generación de código de barras PDF417")
+[Ejemplo de generación de código de barras PDF417](og-image.png "Ejemplo de generación de código de barras PDF417")
 
 ## Respuestas rápidas
 - **¿Qué biblioteca crea códigos de barras PDF417 en .NET?** Aspose.BarCode for .NET.
@@ -209,9 +209,9 @@ R: `BarcodeGenerator` implementa `IDisposable`. Envuélvelo en un bloque `using`
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/es/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/es/net/one-dimensional-barcode-types/)
+- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/es/net/datamatrix-barcode-configuration/)
 
 ---
 

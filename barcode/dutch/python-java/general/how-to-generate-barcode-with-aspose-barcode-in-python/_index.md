@@ -243,6 +243,6 @@ Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of dee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode te genereren - Een-dimensionale barcode‑types](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hoe code128‑barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Hoe barcode‑afbeeldingen te kleuren in Java met Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [Hoe barcode te genereren - Een-dimensionale barcode‑types](/barcode/nl/net/one-dimensional-barcode-types/)
+- [Hoe code128‑barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/nl/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hoe barcode‑afbeeldingen te kleuren in Java met Aspose.BarCode](/barcode/nl/java/image-manipulation/colorizing-barcode-image/)

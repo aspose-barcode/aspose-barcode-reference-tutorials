@@ -229,6 +229,6 @@ Parametrelerle deney yapmaktan ve kodu gönderi ya da posta sisteminize entegre 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [C#'ta Planet Barkodu Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [C#'ta planet barkodu oluşturma – tam programlama kılavuzu](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [C# Barkod Üreteci – Planet barkodu ve RM4SCC örneği](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [C#'ta Planet Barkodu Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/tr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [C#'ta planet barkodu oluşturma – tam programlama kılavuzu](/barcode/tr/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [C# Barkod Üreteci – Planet barkodu ve RM4SCC örneği](/barcode/tr/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

@@ -225,6 +225,6 @@ barcodeGenerator.Save(@"YOUR_DIRECTORY\DatabarDynamic.png", BarCodeImageFormat.P
 
 ## Что вы можете изучить дальше?
 
-- [Настроить соотношение сторон databar stacked omnidirectional в .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-- [Регулировка высоты одностороннего Databar штрих‑кода](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Создать изображение штрих‑кода – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Настроить соотношение сторон databar stacked omnidirectional в .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Регулировка высоты одностороннего Databar штрих‑кода](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Создать изображение штрих‑кода – GS1 Coupon UPC-A Databar](/barcode/ru/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

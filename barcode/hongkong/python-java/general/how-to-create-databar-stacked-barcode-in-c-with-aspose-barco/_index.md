@@ -235,6 +235,6 @@ class Program
 
 以下教學與本篇內容緊密相關，能進一步深化您對 API 功能的掌握，並提供其他實作方式的範例：
 
-- [Barcode Generator C# – 建立 DataBar Expanded Stacked 圖像](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [databar expanded stacked 條碼指南 – 如何在 C# 中產生與調整尺寸](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [使用 .NET API 產生 Aspose.BarCode Databar 條碼 – 列與欄配置](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode Generator C# – 建立 DataBar Expanded Stacked 圖像](/barcode/zh-hant/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [databar expanded stacked 條碼指南 – 如何在 C# 中產生與調整尺寸](/barcode/zh-hant/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [使用 .NET API 產生 Aspose.BarCode Databar 條碼 – 列與欄配置](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

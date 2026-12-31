@@ -182,6 +182,6 @@ Artık **c#'ta barkod tarama** için macro‑destekli PDF417 sembolleriyle ilgil
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, adım adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [C#'ta PDF417 Nasıl Okunur – Tam Barkod Okuyucu Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Aspose.Barcode kullanarak C#'ta macro PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Macro‑PDF417 ayarlarıyla C#'ta PDF417 barkodu nasıl üretilir](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
+- [C#'ta PDF417 Nasıl Okunur – Tam Barkod Okuyucu Örneği](/barcode/tr/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Aspose.Barcode kullanarak C#'ta macro PDF417 barkodu nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Macro‑PDF417 ayarlarıyla C#'ta PDF417 barkodu nasıl üretilir](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)

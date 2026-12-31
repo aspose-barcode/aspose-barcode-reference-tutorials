@@ -170,6 +170,6 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีตั้งขอบสำหรับการปรับแต่งบาร์โค้ด ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-- [วิธีกำหนดค่า Patch Code Barcodes ด้วย Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
-- [วิธีสร้าง DataMatrix Barcodes ด้วย Aspose.BarCode for .NET – คู่มือขั้นตอน](/barcode/english/net/datamatrix-barcode-configuration/)
+- [วิธีตั้งขอบสำหรับการปรับแต่งบาร์โค้ด ITF-14](/barcode/th/net/itf-14-barcode-customization/)
+- [วิธีกำหนดค่า Patch Code Barcodes ด้วย Aspose.BarCode for .NET](/barcode/th/net/patch-code-configuration/)
+- [วิธีสร้าง DataMatrix Barcodes ด้วย Aspose.BarCode for .NET – คู่มือขั้นตอน](/barcode/th/net/datamatrix-barcode-configuration/)

@@ -242,6 +242,6 @@ MacroPdf417Terminator: True
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ الباركود في C# – إنشاء باركودات PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [كيفية قراءة PDF417 في C# – دليل كامل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [كيفية ضبط مستوى الخطأ في باركود PDF417 – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [كيفية حفظ الباركود في C# – إنشاء باركودات PDF417](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [كيفية قراءة PDF417 في C# – دليل كامل خطوة بخطوة](/barcode/ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [كيفية ضبط مستوى الخطأ في باركود PDF417 – دليل كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

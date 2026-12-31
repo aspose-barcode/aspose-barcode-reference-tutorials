@@ -186,6 +186,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจคของคุณ  
 
-- [วิธีสร้างบาร์โค้ด code128 ด้วย Java และตั้งความสูงของบาร์](/barcode/english/java/barcode-configuration/setting-bars-height/)  
-- [วิธีสร้างบาร์โค้ดด้วย Java: สร้างภาพบาร์โค้ดที่แม่นยำ](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)  
-- [สร้างไฟล์ PNG ของบาร์โค้ด – อัตราส่วนภาพ DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [วิธีสร้างบาร์โค้ด code128 ด้วย Java และตั้งความสูงของบาร์](/barcode/th/java/barcode-configuration/setting-bars-height/)  
+- [วิธีสร้างบาร์โค้ดด้วย Java: สร้างภาพบาร์โค้ดที่แม่นยำ](/barcode/th/java/barcode-basics/creating-image-exact-barcode/)  
+- [สร้างไฟล์ PNG ของบาร์โค้ด – อัตราส่วนภาพ DataMatrix – Aspose.BarCode](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

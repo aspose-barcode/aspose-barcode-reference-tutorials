@@ -220,6 +220,6 @@ Känn dig fri att anpassa skriptet, dela dina resultat, och låt oss veta vilka 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man sparar PNG från ett barcode generator example i Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Hur man skapar planet‑streckkod PNG med Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hur man använder en C# barcode generator för att skapa en Planet‑streckkod](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Hur man sparar PNG från ett barcode generator example i Python](/barcode/sv/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Hur man skapar planet‑streckkod PNG med Python](/barcode/sv/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hur man använder en C# barcode generator för att skapa en Planet‑streckkod](/barcode/sv/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

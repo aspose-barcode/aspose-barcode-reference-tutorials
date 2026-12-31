@@ -183,6 +183,6 @@ else:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [C# の Barcode Generator でバーコード画像を保存する方法 – ステップバイステップガイド](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [C# でカスタムアスペクト比のバーコード PNG を作成する方法](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [C# でバーコードのカスタムサイズを設定し画像を保存する方法](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [C# の Barcode Generator でバーコード画像を保存する方法 – ステップバイステップガイド](/barcode/ja/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C# でカスタムアスペクト比のバーコード PNG を作成する方法](/barcode/ja/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [C# でバーコードのカスタムサイズを設定し画像を保存する方法](/barcode/ja/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

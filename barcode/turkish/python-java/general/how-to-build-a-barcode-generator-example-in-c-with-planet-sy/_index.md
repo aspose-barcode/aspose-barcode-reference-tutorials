@@ -202,6 +202,6 @@ Sonraki adımda, QR, Code128 veya DataMatrix gibi diğer sembolojileri keşfedeb
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [planet barkodu resmi oluştur – Adım Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Barkod oluşturucu C# – Planet barkodu ve RM4SCC örneği oluştur](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [C# ile barkod resmi oluştur – barkod oluşturucu örneği](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [planet barkodu resmi oluştur – Adım Adım Kılavuz](/barcode/tr/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Barkod oluşturucu C# – Planet barkodu ve RM4SCC örneği oluştur](/barcode/tr/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [C# ile barkod resmi oluştur – barkod oluşturucu örneği](/barcode/tr/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

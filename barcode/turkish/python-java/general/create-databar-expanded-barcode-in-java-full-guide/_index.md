@@ -162,6 +162,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Java’da barkod oluşturma: Tam Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Databar Expanded Stacked Barkod Kılavuzu – C#’ta nasıl oluşturulur ve boyutlandırılır](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C#’ta çok yönlü Databar barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Java’da barkod oluşturma: Tam Barkod Görüntüsü Oluşturma](/barcode/tr/java/barcode-basics/creating-image-exact-barcode/)
+- [Databar Expanded Stacked Barkod Kılavuzu – C#’ta nasıl oluşturulur ve boyutlandırılır](/barcode/tr/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C#’ta çok yönlü Databar barkodu nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

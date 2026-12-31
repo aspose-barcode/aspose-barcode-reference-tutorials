@@ -219,6 +219,6 @@ license.SetLicense("Aspose.BarCode.lic");
 
 以下教學涵蓋與本指南密切相關的主題，並以此技術為基礎。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何產生 PDF417 條碼 – 緊湊 PDF417 編碼](/barcode/english/net/compact-pdf417-encoding/)
-- [如何使用 DataMatrix C40 以 Aspose.BarCode 儲存 PNG](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
+- [如何產生 PDF417 條碼 – 緊湊 PDF417 編碼](/barcode/zh-hant/net/compact-pdf417-encoding/)
+- [如何使用 DataMatrix C40 以 Aspose.BarCode 儲存 PNG](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [如何產生條碼 - 一維條碼類型](/barcode/zh-hant/net/one-dimensional-barcode-types/)

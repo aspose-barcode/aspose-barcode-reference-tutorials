@@ -208,6 +208,6 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/el/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to create planet barcode with filled and empty bars](/barcode/el/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/el/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

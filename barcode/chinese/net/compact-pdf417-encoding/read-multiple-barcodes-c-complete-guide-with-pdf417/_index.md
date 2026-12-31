@@ -252,9 +252,9 @@ A: 该库可处理高达 **200 MP**（约 20 000 × 20 000 像素）�
 A: 只要并发实例总数不超过购买的座位数，单个许可证文件即可在多台服务器上使用。
 
 ## 相关文章
-- [如何生成 PDF417 条形码 – 紧凑 PDF417 编码](/barcode/english/net/compact-pdf417-encoding/)
-- [如何创建条形码 – 使用 Aspose.BarCode 的紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条形码](/barcode/english/net/datamatrix-barcode-reading/)
+- [如何生成 PDF417 条形码 – 紧凑 PDF417 编码](/barcode/zh/net/compact-pdf417-encoding/)
+- [如何创建条形码 – 使用 Aspose.BarCode 的紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条形码](/barcode/zh/net/datamatrix-barcode-reading/)
 
 ---
 

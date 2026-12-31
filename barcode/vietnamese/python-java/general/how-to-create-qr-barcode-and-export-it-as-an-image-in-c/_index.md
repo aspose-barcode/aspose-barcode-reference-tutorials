@@ -202,6 +202,6 @@ Bằng cách nắm vững **create QR barcode**, **generate QR code image**, **h
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã QR trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Cách tạo mã QR bằng Java sử dụng thư viện Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Cách tạo hình ảnh mã PDF417 trong C# – hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Cách tạo hình ảnh mã QR trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/vi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Cách tạo mã QR bằng Java sử dụng thư viện Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)
+- [Cách tạo hình ảnh mã PDF417 trong C# – hướng dẫn đầy đủ](/barcode/vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

@@ -231,6 +231,6 @@ Thử nghiệm với các tham số khác nhau, khám phá các trường siêu 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Tạo mã vạch từ văn bản bằng Aspose.BarCode – Hướng dẫn C#](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
-- [Cách sử dụng Aspose.BarCode để tạo văn bản mã DataMatrix trong .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn chi tiết từng bước](/barcode/vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Tạo mã vạch từ văn bản bằng Aspose.BarCode – Hướng dẫn C#](/barcode/vi/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
+- [Cách sử dụng Aspose.BarCode để tạo văn bản mã DataMatrix trong .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)

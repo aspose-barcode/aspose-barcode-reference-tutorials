@@ -229,6 +229,6 @@ Experimente, ajuste os parâmetros e deixe o código de barras trabalhar para o 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Gerar Códigos de Barras PDF417 – Codificação Compacta PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Como gerar código de barras DataMatrix com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Como Gerar Código de Barras - Tipos de Código de Barras Unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
+- [Como Gerar Códigos de Barras PDF417 – Codificação Compacta PDF417](/barcode/pt/net/compact-pdf417-encoding/)
+- [Como gerar código de barras DataMatrix com Aspose.BarCode para .NET](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Como Gerar Código de Barras - Tipos de Código de Barras Unidimensionais](/barcode/pt/net/one-dimensional-barcode-types/)

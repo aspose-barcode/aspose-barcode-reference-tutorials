@@ -232,6 +232,6 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีตั้งค่าคอลัมน์สำหรับบาร์โค้ด Databar Expanded Stacked – คู่มือ C# ฉบับสมบูรณ์](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [คู่มือบาร์โค้ด Databar Expanded Stacked – วิธีสร้างและกำหนดขนาดใน C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [ตัวอย่าง Barcode Generator ใน C# – ตั้งค่าคอลัมน์, แถว & ส่งออกภาพ](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [วิธีตั้งค่าคอลัมน์สำหรับบาร์โค้ด Databar Expanded Stacked – คู่มือ C# ฉบับสมบูรณ์](/barcode/th/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [คู่มือบาร์โค้ด Databar Expanded Stacked – วิธีสร้างและกำหนดขนาดใน C#](/barcode/th/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [ตัวอย่าง Barcode Generator ใน C# – ตั้งค่าคอลัมน์, แถว & ส่งออกภาพ](/barcode/th/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -244,6 +244,6 @@ If you run into any snags, feel free to drop a comment—happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Maak barcode‑afbeelding c# – Configureer Codablock F Rijen & Kolommen](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Maak DotCode barcode‑afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Hoe een Barcode‑Quiet‑Zone te Maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Maak barcode‑afbeelding c# – Configureer Codablock F Rijen & Kolommen](/barcode/nl/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Maak DotCode barcode‑afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Hoe een Barcode‑Quiet‑Zone te Maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

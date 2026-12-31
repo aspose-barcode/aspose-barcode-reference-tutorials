@@ -220,6 +220,6 @@ Barcode generated successfully – license is active.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Aspose barcode licensing tutorial – ρύθμιση και επαλήθευση της άδειας σας σε Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Πώς να ορίσετε την άδεια Aspose σε Python – φόρτωση άδειας με παράδειγμα io](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [Πώς να δημιουργήσετε εικόνες barcode σε Python χρησιμοποιώντας Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Aspose barcode licensing tutorial – ρύθμιση και επαλήθευση της άδειας σας σε Python](/barcode/el/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Πώς να ορίσετε την άδεια Aspose σε Python – φόρτωση άδειας με παράδειγμα io](/barcode/el/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [Πώς να δημιουργήσετε εικόνες barcode σε Python χρησιμοποιώντας Aspose.BarCode](/barcode/el/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

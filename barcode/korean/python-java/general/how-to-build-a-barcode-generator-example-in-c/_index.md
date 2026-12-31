@@ -259,6 +259,6 @@ namespace BarcodeDemo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구하는 데 도움이 됩니다.
 
-- [바코드 생성기 예제 – C#에서 DataBar 이미지 만들기](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 생성 및 조정 방법](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [바코드 생성기 예제 – C#에서 DataBar 이미지 만들기](/barcode/ko/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 생성 및 조정 방법](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

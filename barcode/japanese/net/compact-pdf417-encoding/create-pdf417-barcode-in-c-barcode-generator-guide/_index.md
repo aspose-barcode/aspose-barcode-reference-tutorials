@@ -246,6 +246,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能をマスターしたり、独自プロジェクトで代替実装を試したりする際に役立ちます。
 
-- [バーコード作成 – コンパクト PDF417 を Aspose.BarCode で実装](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [dotcode の拡張 codetext を Aspose.BarCode for .NET で作成](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [C# でバーコード画像を作成 – Codablock F の行と列を設定](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [バーコード作成 – コンパクト PDF417 を Aspose.BarCode で実装](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [dotcode の拡張 codetext を Aspose.BarCode for .NET で作成](/barcode/ja/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [C# でバーコード画像を作成 – Codablock F の行と列を設定](/barcode/ja/net/codablock-f-encoding/codablock-f-row-column-configuration/)

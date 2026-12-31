@@ -236,6 +236,6 @@ namespace BarcodeSpecialCharsDemo
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Java에서 중국어 문자와 함께 PDF417 바코드 인식](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Java에서 터키어 문자와 함께 PDF417 바코드 인식](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Java에서 중국어 문자와 함께 PDF417 바코드 인식](/barcode/ko/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Java에서 터키어 문자와 함께 PDF417 바코드 인식](/barcode/ko/java/multilingual-support/recognizing-pdf417-turkish-characters/)

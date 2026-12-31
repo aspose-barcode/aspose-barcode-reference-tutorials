@@ -192,6 +192,6 @@ Experimenteer met verschillende X‑dimension‑waarden en afbeeldingsformaten o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een postale barcode te maken in Python met Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Hoe een barcode te maken vanuit een tekenreeks in Python met Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [Hoe een barcode‑afbeelding te maken in Python met Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Hoe een postale barcode te maken in Python met Aspose.BarCode](/barcode/nl/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Hoe een barcode te maken vanuit een tekenreeks in Python met Aspose](/barcode/nl/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Hoe een barcode‑afbeelding te maken in Python met Aspose.BarCode](/barcode/nl/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

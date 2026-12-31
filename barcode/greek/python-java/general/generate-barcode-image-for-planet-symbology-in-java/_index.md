@@ -192,6 +192,6 @@ public class PlanetBarcodeDemo {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [How to create planet barcode with filled and empty bars](/barcode/el/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [create planet barcode image – Step‑by‑Step Guide](/barcode/el/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/el/java/barcode-basics/creating-image-exact-barcode/)

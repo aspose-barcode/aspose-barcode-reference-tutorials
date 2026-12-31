@@ -197,6 +197,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Python에서 Aspose.BarCode를 사용해 바코드 이미지 생성하기](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [Python에서 바코드 생성기 예제로 PNG 저장하기](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Python에서 Aspose.Barcode로 QR 코드 이미지 생성하기 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Python에서 Aspose.BarCode를 사용해 바코드 이미지 생성하기](/barcode/ko/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Python에서 바코드 생성기 예제로 PNG 저장하기](/barcode/ko/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Python에서 Aspose.Barcode로 QR 코드 이미지 생성하기 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
