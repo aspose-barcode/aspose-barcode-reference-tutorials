@@ -199,6 +199,6 @@ A: 使用 `generator.Parameters.Image.BackgroundColor = Color.White;`（或任�
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 產生與調整一維 Databar 條碼高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [如何產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
-- [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 產生與調整一維 Databar 條碼高度](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何產生條碼 - 一維條碼類型](/barcode/zh-hant/net/one-dimensional-barcode-types/)
+- [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

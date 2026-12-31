@@ -130,6 +130,6 @@ Postskannrar anger ofta en minsta modulbredd (t.ex. 0.013 tum). Om din skrivar
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar planet‑streckkod PNG med C# – steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Generera poststreckkod i C# – komplett guide med Planet‑streckkod](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Hur man genererar poststreckkod i C# med Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Hur man skapar planet‑streckkod PNG med C# – steg‑för‑steg‑guide](/barcode/sv/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Generera poststreckkod i C# – komplett guide med Planet‑streckkod](/barcode/sv/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Hur man genererar poststreckkod i C# med Aspose.BarCode](/barcode/sv/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

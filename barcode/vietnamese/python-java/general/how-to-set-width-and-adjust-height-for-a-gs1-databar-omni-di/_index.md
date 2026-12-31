@@ -235,6 +235,6 @@ Chúc lập trình vui vẻ, và hy vọng các mã vạch của bạn luôn đ�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thay đổi chiều cao mã vạch trong C# – Hướng dẫn đầy đủ](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Ví dụ trình tạo mã vạch trong C# – đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Cách sử dụng trình tạo mã vạch C# để tạo mã vạch DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Cách thay đổi chiều cao mã vạch trong C# – Hướng dẫn đầy đủ](/barcode/vi/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Ví dụ trình tạo mã vạch trong C# – đặt chiều rộng và chiều cao](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Cách sử dụng trình tạo mã vạch C# để tạo mã vạch DataBar Omni‑directional](/barcode/vi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

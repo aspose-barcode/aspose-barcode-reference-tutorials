@@ -298,9 +298,9 @@ namespace Pdf417ReaderDemo
 - **Integrate with ASP.NET Core** – アップロードされた画像を受け取り、デコードされたフィールドを JSON で返す Web エンドポイントを公開します。  
 
 ### 追加の便利なリンク
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの読み取り方法](/barcode/english/net/datamatrix-barcode-reading/)  
-- [Aspose.BarCode を使用した コンパクト PDF417 バーコードの作成方法](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
-- [DataMatrix バーコード C# の読み取り – 自動モードで DataMatrix を生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの読み取り方法](/barcode/ja/net/datamatrix-barcode-reading/)  
+- [Aspose.BarCode を使用した コンパクト PDF417 バーコードの作成方法](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
+- [DataMatrix バーコード C# の読み取り – 自動モードで DataMatrix を生成](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 
 自由に試してみてください: 画像パスを変更したり、同じフォルダーにプレーンな PDF417 を置いたり、`DecodeType` フラグを調整してライブラリの動作を確認したりできます。試せば試すほど、**バーコード画像（C#）の読み取り** シナリオに慣れるでしょう。
 

@@ -180,6 +180,6 @@ Je weet nu hoe je een **PDF417 barcode kunt maken** in C# terwijl je **compacte 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak PDF417 Barcode in C# – Complete Stapsgewijze Gids](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Hoe foutniveau in PDF417 Barcode in te stellen – Complete Gids](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [Hoe Barcode op te slaan in C# – PDF417 Barcodes genereren](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Maak PDF417 Barcode in C# – Complete Stapsgewijze Gids](/barcode/nl/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Hoe foutniveau in PDF417 Barcode in te stellen – Complete Gids](/barcode/nl/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Hoe Barcode op te slaan in C# – PDF417 Barcodes genereren](/barcode/nl/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

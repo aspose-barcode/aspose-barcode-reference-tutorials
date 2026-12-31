@@ -222,6 +222,6 @@ namespace Pdf417Decoder
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何在 C# 中使用条形码阅读器示例解码 PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [如何在 C# 中使用 Aspose.BarCode 生成 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [如何使用 Aspose.BarCode 从图像读取条形码 C#](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [如何在 C# 中使用条形码阅读器示例解码 PDF417](/barcode/zh/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [如何在 C# 中使用 Aspose.BarCode 生成 PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [如何使用 Aspose.BarCode 从图像读取条形码 C#](/barcode/zh/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

@@ -185,9 +185,9 @@ A: Igen, kódolhat UTF‑8 karakterláncokat; az Aspose automatikusan a megfelel
 
 A következő oktatóanyagok kibővítik az itt bemutatott technikákat, és megmutatják, hogyan integrálhatók más vonalkód-szimbólumok:
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑vel](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑vel](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

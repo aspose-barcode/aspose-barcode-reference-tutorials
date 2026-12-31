@@ -237,6 +237,6 @@ foreach (int h in heights)
 
 บทเรียนต่อไปนี้เกี่ยวข้องโดยตรงและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [ตัวอย่างตัวสร้างบาร์โค้ดใน C# – ตั้งค่าความกว้างและความสูง](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [วิธีปรับขนาดบาร์โค้ดใน C# ด้วย Aspose.BarCode – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [ตัวอย่างตัวสร้างบาร์โค้ดใน C# – ตั้งค่าความกว้างและความสูง](/barcode/th/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [วิธีปรับขนาดบาร์โค้ดใน C# ด้วย Aspose.BarCode – คู่มือขั้นตอนโดยละเอียด](/barcode/th/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนโดยละเอียด](/barcode/th/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

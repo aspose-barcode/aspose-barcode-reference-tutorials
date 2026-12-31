@@ -156,6 +156,6 @@ dotnet run
 
 ## 接下來您可以學習什麼？
 
-- [在 C# 中產生 PDF417 條碼 – 含緊湊版面的完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Aspose 條碼範例：在 C# 中產生 Macro PDF417](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [如何在 C# 中儲存條碼 – 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [在 C# 中產生 PDF417 條碼 – 含緊湊版面的完整指南](/barcode/zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Aspose 條碼範例：在 C# 中產生 Macro PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [如何在 C# 中儲存條碼 – 產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

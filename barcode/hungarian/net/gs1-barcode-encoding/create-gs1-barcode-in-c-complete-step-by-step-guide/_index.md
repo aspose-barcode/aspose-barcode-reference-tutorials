@@ -238,6 +238,6 @@ Most, hogy **create GS1 barcode** képeket tudsz készíteni, érdemes tovább m
 
 Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést – boldog kódolást!
 
-- [Vonalkód kép létrehozása C# – Codablock F sorok és oszlopok konfigurálása](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Vonalkód kép létrehozása C# – Codablock F sorok és oszlopok konfigurálása](/barcode/hu/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [DotCode vonalkód kép létrehozása – sorok és oszlopok (Aspose.BarCode)](/barcode/hu/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/hu/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

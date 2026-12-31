@@ -242,6 +242,6 @@ else:
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步提升。每个资源都提供完整的可运行代码示例和逐步解释，助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/english/java/barcode-rendering-techniques/)
-- [如何在 .NET 中使用 Aspose.BarCode 读取 DataMatrix 条码](/barcode/english/net/datamatrix-barcode-reading/)
-- [如何在 .NET 中使用 Aspose.BarCode 生成自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/zh/java/barcode-rendering-techniques/)
+- [如何在 .NET 中使用 Aspose.BarCode 读取 DataMatrix 条码](/barcode/zh/net/datamatrix-barcode-reading/)
+- [如何在 .NET 中使用 Aspose.BarCode 生成自定义宽高比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

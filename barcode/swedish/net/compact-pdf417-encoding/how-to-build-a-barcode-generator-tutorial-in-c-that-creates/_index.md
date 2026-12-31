@@ -225,6 +225,6 @@ Lycka till med kodningen, och dela gärna dina egna varianter av **barcode gener
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Hur man genererar PDF417‑streckkod i C# med anpassade dimensioner](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [Generera PDF417‑streckkod med kompakta inställningar i C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Hur man sparar streckkod i C# – Generera PDF417‑streckkoder](/barcode/sv/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Hur man genererar PDF417‑streckkod i C# med anpassade dimensioner](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Generera PDF417‑streckkod med kompakta inställningar i C#](/barcode/sv/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

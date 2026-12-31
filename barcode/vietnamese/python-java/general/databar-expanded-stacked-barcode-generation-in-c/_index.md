@@ -183,6 +183,6 @@ Chúc lập trình vui vẻ!
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [How to change barcode size in C# with DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: generate barcode image in C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/vi/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [How to change barcode size in C# with DataBar Stacked](/barcode/vi/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: generate barcode image in C#](/barcode/vi/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

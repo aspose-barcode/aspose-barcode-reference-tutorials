@@ -236,6 +236,6 @@ namespace BarcodeSpecialCharsDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/zh/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/zh/java/multilingual-support/recognizing-pdf417-turkish-characters/)

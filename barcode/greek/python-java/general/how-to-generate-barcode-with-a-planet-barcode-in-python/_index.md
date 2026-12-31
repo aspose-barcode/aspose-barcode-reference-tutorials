@@ -231,6 +231,6 @@ if not data.isdigit() or len(data) > 6:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε Planet barcode PNG με Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Πώς να δημιουργήσετε barcode με κείμενο χρησιμοποιώντας το φορμά Planet σε Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Πώς να δημιουργήσετε Planet barcode με γεμιστές και κενές γραμμές](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Πώς να δημιουργήσετε Planet barcode PNG με Python](/barcode/el/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Πώς να δημιουργήσετε barcode με κείμενο χρησιμοποιώντας το φορμά Planet σε Python](/barcode/el/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Πώς να δημιουργήσετε Planet barcode με γεμιστές και κενές γραμμές](/barcode/el/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

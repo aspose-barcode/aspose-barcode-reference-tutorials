@@ -209,6 +209,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود بريدي في Python باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [كيفية إنشاء باركود planet PNG باستخدام Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [كيفية إنشاء صورة باركود في Python باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [كيفية إنشاء باركود بريدي في Python باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [كيفية إنشاء باركود planet PNG باستخدام Python](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [كيفية إنشاء صورة باركود في Python باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

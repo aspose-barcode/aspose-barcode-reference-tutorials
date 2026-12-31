@@ -233,6 +233,6 @@ foreach (var val in values)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [วิธีตั้งความกว้างและสร้าง Planet barcode ใน C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [ตัวอย่าง barcode generator ใน C# – ตั้งความกว้างและความสูง](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนต่อขั้นตอน](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [วิธีตั้งความกว้างและสร้าง Planet barcode ใน C#](/barcode/th/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [ตัวอย่าง barcode generator ใน C# – ตั้งความกว้างและความสูง](/barcode/th/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนต่อขั้นตอน](/barcode/th/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

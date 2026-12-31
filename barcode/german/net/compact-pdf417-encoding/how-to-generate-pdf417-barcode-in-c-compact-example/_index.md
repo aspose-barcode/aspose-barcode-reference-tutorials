@@ -180,6 +180,6 @@ Viel Spaß beim Programmieren, und möge Ihr Barcode immer beim ersten Versuch g
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode in C# speichert – PDF417‑Barcodes generieren](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Barcode‑Größe anpassen – C#‑Leitfaden zum Generieren von PDF417‑Barcodes](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [PDF417‑Barcode in C# generieren – Vollständiger Programmierleitfaden](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [Wie man Barcode in C# speichert – PDF417‑Barcodes generieren](/barcode/de/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Barcode‑Größe anpassen – C#‑Leitfaden zum Generieren von PDF417‑Barcodes](/barcode/de/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [PDF417‑Barcode in C# generieren – Vollständiger Programmierleitfaden](/barcode/de/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

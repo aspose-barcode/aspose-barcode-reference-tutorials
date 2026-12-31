@@ -289,6 +289,6 @@ Ano. Použijte `generator.Parameters.Barcode.BarcodeImageFormat = BarCodeImageFo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Vygenerovat obrázek čárového kódu – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Jak generovat čárový kód v Javě – Kompletní konfigurační průvodce](/barcode/english/java/barcode-configuration/)
-- [Vytvořit čárový kód s Aspose – nastavit X & Y rozměry v Javě](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Vygenerovat obrázek čárového kódu – GS1 Coupon UPC-A Databar](/barcode/cs/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Jak generovat čárový kód v Javě – Kompletní konfigurační průvodce](/barcode/cs/java/barcode-configuration/)
+- [Vytvořit čárový kód s Aspose – nastavit X & Y rozměry v Javě](/barcode/cs/java/barcode-configuration/managing-x-y-dimension-barcode/)

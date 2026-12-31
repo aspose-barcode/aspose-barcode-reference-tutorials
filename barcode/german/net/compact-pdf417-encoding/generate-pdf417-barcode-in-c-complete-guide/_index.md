@@ -192,9 +192,9 @@ Viel Spaß beim Programmieren, und möge Ihr Barcode immer beim ersten Versuch g
 ## Was sollten Sie als Nächstes lernen?
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man Barcode‑Bild in Java generiert mit Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Barcode in Java generieren – Bildauflösung festlegen mit Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man Barcode‑Bild in Java generiert mit Aspose.BarCode](/barcode/de/java/barcode-rendering-techniques/)
+- [Barcode in Java generieren – Bildauflösung festlegen mit Aspose.BarCode](/barcode/de/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Häufig gestellte Fragen
 

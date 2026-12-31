@@ -144,9 +144,9 @@ generator.Parameters.Barcode.Pdf417.Truncate = true; // Enable compact mode
 既然您已经能够生成并保存 PDF417 条码，接下来可以探索相关功能，例如生成 QR 码、在 PDF 文档中嵌入条码，或自定义颜色以符合品牌。所有这些都使用相同的 `BarcodeGenerator` API，您可以轻松扩展示例。
 
 ## 相关指南
-- [如何创建条码 – 使用 Aspose.BarCode 的紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何创建条码 – 使用 Aspose.BarCode 的紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## 常见问题
 

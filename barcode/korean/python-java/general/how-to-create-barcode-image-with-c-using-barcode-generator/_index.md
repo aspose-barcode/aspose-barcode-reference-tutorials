@@ -177,6 +177,6 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to create barcode image and adjust its aspect ratio in C#](/barcode/ko/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/ko/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/ko/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

@@ -222,6 +222,6 @@ You now know **how to decode pdf417** barcodes in C# and how to **read barcode i
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to decode PDF417 in C# with a barcode reader example](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [How to read barcode from image c# using Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [How to decode PDF417 in C# with a barcode reader example](/barcode/th/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [How to generate PDF417 barcodes in C# with Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [How to read barcode from image c# using Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

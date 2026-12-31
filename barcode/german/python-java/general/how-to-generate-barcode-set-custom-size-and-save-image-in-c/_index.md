@@ -195,6 +195,6 @@ Die vier Bilddateien werden im Programm erscheinen.
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Wie man PDF417‑Barcodes mit Aspose erzeugt – Vollständiger Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Wie man Aztec‑Barcodes mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/datamatrix-barcode-configuration/)
+- [Wie man PDF417‑Barcodes mit Aspose erzeugt – Vollständiger Leitfaden](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Wie man Aztec‑Barcodes mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

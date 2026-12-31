@@ -96,6 +96,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как генерировать штрих‑коды PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Как генерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как генерировать штрих‑коды PDF417 – Compact PDF417 Encoding](/barcode/ru/net/compact-pdf417-encoding/)
+- [Как генерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

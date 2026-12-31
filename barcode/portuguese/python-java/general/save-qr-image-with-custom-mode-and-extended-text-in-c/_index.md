@@ -230,6 +230,6 @@ Sinta-se à vontade para experimentar diferentes ECIs, tamanhos de módulo e cor
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como salvar código de barras como imagem – guia completo C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Criar imagem de código de barras e salvar em formato PNG em C# com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Como gerar imagem de código QR em Python com Aspose.Barcode – Guia completo](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Como salvar código de barras como imagem – guia completo C#](/barcode/pt/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Criar imagem de código de barras e salvar em formato PNG em C# com Aspose.BarCode](/barcode/pt/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Como gerar imagem de código QR em Python com Aspose.Barcode – Guia completo](/barcode/pt/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -199,6 +199,6 @@ Cobalah, sesuaikan pengaturannya, dan Anda akan memiliki mesin barcode yang kuat
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Barcode – Compact PDF417 dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cara Membuat barcode Aztec dengan koreksi kesalahan di .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Cara Membuat Barcode – Compact PDF417 dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cara Membuat barcode Aztec dengan koreksi kesalahan di .NET](/barcode/id/net/aztec-barcode-encoding/aztec-error-level-example/)

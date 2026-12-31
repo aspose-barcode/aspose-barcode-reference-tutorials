@@ -228,6 +228,6 @@ Happy coding, and let your applications speak the language of machines with cris
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode ile DataMatrix C40 kullanarak PNG Kaydetme](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Code 39 Konfigürasyonu](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode ile DataMatrix C40 kullanarak PNG Kaydetme](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Code 39 Konfigürasyonu](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

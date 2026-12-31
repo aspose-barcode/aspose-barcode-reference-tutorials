@@ -181,6 +181,6 @@ PNG 파일을 열면 빈 바가 적용된 깔끔한 Planet 바코드가 표시�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Barcode generator C# – 바코드 이미지 생성](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [C#에서 Planet 바코드 이미지 만들기 – 우편 바코드 생성 방법](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [C# Barcode Generator 예제 – 열·행 설정 및 이미지 내보내기](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – 바코드 이미지 생성](/barcode/ko/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [C#에서 Planet 바코드 이미지 만들기 – 우편 바코드 생성 방법](/barcode/ko/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [C# Barcode Generator 예제 – 열·행 설정 및 이미지 내보내기](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

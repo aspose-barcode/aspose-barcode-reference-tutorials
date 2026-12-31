@@ -280,6 +280,6 @@ namespace BarcodeDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/th/java/barcode-basics/creating-image-exact-barcode/)
+- [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/th/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [How to create code128 barcode Java and set bar height](/barcode/th/java/barcode-configuration/setting-bars-height/)

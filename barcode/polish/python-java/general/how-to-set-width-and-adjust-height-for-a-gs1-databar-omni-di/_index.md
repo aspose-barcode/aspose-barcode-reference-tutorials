@@ -235,6 +235,6 @@ Miłego kodowania i niech Twoje kody kreskowe zawsze skanują się bez problemó
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zmienić wysokość kodu kreskowego w C# – Kompletny przewodnik](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Jak zmienić wysokość kodu kreskowego w C# – Kompletny przewodnik](/barcode/pl/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar Omni‑directional](/barcode/pl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

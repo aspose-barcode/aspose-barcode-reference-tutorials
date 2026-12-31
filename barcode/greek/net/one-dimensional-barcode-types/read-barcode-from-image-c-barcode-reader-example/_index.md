@@ -269,6 +269,6 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Προγραμματισμός Αναγνώστη DataMatrix με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-- [Αρχικοποίηση Αναγνώστη DotCode με Aspose.BarCode για .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-- [Πώς να Διαβάσετε Barcodes DataMatrix με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Προγραμματισμός Αναγνώστη DataMatrix με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
+- [Αρχικοποίηση Αναγνώστη DotCode με Aspose.BarCode για .NET](/barcode/el/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
+- [Πώς να Διαβάσετε Barcodes DataMatrix με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-reading/)

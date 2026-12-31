@@ -244,6 +244,6 @@ Bạn đã biết cách **đọc mã vạch từ hình ảnh** trong C# bằng `
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đọc mã DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Đọc mã DataMatrix C# – Tạo chế độ DataMatrix (Tự động)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Đọc mã vạch từ hình ảnh – Thành thạo việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Cách đọc mã DataMatrix với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-reading/)
+- [Đọc mã DataMatrix C# – Tạo chế độ DataMatrix (Tự động)](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Đọc mã vạch từ hình ảnh – Thành thạo việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

@@ -227,6 +227,6 @@ Meta veri alanlarını iş kurallarınıza göre değiştirmekten çekinmeyin; b
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod Oluşturma – Kompakt PDF417 Aspose.BarCode ile](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Barkod Oluşturma – Kompakt PDF417 Aspose.BarCode ile](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Barkod Nasıl Oluşturulur – Kompakt PDF417 Aspose.BarCode ile](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java barkod kütüphanesi – Aspose kullanarak PDF'ye barkod ekleme](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [java barkod kütüphanesi – Aspose kullanarak PDF'ye barkod ekleme](/barcode/tr/java/barcode-basics/adding-barcode-to-pdf-document/)

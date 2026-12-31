@@ -210,6 +210,6 @@ Barcode saved to C:\Barcodes\CompactPdf417.png
 
 以下教學與本指南示範的技巧密切相關，並提供完整的程式範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [如何產生 PDF417 條碼 – 緊湊 PDF417 編碼](/barcode/english/net/compact-pdf417-encoding/)
-- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何產生 PDF417 條碼 – 緊湊 PDF417 編碼](/barcode/zh-hant/net/compact-pdf417-encoding/)
+- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -228,6 +228,6 @@ Chúc lập trình vui vẻ, và để ứng dụng của bạn nói ngôn ngữ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch code 128 với GS1 bằng Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Cách tạo vùng yên tĩnh (Quiet Zone) cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode Tutorials](/barcode/english/net/)
+- [Cách tạo mã vạch code 128 với GS1 bằng Aspose.BarCode](/barcode/vi/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Cách tạo vùng yên tĩnh (Quiet Zone) cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/vi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode Tutorials](/barcode/vi/net/)

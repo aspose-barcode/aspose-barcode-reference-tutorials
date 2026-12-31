@@ -236,6 +236,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [display product name using Python barcode library – step‑by‑step guide](/barcode/ja/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [How to Print Version of Aspose.Barcode (Python)](/barcode/ja/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [How to generate barcode with Aspose.BarCode in Python](/barcode/ja/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

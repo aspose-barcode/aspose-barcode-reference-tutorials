@@ -229,6 +229,6 @@ namespace PostalBarcodeDemo
 
 以下教學與本篇內容緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式：
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/zh-hant/net/one-dimensional-barcode-types/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

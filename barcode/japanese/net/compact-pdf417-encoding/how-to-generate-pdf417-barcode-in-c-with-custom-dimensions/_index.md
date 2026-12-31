@@ -219,6 +219,6 @@ barcodeGenerator.Save("Pdf417Layout.png", BarCodeImageFormat.Png, 300);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは、ステップバイステップの解説と完全な動作コード例を含み、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [C# でバーコードを保存する方法 – PDF417 バーコード生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [C# で PDF417 バーコードを生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [C# でバーコードを保存する方法 – PDF417 バーコード生成](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [C# で PDF417 バーコードを生成 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

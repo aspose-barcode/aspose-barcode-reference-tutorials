@@ -234,6 +234,6 @@ Redo för nästa steg? Prova att byta bildformat till SVG, experimentera med st�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Känna igen PDF417‑streckkod med kinesiska tecken i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Känna igen PDF417‑streckkod med turkiska tecken i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Känna igen PDF417‑streckkod med kinesiska tecken i Java](/barcode/sv/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Känna igen PDF417‑streckkod med turkiska tecken i Java](/barcode/sv/java/multilingual-support/recognizing-pdf417-turkish-characters/)

@@ -244,6 +244,6 @@ namespace QrBytesExample
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [How to Encode Aztec Bytes Using Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [How to use Aspose barcode generation to customize barcode size in C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [Barcode generator tutorial: create and customize barcodes](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [How to Encode Aztec Bytes Using Barcode Generator .NET](/barcode/hi/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [How to use Aspose barcode generation to customize barcode size in C#](/barcode/hi/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [Barcode generator tutorial: create and customize barcodes](/barcode/hi/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

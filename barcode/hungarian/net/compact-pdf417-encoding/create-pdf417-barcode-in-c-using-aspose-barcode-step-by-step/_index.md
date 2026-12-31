@@ -228,6 +228,6 @@ Most már tudod, hogyan **hozz létre PDF417 vonalkódot** C#-ban az Aspose.BarC
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre pdf417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hogyan hozzunk létre PDF417 vonalkódot C#‑ban kompakt móddal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hogyan hozzunk létre pdf417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hogyan hozzunk létre PDF417 vonalkódot C#‑ban kompakt móddal](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

@@ -198,6 +198,6 @@ Buradan itibaren farklı yükseklikler, farklı modül boyutları deneyebilir ya
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
-- [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
+- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/tr/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Create omni directional databar and barcode image in Python](/barcode/tr/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
+- [.net barcode generator – change barcode height](/barcode/tr/python-java/general/net-barcode-generator-change-barcode-height/)

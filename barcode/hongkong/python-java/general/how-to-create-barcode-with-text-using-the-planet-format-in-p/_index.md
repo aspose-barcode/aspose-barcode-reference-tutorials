@@ -227,6 +227,6 @@ if __name__ == "__main__":
 
 以下教學與本篇內容緊密相關，能進一步深化您對 API 功能的掌握，並探索其他實作方式：
 
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/zh-hant/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Create barcode PNG in Python – step‑by‑step guide](/barcode/zh-hant/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [How to create planet barcode PNG with Python](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-png-with-python/)

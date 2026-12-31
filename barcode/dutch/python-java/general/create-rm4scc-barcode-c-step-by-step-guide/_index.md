@@ -208,6 +208,6 @@ Vervolgens kun je andere post‑symbologieën verkennen, zoals **POSTNET** of **
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode generator C# – maak Planet barcode en RM4SCC voorbeeld](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Maak RM4SCC barcode C# en stel barcodehoogte in](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [Maak Planet Barcode in C# – volledige stapsgewijze gids](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – maak Planet barcode en RM4SCC voorbeeld](/barcode/nl/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Maak RM4SCC barcode C# en stel barcodehoogte in](/barcode/nl/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [Maak Planet Barcode in C# – volledige stapsgewijze gids](/barcode/nl/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

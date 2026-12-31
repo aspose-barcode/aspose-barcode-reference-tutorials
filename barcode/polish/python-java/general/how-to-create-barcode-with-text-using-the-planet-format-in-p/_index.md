@@ -230,6 +230,6 @@ Od tego momentu możesz:
 
 Następujące tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować kod kreskowy w Pythonie – kompletny przewodnik krok po kroku](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Utwórz kod kreskowy PNG w Pythonie – przewodnik krok po kroku](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Jak utworzyć kod kreskowy Planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak generować kod kreskowy w Pythonie – kompletny przewodnik krok po kroku](/barcode/pl/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Utwórz kod kreskowy PNG w Pythonie – przewodnik krok po kroku](/barcode/pl/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Jak utworzyć kod kreskowy Planet PNG w Pythonie](/barcode/pl/python-java/general/how-to-create-planet-barcode-png-with-python/)

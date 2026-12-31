@@ -225,6 +225,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [如何使用 Aspose.BarCode 创建紧凑 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何在 PDF417 条形码中设置错误级别 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [在 C# 中创建 PDF417 条形码元数据 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [如何使用 Aspose.BarCode 创建紧凑 PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何在 PDF417 条形码中设置错误级别 – 完整指南](/barcode/zh/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [在 C# 中创建 PDF417 条形码元数据 – 完整分步指南](/barcode/zh/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)

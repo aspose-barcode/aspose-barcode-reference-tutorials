@@ -207,6 +207,6 @@ class PlanetBarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία κωδικού Planet σε C# – Πλήρης Οδηγός Βήμα‑βήμα](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Γεννήτρια κωδικού C# – δημιουργία κωδικού Planet και παράδειγμα RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Δημιουργία Ταχυδρομικού Κωδικού σε C# – Πλήρης Οδηγός με κωδικό Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Δημιουργία κωδικού Planet σε C# – Πλήρης Οδηγός Βήμα‑βήμα](/barcode/el/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Γεννήτρια κωδικού C# – δημιουργία κωδικού Planet και παράδειγμα RM4SCC](/barcode/el/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Δημιουργία Ταχυδρομικού Κωδικού σε C# – Πλήρης Οδηγός με κωδικό Planet](/barcode/el/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

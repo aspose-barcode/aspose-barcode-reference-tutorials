@@ -240,6 +240,6 @@ For the next step, explore other postal symbologies such as **POSTNET** or **Int
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to set width and generate a Planet barcode in C#](/barcode/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

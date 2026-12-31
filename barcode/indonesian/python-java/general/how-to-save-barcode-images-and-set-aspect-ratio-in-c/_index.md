@@ -204,6 +204,6 @@ Silakan bereksperimen dengan rasio aspek dan format gambar yang berbeda untuk me
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara menghasilkan gambar barcode di C# dengan DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [Cara membuat gambar barcode dan mengatur rasio aspeknya di C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Cara menyimpan gambar barcode di C# menggunakan API BarcodeGenerator](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [Cara menghasilkan gambar barcode di C# dengan DataBar Stacked Omni‑Directional](/barcode/id/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [Cara membuat gambar barcode dan mengatur rasio aspeknya di C#](/barcode/id/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Cara menyimpan gambar barcode di C# menggunakan API BarcodeGenerator](/barcode/id/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

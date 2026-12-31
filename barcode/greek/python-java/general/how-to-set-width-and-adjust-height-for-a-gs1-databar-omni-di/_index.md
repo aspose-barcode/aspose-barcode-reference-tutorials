@@ -237,6 +237,6 @@ namespace BarcodeDemo
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αλλάξετε το ύψος του barcode σε C# – Πλήρης οδηγός](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Παράδειγμα δημιουργού barcode σε C# – ορισμός πλάτους και ύψους](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar Omni‑directional barcode](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Πώς να αλλάξετε το ύψος του barcode σε C# – Πλήρης οδηγός](/barcode/el/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Παράδειγμα δημιουργού barcode σε C# – ορισμός πλάτους και ύψους](/barcode/el/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar Omni‑directional barcode](/barcode/el/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

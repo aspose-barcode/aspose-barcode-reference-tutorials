@@ -232,6 +232,6 @@ Khi mở các tệp PNG đã tạo, bạn sẽ thấy:
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Mã Vạch - Các Loại Mã Vạch Một Chiều](/barcode/english/net/one-dimensional-barcode-types/)
-- [Cách Tạo Mã Vạch – Cấu Hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cách Tạo Mã Vạch - Các Loại Mã Vạch Một Chiều](/barcode/vi/net/one-dimensional-barcode-types/)
+- [Cách Tạo Mã Vạch – Cấu Hình Code 39 với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode for .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

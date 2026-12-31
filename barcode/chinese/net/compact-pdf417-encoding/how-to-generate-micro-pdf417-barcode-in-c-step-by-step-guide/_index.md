@@ -204,6 +204,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [条码生成器教程：如何在 C# 中生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [如何在 C# 中保存条码 – 生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [如何生成 PDF417 条码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [条码生成器教程：如何在 C# 中生成 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [如何在 C# 中保存条码 – 生成 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [如何生成 PDF417 条码 – 完整编程指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

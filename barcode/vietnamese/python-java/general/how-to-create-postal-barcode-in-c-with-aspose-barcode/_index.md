@@ -224,6 +224,6 @@ Bằng cách thử nghiệm các biến thể này, bạn sẽ thành thạo cá
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch bưu chính trong C# bằng Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [Cách tạo mã vạch bưu chính trong C# – ví dụ planet](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh và đầu ra PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Cách tạo mã vạch bưu chính trong C# bằng Aspose](/barcode/vi/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [Cách tạo mã vạch bưu chính trong C# – ví dụ planet](/barcode/vi/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh và đầu ra PNG](/barcode/vi/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

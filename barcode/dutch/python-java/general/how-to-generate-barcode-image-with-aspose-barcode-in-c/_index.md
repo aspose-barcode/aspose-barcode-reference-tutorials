@@ -253,6 +253,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je de barcode‑hoogte genereert en aanpast voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hoe je DataMatrix‑barcodes genereert met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Hoe je een Aztec‑barcode genereert met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe je de barcode‑hoogte genereert en aanpast voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hoe je DataMatrix‑barcodes genereert met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/nl/net/datamatrix-barcode-configuration/)
+- [Hoe je een Aztec‑barcode genereert met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

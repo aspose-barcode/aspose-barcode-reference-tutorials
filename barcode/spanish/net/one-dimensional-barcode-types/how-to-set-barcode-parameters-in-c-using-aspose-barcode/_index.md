@@ -193,6 +193,6 @@ Siéntete libre de experimentar con diferentes dimensiones X, recuentos de colum
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/es/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/es/net/aztec-barcode-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

@@ -196,6 +196,6 @@ Passen Sie den Code gern für Batch‑Verarbeitung an oder integrieren Sie ihn i
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/de/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

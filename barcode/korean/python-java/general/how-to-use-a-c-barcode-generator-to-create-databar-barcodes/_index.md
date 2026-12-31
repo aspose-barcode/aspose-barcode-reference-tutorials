@@ -244,6 +244,6 @@ namespace DatabarDemo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/ko/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/ko/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

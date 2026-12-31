@@ -206,6 +206,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как создать изображение штрихкода с Aspose.Barcode на C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Как сгенерировать штрихкод с пользовательским размером и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Создать изображение почтового штрихкода в C# – пошаговое руководство](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Как создать изображение штрихкода с Aspose.Barcode на C#](/barcode/ru/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Как сгенерировать штрихкод с пользовательским размером и сохранить изображение в C#](/barcode/ru/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Создать изображение почтового штрихкода в C# – пошаговое руководство](/barcode/ru/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

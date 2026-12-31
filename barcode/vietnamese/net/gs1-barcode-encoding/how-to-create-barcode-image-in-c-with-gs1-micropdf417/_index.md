@@ -211,4 +211,4 @@ Chúc lập trình vui vẻ, và để các ứng dụng của bạn bắt đầ
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch PDF417 trong C# – hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Cách tạo hình ảnh mã vạch PDF417 trong C# – hướng dẫn đầy đủ](/barcode/vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

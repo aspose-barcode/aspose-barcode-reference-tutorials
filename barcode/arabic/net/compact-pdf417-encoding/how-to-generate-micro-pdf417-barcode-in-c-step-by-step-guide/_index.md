@@ -206,6 +206,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [دورة مولد الباركود: كيفية إنشاء باركود PDF417 في C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [كيفية حفظ الباركود في C# – إنشاء باركود PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [كيفية إنشاء باركود PDF417 – دليل برمجة شامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [دورة مولد الباركود: كيفية إنشاء باركود PDF417 في C#](/barcode/ar/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [كيفية حفظ الباركود في C# – إنشاء باركود PDF417](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [كيفية إنشاء باركود PDF417 – دليل برمجة شامل](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

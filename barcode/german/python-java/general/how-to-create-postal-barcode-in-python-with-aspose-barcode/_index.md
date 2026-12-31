@@ -190,6 +190,6 @@ Sie wissen jetzt, wie Sie **einen Post‑Barcode** in Python mit Aspose.BarCode 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man ein Barcode‑Bild in Python mit Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [Wie man einen Barcode mit Aspose.BarCode in Python erzeugt](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [Wie man einen Planet‑Barcode‑PNG mit Python erstellt](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Wie man ein Barcode‑Bild in Python mit Aspose.BarCode erstellt](/barcode/de/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Wie man einen Barcode mit Aspose.BarCode in Python erzeugt](/barcode/de/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Wie man einen Planet‑Barcode‑PNG mit Python erstellt](/barcode/de/python-java/general/how-to-create-planet-barcode-png-with-python/)

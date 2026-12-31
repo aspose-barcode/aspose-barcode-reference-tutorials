@@ -168,6 +168,6 @@ Kodlamaktan keyif alın ve barkodlarınız ağır işi üstlensin!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta PDF417 barkodu nasıl oluşturulur – tam adım adım rehber](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [C#'ta mikro PDF417 barkodu nasıl oluşturulur – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [PDF417 Barkodunda Hata Seviyesi Nasıl Ayarlanır – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [C#'ta PDF417 barkodu nasıl oluşturulur – tam adım adım rehber](/barcode/tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [C#'ta mikro PDF417 barkodu nasıl oluşturulur – adım adım rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [PDF417 Barkodunda Hata Seviyesi Nasıl Ayarlanır – Tam Kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

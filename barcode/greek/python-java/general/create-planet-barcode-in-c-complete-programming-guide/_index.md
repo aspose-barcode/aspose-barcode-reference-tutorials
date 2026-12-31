@@ -216,6 +216,6 @@ Next, you might explore:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε ζώνη ησυχίας κωδικού για Code 16K χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Πώς να δημιουργήσετε ζώνη ησυχίας κωδικού για ITF-14 χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Πώς να δημιουργήσετε κωδικό Aztec με διόρθωση σφαλμάτων σε .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Πώς να δημιουργήσετε ζώνη ησυχίας κωδικού για Code 16K χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Πώς να δημιουργήσετε ζώνη ησυχίας κωδικού για ITF-14 χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Πώς να δημιουργήσετε κωδικό Aztec με διόρθωση σφαλμάτων σε .NET](/barcode/el/net/aztec-barcode-encoding/aztec-error-level-example/)

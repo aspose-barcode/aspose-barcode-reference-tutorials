@@ -201,6 +201,6 @@ Co dalej? Spróbuj dodać kolory (`barcodeGen.Parameters.Barcode.ForeColor`), os
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Jak utworzyć strefę ciszy kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Jak wygenerować kod kreskowy – konfiguracja Code 39 przy użyciu Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak utworzyć strefę ciszy kodu kreskowego dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Jak wygenerować kod kreskowy – konfiguracja Code 39 przy użyciu Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

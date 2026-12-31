@@ -169,6 +169,6 @@ Nyní víte, **jak nastavit rozměry** pro Mailmark čárové kódy v C# a expor
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak nastavit okraj pro přizpůsobení ITF-14 čárového kódu](/barcode/english/net/itf-14-barcode-customization/)
-- [Jak konfigurovat Patch Code čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/patch-code-configuration/)
-- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Jak nastavit okraj pro přizpůsobení ITF-14 čárového kódu](/barcode/cs/net/itf-14-barcode-customization/)
+- [Jak konfigurovat Patch Code čárové kódy s Aspose.BarCode pro .NET](/barcode/cs/net/patch-code-configuration/)
+- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem](/barcode/cs/net/datamatrix-barcode-configuration/)

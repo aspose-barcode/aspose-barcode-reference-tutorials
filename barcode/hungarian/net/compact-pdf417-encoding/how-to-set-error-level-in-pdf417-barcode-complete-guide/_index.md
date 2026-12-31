@@ -174,6 +174,6 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg a saját beolvasott ere
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET‑ben](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑vel](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET‑ben](/barcode/hu/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET‑vel](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

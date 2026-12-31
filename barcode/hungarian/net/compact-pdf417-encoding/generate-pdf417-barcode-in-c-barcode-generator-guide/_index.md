@@ -96,6 +96,6 @@ A bináris mód lehetővé teszi bármely bájtsorozat tárolását – hasznos 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET segítségével](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET segítségével](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

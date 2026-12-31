@@ -308,9 +308,9 @@ namespace Pdf417ReaderDemo
 * **ASP.NET Core ile bütünleştirin** – yüklenen bir görüntüyü kabul eden ve çözülen alanları JSON olarak dönen bir web uç noktası oluşturun.  
 
 ### Ek faydalı bağlantılar
-- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/english/net/datamatrix-barcode-reading/)  
-- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
-- [DataMatrix barkodunu C# ile okuma – DataMatrix Modu (Otomatik) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/tr/net/datamatrix-barcode-reading/)  
+- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
+- [DataMatrix barkodunu C# ile okuma – DataMatrix Modu (Otomatik) Oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 
 Denemekten çekinmeyin: görüntü yolunu değiştirin, aynı klasöre düz bir PDF417 ekleyin veya `DecodeType` bayraklarını ayarlayarak kütüphanenin nasıl davrandığını görün. Ne kadar çok denerseniz, **barkod görüntüsünü C# ile okuma** senaryolarında o kadar rahat hâle gelirsiniz.
 

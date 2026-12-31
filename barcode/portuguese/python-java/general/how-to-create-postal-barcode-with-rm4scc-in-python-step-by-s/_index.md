@@ -191,6 +191,6 @@ Sinta‑se à vontade para experimentar diferentes dimensões, cores ou formatos
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar código de barras postal em Python com Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Criar código de barras PNG em Python – Guia completo](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [Como criar código de barras planetário PNG com Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Como criar código de barras postal em Python com Aspose.BarCode](/barcode/pt/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Criar código de barras PNG em Python – Guia completo](/barcode/pt/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [Como criar código de barras planetário PNG com Python](/barcode/pt/python-java/general/how-to-create-planet-barcode-png-with-python/)

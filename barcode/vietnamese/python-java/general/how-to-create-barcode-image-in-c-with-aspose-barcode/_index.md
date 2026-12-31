@@ -218,6 +218,6 @@ Chúc bạn lập trình vui vẻ, và hãy thoải mái thử nghiệm các lo�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với các giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/vi/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [How to generate barcode set custom size and save image in C#](/barcode/vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/vi/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

@@ -217,6 +217,6 @@ Release date: 2024-03-15
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
 
-- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
-- [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/th/java/barcode-configuration/)
+- [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/th/java/text-and-styling/adding-caption-barcode/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/th/java/barcode-rendering-techniques/)

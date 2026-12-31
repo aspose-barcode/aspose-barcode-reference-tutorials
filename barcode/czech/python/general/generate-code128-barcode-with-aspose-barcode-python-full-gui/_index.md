@@ -310,6 +310,6 @@ A: Nespolehlivě. Bez ECI předpokládá čárový kód výchozí kódování IS
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/cs/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

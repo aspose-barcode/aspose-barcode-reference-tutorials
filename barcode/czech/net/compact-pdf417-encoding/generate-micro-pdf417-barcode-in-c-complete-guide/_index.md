@@ -249,6 +249,6 @@ Dále můžete prozkoumat **generování čárových kódů v C#** pro další s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Generovat DataMatrix čárový kód – Pro průvodce s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Vytvořit obrázek DotCode čárového kódu – řádky a sloupce (Aspose.BarCode)](/barcode/cs/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Generovat DataMatrix čárový kód – Pro průvodce s Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/)

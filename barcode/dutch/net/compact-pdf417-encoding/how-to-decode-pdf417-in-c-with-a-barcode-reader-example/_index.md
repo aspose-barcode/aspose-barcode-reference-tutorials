@@ -221,6 +221,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **QR‑codes lezen**
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417 te lezen in C# – Volledig barcode‑lezer voorbeeld](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Hoe PDF417‑barcode‑afbeelding te genereren in C# met Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Barcode lezen uit afbeelding – C# barcode‑lezer voorbeeld](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
+- [Hoe PDF417 te lezen in C# – Volledig barcode‑lezer voorbeeld](/barcode/nl/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Hoe PDF417‑barcode‑afbeelding te genereren in C# met Aspose](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Barcode lezen uit afbeelding – C# barcode‑lezer voorbeeld](/barcode/nl/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)

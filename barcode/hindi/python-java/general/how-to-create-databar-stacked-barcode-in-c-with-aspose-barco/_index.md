@@ -236,6 +236,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [बारकोड जेनरेटर C# – DataBar Expanded Stacked इमेज बनाएं](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [डेटाबार एक्सपैंडेड स्टैक्ड बारकोड गाइड – C# में इसे कैसे जेनरेट और साइज करें](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [.NET API का उपयोग करके Aspose.BarCode Databar बारकोड जेनरेट करें – पंक्ति और कॉलम कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [बारकोड जेनरेटर C# – DataBar Expanded Stacked इमेज बनाएं](/barcode/hi/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [डेटाबार एक्सपैंडेड स्टैक्ड बारकोड गाइड – C# में इसे कैसे जेनरेट और साइज करें](/barcode/hi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [.NET API का उपयोग करके Aspose.BarCode Databar बारकोड जेनरेट करें – पंक्ति और कॉलम कॉन्फ़िगरेशन](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

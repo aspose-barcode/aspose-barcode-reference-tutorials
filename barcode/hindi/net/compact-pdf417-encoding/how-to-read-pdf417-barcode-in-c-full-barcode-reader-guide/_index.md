@@ -236,6 +236,6 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड रीडर गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
-- [C# में PDF417 को डिकोड कैसे करें – बारकोड रीडर उदाहरण के साथ](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [C# में Macro PDF417 विकल्पों के साथ PDF417 बारकोड इमेज कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड रीडर गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
+- [C# में PDF417 को डिकोड कैसे करें – बारकोड रीडर उदाहरण के साथ](/barcode/hi/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [C# में Macro PDF417 विकल्पों के साथ PDF417 बारकोड इमेज कैसे बनाएं](/barcode/hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

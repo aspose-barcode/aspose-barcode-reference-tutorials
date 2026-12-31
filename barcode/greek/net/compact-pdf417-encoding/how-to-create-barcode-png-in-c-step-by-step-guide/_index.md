@@ -267,6 +267,6 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε PDF417 barcode και να το αποθηκεύσετε ως PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Πώς να δημιουργήσετε PDF417 barcode και να ορίσετε το μέγεθός του σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [Πώς να δημιουργήσετε PDF417 barcode σε C# με συμπαγή λειτουργία](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Πώς να δημιουργήσετε PDF417 barcode και να το αποθηκεύσετε ως PNG σε C#](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Πώς να δημιουργήσετε PDF417 barcode και να ορίσετε το μέγεθός του σε C#](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [Πώς να δημιουργήσετε PDF417 barcode σε C# με συμπαγή λειτουργία](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

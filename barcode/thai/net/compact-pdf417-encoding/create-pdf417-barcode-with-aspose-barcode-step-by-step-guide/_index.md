@@ -209,6 +209,6 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส Compact PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [วิธีอ่านบาร์โค้ดจาก PDF ใน Java ด้วย Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส Compact PDF417](/barcode/th/net/compact-pdf417-encoding/)
+- [วิธีอ่านบาร์โค้ดจาก PDF ใน Java ด้วย Aspose.BarCode](/barcode/th/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

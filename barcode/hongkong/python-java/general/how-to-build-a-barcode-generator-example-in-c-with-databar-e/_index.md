@@ -210,6 +210,6 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [C# 條碼產生器範例 – 設定欄、列與匯出影像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [使用 .NET API 產生 Aspose.BarCode Databar 條碼 – 列與欄配置](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# 條碼產生器範例 – 設定欄、列與匯出影像](/barcode/zh-hant/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [使用 .NET API 產生 Aspose.BarCode Databar 條碼 – 列與欄配置](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [C# 條碼產生器範例 – 設定寬度與高度](/barcode/zh-hant/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

@@ -298,6 +298,6 @@ Lycka till med kodandet, och må dina streckkodprojekt vara felfria!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/sv/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/sv/java/text-and-styling/setting-code-text/)
+- [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

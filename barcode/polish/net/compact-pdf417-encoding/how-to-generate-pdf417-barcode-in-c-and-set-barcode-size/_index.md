@@ -182,6 +182,6 @@ Teraz wiesz, jak **wygenerować kod kreskowy PDF417** w C#, precyzyjnie **ustawi
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wygenerować kod kreskowy PDF417 – Kompaktowe kodowanie PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak wygenerować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – Przewodnik krok po kroku](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Jak wygenerować kod kreskowy PDF417 – Kompaktowe kodowanie PDF417](/barcode/pl/net/compact-pdf417-encoding/)
+- [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak wygenerować kody DataMatrix przy użyciu Aspose.BarCode dla .NET – Przewodnik krok po kroku](/barcode/pl/net/datamatrix-barcode-configuration/)

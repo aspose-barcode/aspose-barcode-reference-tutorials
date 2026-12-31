@@ -280,6 +280,6 @@ Ada pertanyaan atau ingin berbagi modifikasi Anda? Tinggalkan komentar di bawah�
 
 Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cara Membuat Barcode Aspose Java - Menyesuaikan Kualitas Gambar](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cara Membuat Barcode Aspose Java - Menyesuaikan Kualitas Gambar](/barcode/id/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)

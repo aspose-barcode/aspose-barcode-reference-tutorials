@@ -216,6 +216,6 @@ If the height does not reflect the value you set, check:
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Aspose.BarCode for .NET을 사용하여 ITF-14 바코드 Quiet Zone 생성 방법](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/ko/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Aspose.BarCode for .NET을 사용하여 ITF-14 바코드 Quiet Zone 생성 방법](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

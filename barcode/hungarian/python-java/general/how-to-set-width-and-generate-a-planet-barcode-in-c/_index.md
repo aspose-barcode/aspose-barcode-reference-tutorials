@@ -177,6 +177,6 @@ Ezután fedezd fel a kapcsolódó témákat, például **hogyan adjunk QR kódot
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Hogyan hozzunk létre Code128 vonalkódot üres vonalakkal Java‑ban](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode használatával](/barcode/english/java/barcode-rendering-techniques/)
+- [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/hu/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Hogyan hozzunk létre Code128 vonalkódot üres vonalakkal Java‑ban](/barcode/hu/java/image-manipulation/generating-barcode-empty-bars/)
+- [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode használatával](/barcode/hu/java/barcode-rendering-techniques/)

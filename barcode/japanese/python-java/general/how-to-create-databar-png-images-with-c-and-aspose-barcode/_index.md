@@ -141,6 +141,6 @@ X‑dimension は最小バー要素のサイズを制御します。ピクセル
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

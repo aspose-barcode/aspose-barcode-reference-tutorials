@@ -214,6 +214,6 @@ Bu **C# barkod okuyucu örneği**ni izleyerek artık **görüntüden barkod çö
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile PDF417 Nasıl Okunur – Tam Barkod Okuyucu Örneği](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Metin ile barkod oluşturma – Tam PDF417 Macro Rehberi](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Aspose ile PDF417 Barkodu Nasıl Oluşturulur – Tam Adım‑Adım Rehber](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [C# ile PDF417 Nasıl Okunur – Tam Barkod Okuyucu Örneği](/barcode/tr/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Metin ile barkod oluşturma – Tam PDF417 Macro Rehberi](/barcode/tr/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Aspose ile PDF417 Barkodu Nasıl Oluşturulur – Tam Adım‑Adım Rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

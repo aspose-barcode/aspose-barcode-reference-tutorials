@@ -240,6 +240,6 @@ Deneyin, çubuk genişliğini ayarlayın, renklerle oynayın; .NET ortamınızda
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/tr/java/barcode-configuration/generating-australia-post-barcode/)
+- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

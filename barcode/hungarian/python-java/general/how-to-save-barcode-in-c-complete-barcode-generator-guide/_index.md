@@ -249,6 +249,6 @@ Ugyanez a minta működik más `EncodeTypes` esetén, például `Code128`, `QR` 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan mentse el a PNG-t DataMatrix C40 használatával az Aspose.BarCode segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hogyan generáljon DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hogyan generáljon vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan mentse el a PNG-t DataMatrix C40 használatával az Aspose.BarCode segítségével](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hogyan generáljon DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan generáljon vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

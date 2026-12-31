@@ -221,6 +221,6 @@ except Exception as e:
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Python 中從條碼產生器範例儲存 PNG](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [如何使用 Python 建立 Planet 條碼 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [如何在 Python 中使用 Planet 格式建立帶文字的條碼](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [如何在 Python 中從條碼產生器範例儲存 PNG](/barcode/zh-hant/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [如何使用 Python 建立 Planet 條碼 PNG](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [如何在 Python 中使用 Planet 格式建立帶文字的條碼](/barcode/zh-hant/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)

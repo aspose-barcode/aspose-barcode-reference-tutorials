@@ -211,9 +211,9 @@ A: Verifiera X‑dimensionen och kolumninställningarna, säkerställ tillräckl
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hur man ställer in ram för ITF-14 streckkodsanpassning](/barcode/english/net/itf-14-barcode-customization/)
-- [Hur man genererar Aztec-streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hur man ställer in ram för ITF-14 streckkodsanpassning](/barcode/sv/net/itf-14-barcode-customization/)
+- [Hur man genererar Aztec-streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

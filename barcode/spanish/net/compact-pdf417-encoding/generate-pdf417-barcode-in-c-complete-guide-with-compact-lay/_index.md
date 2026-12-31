@@ -237,6 +237,6 @@ Próximos pasos que podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/es/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/es/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -223,6 +223,6 @@ Neváhejte experimentovat s tloušťkou pruhů, barvami a rozlišením obrázku,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit Planet Barcode obrázek v C# – Jak generovat poštovní čárový kód](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Vytvořit Planet Barcode v C# – Kompletní krok‑za‑krokem průvodce](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Generovat PNG čárový kód s Aspose.BarCode pro .NET: Jednorozměrné vyplněné pruhy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Vytvořit Planet Barcode obrázek v C# – Jak generovat poštovní čárový kód](/barcode/cs/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Vytvořit Planet Barcode v C# – Kompletní krok‑za‑krokem průvodce](/barcode/cs/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Generovat PNG čárový kód s Aspose.BarCode pro .NET: Jednorozměrné vyplněné pruhy](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

@@ -242,6 +242,6 @@ Następnie możesz zgłębić:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [samouczek czytnika kodów kreskowych C# – odczyt kodów Macro PDF417 krok po kroku przy użyciu GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Jak używać generatora kodów kreskowych C# dla Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [Odczyt kodu kreskowego z obrazu C# – kompletny przewodnik z Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [samouczek czytnika kodów kreskowych C# – odczyt kodów Macro PDF417 krok po kroku przy użyciu GroupDocs.Barcode](/barcode/pl/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Jak używać generatora kodów kreskowych C# dla Macro PDF417](/barcode/pl/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [Odczyt kodu kreskowego z obrazu C# – kompletny przewodnik z Macro PDF417](/barcode/pl/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

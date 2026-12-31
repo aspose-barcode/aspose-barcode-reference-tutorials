@@ -297,6 +297,6 @@ namespace DatabarExpandedStackedDemo
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare le colonne per un codice a barre Databar Expanded Stacked – guida completa C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Come creare un esempio di generatore di codice a barre in C# con DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
-- [Guida al codice a barre databar expanded stacked – come generarlo e dimensionarlo in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Come impostare le colonne per un codice a barre Databar Expanded Stacked – guida completa C#](/barcode/it/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Come creare un esempio di generatore di codice a barre in C# con DataBar Expanded Stacked](/barcode/it/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
+- [Guida al codice a barre databar expanded stacked – come generarlo e dimensionarlo in C#](/barcode/it/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)

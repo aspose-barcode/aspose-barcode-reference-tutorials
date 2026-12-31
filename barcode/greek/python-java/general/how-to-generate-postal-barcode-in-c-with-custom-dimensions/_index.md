@@ -229,6 +229,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

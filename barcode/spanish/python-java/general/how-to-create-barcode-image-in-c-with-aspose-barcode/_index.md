@@ -219,6 +219,6 @@ A continuación, podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer columnas y filas de código de barras con C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Cómo generar un código de barras con tamaño personalizado y guardar la imagen en C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Cómo crear una imagen de código de barras con Aspose.Barcode en C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Cómo establecer columnas y filas de código de barras con C# BarcodeGenerator](/barcode/es/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Cómo generar un código de barras con tamaño personalizado y guardar la imagen en C#](/barcode/es/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cómo crear una imagen de código de barras con Aspose.Barcode en C#](/barcode/es/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

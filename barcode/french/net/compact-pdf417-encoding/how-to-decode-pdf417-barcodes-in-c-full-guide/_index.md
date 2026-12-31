@@ -197,6 +197,6 @@ Bon codage, et profitez de transformer des codes-barres bruts en données exploi
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment lire le PDF417 en C# – Exemple complet de code-barres](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Comment générer un code-barres PDF417 avec Aspose – Guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Comment définir le niveau d’erreur dans le code-barres PDF417 – Guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Comment lire le PDF417 en C# – Exemple complet de code-barres](/barcode/fr/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Comment générer un code-barres PDF417 avec Aspose – Guide complet](/barcode/fr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Comment définir le niveau d’erreur dans le code-barres PDF417 – Guide complet](/barcode/fr/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

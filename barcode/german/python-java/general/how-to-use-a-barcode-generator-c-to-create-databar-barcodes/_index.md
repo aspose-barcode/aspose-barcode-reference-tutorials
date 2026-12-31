@@ -190,6 +190,6 @@ Experimentieren Sie gern mit verschiedenen Datenzeichenketten, Abmessungen und B
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Generate barcode C# – Create DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
-- [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generate barcode C# – Create DataBar barcode](/barcode/de/python-java/general/generate-barcode-c-create-databar-barcode/)
+- [Barcode Generator Example – Build DataBar Image in C#](/barcode/de/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/de/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

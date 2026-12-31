@@ -200,6 +200,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.Planet, dat
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [创建 Planet 条形码图像 – 步骤指南](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [条形码生成器 C# – 创建 Planet 条形码和 RM4SCC 示例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [使用条形码生成器示例创建 C# 条形码图像](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [创建 Planet 条形码图像 – 步骤指南](/barcode/zh/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [条形码生成器 C# – 创建 Planet 条形码和 RM4SCC 示例](/barcode/zh/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [使用条形码生成器示例创建 C# 条形码图像](/barcode/zh/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

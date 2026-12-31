@@ -178,6 +178,6 @@ Dari sini Anda dapat menjelajahi fitur tambahan seperti kustomisasi warna, menye
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat barcode PNG di C# – panduan lengkap untuk GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Cara membuat barcode macro PDF417 di C# menggunakan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Buat barcode PDF417 di C# menggunakan Aspose.BarCode – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [Buat barcode PNG di C# – panduan lengkap untuk GS1 Micro PDF417](/barcode/id/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Cara membuat barcode macro PDF417 di C# menggunakan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Buat barcode PDF417 di C# menggunakan Aspose.BarCode – panduan langkah demi langkah](/barcode/id/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)

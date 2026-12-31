@@ -191,6 +191,6 @@ Nyní víte **jak generovat čárový kód** obrázky v C# a **jak exportovat č
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Vytvořte GS1 čárové kódy v C# – Jak rychle generovat čárový kód v C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [jak generovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – krok za krokem průvodce](/barcode/cs/net/datamatrix-barcode-configuration/)
+- [Vytvořte GS1 čárové kódy v C# – Jak rychle generovat čárový kód v C#](/barcode/cs/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [jak generovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/cs/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

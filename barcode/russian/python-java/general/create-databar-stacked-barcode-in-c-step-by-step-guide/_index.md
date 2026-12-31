@@ -179,5 +179,5 @@ X‑размер определяет ширину самого маленько
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Регулировка высоты одноразмерного Databar штрихкода](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Генерация изображения штрихкода – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Регулировка высоты одноразмерного Databar штрихкода](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Генерация изображения штрихкода – GS1 Coupon UPC-A Databar](/barcode/ru/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

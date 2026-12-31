@@ -203,6 +203,6 @@ Powodzenia w kodowaniu i niech Twoje kody kreskowe zawsze skanują się za pierw
 
 Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować i regulować wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Jak generować kody kreskowe – jednowymiarowe typy kodów](/barcode/english/net/one-dimensional-barcode-types/)
-- [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak generować i regulować wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode for .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Jak generować kody kreskowe – jednowymiarowe typy kodów](/barcode/pl/net/one-dimensional-barcode-types/)
+- [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode for .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

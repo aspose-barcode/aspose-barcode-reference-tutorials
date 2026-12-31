@@ -209,6 +209,6 @@ Next, explore generating QR codes, adding the barcode to PDF invoices, or automa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Java에서 바코드 이미지 생성 및 렌더링 방법](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [바코드 이미지 생성 – GS1 쿠폰 UPC-A Databar](/barcode/ko/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Java에서 바코드 이미지 생성 및 렌더링 방법](/barcode/ko/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

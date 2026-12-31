@@ -265,6 +265,6 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 
 تغطي الدروس التالية مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
-- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/ar/net/datamatrix-barcode-configuration/)
+- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

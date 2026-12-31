@@ -170,6 +170,6 @@ class Program
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Barcode Tinggi Kustom – Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Buat Barcode PNG – Rasio Aspek DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Buat Barcode Tinggi Kustom – Barcode Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Buat Barcode PNG – Rasio Aspek DataMatrix – Aspose.BarCode](/barcode/id/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/id/net/gs1-barcode-encoding/gs1-datamatrix-example/)

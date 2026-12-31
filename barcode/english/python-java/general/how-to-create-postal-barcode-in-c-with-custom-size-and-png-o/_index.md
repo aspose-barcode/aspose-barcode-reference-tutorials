@@ -200,6 +200,6 @@ Feel free to experiment with different X‑dimension values, colors, and backgro
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to create postal barcode image in C# using Aspose.BarCode](/barcode/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [How to generate barcode set custom size and save image in C#](/barcode/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

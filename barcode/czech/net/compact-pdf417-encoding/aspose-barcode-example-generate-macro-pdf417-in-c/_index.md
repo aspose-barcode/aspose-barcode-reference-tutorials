@@ -233,9 +233,9 @@ Tento příklad **Aspose.BarCode** vám ukazuje, jak **vytvořit PDF417 čárov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak vytvořit čárový kód – Compact PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Jak vytvořit čárový kód – Compact PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/cs/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak vytvořit tichou zónu čárového kódu pro ITF-14 pomocí Aspose.BarCode pro .NET](/barcode/cs/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
 ---
 

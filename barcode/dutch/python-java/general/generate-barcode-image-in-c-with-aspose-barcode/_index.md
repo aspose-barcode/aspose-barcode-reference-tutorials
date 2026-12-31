@@ -209,6 +209,6 @@ Veel programmeerplezier, en moge je barcodes feilloos scannen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Genereer barcode‑afbeelding – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hoe een Barcode te genereren – Code 39‑configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Genereer barcode‑afbeelding – GS1 Coupon UPC‑A Databar](/barcode/nl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe een Barcode te genereren – Code 39‑configuratie met Aspose.BarCode](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

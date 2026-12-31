@@ -219,6 +219,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

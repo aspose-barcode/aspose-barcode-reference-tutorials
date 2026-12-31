@@ -269,6 +269,6 @@ Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komenta
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan PNG menggunakan DataMatrix C40 dengan Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hasilkan gambar barcode – Code 93 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Cara Menyimpan PNG menggunakan DataMatrix C40 dengan Aspose.BarCode](/barcode/id/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hasilkan gambar barcode – Code 93 dengan Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

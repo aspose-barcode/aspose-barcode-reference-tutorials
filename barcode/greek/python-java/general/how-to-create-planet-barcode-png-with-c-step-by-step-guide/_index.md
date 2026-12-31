@@ -222,6 +222,6 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας Planet Barcode σε C# – Πώς να δημιουργήσετε ταχυδρομικό Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Δημιουργία Planet Barcode σε C# – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Δημιουργία PNG Barcode με Aspose.BarCode για .NET: Μονοδιάστατες γεμιστές γραμμές](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Δημιουργία εικόνας Planet Barcode σε C# – Πώς να δημιουργήσετε ταχυδρομικό Barcode](/barcode/el/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Δημιουργία Planet Barcode σε C# – Πλήρης οδηγός βήμα‑βήμα](/barcode/el/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Δημιουργία PNG Barcode με Aspose.BarCode για .NET: Μονοδιάστατες γεμιστές γραμμές](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

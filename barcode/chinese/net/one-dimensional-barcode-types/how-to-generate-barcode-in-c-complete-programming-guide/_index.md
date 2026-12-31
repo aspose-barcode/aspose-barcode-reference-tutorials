@@ -264,6 +264,6 @@ class BatchGenerator
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/zh/net/one-dimensional-barcode-types/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

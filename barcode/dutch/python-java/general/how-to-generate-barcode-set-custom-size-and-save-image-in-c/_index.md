@@ -195,6 +195,6 @@ De vier afbeeldingsbestanden verschijnen in het programma
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode for .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Hoe PDF417‑barcode te genereren met Aspose – Complete gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe DataMatrix‑barcodes te genereren met Aspose.BarCode for .NET – Stapsgewijze gids](/barcode/nl/net/datamatrix-barcode-configuration/)
+- [Hoe PDF417‑barcode te genereren met Aspose – Complete gids](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode for .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

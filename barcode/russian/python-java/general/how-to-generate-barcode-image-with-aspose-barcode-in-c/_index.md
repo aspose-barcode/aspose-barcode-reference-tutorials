@@ -252,6 +252,6 @@ Encoding error: The code text does not follow the GS1 format.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как генерировать и регулировать высоту штрихкода One-Dimensional Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Как генерировать DataMatrix штрихкоды с помощью Aspose.BarCode для .NET — пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Как генерировать Aztec штрихкод с пользовательским соотношением сторон с помощью Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как генерировать и регулировать высоту штрихкода One-Dimensional Databar с помощью Aspose.BarCode для .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Как генерировать DataMatrix штрихкоды с помощью Aspose.BarCode для .NET — пошаговое руководство](/barcode/ru/net/datamatrix-barcode-configuration/)
+- [Как генерировать Aztec штрихкод с пользовательским соотношением сторон с помощью Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

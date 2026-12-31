@@ -237,6 +237,6 @@ namespace PostalBarcodeDemo
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [जावा में बारकोड कैसे जेनरेट करें – ऑस्ट्रेलिया पोस्ट बारकोड Aspose के साथ](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [बारकोड इमेज जेनरेट करें – कोड 93 Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [जावा में बारकोड कैसे जेनरेट करें – ऑस्ट्रेलिया पोस्ट बारकोड Aspose के साथ](/barcode/hi/java/barcode-configuration/generating-australia-post-barcode/)
+- [बारकोड इमेज जेनरेट करें – कोड 93 Aspose.BarCode के साथ](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

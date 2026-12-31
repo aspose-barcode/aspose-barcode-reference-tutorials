@@ -220,9 +220,9 @@ Aspose.BarCode μπορεί να αποκωδικοποιήσει **30+ τύπο
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να διαβάσετε DataMatrix Barcodes με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Διαβάστε DataMatrix barcode C# – Δημιουργία DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Διαβάστε Barcode από Εικόνα – Κατακτώντας την Εξαγωγή Περιοχής Barcode σε Java με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Πώς να διαβάσετε DataMatrix Barcodes με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-reading/)
+- [Διαβάστε DataMatrix barcode C# – Δημιουργία DataMatrix Mode (Auto)](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Διαβάστε Barcode από Εικόνα – Κατακτώντας την Εξαγωγή Περιοχής Barcode σε Java με Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Συχνές ερωτήσεις
 

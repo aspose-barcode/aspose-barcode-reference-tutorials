@@ -203,6 +203,6 @@ Nästa steg är att utforska generering av QR‑koder, lägga till streckkoden i
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera streckkodbild – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Skapa DotCode streckkodbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Hur man skapar streckkodbild och renderar den i Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [Generera streckkodbild – GS1 Coupon UPC-A Databar](/barcode/sv/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Skapa DotCode streckkodbild – rader & kolumner (Aspose.BarCode)](/barcode/sv/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Hur man skapar streckkodbild och renderar den i Java](/barcode/sv/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

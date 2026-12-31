@@ -175,6 +175,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – Pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Jak wygenerować obraz kodu kreskowego z Aspose.BarCode w C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [Jak wygenerować kod kreskowy o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – Pełny przewodnik](/barcode/pl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak wygenerować obraz kodu kreskowego z Aspose.BarCode w C#](/barcode/pl/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Jak wygenerować kod kreskowy o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/pl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

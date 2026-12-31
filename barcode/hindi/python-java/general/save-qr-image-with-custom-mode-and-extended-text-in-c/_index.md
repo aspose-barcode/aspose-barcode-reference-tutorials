@@ -230,6 +230,6 @@ Aspose
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [बारकोड को इमेज के रूप में सहेजें – पूर्ण C# गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [बारकोड इमेज बनाएं और C# में PNG फॉर्मेट में सहेजें Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Python में Aspose.Barcode के साथ QR कोड इमेज जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [बारकोड को इमेज के रूप में सहेजें – पूर्ण C# गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [बारकोड इमेज बनाएं और C# में PNG फॉर्मेट में सहेजें Aspose.BarCode के साथ](/barcode/hi/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Python में Aspose.Barcode के साथ QR कोड इमेज जनरेट करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

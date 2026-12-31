@@ -152,6 +152,6 @@ Redo att utforska mer? Prova att lägga till QR‑koder i samma dokument, eller 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar ITF-14‑streckkod .NET – Omfattande Aspose.BarCode‑handledningar](/barcode/english/net/)
-- [Hur man skapar tyst zon för streckkod för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hur man skapar tyst zon för streckkod .NET för Code 16K med Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hur man skapar ITF-14‑streckkod .NET – Omfattande Aspose.BarCode‑handledningar](/barcode/sv/net/)
+- [Hur man skapar tyst zon för streckkod för ITF-14 med Aspose.BarCode för .NET](/barcode/sv/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hur man skapar tyst zon för streckkod .NET för Code 16K med Aspose.BarCode](/barcode/sv/net/code-16k-encoding/code-16k-quiet-zone-settings/)

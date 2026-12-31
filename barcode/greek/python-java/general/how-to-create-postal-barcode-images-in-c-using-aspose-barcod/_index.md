@@ -243,6 +243,6 @@ class PostalBarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε planet barcode με γεμιστές και κενές ράβδους](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Πώς να δημιουργήσετε RM4SCC barcode και να δημιουργήσετε planet barcode σε C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός με Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Πώς να δημιουργήσετε planet barcode με γεμιστές και κενές ράβδους](/barcode/el/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Πώς να δημιουργήσετε RM4SCC barcode και να δημιουργήσετε planet barcode σε C#](/barcode/el/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός με Planet Barcode](/barcode/el/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

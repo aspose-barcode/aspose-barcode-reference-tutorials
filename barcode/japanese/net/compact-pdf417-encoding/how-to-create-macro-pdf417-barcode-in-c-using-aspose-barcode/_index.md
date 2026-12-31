@@ -201,6 +201,6 @@ namespace MacroPdf417Demo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [テキスト付きバーコード生成 – 完全版 PDF417 マクロガイド](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [C# で PDF417 バーコードメタデータを作成 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [バーコード作成方法 – Aspose.BarCode でコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [テキスト付きバーコード生成 – 完全版 PDF417 マクロガイド](/barcode/ja/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [C# で PDF417 バーコードメタデータを作成 – 完全ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [バーコード作成方法 – Aspose.BarCode でコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

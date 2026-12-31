@@ -221,6 +221,6 @@ Finished reading macro PDF417 barcode.
 
 以下教學與本指南的技術緊密相關，能在此基礎上延伸更多技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [從影像讀取條碼（C#） – 完整指南與 Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [如何在 C# 使用 Aspose.BarCode 建立宏 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [如何在 C# 使用 Aspose 讀取 PDF417 條碼 – 步驟說明](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)
+- [從影像讀取條碼（C#） – 完整指南與 Macro PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [如何在 C# 使用 Aspose.BarCode 建立宏 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [如何在 C# 使用 Aspose 讀取 PDF417 條碼 – 步驟說明](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-with-aspose-step-by-step-gui/)

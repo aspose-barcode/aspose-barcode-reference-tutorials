@@ -220,5 +220,5 @@ Selamat coding, dan nikmati fleksibilitas yang dibawa codetext diperluas ke solu
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menghasilkan barcode dengan ECI menggunakan Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [Cara Menghasilkan Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Cara menghasilkan barcode dengan ECI menggunakan Aspose.Barcode Python](/barcode/id/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Cara Menghasilkan Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/id/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

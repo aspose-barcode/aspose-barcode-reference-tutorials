@@ -252,9 +252,9 @@ A: 라이브러리는 전체 비트맵을 메모리에 로드하지 않고 타�
 A: 단일 라이선스 파일을 여러 서버에서 사용할 수 있으며, 동시에 실행되는 인스턴스 수가 구매한 시트 수를 초과하지 않는 한 추가 라이선스는 필요하지 않습니다.
 
 ## 관련 기사
-- [PDF417 바코드 생성 방법 – Compact PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
-- [바코드 만들기 – Aspose.BarCode와 함께하는 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET으로 DataMatrix 바코드 읽기](/barcode/english/net/datamatrix-barcode-reading/)
+- [PDF417 바코드 생성 방법 – Compact PDF417 인코딩](/barcode/ko/net/compact-pdf417-encoding/)
+- [바코드 만들기 – Aspose.BarCode와 함께하는 Compact PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET으로 DataMatrix 바코드 읽기](/barcode/ko/net/datamatrix-barcode-reading/)
 
 ---
 

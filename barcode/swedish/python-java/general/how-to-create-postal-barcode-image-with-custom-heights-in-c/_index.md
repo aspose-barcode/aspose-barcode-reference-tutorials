@@ -208,6 +208,6 @@ Lycka till med kodningen, och må dina utskick skannas felfritt!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Create postal barcode image in C# – step‑by‑step guide](/barcode/sv/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/sv/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [How to generate postal barcode in C# with custom dimensions](/barcode/sv/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

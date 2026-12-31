@@ -204,6 +204,6 @@ barcode generator C# でバーコード画像を生成できるようになっ�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [バーコード画像の生成 – GS1 クーポン UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [バーコード画像の生成 – GS1 クーポン UPC-A Databar](/barcode/ja/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/ja/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

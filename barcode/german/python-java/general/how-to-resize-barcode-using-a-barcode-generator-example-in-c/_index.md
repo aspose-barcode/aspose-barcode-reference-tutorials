@@ -237,6 +237,6 @@ Dieses Muster skaliert gut für die Batch‑Verarbeitung von Produktkatalogen.
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Barcode generator example in C# – set width and height](/barcode/de/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/de/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/de/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

@@ -188,6 +188,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 使用 Aspose 產生 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [如何在 C# 儲存條碼 – 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [如何在 C# 使用 Aspose 產生 PDF417 條碼影像](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [如何在 C# 儲存條碼 – 產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

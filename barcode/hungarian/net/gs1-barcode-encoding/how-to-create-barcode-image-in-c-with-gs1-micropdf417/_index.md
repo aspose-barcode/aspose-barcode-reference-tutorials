@@ -213,4 +213,4 @@ Boldog kódolást, és engedd, hogy alkalmazásaid **creating barcode images**-t
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk PDF417 vonalkód képet C#-ban – teljes útmutató](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Hogyan készítsünk PDF417 vonalkód képet C#-ban – teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

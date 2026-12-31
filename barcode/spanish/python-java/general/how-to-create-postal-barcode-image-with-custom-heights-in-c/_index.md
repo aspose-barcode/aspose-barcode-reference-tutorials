@@ -210,6 +210,6 @@ A continuación, explora temas relacionados como **generating QR codes for track
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear imagen de código de barras postal en C# – guía paso a paso](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Crear imágenes de códigos de barras postales – Cambiar la altura del código de barras fácilmente](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [Cómo generar un código de barras postal en C# con dimensiones personalizadas](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Crear imagen de código de barras postal en C# – guía paso a paso](/barcode/es/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Crear imágenes de códigos de barras postales – Cambiar la altura del código de barras fácilmente](/barcode/es/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [Cómo generar un código de barras postal en C# con dimensiones personalizadas](/barcode/es/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

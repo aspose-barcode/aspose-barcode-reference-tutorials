@@ -233,6 +233,6 @@ namespace Pdf417Demo
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar macro PDF417‑streckkod i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Hur man skapar en micro PDF417‑streckkod i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
-- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man skapar macro PDF417‑streckkod i C# med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hur man skapar en micro PDF417‑streckkod i C# med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
+- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

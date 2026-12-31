@@ -239,6 +239,6 @@ Ready for the next step? Try swapping the image format to SVG, experiment with l
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Recognizing PDF417 Barcode with Chinese Characters in Java](/barcode/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Recognizing PDF417 Barcode with Turkish Characters in Java](/barcode/java/multilingual-support/recognizing-pdf417-turkish-characters/)

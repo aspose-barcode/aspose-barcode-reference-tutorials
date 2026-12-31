@@ -259,6 +259,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [如何使用 Aspose.BarCode for .NET 创建 dotcode 扩展代码文本](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [如何在 .NET 中创建带错误纠正的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [创建条形码图像 C# – GS1 DataMatrix 示例](/barcode/zh/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [如何使用 Aspose.BarCode for .NET 创建 dotcode 扩展代码文本](/barcode/zh/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [如何在 .NET 中创建带错误纠正的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-error-level-example/)

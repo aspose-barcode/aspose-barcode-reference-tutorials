@@ -170,6 +170,6 @@ N’hésitez pas à laisser un commentaire si vous rencontrez des problèmes, ou
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to create Aztec barcode with error correction in .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/fr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

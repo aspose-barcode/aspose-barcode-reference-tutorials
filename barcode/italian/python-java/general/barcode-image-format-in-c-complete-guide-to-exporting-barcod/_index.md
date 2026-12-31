@@ -212,6 +212,6 @@ Buon coding, e che le tue scansioni siano sempre verdi!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Crea immagine di codice a barre C# – Esempio GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Crea immagine di codice a barre DotCode – righe e colonne (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Crea immagine di codice a barre C# – Esempio GS1 DataMatrix](/barcode/it/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Crea immagine di codice a barre DotCode – righe e colonne (Aspose.BarCode)](/barcode/it/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

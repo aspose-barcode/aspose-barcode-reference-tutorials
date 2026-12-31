@@ -200,5 +200,5 @@ LICENSE.set_license(r"YOUR_DIRECTORY/Aspose.BarCode.Python.NET.lic")
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [Aspose 條碼授權教學 – 在 Python 中設定與驗證授權](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [如何在 Aspose.BarCode for Python.NET 中套用授權](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Aspose 條碼授權教學 – 在 Python 中設定與驗證授權](/barcode/zh-hant/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [如何在 Aspose.BarCode for Python.NET 中套用授權](/barcode/zh-hant/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

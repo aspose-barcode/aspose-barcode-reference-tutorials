@@ -229,6 +229,6 @@ Scripti projenizin ihtiyaçlarına göre uyarlamaktan çekinmeyin ve sonuçları
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Python'da barkod üretme – tam adım‑adım kılavuz](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Python'da barkod PNG oluşturma – adım‑adım kılavuz](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Python ile planet barkod PNG oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Python'da barkod üretme – tam adım‑adım kılavuz](/barcode/tr/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Python'da barkod PNG oluşturma – adım‑adım kılavuz](/barcode/tr/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Python ile planet barkod PNG oluşturma](/barcode/tr/python-java/general/how-to-create-planet-barcode-png-with-python/)

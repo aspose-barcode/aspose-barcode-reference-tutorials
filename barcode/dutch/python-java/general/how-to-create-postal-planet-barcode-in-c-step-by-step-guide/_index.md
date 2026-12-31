@@ -167,6 +167,6 @@ Klaar om meer te ontdekken? Probeer andere post‑symbologieën te genereren (bi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Planet Barcode Afbeelding in C# – Hoe Postal Barcode te Genereren](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode generator C# – maak Planet barcode en RM4SCC voorbeeld](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Maak Planet Barcode in C# – Volledige Stapsgewijze Handleiding](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Maak Planet Barcode Afbeelding in C# – Hoe Postal Barcode te Genereren](/barcode/nl/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode generator C# – maak Planet barcode en RM4SCC voorbeeld](/barcode/nl/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Maak Planet Barcode in C# – Volledige Stapsgewijze Handleiding](/barcode/nl/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

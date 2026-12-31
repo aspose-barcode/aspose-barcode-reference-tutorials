@@ -209,6 +209,6 @@ Nach dem Speichern können Sie die PNG mit jedem Bildbetrachter öffnen. Um sich
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [java barcode library – Add barcode to PDF using Aspose](/barcode/de/java/barcode-basics/adding-barcode-to-pdf-document/)

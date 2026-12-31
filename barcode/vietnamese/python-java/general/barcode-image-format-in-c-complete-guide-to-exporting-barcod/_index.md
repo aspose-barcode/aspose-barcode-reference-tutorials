@@ -210,6 +210,6 @@ Chúc lập trình vui vẻ, và hy vọng các lần quét của bạn luôn th
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Tạo hình ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung hình tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/vi/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Tạo hình ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/vi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

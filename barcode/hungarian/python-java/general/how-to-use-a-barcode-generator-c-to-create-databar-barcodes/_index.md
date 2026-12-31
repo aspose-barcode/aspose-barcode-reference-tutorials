@@ -191,6 +191,6 @@ Nyugodtan kísérletezzen különböző adatkarakterláncokkal, méretekkel és 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [C# vonalkód generálása – DataBar vonalkód létrehozása](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
-- [Barcode Generator példa – DataBar kép építése C#‑ban](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Barcode Generator példa C#‑ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [C# vonalkód generálása – DataBar vonalkód létrehozása](/barcode/hu/python-java/general/generate-barcode-c-create-databar-barcode/)
+- [Barcode Generator példa – DataBar kép építése C#‑ban](/barcode/hu/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Barcode Generator példa C#‑ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -267,6 +267,6 @@ Você precisará implementar `AssembleSegments` e `VerifyChecksum` com base no f
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Programação do leitor DataMatrix com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-- [Inicialização do leitor DotCode com Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-- [Como ler códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Programação do leitor DataMatrix com Aspose.BarCode para .NET](/barcode/pt/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
+- [Inicialização do leitor DotCode com Aspose.BarCode para .NET](/barcode/pt/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
+- [Como ler códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/pt/net/datamatrix-barcode-reading/)

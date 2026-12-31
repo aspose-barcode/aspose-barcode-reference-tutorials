@@ -217,6 +217,6 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz i kontynuu
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Jak utworzyć strefę ciszy (quiet zone) dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Jak utworzyć strefę ciszy (quiet zone) dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Jak utworzyć strefę ciszy (quiet zone) dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Jak utworzyć strefę ciszy (quiet zone) dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)

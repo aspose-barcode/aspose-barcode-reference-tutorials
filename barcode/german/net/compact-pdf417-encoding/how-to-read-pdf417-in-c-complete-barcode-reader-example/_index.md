@@ -269,6 +269,6 @@ Viel Spaß beim Coden, und mögen Ihre Scans stets sauber sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/de/net/datamatrix-barcode-reading/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/de/net/code-16k-encoding/code-16k-quiet-zone-settings/)

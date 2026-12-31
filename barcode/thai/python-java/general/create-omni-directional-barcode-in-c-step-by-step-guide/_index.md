@@ -216,6 +216,6 @@ namespace OmniDirectionalDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีสร้างบาร์โค้ด – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [วิธีสร้าง quiet zone ของบาร์โค้ดสำหรับ Code 16K ด้วย Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [วิธีสร้างบาร์โค้ด – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/th/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [วิธีสร้าง quiet zone ของบาร์โค้ดสำหรับ Code 16K ด้วย Aspose.BarCode for .NET](/barcode/th/net/code-16k-encoding/code-16k-quiet-zone-settings/)

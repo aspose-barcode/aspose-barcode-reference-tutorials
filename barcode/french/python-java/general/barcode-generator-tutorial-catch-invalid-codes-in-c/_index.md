@@ -241,6 +241,6 @@ Rappelez‑vous, valider l’entrée **avant** d’appeler `GenerateBarCodeImage
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer une image de code-barres avec personnalisation de l’espace supplémentaire en utilisant Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Comment générer des codes‑DataMatrix en utilisant Aspose.BarCode pour .NET – Guide étape par étape](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Comment générer un code‑Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Comment générer une image de code-barres avec personnalisation de l’espace supplémentaire en utilisant Aspose.BarCode](/barcode/fr/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Comment générer des codes‑DataMatrix en utilisant Aspose.BarCode pour .NET – Guide étape par étape](/barcode/fr/net/datamatrix-barcode-configuration/)
+- [Comment générer un code‑Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

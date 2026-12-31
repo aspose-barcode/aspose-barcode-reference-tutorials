@@ -228,6 +228,6 @@ Artık **barcode generator tutorial** tamamlandı; **generate PDF417 barcode** g
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [C#'ta Barkod Kaydetme – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [C#'ta Özel Boyutlarla PDF417 Barkodu Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [C#'ta Kompakt Ayarlarla PDF417 Barkodu Oluşturma](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [C#'ta Barkod Kaydetme – PDF417 Barkodları Oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [C#'ta Özel Boyutlarla PDF417 Barkodu Oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [C#'ta Kompakt Ayarlarla PDF417 Barkodu Oluşturma](/barcode/tr/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

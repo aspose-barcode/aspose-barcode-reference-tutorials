@@ -219,5 +219,5 @@ Kodlamanın tadını çıkarın ve uzatılmış kod metninin çok‑dilli barkod
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Barcode Python ile ECI kullanarak barkod nasıl oluşturulur](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [Aspose.Barcode ile Python’da QR Code Görüntüsü Nasıl Oluşturulur – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.Barcode Python ile ECI kullanarak barkod nasıl oluşturulur](/barcode/tr/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Aspose.Barcode ile Python’da QR Code Görüntüsü Nasıl Oluşturulur – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

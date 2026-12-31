@@ -227,6 +227,6 @@ Artık Aspose.BarCode ile **metinden barkod nasıl oluşturulur**, **sütun say�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod Nasıl Oluşturulur – Code 39 Konfigürasyonu Aspose.BarCode ile](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Barkod Görüntüsü Oluşturma – Code 93 Aspose.BarCode ile](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur Aspose.BarCode for .NET ile](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Barkod Nasıl Oluşturulur – Code 39 Konfigürasyonu Aspose.BarCode ile](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Barkod Görüntüsü Oluşturma – Code 93 Aspose.BarCode ile](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur Aspose.BarCode for .NET ile](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

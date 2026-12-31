@@ -239,6 +239,6 @@ Falls Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder scha
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/de/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/de/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/de/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

@@ -171,6 +171,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Barcode Generator Tutorial: Πώς να Δημιουργήσετε PDF417 Barcode σε C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Πώς να Ορίσετε Επίπεδο Σφάλματος σε PDF417 Barcode – Πλήρης Οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Πώς να Αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes](/barcode/el/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Barcode Generator Tutorial: Πώς να Δημιουργήσετε PDF417 Barcode σε C#](/barcode/el/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Πώς να Ορίσετε Επίπεδο Σφάλματος σε PDF417 Barcode – Πλήρης Οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

@@ -216,6 +216,6 @@ Chacune de ces thématiques s’appuie sur le même objet `BarcodeGenerator`, vo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/fr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/fr/net/datamatrix-barcode-configuration/)

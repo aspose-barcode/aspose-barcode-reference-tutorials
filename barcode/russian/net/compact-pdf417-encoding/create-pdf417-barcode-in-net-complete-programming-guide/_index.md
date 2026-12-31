@@ -188,6 +188,6 @@ Console.WriteLine($"Barcode saved to: {path}");
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрих‑код — компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как создать штрих‑код — компактный PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

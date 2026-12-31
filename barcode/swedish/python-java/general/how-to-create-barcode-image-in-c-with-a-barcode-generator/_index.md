@@ -212,6 +212,6 @@ Känn dig fri att experimentera med parametrarna och integrera detta mönster i 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkodbild i C# med justerbar höjd](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Skapa streckkodbild C# med barcode generator‑exempel](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Hur man skapar streckkodbild i C# med justerbar höjd](/barcode/sv/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/sv/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Skapa streckkodbild C# med barcode generator‑exempel](/barcode/sv/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

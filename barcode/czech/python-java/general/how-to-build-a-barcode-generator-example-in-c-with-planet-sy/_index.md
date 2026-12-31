@@ -204,6 +204,6 @@ Dále můžete prozkoumat další symbologie, jako jsou QR, Code128 nebo DataMat
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [vytvořit obrázek Planet čárového kódu – krok za krokem průvodce](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Generátor čárových kódů C# – vytvořit Planet čárový kód a příklad RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Vytvořit obrázek čárového kódu C# s příkladem generátoru čárových kódů](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [vytvořit obrázek Planet čárového kódu – krok za krokem průvodce](/barcode/cs/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Generátor čárových kódů C# – vytvořit Planet čárový kód a příklad RM4SCC](/barcode/cs/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Vytvořit obrázek čárového kódu C# s příkladem generátoru čárových kódů](/barcode/cs/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

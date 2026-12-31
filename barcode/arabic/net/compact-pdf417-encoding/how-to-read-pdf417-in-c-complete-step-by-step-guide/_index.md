@@ -297,9 +297,9 @@ namespace Pdf417ReaderDemo
 * **التكامل مع ASP.NET Core** – إتاحة نقطة نهاية ويب تستقبل صورة مرفوعة وتعيد JSON يحتوي على الحقول المفكوكة.
 
 ### روابط مفيدة إضافية
-- [كيفية قراءة باركود DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-reading/)  
-- [كيفية إنشاء باركود – Compact PDF417 باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
-- [قراءة باركود DataMatrix C# – توليد وضع DataMatrix (تلقائي)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [كيفية قراءة باركود DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-reading/)  
+- [كيفية إنشاء باركود – Compact PDF417 باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
+- [قراءة باركود DataMatrix C# – توليد وضع DataMatrix (تلقائي)](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 
 لا تتردد في التجربة: غيّر مسار الصورة، ضع باركود PDF417 عادي في نفس المجلد، أو عدّل علامات `DecodeType` لترى كيف تتصرف المكتبة. كلما لعبت أكثر، كلما أصبحت أكثر ارتياحًا مع سيناريوهات **قراءة صورة باركود c#**.
 

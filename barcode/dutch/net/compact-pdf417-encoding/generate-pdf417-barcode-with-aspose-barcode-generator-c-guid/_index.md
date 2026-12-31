@@ -226,6 +226,6 @@ Veel plezier met coderen, en geniet van de flexibiliteit die de **aspose barcode
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to save barcode and generate PDF417 with Aspose in C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [How to generate PDF417 barcode and render it as PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [How to generate PDF417 barcode in C# and set barcode size](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [How to save barcode and generate PDF417 with Aspose in C#](/barcode/nl/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [How to generate PDF417 barcode and render it as PNG](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [How to generate PDF417 barcode in C# and set barcode size](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

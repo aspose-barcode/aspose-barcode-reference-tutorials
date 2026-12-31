@@ -177,6 +177,6 @@ Micro PDF417 barcode saved to MicroPdf417.png
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [在 C# 中建立條碼 PNG – 完整的 GS1 微型 PDF417 教學](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [如何在 C# 中使用 Aspose.BarCode 建立宏 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [在 C# 中使用 Aspose.BarCode 建立 PDF417 條碼 – 步驟教學](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [在 C# 中建立條碼 PNG – 完整的 GS1 微型 PDF417 教學](/barcode/zh-hant/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [如何在 C# 中使用 Aspose.BarCode 建立宏 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [在 C# 中使用 Aspose.BarCode 建立 PDF417 條碼 – 步驟教學](/barcode/zh-hant/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)

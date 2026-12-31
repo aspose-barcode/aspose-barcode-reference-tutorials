@@ -190,6 +190,6 @@ Ahora sabes **how to save PNG** desde un ejemplo de generador de códigos de bar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar imágenes de códigos de barras con Barcode Generator C# – guía paso a paso](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Cómo crear PNG de código de barras con una relación de aspecto personalizada en C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Cómo generar un conjunto de códigos de barras con tamaño personalizado y guardar la imagen en C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cómo guardar imágenes de códigos de barras con Barcode Generator C# – guía paso a paso](/barcode/es/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Cómo crear PNG de código de barras con una relación de aspecto personalizada en C#](/barcode/es/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Cómo generar un conjunto de códigos de barras con tamaño personalizado y guardar la imagen en C#](/barcode/es/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

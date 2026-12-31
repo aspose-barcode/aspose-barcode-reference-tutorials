@@ -243,6 +243,6 @@ print("Barcode generated – if you see a high‑resolution image, the license i
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как считывать DataMatrix штрих‑коды с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Как создать Aztec штрих‑код с коррекцией ошибок в .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Как считывать DataMatrix штрих‑коды с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-reading/)
+- [Как генерировать DataMatrix штрих‑коды (ECC 200) с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как создать Aztec штрих‑код с коррекцией ошибок в .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-error-level-example/)

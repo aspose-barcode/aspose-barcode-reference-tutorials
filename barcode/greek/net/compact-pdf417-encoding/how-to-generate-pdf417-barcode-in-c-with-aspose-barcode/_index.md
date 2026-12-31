@@ -218,6 +218,6 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# με το Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 και να τον αποδώσετε ως PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# και να ορίσετε το μέγεθος του κώδικα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# με το Aspose.BarCode BarcodeGenerator](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 και να τον αποδώσετε ως PNG](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# και να ορίσετε το μέγεθος του κώδικα](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

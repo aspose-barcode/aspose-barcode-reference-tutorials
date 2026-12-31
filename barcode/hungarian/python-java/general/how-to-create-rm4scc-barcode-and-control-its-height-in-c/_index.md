@@ -244,6 +244,6 @@ Nyugodtan kísérletezz különböző `XDimension` értékekkel, színekkel vagy
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
 
-- [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [How to generate postal barcode in C# with custom dimensions](/barcode/hu/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/hu/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [How to set width and generate a Planet barcode in C#](/barcode/hu/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

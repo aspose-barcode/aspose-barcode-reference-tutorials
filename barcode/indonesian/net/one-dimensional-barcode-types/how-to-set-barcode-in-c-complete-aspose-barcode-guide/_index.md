@@ -147,6 +147,6 @@ Selamat coding, dan silakan bereksperimen dengan nilai makro, dimensi, dan forma
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Cara membuat teks kode dotcode yang diperluas dengan Aspose.BarCode untuk .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Cara Mengatur Border untuk Kustomisasi Barcode ITF-14](/barcode/english/net/itf-14-barcode-customization/)
+- [Cara membuat zona tenang barcode untuk Code 16K menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cara membuat teks kode dotcode yang diperluas dengan Aspose.BarCode untuk .NET](/barcode/id/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Cara Mengatur Border untuk Kustomisasi Barcode ITF-14](/barcode/id/net/itf-14-barcode-customization/)

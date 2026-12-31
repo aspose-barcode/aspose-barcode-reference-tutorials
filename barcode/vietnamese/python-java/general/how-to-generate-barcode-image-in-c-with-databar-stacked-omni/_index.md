@@ -197,6 +197,6 @@ Hãy thoải mái thử nghiệm với các `EncodeTypes`, định dạng ảnh 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [hướng dẫn mã vạch databar mở rộng xếp chồng – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Cách tạo và điều chỉnh chiều cao mã vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [hướng dẫn mã vạch databar mở rộng xếp chồng – cách tạo và định kích thước trong C#](/barcode/vi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Cách tạo và điều chỉnh chiều cao mã vạch One-Dimensional Databar bằng Aspose.BarCode cho .NET](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

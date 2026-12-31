@@ -225,6 +225,6 @@ Lycka till med kodandet, och njut av flexibiliteten att generera högkvalitativa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar PDF417‑streckkod i C# och sparar den som PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
-- [Hur man genererar PDF417‑streckkod i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hur man skapar micro‑pdf417‑streckkod i C# och sparar den som PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Hur man skapar PDF417‑streckkod i C# och sparar den som PNG](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Hur man genererar PDF417‑streckkod i C# – steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hur man skapar micro‑pdf417‑streckkod i C# och sparar den som PNG](/barcode/sv/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)

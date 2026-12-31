@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 작동 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Python에서 바코드 생성기 예제로 PNG 저장하는 방법](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Python으로 Planet 바코드 PNG 생성하기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [C# 바코드 생성기로 Planet 바코드 만들기](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Python에서 바코드 생성기 예제로 PNG 저장하는 방법](/barcode/ko/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Python으로 Planet 바코드 PNG 생성하기](/barcode/ko/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [C# 바코드 생성기로 Planet 바코드 만들기](/barcode/ko/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

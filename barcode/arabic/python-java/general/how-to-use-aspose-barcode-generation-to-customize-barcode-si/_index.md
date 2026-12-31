@@ -160,6 +160,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تخصيص أبعاد الباركود في Java باستخدام Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [كيفية ضبط حجم باركود مخصص في Java باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [ضبط هوامش الباركود في Java – تعديل تباعد صورة الباركود باستخدام Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [كيفية تخصيص أبعاد الباركود في Java باستخدام Aspose](/barcode/ar/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [كيفية ضبط حجم باركود مخصص في Java باستخدام Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [ضبط هوامش الباركود في Java – تعديل تباعد صورة الباركود باستخدام Aspose](/barcode/ar/java/image-manipulation/setting-margins-barcode-image/)

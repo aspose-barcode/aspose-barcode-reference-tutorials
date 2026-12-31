@@ -206,6 +206,6 @@ Happy coding, and may your scans always be green!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [C# でバーコード画像を作成 – GS1 DataMatrix の例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [C# でバーコード画像を作成 – GS1 DataMatrix の例](/barcode/ja/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [DotCode バーコード画像の作成 – 行と列 (Aspose.BarCode)](/barcode/ja/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

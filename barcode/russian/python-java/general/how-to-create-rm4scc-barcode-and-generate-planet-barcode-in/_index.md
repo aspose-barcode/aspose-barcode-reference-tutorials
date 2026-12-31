@@ -212,6 +212,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать штрих‑код RM4SCC в C# – Полное руководство по установке высоты](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [Генератор штрих‑кодов C# – пример создания штрих‑кода Planet и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Генерировать почтовый штрих‑код в C# – Полное руководство с штрих‑кодом Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Создать штрих‑код RM4SCC в C# – Полное руководство по установке высоты](/barcode/ru/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [Генератор штрих‑кодов C# – пример создания штрих‑кода Planet и RM4SCC](/barcode/ru/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Генерировать почтовый штрих‑код в C# – Полное руководство с штрих‑кодом Planet](/barcode/ru/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

@@ -266,6 +266,6 @@ A: 當然可以。在儲存之前使用 `generator.Parameters.Barcode.BarColor =
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 DataMatrix C40 以 PNG 儲存（Aspose.BarCode）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼安靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [產生條碼圖像 – Code 93（使用 Aspose.BarCode）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [如何使用 DataMatrix C40 以 PNG 儲存（Aspose.BarCode）](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼安靜區](/barcode/zh-hant/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [產生條碼圖像 – Code 93（使用 Aspose.BarCode）](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

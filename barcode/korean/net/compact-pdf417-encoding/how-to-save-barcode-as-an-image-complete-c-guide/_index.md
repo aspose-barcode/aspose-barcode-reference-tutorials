@@ -203,9 +203,9 @@ A: X‑dimension 및 열 설정을 확인하고, 충분한 대비를 확보한 �
 ## 다음에 배워야 할 내용은?
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.BarCode를 사용한 DataMatrix C40 PNG 저장 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [ITF-14 바코드 사용자 정의를 위한 테두리 설정 방법](/barcode/english/net/itf-14-barcode-customization/)
-- [Aspose.BarCode for .NET을 사용한 맞춤 종횡비 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode를 사용한 DataMatrix C40 PNG 저장 방법](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [ITF-14 바코드 사용자 정의를 위한 테두리 설정 방법](/barcode/ko/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET을 사용한 맞춤 종횡비 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

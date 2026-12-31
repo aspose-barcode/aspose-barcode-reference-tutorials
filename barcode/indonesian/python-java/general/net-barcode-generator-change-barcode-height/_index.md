@@ -196,6 +196,6 @@ Kami telah membahas cara **menghasilkan barcode** gambar menggunakan **.net barc
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cara membuat dotcode dengan teks kode ekstended menggunakan Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode for .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cara membuat dotcode dengan teks kode ekstended menggunakan Aspose.BarCode for .NET](/barcode/id/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode for .NET](/barcode/id/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

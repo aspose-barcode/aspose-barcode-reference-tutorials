@@ -164,6 +164,6 @@ Pronto para explorar mais? Experimente mudar o `EncodeTypes` para criar códigos
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como personalizar dimensões de código de barras em Java com Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Como definir tamanho de código de barras customizado java com Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Definir margens de código de barras Java – Ajustar espaçamento da imagem do código de barras com Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Como personalizar dimensões de código de barras em Java com Aspose](/barcode/pt/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Como definir tamanho de código de barras customizado java com Aspose.BarCode](/barcode/pt/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Definir margens de código de barras Java – Ajustar espaçamento da imagem do código de barras com Aspose](/barcode/pt/java/image-manipulation/setting-margins-barcode-image/)

@@ -219,6 +219,6 @@ Dále můžete zkusit:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak nastavit sloupce a řádky čárového kódu s C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Jak generovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Jak nastavit sloupce a řádky čárového kódu s C# BarcodeGenerator](/barcode/cs/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Jak generovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/cs/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak vytvořit obrázek čárového kódu s Aspose.Barcode v C#](/barcode/cs/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

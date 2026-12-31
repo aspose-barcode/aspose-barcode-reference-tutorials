@@ -237,6 +237,6 @@ Viel Spaß beim Coden und genießen Sie die Flexibilität, die **PDF417‑Barcod
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man Barcode‑Bild mit Anpassung des Zusatzabstands generiert using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Wie man Aztec-Barcode mit benutzerdefiniertem Seitenverhältnis generiert using Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man Barcode‑Bild mit Anpassung des Zusatzabstands generiert using Aspose.BarCode](/barcode/de/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Wie man Aztec-Barcode mit benutzerdefiniertem Seitenverhältnis generiert using Aspose.BarCode für .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

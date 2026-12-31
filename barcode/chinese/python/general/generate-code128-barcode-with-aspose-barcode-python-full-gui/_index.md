@@ -283,6 +283,6 @@ Code128 最多可编码 2 023 个字符，但实际受限于扫描器内存。
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何在 Java 中使用 Aspose.BarCode 创建 code128 条形码图像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java：使用尺寸单位创建 CODE_128 条形码](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [如何使用 Aspose.BarCode 生成 Code 39 条形码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [如何在 Java 中使用 Aspose.BarCode 创建 code128 条形码图像](/barcode/zh/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java：使用尺寸单位创建 CODE_128 条形码](/barcode/zh/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [如何使用 Aspose.BarCode 生成 Code 39 条形码](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

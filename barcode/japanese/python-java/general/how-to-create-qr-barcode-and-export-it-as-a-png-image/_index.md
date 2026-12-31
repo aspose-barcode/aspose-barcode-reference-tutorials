@@ -244,6 +244,6 @@ and creates the image file in the same folder as the executable.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Barcode でバーコード画像を作成する方法 – ステップバイステップガイド](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Aspose.BarCode を使用して C# でバーコード画像を作成し PNG 形式で保存する](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [C# で micro pdf417 バーコードを作成し PNG を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Aspose.Barcode でバーコード画像を作成する方法 – ステップバイステップガイド](/barcode/ja/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Aspose.BarCode を使用して C# でバーコード画像を作成し PNG 形式で保存する](/barcode/ja/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [C# で micro pdf417 バーコードを作成し PNG を生成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

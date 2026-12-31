@@ -221,6 +221,6 @@ Bạn có thể tự do thử nghiệm độ dày thanh, màu sắc và độ ph
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/vi/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/vi/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Generate PNG Barcode with Aspose.BarCode for .NET: One-Dimensional Filled Bars](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

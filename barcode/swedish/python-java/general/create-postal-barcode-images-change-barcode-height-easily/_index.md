@@ -207,6 +207,6 @@ Om du stött på några konstigheter eller har idéer för utökningar, tveka in
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa anpassad streckkodshöjd – Endimensionella streckkoder](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Hur man skapar tyst zon för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hur man skapar tyst zon för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Skapa anpassad streckkodshöjd – Endimensionella streckkoder](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Hur man skapar tyst zon för Code 16K med Aspose.BarCode för .NET](/barcode/sv/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hur man skapar tyst zon för ITF-14 med Aspose.BarCode för .NET](/barcode/sv/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

@@ -167,6 +167,6 @@ Bereit, mehr zu entdecken? Versuchen Sie, andere Post‑Symbologien (z. B. **P
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, die Ihnen helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Planet‑Barcode‑Bild in C# erstellen – Wie man einen Post‑Barcode generiert](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode‑Generator C# – Planet‑Barcode und RM4SCC‑Beispiel erstellen](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Planet‑Barcode in C# erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Planet‑Barcode‑Bild in C# erstellen – Wie man einen Post‑Barcode generiert](/barcode/de/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode‑Generator C# – Planet‑Barcode und RM4SCC‑Beispiel erstellen](/barcode/de/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Planet‑Barcode in C# erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/de/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

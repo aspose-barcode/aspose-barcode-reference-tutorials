@@ -189,6 +189,6 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Aspose.BarCode for .NET के साथ Aztec बारकोड कैसे बनाएं](/barcode/english/net/aztec-barcode-encoding/)
-- [Aspose.BarCode के साथ बारकोड – कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/hi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode for .NET के साथ Aztec बारकोड कैसे बनाएं](/barcode/hi/net/aztec-barcode-encoding/)
+- [Aspose.BarCode के साथ बारकोड – कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

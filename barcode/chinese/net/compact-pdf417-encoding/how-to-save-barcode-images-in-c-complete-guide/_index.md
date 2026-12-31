@@ -219,6 +219,6 @@ license.SetLicense("Aspose.BarCode.lic");
 
 以下教程涵盖了与本指南紧密相关的主题，构建在本教程演示的技术之上。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/zh/net/compact-pdf417-encoding/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/zh/net/one-dimensional-barcode-types/)

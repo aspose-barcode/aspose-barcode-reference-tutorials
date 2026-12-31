@@ -287,6 +287,6 @@ O: Nie w sposób niezawodny. Bez ECI kod kreskowy zakłada domyślne kodowanie I
 
 Następujące samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć obrazy kodu kreskowego code128 w Javie z Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Tworzenie kodu kreskowego CODE_128 z jednostką rozmiaru](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Jak tworzyć obrazy kodu kreskowego code128 w Javie z Aspose.BarCode](/barcode/pl/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Tworzenie kodu kreskowego CODE_128 z jednostką rozmiaru](/barcode/pl/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Jak generować kod kreskowy – konfiguracja Code 39 z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

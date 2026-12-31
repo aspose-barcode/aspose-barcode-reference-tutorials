@@ -241,6 +241,6 @@ Planet‑штрих‑коды принимают только числовой 
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать пустой планетарный штрих‑код, сгенерировать почтовый штрих‑код в C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Как задать ширину и сгенерировать планетарный штрих‑код в C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Генерация почтового штрих‑кода в C# — полный гид с планетарным штрих‑кодом](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Создать пустой планетарный штрих‑код, сгенерировать почтовый штрих‑код в C#](/barcode/ru/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Как задать ширину и сгенерировать планетарный штрих‑код в C#](/barcode/ru/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Генерация почтового штрих‑кода в C# — полный гид с планетарным штрих‑кодом](/barcode/ru/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

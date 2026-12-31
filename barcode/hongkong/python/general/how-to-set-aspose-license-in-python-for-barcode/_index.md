@@ -216,6 +216,6 @@ Barcode generated successfully – license is active.
 
 以下教學涵蓋與本指南緊密相關的主題，並以步驟說明的完整程式碼範例，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [Aspose 條碼授權教學 – 在 Python 中設定與驗證授權](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [如何在 Python 中設定 Aspose 授權 – 使用 io 載入授權範例](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [如何在 Python 使用 Aspose.BarCode 產生條碼影像](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Aspose 條碼授權教學 – 在 Python 中設定與驗證授權](/barcode/zh-hant/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [如何在 Python 中設定 Aspose 授權 – 使用 io 載入授權範例](/barcode/zh-hant/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [如何在 Python 使用 Aspose.BarCode 產生條碼影像](/barcode/zh-hant/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

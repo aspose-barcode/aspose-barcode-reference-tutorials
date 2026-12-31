@@ -265,6 +265,6 @@ Als je ergens vastloopt, laat dan een reactie achter of raadpleeg de officiële 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode maken met Aspose - X‑ en Y‑dimensies instellen in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Hoe code128 barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Hoe code128 barcode in Java te maken en de balkhoogte in te stellen](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Barcode maken met Aspose - X‑ en Y‑dimensies instellen in Java](/barcode/nl/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hoe code128 barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/nl/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hoe code128 barcode in Java te maken en de balkhoogte in te stellen](/barcode/nl/java/barcode-configuration/setting-bars-height/)

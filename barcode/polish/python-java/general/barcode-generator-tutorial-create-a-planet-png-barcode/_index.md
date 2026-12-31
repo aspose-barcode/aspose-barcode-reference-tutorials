@@ -212,6 +212,6 @@ Miłego kodowania i niech Twoje kody kreskowe zawsze skanują się za pierwszym 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak utworzyć kod Planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Kompletny samouczek generatora kodów kreskowych dla tworzenia kodu Planet w Pythonie](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
-- [Jak zapisać PNG z przykładu generatora kodów kreskowych w Pythonie](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Jak utworzyć kod Planet PNG w Pythonie](/barcode/pl/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Kompletny samouczek generatora kodów kreskowych dla tworzenia kodu Planet w Pythonie](/barcode/pl/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
+- [Jak zapisać PNG z przykładu generatora kodów kreskowych w Pythonie](/barcode/pl/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)

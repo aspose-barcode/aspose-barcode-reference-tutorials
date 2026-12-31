@@ -191,6 +191,6 @@ Both postal barcodes have been saved.
 
 以下のチュートリアルは、本ガイドで示した手法を基に、関連トピックを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [C# で郵便バーコード画像を作成する – 完全ステップバイステップガイド](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [C# で郵便バーコードを作成する – フルジェネレータ例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [C# のバーコードジェネレータ例 – 幅と高さの設定](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# で郵便バーコード画像を作成する – 完全ステップバイステップガイド](/barcode/ja/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [C# で郵便バーコードを作成する – フルジェネレータ例](/barcode/ja/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [C# のバーコードジェネレータ例 – 幅と高さの設定](/barcode/ja/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

@@ -193,6 +193,6 @@ Si encuentras algún problema, deja un comentario abajo o revisa la documentaci�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Generar Código de Barras - Tipos de Códigos de Barras Unidimensionales](/barcode/english/net/one-dimensional-barcode-types/)
-- [Crear imagen de código de barras C# – Ejemplo GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Cómo Generar Códigos DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cómo Generar Código de Barras - Tipos de Códigos de Barras Unidimensionales](/barcode/es/net/one-dimensional-barcode-types/)
+- [Crear imagen de código de barras C# – Ejemplo GS1 DataMatrix](/barcode/es/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Cómo Generar Códigos DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

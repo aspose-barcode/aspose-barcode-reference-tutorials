@@ -173,6 +173,6 @@ Vous savez maintenant **comment définir les dimensions** des codes-barres Mailm
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment définir la bordure pour la personnalisation du code-barres ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-- [Comment configurer les codes Patch avec Aspose.BarCode pour .NET](/barcode/english/net/patch-code-configuration/)
-- [Comment générer des codes-barres DataMatrix en utilisant Aspose.BarCode pour .NET – Guide étape par étape](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Comment définir la bordure pour la personnalisation du code-barres ITF-14](/barcode/fr/net/itf-14-barcode-customization/)
+- [Comment configurer les codes Patch avec Aspose.BarCode pour .NET](/barcode/fr/net/patch-code-configuration/)
+- [Comment générer des codes-barres DataMatrix en utilisant Aspose.BarCode pour .NET – Guide étape par étape](/barcode/fr/net/datamatrix-barcode-configuration/)

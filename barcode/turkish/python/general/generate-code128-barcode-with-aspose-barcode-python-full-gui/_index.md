@@ -283,6 +283,6 @@ C: Güvenilir bir şekilde hayır. ECI olmadan barkod varsayılan ISO‑8859‑1
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar içeren tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Java'da Aspose.BarCode ile code128 barkod görüntüleri nasıl oluşturulur](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Boyut birimiyle CODE_128 barkod oluşturma](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Aspose.BarCode ile Barkod Oluşturma – Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Java'da Aspose.BarCode ile code128 barkod görüntüleri nasıl oluşturulur](/barcode/tr/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Boyut birimiyle CODE_128 barkod oluşturma](/barcode/tr/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Aspose.BarCode ile Barkod Oluşturma – Code 39 Yapılandırması](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

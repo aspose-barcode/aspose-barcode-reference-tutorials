@@ -222,6 +222,6 @@ dotnet run
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ.
 
-- [วิธีสร้าง barcode PNG ด้วย C# – คู่มือขั้นตอนต่อขั้นตอน](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [วิธีสร้าง barcode PNG ด้วยอัตราส่วนภาพที่กำหนดเองใน C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [วิธีใช้ C# barcode generator เพื่อสร้าง Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [วิธีสร้าง barcode PNG ด้วย C# – คู่มือขั้นตอนต่อขั้นตอน](/barcode/th/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [วิธีสร้าง barcode PNG ด้วยอัตราส่วนภาพที่กำหนดเองใน C#](/barcode/th/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [วิธีใช้ C# barcode generator เพื่อสร้าง Planet barcode](/barcode/th/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

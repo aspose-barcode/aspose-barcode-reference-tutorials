@@ -178,6 +178,6 @@ Barcode saved to: C:\Users\YourName\Desktop\PlanetEmptyBars.png
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Barcode generator C# – 生成条码图像](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [在 C# 中创建 Planet 条码图像 – 如何生成邮政条码](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [C# 条码生成器示例 – 设置列、行并导出图像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – 生成条码图像](/barcode/zh/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [在 C# 中创建 Planet 条码图像 – 如何生成邮政条码](/barcode/zh/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [C# 条码生成器示例 – 设置列、行并导出图像](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -224,6 +224,6 @@ Następnie możesz zbadać:
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz obraz kodu kreskowego Planet w C# – Jak generować kod pocztowy](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Utwórz kod kreskowy Planet w C# – Pełny przewodnik krok po kroku](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Generuj kod kreskowy PNG przy użyciu Aspose.BarCode dla .NET: Jednowymiarowe wypełnione paski](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Utwórz obraz kodu kreskowego Planet w C# – Jak generować kod pocztowy](/barcode/pl/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Utwórz kod kreskowy Planet w C# – Pełny przewodnik krok po kroku](/barcode/pl/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Generuj kod kreskowy PNG przy użyciu Aspose.BarCode dla .NET: Jednowymiarowe wypełnione paski](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

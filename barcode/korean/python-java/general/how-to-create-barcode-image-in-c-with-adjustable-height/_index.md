@@ -210,6 +210,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 데 도움이 되는 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 익히고 프로젝트에 다양한 구현 방식을 적용할 수 있습니다.
 
-- [C#에서 GS1 바코드 이미지 만들기 – 빠르게 바코드 생성하기](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 조정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C#에서 MicroPdf417 바코드 이미지 생성 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [C#에서 GS1 바코드 이미지 만들기 – 빠르게 바코드 생성하기](/barcode/ko/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 조정](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C#에서 MicroPdf417 바코드 이미지 생성 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

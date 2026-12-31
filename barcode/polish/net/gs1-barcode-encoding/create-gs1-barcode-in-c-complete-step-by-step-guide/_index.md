@@ -245,6 +245,6 @@ Jeśli napotkasz jakiekolwiek problemy, śmiało zostaw komentarz — miłego ko
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz obraz kodu kreskowego c# – Konfiguracja wierszy i kolumn Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Jak utworzyć strefę ciszy (Quiet Zone) dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Utwórz obraz kodu kreskowego c# – Konfiguracja wierszy i kolumn Codablock F](/barcode/pl/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/pl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Jak utworzyć strefę ciszy (Quiet Zone) dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

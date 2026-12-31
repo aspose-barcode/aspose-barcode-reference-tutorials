@@ -238,6 +238,6 @@ Fühlen Sie sich frei, mit verschiedenen Ausgabeformaten zu experimentieren oder
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Produktnamen mit der Python‑Barcode‑Bibliothek anzeigen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Wie man die Version von Aspose.Barcode (Python) ausgibt](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Wie man einen Barcode mit Aspose.BarCode in Python erzeugt](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Produktnamen mit der Python‑Barcode‑Bibliothek anzeigen – Schritt‑für‑Schritt‑Anleitung](/barcode/de/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Wie man die Version von Aspose.Barcode (Python) ausgibt](/barcode/de/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Wie man einen Barcode mit Aspose.BarCode in Python erzeugt](/barcode/de/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

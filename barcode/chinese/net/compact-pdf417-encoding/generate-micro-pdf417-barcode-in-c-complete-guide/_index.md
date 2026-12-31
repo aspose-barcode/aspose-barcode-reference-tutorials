@@ -249,6 +249,6 @@ namespace MicroPdf417Demo
 
 以下教程围绕本指南中展示的技术，提供了更深入的案例和实现思路，每篇都包含完整可运行的代码示例和逐步说明，帮助你进一步掌握 API 的其他功能并探索替代实现方式。
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/zh/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/zh/net/datamatrix-barcode-configuration/)

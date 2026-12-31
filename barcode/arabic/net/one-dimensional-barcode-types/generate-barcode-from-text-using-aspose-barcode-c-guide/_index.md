@@ -226,6 +226,6 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [إنشاء صورة باركود – Code 93 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [كيفية إنشاء باركود DataMatrix (ECC 200) مع Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [كيفية إنشاء باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [إنشاء صورة باركود – Code 93 مع Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [كيفية إنشاء باركود DataMatrix (ECC 200) مع Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

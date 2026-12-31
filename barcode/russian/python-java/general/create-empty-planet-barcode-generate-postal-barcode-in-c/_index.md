@@ -131,6 +131,6 @@ RM4SCC — более новый штрих‑код USPS, который код
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать Planet штрих‑код PNG с C# – пошаговое руководство](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Создание почтового штрих‑кода в C# – полное руководство с Planet штрих‑кодом](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Как сгенерировать почтовый штрих‑код в C# с Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Как создать Planet штрих‑код PNG с C# – пошаговое руководство](/barcode/ru/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Создание почтового штрих‑кода в C# – полное руководство с Planet штрих‑кодом](/barcode/ru/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Как сгенерировать почтовый штрих‑код в C# с Aspose.BarCode](/barcode/ru/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

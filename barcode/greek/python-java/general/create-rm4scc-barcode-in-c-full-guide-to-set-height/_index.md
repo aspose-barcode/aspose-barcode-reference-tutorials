@@ -261,6 +261,6 @@ dotnet run
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε ζώνη ησυχίας barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Πώς να δημιουργήσετε ζώνη ησυχίας barcode για Code 16K χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε ζώνη ησυχίας barcode για ITF-14 χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Πώς να δημιουργήσετε ζώνη ησυχίας barcode για Code 16K χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/code-16k-encoding/code-16k-quiet-zone-settings/)

@@ -246,6 +246,6 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนต่อขั้นเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณเอง
 
-- [วิธีสร้างบาร์โค้ด pdf417 ใน C# – คู่มือแบบขั้นตอนต่อขั้นตอน](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [วิธีสร้างบาร์โค้ด micro pdf417 ใน C# – คู่มือแบบขั้นตอนต่อขั้นตอน](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วยโหมดกะทัดรัด](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [วิธีสร้างบาร์โค้ด pdf417 ใน C# – คู่มือแบบขั้นตอนต่อขั้นตอน](/barcode/th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [วิธีสร้างบาร์โค้ด micro pdf417 ใน C# – คู่มือแบบขั้นตอนต่อขั้นตอน](/barcode/th/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [วิธีสร้างบาร์โค้ด PDF417 ใน C# ด้วยโหมดกะทัดรัด](/barcode/th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

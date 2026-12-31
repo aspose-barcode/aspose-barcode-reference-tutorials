@@ -290,6 +290,6 @@ Chạy chương trình này
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo chiều cao tùy chỉnh cho mã vạch – Mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Tạo hình ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Tạo chiều cao tùy chỉnh cho mã vạch – Mã vạch một chiều](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/vi/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Tạo hình ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/vi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

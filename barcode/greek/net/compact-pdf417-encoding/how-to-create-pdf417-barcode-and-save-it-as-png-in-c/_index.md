@@ -252,6 +252,6 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε pdf417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Πώς να δημιουργήσετε micro pdf417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Πώς να δημιουργήσετε PDF417 barcode σε C# με λειτουργία compact](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Πώς να δημιουργήσετε pdf417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Πώς να δημιουργήσετε micro pdf417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Πώς να δημιουργήσετε PDF417 barcode σε C# με λειτουργία compact](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

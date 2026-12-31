@@ -248,6 +248,6 @@ Samma mönster fungerar för andra `EncodeTypes` såsom `Code128`, `QR` eller `D
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

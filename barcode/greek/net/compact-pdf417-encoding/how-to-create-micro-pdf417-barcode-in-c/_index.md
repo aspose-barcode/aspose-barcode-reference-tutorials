@@ -177,6 +177,6 @@ Micro PDF417 barcode saved to MicroPdf417.png
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία barcode PNG σε C# – πλήρης οδηγός για GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Πώς να δημιουργήσετε macro PDF417 barcode σε C# χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Δημιουργία PDF417 barcode σε C# χρησιμοποιώντας Aspose.BarCode – βήμα‑βήμα οδηγός](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [Δημιουργία barcode PNG σε C# – πλήρης οδηγός για GS1 Micro PDF417](/barcode/el/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Πώς να δημιουργήσετε macro PDF417 barcode σε C# χρησιμοποιώντας Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Δημιουργία PDF417 barcode σε C# χρησιμοποιώντας Aspose.BarCode – βήμα‑βήμα οδηγός](/barcode/el/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)

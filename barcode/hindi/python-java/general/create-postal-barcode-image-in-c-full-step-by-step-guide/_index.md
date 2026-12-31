@@ -231,6 +231,6 @@ namespace PostalBarcodeDemo
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [बारकोड कैसे जेनरेट करें - वन-डायमेंशनल बारकोड टाइप्स](/barcode/english/net/one-dimensional-barcode-types/)
-- [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [डेटा मैट्रिक्स बारकोड (ECC 200) कैसे जेनरेट करें Aspose.BarCode for .NET के साथ](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [बारकोड कैसे जेनरेट करें - वन-डायमेंशनल बारकोड टाइप्स](/barcode/hi/net/one-dimensional-barcode-types/)
+- [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [डेटा मैट्रिक्स बारकोड (ECC 200) कैसे जेनरेट करें Aspose.BarCode for .NET के साथ](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

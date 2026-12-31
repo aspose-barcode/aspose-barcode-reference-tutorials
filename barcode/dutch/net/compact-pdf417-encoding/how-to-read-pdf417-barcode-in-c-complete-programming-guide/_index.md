@@ -233,6 +233,6 @@ Happy coding, en voel je vrij om het voorbeeld aan te passen aan je eigen workfl
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe macro PDF417-barcode lezen in C# met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Hoe PDF417-barcode lezen in C# – volledige barcode‑lezer gids](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-- [Hoe PDF417-barcode maken met Aspose – Complete stapsgewijze gids](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Hoe macro PDF417-barcode lezen in C# met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Hoe PDF417-barcode lezen in C# – volledige barcode‑lezer gids](/barcode/nl/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
+- [Hoe PDF417-barcode maken met Aspose – Complete stapsgewijze gids](/barcode/nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

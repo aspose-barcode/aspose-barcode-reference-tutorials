@@ -179,6 +179,6 @@ Wiesz już, jak **utworzyć obraz kodu kreskowego** w C# przy użyciu Barcode Ge
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to create barcode image and adjust its aspect ratio in C#](/barcode/pl/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/pl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/pl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

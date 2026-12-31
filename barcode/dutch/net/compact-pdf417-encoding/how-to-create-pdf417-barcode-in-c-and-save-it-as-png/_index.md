@@ -184,6 +184,6 @@ Voel je vrij om te experimenteren met verschillende kolom‑/rijinstellingen, kl
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hoe PDF417 barcode te genereren – Compact PDF417 codering](/barcode/english/net/compact-pdf417-encoding/)
-- [Hoe barcode-quiet zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hoe barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe PDF417 barcode te genereren – Compact PDF417 codering](/barcode/nl/net/compact-pdf417-encoding/)
+- [Hoe barcode-quiet zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

@@ -237,6 +237,6 @@ From here you might explore:
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java에서 바코드 생성 방법 – Aspose와 함께하는 Australia Post 바코드](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [바코드 이미지 생성 – Aspose.BarCode와 함께하는 Code 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [바코드 생성 방법 – Aspose.BarCode와 함께하는 Code 39 설정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Java에서 바코드 생성 방법 – Aspose와 함께하는 Australia Post 바코드](/barcode/ko/java/barcode-configuration/generating-australia-post-barcode/)
+- [바코드 이미지 생성 – Aspose.BarCode와 함께하는 Code 93](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [바코드 생성 방법 – Aspose.BarCode와 함께하는 Code 39 설정](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

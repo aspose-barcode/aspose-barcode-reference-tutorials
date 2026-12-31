@@ -200,6 +200,6 @@ using (var reader = new BarCodeReader("ExtPDF417Meta.png", DecodeType.Pdf417))
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [Aspose 条码示例：在 C# 中生成 Macro PDF417](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [在 C# 中创建 PDF417 条码元数据 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [如何使用 Aspose 在 C# 中生成 PDF417 条码图像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Aspose 条码示例：在 C# 中生成 Macro PDF417](/barcode/zh/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [在 C# 中创建 PDF417 条码元数据 – 完整分步指南](/barcode/zh/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [如何使用 Aspose 在 C# 中生成 PDF417 条码图像](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

@@ -239,6 +239,6 @@ Itera sobre tus datos, incrementa `MacroPdf417SegmentID` en cada iteración, man
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo generar código de barras DataMatrix con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo generar código de barras DataMatrix con Aspose.BarCode para .NET](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

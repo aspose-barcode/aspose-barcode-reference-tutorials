@@ -212,6 +212,6 @@ Chạy chương trình sẽ tạo một file có tên **MacroPdf417.png** trong 
 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/vi/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/vi/)

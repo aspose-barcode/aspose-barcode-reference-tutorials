@@ -220,6 +220,6 @@ Even with a solid library, developers often stumble over a few recurring issues:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [बारकोड कैसे जनरेट करें - वन‑डायमेंशनल बारकोड प्रकार](/barcode/english/net/one-dimensional-barcode-types/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [बारकोड कैसे जनरेट करें - वन‑डायमेंशनल बारकोड प्रकार](/barcode/hi/net/one-dimensional-barcode-types/)

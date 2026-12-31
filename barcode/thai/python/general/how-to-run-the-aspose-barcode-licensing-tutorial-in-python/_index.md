@@ -177,6 +177,6 @@ license_stream.close()
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีใช้ใบอนุญาตใน Aspose.BarCode สำหรับ Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [วิธีตั้งค่าใบอนุญาตใน Aspose.BarCode สำหรับ Python – คู่มือเต็ม](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [วิธีพิมพ์เวอร์ชันของไลบรารีใน Python ด้วย Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [วิธีใช้ใบอนุญาตใน Aspose.BarCode สำหรับ Python.NET](/barcode/th/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [วิธีตั้งค่าใบอนุญาตใน Aspose.BarCode สำหรับ Python – คู่มือเต็ม](/barcode/th/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [วิธีพิมพ์เวอร์ชันของไลบรารีใน Python ด้วย Aspose.Barcode](/barcode/th/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

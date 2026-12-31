@@ -242,6 +242,6 @@ Selamat coding, dan semoga pemindaian barcode Anda selalu tepat!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/id/net/datamatrix-barcode-reading/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

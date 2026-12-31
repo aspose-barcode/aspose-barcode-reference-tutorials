@@ -242,6 +242,6 @@ catch (Exception ex)
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く掘り下げたものです。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりする際に役立ちます。
 
-- [Aspose を使用した PDF417 バーコード生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [C# でコンパクト設定を使用して PDF417 バーコードを生成](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-- [C# で Aspose を使用してバーコードを保存し PDF417 を生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Aspose を使用した PDF417 バーコード生成 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [C# でコンパクト設定を使用して PDF417 バーコードを生成](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [C# で Aspose を使用してバーコードを保存し PDF417 を生成](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)

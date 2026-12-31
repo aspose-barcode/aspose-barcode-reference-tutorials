@@ -196,6 +196,6 @@ Kísérletezz a beállításokkal, hogy a nyomtatód DPI-jához és a postai szo
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk postai vonalkód képeket C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [Hogyan készítsünk postai vonalkódot C#-ban egyedi mérettel és PNG kimenettel](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [Postai vonalkód képek létrehozása – A vonalkód magasságának egyszerű módosítása](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [Hogyan készítsünk postai vonalkód képeket C#-ban az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [Hogyan készítsünk postai vonalkódot C#-ban egyedi mérettel és PNG kimenettel](/barcode/hu/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Postai vonalkód képek létrehozása – A vonalkód magasságának egyszerű módosítása](/barcode/hu/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

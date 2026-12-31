@@ -245,6 +245,6 @@ catch (Exception ex)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сгенерировать PDF417 штрихкод с Aspose – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Создать PDF417 штрихкод с компактными настройками на C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-- [Как сохранить штрихкод и сгенерировать PDF417 с Aspose на C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Как сгенерировать PDF417 штрихкод с Aspose – Полное руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Создать PDF417 штрихкод с компактными настройками на C#](/barcode/ru/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Как сохранить штрихкод и сгенерировать PDF417 с Aspose на C#](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)

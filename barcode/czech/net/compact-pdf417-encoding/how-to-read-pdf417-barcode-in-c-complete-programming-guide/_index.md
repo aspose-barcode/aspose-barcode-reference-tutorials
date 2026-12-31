@@ -227,6 +227,6 @@ Dále prozkoumejte související témata, jako je **read barcode from image c#**
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak číst makro PDF417 čárový kód v C# s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Jak číst PDF417 čárový kód v C# – kompletní průvodce čtečkou čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-- [Jak vytvořit PDF417 čárový kód s Aspose – kompletní krok‑za‑krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Jak číst makro PDF417 čárový kód v C# s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Jak číst PDF417 čárový kód v C# – kompletní průvodce čtečkou čárových kódů](/barcode/cs/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
+- [Jak vytvořit PDF417 čárový kód s Aspose – kompletní krok‑za‑krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

@@ -239,6 +239,6 @@ foreach (int h in heights)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Barcode generator example in C# – set width and height](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [How to resize barcode in C# with Aspose.BarCode – step‑by‑step guide](/barcode/ru/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/ru/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

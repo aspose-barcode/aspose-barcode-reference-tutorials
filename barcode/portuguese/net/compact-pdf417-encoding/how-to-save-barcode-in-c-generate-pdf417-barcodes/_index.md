@@ -221,6 +221,6 @@ Mesmo com uma biblioteca robusta, desenvolvedores frequentemente tropeçam em al
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Criar Código de Barras – PDF417 Compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Como Salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Como Gerar Código de Barras - Tipos de Código de Barras Unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
+- [Como Criar Código de Barras – PDF417 Compacto com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como Salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Como Gerar Código de Barras - Tipos de Código de Barras Unidimensionais](/barcode/pt/net/one-dimensional-barcode-types/)

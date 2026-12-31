@@ -195,6 +195,6 @@ Hãy tự do thử nghiệm các tham số, và để mã này làm nền tảng
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/vi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/vi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/vi/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

@@ -203,6 +203,6 @@ Provalo, modifica le impostazioni e avrai un motore di barcode robusto pronto pe
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑paso per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come creare zona silenziosa per barcode ITF-14 usando Aspose.BarCode per .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Come creare barcode Aztec con correzione d’errore in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come creare zona silenziosa per barcode ITF-14 usando Aspose.BarCode per .NET](/barcode/it/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Come creare barcode Aztec con correzione d’errore in .NET](/barcode/it/net/aztec-barcode-encoding/aztec-error-level-example/)

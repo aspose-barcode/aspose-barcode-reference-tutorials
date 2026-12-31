@@ -168,6 +168,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود بارتفاع مخصص – باركودات أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [إنشاء باركود بارتفاع مخصص – باركودات أحادية البعد](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/ar/net/gs1-barcode-encoding/gs1-datamatrix-example/)

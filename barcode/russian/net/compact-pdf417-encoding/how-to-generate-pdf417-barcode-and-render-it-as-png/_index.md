@@ -170,6 +170,6 @@ static void Main(string[] args)
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как сгенерировать штрих‑код PDF417 в C# – полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Как сгенерировать микроштрих‑код PDF417 в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Как установить уровень ошибки в штрих‑коде PDF417 – полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Как сгенерировать штрих‑код PDF417 в C# – полное пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Как сгенерировать микроштрих‑код PDF417 в C# – пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Как установить уровень ошибки в штрих‑коде PDF417 – полное руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

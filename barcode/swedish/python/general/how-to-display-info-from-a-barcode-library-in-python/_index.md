@@ -260,6 +260,6 @@ Känn dig fri att experimentera med koden, integrera den i dina egna verktyg och
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [visa produktnamn med Python streckkodsbibliotek – steg‑för‑steg guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Hur man genererar QR‑kod bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Hur man genererar streckkod i C# – Komplett Aspose.Barcode‑guide](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [visa produktnamn med Python streckkodsbibliotek – steg‑för‑steg guide](/barcode/sv/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Hur man genererar QR‑kod bild i Python med Aspose.Barcode – Fullständig guide](/barcode/sv/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hur man genererar streckkod i C# – Komplett Aspose.Barcode‑guide](/barcode/sv/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

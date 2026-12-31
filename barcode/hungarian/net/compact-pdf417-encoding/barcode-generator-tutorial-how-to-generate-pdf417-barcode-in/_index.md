@@ -195,6 +195,6 @@ Ezek a témák természetesen kibővítik a tudásodat, amelyet a görög karakt
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan Hozzunk Létre Vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aztec bájt kódolás a barcode generator .net használatával](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Hogyan Generáljunk Vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan Hozzunk Létre Vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aztec bájt kódolás a barcode generator .net használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Hogyan Generáljunk Vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

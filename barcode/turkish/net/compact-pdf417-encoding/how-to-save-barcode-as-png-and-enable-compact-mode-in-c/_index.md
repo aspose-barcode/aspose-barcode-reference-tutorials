@@ -217,6 +217,6 @@ Projenizin tam gereksinimlerini karşılamak için farklı sütun sayıları, X�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta barkodu kaydetme ve Aspose ile PDF417 oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [C#'ta kompakt mod ile PDF417 barkodu oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [C#'ta PDF417 barkodu oluşturma ve PNG olarak kaydetme](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [C#'ta barkodu kaydetme ve Aspose ile PDF417 oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [C#'ta kompakt mod ile PDF417 barkodu oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [C#'ta PDF417 barkodu oluşturma ve PNG olarak kaydetme](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

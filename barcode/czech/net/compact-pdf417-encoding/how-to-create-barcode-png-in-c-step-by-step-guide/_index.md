@@ -270,6 +270,6 @@ Nyní máte připravený útržek kódu, který můžete integrovat do generáto
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
 
-- [Jak vytvořit PDF417 čárový kód a uložit jej jako PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Jak vytvořit PDF417 čárový kód a nastavit jeho velikost v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [Jak vytvořit PDF417 čárový kód v C# s kompaktním režimem](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Jak vytvořit PDF417 čárový kód a uložit jej jako PNG v C#](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Jak vytvořit PDF417 čárový kód a nastavit jeho velikost v C#](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [Jak vytvořit PDF417 čárový kód v C# s kompaktním režimem](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

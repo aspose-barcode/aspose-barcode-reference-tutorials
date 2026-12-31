@@ -219,6 +219,6 @@ Nästa steg är att utforska relaterade ämnen som **embedding barcodes in PDF d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar PDF417‑streckkoder – Kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
-- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hur man genererar streckkod – Endimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
+- [Hur man genererar PDF417‑streckkoder – Kompakt PDF417‑kodning](/barcode/sv/net/compact-pdf417-encoding/)
+- [Hur man sparar PNG med DataMatrix C40 med Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hur man genererar streckkod – Endimensionella streckkodstyper](/barcode/sv/net/one-dimensional-barcode-types/)

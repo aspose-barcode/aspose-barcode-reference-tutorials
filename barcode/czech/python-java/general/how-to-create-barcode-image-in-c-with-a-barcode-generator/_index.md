@@ -213,6 +213,6 @@ Neváhejte experimentovat s parametry a integrovat tento vzor do vašeho invent�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Jak vygenerovat sadu čárových kódů s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Vytvořit obrázek čárového kódu v C# s příkladem generátoru čárových kódů](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou](/barcode/cs/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Jak vygenerovat sadu čárových kódů s vlastní velikostí a uložit obrázek v C#](/barcode/cs/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Vytvořit obrázek čárového kódu v C# s příkladem generátoru čárových kódů](/barcode/cs/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

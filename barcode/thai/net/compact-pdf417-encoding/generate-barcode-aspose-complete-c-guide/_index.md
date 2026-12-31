@@ -262,9 +262,9 @@ A: ใช้ Aspose.PDF เพื่อแทรกภาพ PNG หรือ SV
 ## สิ่งที่คุณควรเรียนต่อไป
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโครงการของคุณ.
 
-- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [สร้างบาร์โค้ด Java - ตั้งค่า Code Text ด้วย Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [สร้างบาร์โค้ด Java - ตั้งค่า Code Text ด้วย Aspose.BarCode](/barcode/th/java/text-and-styling/setting-code-text/)
 
 ---
 

@@ -219,6 +219,6 @@ generator.Parameters.Pdf417.Truncate = true;
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 DataMatrix C40 保存 PNG](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [如何生成条形码 - 一维条形码类型](/barcode/english/net/one-dimensional-barcode-types/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 DataMatrix C40 保存 PNG](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [如何生成条形码 - 一维条形码类型](/barcode/zh/net/one-dimensional-barcode-types/)

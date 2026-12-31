@@ -222,6 +222,6 @@ Ezután fedezze fel a kapcsolódó témákat, például **embedding barcodes in 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljunk PDF417 vonalkódokat – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan mentse el a PNG‑t DataMatrix C40‑val az Aspose.BarCode használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
+- [Hogyan generáljunk PDF417 vonalkódokat – Kompakt PDF417 kódolás](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan mentse el a PNG‑t DataMatrix C40‑val az Aspose.BarCode használatával](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/hu/net/one-dimensional-barcode-types/)

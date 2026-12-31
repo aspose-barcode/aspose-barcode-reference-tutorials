@@ -168,6 +168,6 @@ Veel programmeerplezier, en laat je barcodes het zware werk doen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417-barcode te genereren in C# – volledige stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Hoe micro‑PDF417-barcode te genereren in C# – stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hoe foutenniveau in PDF417-barcode in te stellen – volledige gids](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Hoe PDF417-barcode te genereren in C# – volledige stap‑voor‑stap gids](/barcode/nl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Hoe micro‑PDF417-barcode te genereren in C# – stap‑voor‑stap gids](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hoe foutenniveau in PDF417-barcode in te stellen – volledige gids](/barcode/nl/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

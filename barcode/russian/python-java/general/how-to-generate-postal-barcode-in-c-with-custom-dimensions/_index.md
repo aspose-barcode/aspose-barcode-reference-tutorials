@@ -227,6 +227,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как генерировать и настраивать высоту штрих‑кода для одностороннего Databar с использованием Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Создать изображение штрих‑кода – Code 93 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Как генерировать штрих‑код Aztec с пользовательским соотношением сторон с использованием Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как генерировать и настраивать высоту штрих‑кода для одностороннего Databar с использованием Aspose.BarCode для .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Создать изображение штрих‑кода – Code 93 с Aspose.BarCode](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Как генерировать штрих‑код Aztec с пользовательским соотношением сторон с использованием Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -237,6 +237,6 @@ barcode 라이브러리가 설치된 시스템에서 이 스크립트를 실행�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Python barcode 라이브러리를 사용한 제품 이름 표시 – 단계별 가이드](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Aspose.Barcode (Python) 버전 출력 방법](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Python에서 Aspose.BarCode로 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Python barcode 라이브러리를 사용한 제품 이름 표시 – 단계별 가이드](/barcode/ko/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Aspose.Barcode (Python) 버전 출력 방법](/barcode/ko/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Python에서 Aspose.BarCode로 바코드 생성 방법](/barcode/ko/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -198,6 +198,6 @@ foreach (var gtin in gtins)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方案。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [如何在 C# 中使用 Aspose.Barcode 创建堆叠式 DataBar 条码](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [如何在 C# 中使用 Aspose.Barcode 创建条形码图像](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [如何使用 Aspose.BarCode for .NET 调整条码大小 – Codablock F 宽高比](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [如何在 C# 中使用 Aspose.Barcode 创建堆叠式 DataBar 条码](/barcode/zh/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [如何在 C# 中使用 Aspose.Barcode 创建条形码图像](/barcode/zh/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [如何使用 Aspose.BarCode for .NET 调整条码大小 – Codablock F 宽高比](/barcode/zh/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

@@ -222,6 +222,6 @@ using (var ms = new MemoryStream())
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.BarCode를 사용한 바코드 생성 – Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode를 사용한 DataMatrix C40로 PNG 저장](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Aspose.BarCode를 사용한 바코드 생성 – Code 39 설정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode를 사용한 바코드 생성 – Compact PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode를 사용한 DataMatrix C40로 PNG 저장](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Aspose.BarCode를 사용한 바코드 생성 – Code 39 설정](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

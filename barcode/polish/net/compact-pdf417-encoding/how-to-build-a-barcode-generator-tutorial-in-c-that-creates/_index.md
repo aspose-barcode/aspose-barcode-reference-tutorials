@@ -229,6 +229,6 @@ Miłego kodowania i zachęcamy do dzielenia się własnymi wariantami **samouczk
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać kod kreskowy w C# – generowanie kodów PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Jak wygenerować kod PDF417 w C# z własnymi wymiarami](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [Generowanie kodu PDF417 z ustawieniami kompaktowymi w C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Jak zapisać kod kreskowy w C# – generowanie kodów PDF417](/barcode/pl/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Jak wygenerować kod PDF417 w C# z własnymi wymiarami](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Generowanie kodu PDF417 z ustawieniami kompaktowymi w C#](/barcode/pl/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

@@ -236,5 +236,5 @@ Viel Spaß beim Programmieren, und lassen Sie Ihre Anwendungen sofort scanbare B
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Barcode‑Bild erstellt und das Seitenverhältnis in C# anpasst](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Wie man einen Barcode‑Generator in C# verwendet, um DataBar‑Barcodes zu erstellen](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Wie man ein Barcode‑Bild erstellt und das Seitenverhältnis in C# anpasst](/barcode/de/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Wie man einen Barcode‑Generator in C# verwendet, um DataBar‑Barcodes zu erstellen](/barcode/de/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

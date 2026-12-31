@@ -250,6 +250,6 @@ Właśnie omówiliśmy **jak stworzyć kod kreskowy PDF417** przy użyciu Aspose
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak stworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Utwórz kod kreskowy PNG – proporcje DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Jak stworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak stworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Utwórz kod kreskowy PNG – proporcje DataMatrix – Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

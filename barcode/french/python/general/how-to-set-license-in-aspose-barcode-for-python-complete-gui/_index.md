@@ -267,6 +267,6 @@ def main():
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/fr/java/barcode-rendering-techniques/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/fr/java/text-and-styling/setting-code-text/)
+- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/fr/java/barcode-configuration/managing-x-y-dimension-barcode/)

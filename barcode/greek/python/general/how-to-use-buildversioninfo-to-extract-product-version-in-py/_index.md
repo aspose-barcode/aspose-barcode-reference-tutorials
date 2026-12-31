@@ -200,5 +200,5 @@ if __name__ == "__main__":
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εκτυπώσετε την Έκδοση του Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Πώς να Ορίσετε Άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Πώς να Εκτυπώσετε την Έκδοση του Aspose.Barcode (Python)](/barcode/el/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Πώς να Ορίσετε Άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/el/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

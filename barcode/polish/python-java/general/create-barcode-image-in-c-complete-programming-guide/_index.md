@@ -291,6 +291,6 @@ Uruchomienie tego programu
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/pl/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/pl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

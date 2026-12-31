@@ -240,5 +240,5 @@ barcodeGen.Save("AnotherBarcode.png", BarCodeImageFormat.Png);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να δημιουργήσετε εικόνα barcode και να προσαρμόσετε την αναλογία διαστάσεων σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Πώς να χρησιμοποιήσετε έναν barcode generator C# για να δημιουργήσετε DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Πώς να δημιουργήσετε εικόνα barcode και να προσαρμόσετε την αναλογία διαστάσεων σε C#](/barcode/el/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Πώς να χρησιμοποιήσετε έναν barcode generator C# για να δημιουργήσετε DataBar barcodes](/barcode/el/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

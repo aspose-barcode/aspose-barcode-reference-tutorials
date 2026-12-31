@@ -234,6 +234,6 @@ generator = new BarcodeGenerator(EncodeTypes.Pdf417, base64);
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.BarCode 创建条码 – 紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 生成带有补充空格自定义的条码图像](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode 创建条码 – 紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 生成带有补充空格自定义的条码图像](/barcode/zh/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

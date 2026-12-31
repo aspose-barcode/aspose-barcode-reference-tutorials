@@ -223,6 +223,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/ko/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to create planet barcode with filled and empty bars](/barcode/ko/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/ko/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

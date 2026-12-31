@@ -220,6 +220,6 @@ Aspose.Barcode มีคลาส `PdfGenerator` หลังจากสร้�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [วิธีสร้าง DataMatrix Barcode (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [วิธีสร้าง Aztec barcode ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [วิธีสร้าง Barcode – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [วิธีสร้าง DataMatrix Barcode (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [วิธีสร้าง Aztec barcode ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode สำหรับ .NET](/barcode/th/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [วิธีสร้าง Barcode – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

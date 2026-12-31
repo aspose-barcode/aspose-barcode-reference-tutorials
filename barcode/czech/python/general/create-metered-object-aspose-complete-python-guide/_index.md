@@ -294,6 +294,6 @@ Nyní můžete tento licenční tok vložit do větších aplikací – ať už 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvořte čárový kód Codabar s Aspose.Barcode – Generátor a čtečka API](/barcode/english/)
-- [Generování čárového kódu v Javě – Nastavení textu kódu pomocí Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Generování čárového kódu v Javě – Nastavení rozlišení obrazu s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Vytvořte čárový kód Codabar s Aspose.Barcode – Generátor a čtečka API](/barcode/cs/)
+- [Generování čárového kódu v Javě – Nastavení textu kódu pomocí Aspose.BarCode](/barcode/cs/java/text-and-styling/setting-code-text/)
+- [Generování čárového kódu v Javě – Nastavení rozlišení obrazu s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

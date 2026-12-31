@@ -197,6 +197,6 @@ Wir haben behandelt, wie man **Barcode**‑Bilder mit einem **.net barcode gener
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Wie man Dotcode‑Erweiterungstext erstellt mit Aspose.BarCode für .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Wie man DataMatrix‑Barcodes (ECC 200) erzeugt mit Aspose.BarCode für .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man Dotcode‑Erweiterungstext erstellt mit Aspose.BarCode für .NET](/barcode/de/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Wie man DataMatrix‑Barcodes (ECC 200) erzeugt mit Aspose.BarCode für .NET](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

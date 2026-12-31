@@ -272,9 +272,9 @@ Dále prozkoumejte související témata, jako je **vytvořit vlastní text čá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generovat DataMatrix čárový kód s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Generovat čárový kód v Javě – Nastavit text kódu pomocí Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generovat DataMatrix čárový kód s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Generovat čárový kód v Javě – Nastavit text kódu pomocí Aspose.BarCode](/barcode/cs/java/text-and-styling/setting-code-text/)
 
 ---
 

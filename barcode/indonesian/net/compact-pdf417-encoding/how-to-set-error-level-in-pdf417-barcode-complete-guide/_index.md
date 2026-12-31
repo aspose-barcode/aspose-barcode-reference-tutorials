@@ -174,6 +174,6 @@ Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan hasil pemi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Membuat Barcode Aztec dengan Koreksi Kesalahan di .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-- [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Membuat Barcode Aztec dengan Koreksi Kesalahan di .NET](/barcode/id/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Cara Menghasilkan Barcode DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/id/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

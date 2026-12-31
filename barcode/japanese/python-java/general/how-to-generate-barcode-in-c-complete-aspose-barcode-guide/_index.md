@@ -240,6 +240,6 @@ dotnet run
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースは完全なコード例とステップバイステップの解説を含み、API の追加機能や代替実装アプローチをマスターするのに役立ちます。
 
-- [Aspose.BarCode for .NET でカスタムアスペクト比を持つ Aztec バーコードを生成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET で Codablock F のアスペクト比をカスタマイズする方法](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode for .NET でカスタムアスペクト比を持つ Aztec バーコードを生成する方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET で Codablock F のアスペクト比をカスタマイズする方法](/barcode/ja/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

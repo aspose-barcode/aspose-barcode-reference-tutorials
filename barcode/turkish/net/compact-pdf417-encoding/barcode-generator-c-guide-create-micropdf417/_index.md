@@ -200,5 +200,5 @@ Kodu yeni bir konsol projesine kopyalayın, NuGet paketlerini geri yükleyin ve 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta Barkod Görüntüsü Nasıl Oluşturulur – MicroPdf417 Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-- [C#'ta özel boyutlarla PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [C#'ta Barkod Görüntüsü Nasıl Oluşturulur – MicroPdf417 Rehberi](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [C#'ta özel boyutlarla PDF417 barkodu nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

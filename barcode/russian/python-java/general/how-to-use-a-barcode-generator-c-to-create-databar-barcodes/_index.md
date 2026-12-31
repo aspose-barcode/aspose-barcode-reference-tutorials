@@ -190,6 +190,6 @@ GenerateDatabar("1234567890123", rows: 3, outputPath: "DatabarRows3.png");
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать штрих‑код C# – Создать DataBar штрих‑код](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
-- [Пример Barcode Generator – Создать изображение DataBar в C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Пример Barcode Generator в C# – Установить столбцы, строки и экспортировать изображение](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Создать штрих‑код C# – Создать DataBar штрих‑код](/barcode/ru/python-java/general/generate-barcode-c-create-databar-barcode/)
+- [Пример Barcode Generator – Создать изображение DataBar в C#](/barcode/ru/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Пример Barcode Generator в C# – Установить столбцы, строки и экспортировать изображение](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

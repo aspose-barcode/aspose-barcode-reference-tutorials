@@ -190,6 +190,6 @@ foreach (var gtin in gtins)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как генерировать и регулировать высоту штрихкода для одностороннего Databar с использованием Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Создание 2D штрихкодов One-Dimensional Databar с помощью Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Как генерировать DataMatrix штрихкоды с использованием Aspose.BarCode для .NET – пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Как генерировать и регулировать высоту штрихкода для одностороннего Databar с использованием Aspose.BarCode для .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Создание 2D штрихкодов One-Dimensional Databar с помощью Aspose.BarCode .NET API](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Как генерировать DataMatrix штрихкоды с использованием Aspose.BarCode для .NET – пошаговое руководство](/barcode/ru/net/datamatrix-barcode-configuration/)

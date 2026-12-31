@@ -258,5 +258,5 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れるのに役立ちます。
 
-- [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

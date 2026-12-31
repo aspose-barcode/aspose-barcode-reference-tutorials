@@ -278,6 +278,6 @@ Got questions or want to share your own tweaks? Drop a comment below—happy cod
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Create Barcode Aspose Java - Adjust Image Quality](/barcode/java/image-manipulation/adjusting-image-quality-barcode/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)

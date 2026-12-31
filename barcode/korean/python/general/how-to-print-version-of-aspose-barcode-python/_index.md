@@ -232,6 +232,6 @@ else:
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.BarCode를 사용하여 Java에서 바코드 이미지 생성 방법](/barcode/english/java/barcode-rendering-techniques/)
-- [.NET용 Aspose.BarCode로 DataMatrix 바코드 읽는 방법](/barcode/english/net/datamatrix-barcode-reading/)
-- [.NET용 Aspose.BarCode를 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode를 사용하여 Java에서 바코드 이미지 생성 방법](/barcode/ko/java/barcode-rendering-techniques/)
+- [.NET용 Aspose.BarCode로 DataMatrix 바코드 읽는 방법](/barcode/ko/net/datamatrix-barcode-reading/)
+- [.NET용 Aspose.BarCode를 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

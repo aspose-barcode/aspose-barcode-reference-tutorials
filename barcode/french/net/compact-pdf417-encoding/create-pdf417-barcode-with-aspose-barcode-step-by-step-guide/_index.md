@@ -212,6 +212,6 @@ N'hésitez pas à expérimenter avec le nombre de colonnes, les valeurs de X‑d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code-barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Comment générer un code-barres PDF417 – Encodage PDF417 compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Comment lire un code-barres depuis un PDF en Java avec Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Comment créer un code-barres – PDF417 compact avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Comment générer un code-barres PDF417 – Encodage PDF417 compact](/barcode/fr/net/compact-pdf417-encoding/)
+- [Comment lire un code-barres depuis un PDF en Java avec Aspose.BarCode](/barcode/fr/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

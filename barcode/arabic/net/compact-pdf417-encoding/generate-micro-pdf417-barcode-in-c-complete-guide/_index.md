@@ -248,6 +248,6 @@ namespace MicroPdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء شيفرة – Compact PDF417 باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [إنشاء صورة شيفرة DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [إنشاء شيفرة DataMatrix – دليل احترافي مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [كيفية إنشاء شيفرة – Compact PDF417 باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [إنشاء صورة شيفرة DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/ar/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [إنشاء شيفرة DataMatrix – دليل احترافي مع Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/)

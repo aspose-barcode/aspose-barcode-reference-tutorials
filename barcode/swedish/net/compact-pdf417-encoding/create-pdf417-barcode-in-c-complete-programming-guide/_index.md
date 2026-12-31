@@ -208,6 +208,6 @@ Prova det, justera kolumnantalet, experimentera med färger, och låt streckkode
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode (Hindi)](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Hur man använder Aspose.BarCode för att skapa kompakt PDF417‑streckkod](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

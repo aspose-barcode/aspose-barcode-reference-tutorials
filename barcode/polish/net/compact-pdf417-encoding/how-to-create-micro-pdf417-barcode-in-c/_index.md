@@ -181,6 +181,6 @@ Od tego momentu możesz eksplorować dodatkowe funkcje, takie jak dostosowanie k
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz kod kreskowy PNG w C# – pełny przewodnik po GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Jak utworzyć makro kod PDF417 w C# przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Utwórz kod PDF417 w C# przy użyciu Aspose.BarCode – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [Utwórz kod kreskowy PNG w C# – pełny przewodnik po GS1 Micro PDF417](/barcode/pl/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Jak utworzyć makro kod PDF417 w C# przy użyciu Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Utwórz kod PDF417 w C# przy użyciu Aspose.BarCode – przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)

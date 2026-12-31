@@ -193,6 +193,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [बारकोड जेनरेट करने का तरीका - एक-आयामी बारकोड प्रकार](/barcode/english/net/one-dimensional-barcode-types/)
-- [बारकोड इमेज C# बनाना – GS1 DataMatrix उदाहरण](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) जेनरेट करने का तरीका](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [बारकोड जेनरेट करने का तरीका - एक-आयामी बारकोड प्रकार](/barcode/hi/net/one-dimensional-barcode-types/)
+- [बारकोड इमेज C# बनाना – GS1 DataMatrix उदाहरण](/barcode/hi/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) जेनरेट करने का तरीका](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

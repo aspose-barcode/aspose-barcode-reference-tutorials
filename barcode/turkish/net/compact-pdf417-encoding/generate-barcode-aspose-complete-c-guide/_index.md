@@ -288,9 +288,9 @@ Kodlamaktan keyif alın ve Aspose.BarCode'un .NET barkod çözümlerinizde sağl
 ## Sonra ne öğrenmelisiniz?
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [.NET için Aspose.BarCode ile DataMatrix barkodu oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Java'da Barkod Oluşturma - Aspose.BarCode ile Kod Metni Ayarlama](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [.NET için Aspose.BarCode ile DataMatrix barkodu oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Java'da Barkod Oluşturma - Aspose.BarCode ile Kod Metni Ayarlama](/barcode/tr/java/text-and-styling/setting-code-text/)
 
 ---
 

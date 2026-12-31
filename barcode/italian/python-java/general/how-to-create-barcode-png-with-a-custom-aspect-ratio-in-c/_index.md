@@ -171,6 +171,6 @@ Successivamente, potresti esplorare **come impostare il rapporto d'aspetto** per
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare immagini PNG databar con C# e Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Come creare un barcode databar impilato in C# con Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Personalizzare il rapporto d'aspetto del databar impilato omnidirezionale in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Come creare immagini PNG databar con C# e Aspose.Barcode](/barcode/it/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Come creare un barcode databar impilato in C# con Aspose.Barcode](/barcode/it/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Personalizzare il rapporto d'aspetto del databar impilato omnidirezionale in .NET](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

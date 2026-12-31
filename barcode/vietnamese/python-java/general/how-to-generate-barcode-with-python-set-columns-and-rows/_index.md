@@ -197,6 +197,6 @@ Chúc lập trình vui vẻ, và hy vọng các lần quét của bạn luôn kh
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo ảnh mã vạch trong Python bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Cách Tạo Ảnh Mã QR trong Python với Aspose.Barcode – Hướng Dẫn Đầy Đủ](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Cách tạo ảnh mã vạch trong Python bằng Aspose.BarCode](/barcode/vi/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python](/barcode/vi/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Cách Tạo Ảnh Mã QR trong Python với Aspose.Barcode – Hướng Dẫn Đầy Đủ](/barcode/vi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

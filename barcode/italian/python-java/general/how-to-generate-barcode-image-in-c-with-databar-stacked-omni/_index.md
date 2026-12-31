@@ -198,6 +198,6 @@ Sentiti libero di sperimentare con diversi `EncodeTypes`, formati immagine e imp
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/it/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [How to generate barcode image with Aspose.BarCode in C#](/barcode/it/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

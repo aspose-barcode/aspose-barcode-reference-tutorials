@@ -181,6 +181,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Learn How to Generate and Position Barcode Text in Java with Aspose.BarCode – Customize Text and Styling](/barcode/english/java/text-and-styling/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Learn How to Generate and Position Barcode Text in Java with Aspose.BarCode – Customize Text and Styling](/barcode/java/text-and-styling/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/java/barcode-rendering-techniques/)

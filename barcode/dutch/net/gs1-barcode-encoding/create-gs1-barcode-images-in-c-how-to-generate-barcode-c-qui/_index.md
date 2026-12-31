@@ -185,6 +185,6 @@ Voel je vrij om een reactie achter te laten als je tegen problemen aanloopt, of 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode-quiet zone te maken voor Code 16K met Aspose.BarCode voor .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hoe barcode-quiet zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hoe barcode te genereren – Code 39 configuratie met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hoe barcode-quiet zone te maken voor Code 16K met Aspose.BarCode voor .NET](/barcode/nl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hoe barcode-quiet zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hoe barcode te genereren – Code 39 configuratie met Aspose.BarCode](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

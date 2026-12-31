@@ -209,6 +209,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صور باركود GS1 في C# – كيفية توليد باركود C# بسرعة](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [كيفية توليد وضبط ارتفاع الباركود لباركود Databar أحادي الأبعاد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [كيفية توليد صورة باركود في C# – دليل MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [إنشاء صور باركود GS1 في C# – كيفية توليد باركود C# بسرعة](/barcode/ar/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [كيفية توليد وضبط ارتفاع الباركود لباركود Databar أحادي الأبعاد باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [كيفية توليد صورة باركود في C# – دليل MicroPdf417](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

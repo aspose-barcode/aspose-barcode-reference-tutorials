@@ -208,6 +208,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。
 
-- [How to create barcode image in C# with adjustable height](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [How to create barcode image in C# with adjustable height](/barcode/zh/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [How to generate barcode set custom size and save image in C#](/barcode/zh/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Create barcode image C# with barcode generator example](/barcode/zh/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

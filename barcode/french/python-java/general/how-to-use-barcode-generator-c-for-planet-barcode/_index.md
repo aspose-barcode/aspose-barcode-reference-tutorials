@@ -180,6 +180,6 @@ Ces extensions approfondissent votre compréhension de l'automatisation des code
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Générateur de code‑barres C# – générer l'image du code‑barres](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Créer une image de code‑barres Planet en C# – Comment générer un code‑barres postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Exemple de générateur de code‑barres en C# – Définir les colonnes, lignes et exporter l'image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Générateur de code‑barres C# – générer l'image du code‑barres](/barcode/fr/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Créer une image de code‑barres Planet en C# – Comment générer un code‑barres postal](/barcode/fr/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Exemple de générateur de code‑barres en C# – Définir les colonnes, lignes et exporter l'image](/barcode/fr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

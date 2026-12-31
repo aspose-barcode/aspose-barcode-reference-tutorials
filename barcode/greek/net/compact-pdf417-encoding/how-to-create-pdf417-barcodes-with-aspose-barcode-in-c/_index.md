@@ -236,6 +236,6 @@ namespace Pdf417Demo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα macro PDF417 σε C# χρησιμοποιώντας το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Πώς να δημιουργήσετε μικρό γραμμωτό κώδικα PDF417 σε C# χρησιμοποιώντας το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα – Compact PDF417 με το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα macro PDF417 σε C# χρησιμοποιώντας το Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Πώς να δημιουργήσετε μικρό γραμμωτό κώδικα PDF417 σε C# χρησιμοποιώντας το Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα – Compact PDF417 με το Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

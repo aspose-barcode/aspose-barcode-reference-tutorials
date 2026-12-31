@@ -210,6 +210,6 @@ qr_generator.save(os.path.join(output_dir, "qr_example.png"), BarCodeImageFormat
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在實際專案中使用的其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何在 Python 中使用 Aspose.Barcode 產生 QR Code 圖像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [如何在 Python 中使用 Aspose.BarCode 產生 DataMatrix 條碼](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [使用 Aspose.Barcode Python 產生 Code128 條碼 – 完整指南](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [如何在 Python 中使用 Aspose.Barcode 產生 QR Code 圖像 – 完整指南](/barcode/zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [如何在 Python 中使用 Aspose.BarCode 產生 DataMatrix 條碼](/barcode/zh-hant/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [使用 Aspose.Barcode Python 產生 Code128 條碼 – 完整指南](/barcode/zh-hant/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

@@ -176,6 +176,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать изображение QR кода в Python с Aspose.Barcode – Полное руководство](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Как сгенерировать изображение штрихкода с Aspose.BarCode в C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [Как сгенерировать штрихкод заданного пользовательского размера и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Как сгенерировать изображение QR кода в Python с Aspose.Barcode – Полное руководство](/barcode/ru/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Как сгенерировать изображение штрихкода с Aspose.BarCode в C#](/barcode/ru/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Как сгенерировать штрихкод заданного пользовательского размера и сохранить изображение в C#](/barcode/ru/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

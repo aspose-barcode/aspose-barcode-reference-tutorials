@@ -273,9 +273,9 @@ A: 可使用 Aspose.PDF 將產生的 PNG 或 SVG 影像插入 PDF 頁面，或�
 
 以下教學與本指南所示技術緊密相關，能協助您進一步精通 API 功能並探索其他實作方式：
 
-- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何產生 DataMatrix 條碼 – Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [產生 Barcode Java - 使用 Aspose.BarCode 設定 Code Text](/barcode/english/java/text-and-styling/setting-code-text/)
+- [如何建立條碼 – 使用 Aspose.BarCode 的緊湊 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何產生 DataMatrix 條碼 – Aspose.BarCode for .NET](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [產生 Barcode Java - 使用 Aspose.BarCode 設定 Code Text](/barcode/zh-hant/java/text-and-styling/setting-code-text/)
 
 ---
 

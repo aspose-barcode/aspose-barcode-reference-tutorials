@@ -216,6 +216,6 @@ Lycka till med kodandet, och känn dig fri att experimentera med andra streckkod
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in streckkodskolumner och rader med C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Hur man skapar streckkodbild med Aspose.Barcode i C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Hur man ställer in streckkodskolumner och rader med C# BarcodeGenerator](/barcode/sv/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Hur man genererar streckkod med anpassad storlek och sparar bild i C#](/barcode/sv/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Hur man skapar streckkodbild med Aspose.Barcode i C#](/barcode/sv/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

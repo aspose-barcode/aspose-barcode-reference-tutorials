@@ -224,6 +224,6 @@ Spojením všeho dohromady, zde je jediný skript, který můžete spustit okam�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/cs/java/text-and-styling/setting-code-text/)
+- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/cs/java/barcode-configuration/managing-x-y-dimension-barcode/)

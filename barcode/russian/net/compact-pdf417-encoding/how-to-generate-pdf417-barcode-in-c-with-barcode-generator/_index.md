@@ -189,6 +189,6 @@ namespace Pdf417Demo
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать PDF417 штрих‑код – Компактное кодирование PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Как создать штрих‑код – Компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Библиотека штрих‑кодов Java – Добавление штрих‑кода в PDF с помощью Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Как сгенерировать PDF417 штрих‑код – Компактное кодирование PDF417](/barcode/ru/net/compact-pdf417-encoding/)
+- [Как создать штрих‑код – Компактный PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Библиотека штрих‑кодов Java – Добавление штрих‑кода в PDF с помощью Aspose](/barcode/ru/java/barcode-basics/adding-barcode-to-pdf-document/)

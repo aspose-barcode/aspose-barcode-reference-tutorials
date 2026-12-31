@@ -189,6 +189,6 @@ Voel je vrij om te experimenteren met verschillende X‑dimensions, kolomaantall
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Barcode Quiet Zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hoe een Aztec‑barcode te maken met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/)
-- [Hoe een Barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe een Barcode Quiet Zone te maken voor ITF-14 met Aspose.BarCode voor .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hoe een Aztec‑barcode te maken met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/)
+- [Hoe een Barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

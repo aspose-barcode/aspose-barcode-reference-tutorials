@@ -270,8 +270,8 @@ Hãy thử, điều chỉnh các giá trị và xem máy quét phản hồi như
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ, giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Thư viện mã vạch java – Thêm mã vạch vào PDF bằng Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Thư viện mã vạch java – Thêm mã vạch vào PDF bằng Aspose](/barcode/vi/java/barcode-basics/adding-barcode-to-pdf-document/)
 - [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---

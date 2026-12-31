@@ -185,6 +185,6 @@ Ebben az útmutatóban megtanulta, hogyan **mentse el a vonalkódot** az Aspose.
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan generáljon PDF417 vonalkódot az Aspose-szal – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Hogyan generáljon PDF417 vonalkód képet C#-ban az Aspose-szal](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Hogyan generáljon vonalkódot C#-ban az Aspose.BarCode-dal és adjon hozzá metaadatokat](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
+- [Hogyan generáljon PDF417 vonalkódot az Aspose-szal – Teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Hogyan generáljon PDF417 vonalkód képet C#-ban az Aspose-szal](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Hogyan generáljon vonalkódot C#-ban az Aspose.BarCode-dal és adjon hozzá metaadatokat](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)

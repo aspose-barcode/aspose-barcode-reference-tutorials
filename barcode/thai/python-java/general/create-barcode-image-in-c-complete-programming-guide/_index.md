@@ -287,6 +287,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดแบบมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดแบบมิติเดียว](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/th/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [สร้างภาพบาร์โค้ด DotCode – แถวและคอลัมน์ (Aspose.BarCode)](/barcode/th/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

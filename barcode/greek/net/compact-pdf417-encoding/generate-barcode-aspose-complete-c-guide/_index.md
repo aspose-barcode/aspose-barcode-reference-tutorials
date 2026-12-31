@@ -273,9 +273,9 @@ A: Χρησιμοποιήστε το Aspose.PDF για να εισάγετε τ�
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Πώς να δημιουργήσετε DataMatrix barcode με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε DataMatrix barcode με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/el/java/text-and-styling/setting-code-text/)
 
 ---
 

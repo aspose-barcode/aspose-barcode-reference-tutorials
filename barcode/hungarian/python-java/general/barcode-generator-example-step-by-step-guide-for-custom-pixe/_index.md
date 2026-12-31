@@ -277,6 +277,6 @@ Futtasd a programot a `dotnet run` paranccal. A futtatás után három PNG fájl
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot Java-ban: pontos vonalkód kép létrehozása](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Hogyan generáljunk vonalkódot Java-ban: teljes kép méretének létrehozása és beállítása](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [Hogyan hozzunk létre code128 vonalkódot Java-ban és állítsuk be a sávmagasságot](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Hogyan generáljunk vonalkódot Java-ban: pontos vonalkód kép létrehozása](/barcode/hu/java/barcode-basics/creating-image-exact-barcode/)
+- [Hogyan generáljunk vonalkódot Java-ban: teljes kép méretének létrehozása és beállítása](/barcode/hu/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [Hogyan hozzunk létre code128 vonalkódot Java-ban és állítsuk be a sávmagasságot](/barcode/hu/java/barcode-configuration/setting-bars-height/)

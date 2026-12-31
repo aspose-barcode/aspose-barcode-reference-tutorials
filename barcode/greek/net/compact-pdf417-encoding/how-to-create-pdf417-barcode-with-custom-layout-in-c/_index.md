@@ -242,6 +242,6 @@ Pdf417Helper.CreatePdf417(
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα και να προσαρμόσετε τον PDF417 γραμμωτό κώδικα σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 και να εξάγετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# – οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα και να προσαρμόσετε τον PDF417 γραμμωτό κώδικα σε C#](/barcode/el/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 και να εξάγετε PNG σε C#](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

@@ -219,6 +219,6 @@ namespace BarcodeHeightDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [境界線の変更方法 – ITF-14 バーコード境界タイプ生成](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [バーコードの生成方法 - 一次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [境界線の変更方法 – ITF-14 バーコード境界タイプ生成](/barcode/ja/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [バーコードの生成方法 - 一次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

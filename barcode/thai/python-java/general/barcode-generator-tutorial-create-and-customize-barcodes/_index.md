@@ -179,6 +179,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ที่แตกต่างในโปรเจกต์ของคุณ
 
-- [เรียนรู้วิธีสร้างและจัดตำแหน่งข้อความ Barcode ใน Java ด้วย Aspose.BarCode – ปรับแต่งข้อความและสไตล์](/barcode/english/java/text-and-styling/)
-- [วิธีสร้างภาพ barcode code128 ใน Java ด้วย Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [วิธีสร้างภาพ Barcode ใน Java ด้วย Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [เรียนรู้วิธีสร้างและจัดตำแหน่งข้อความ Barcode ใน Java ด้วย Aspose.BarCode – ปรับแต่งข้อความและสไตล์](/barcode/th/java/text-and-styling/)
+- [วิธีสร้างภาพ barcode code128 ใน Java ด้วย Aspose.BarCode](/barcode/th/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [วิธีสร้างภาพ Barcode ใน Java ด้วย Aspose.BarCode](/barcode/th/java/barcode-rendering-techniques/)

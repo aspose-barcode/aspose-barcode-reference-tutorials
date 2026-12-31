@@ -183,6 +183,6 @@ Känn dig fri att lämna en kommentar om du stöter på problem, eller dela dina
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar tyst zon för streckkod Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hur man skapar tyst zon för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hur man skapar tyst zon för streckkod Code 16K med Aspose.BarCode för .NET](/barcode/sv/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hur man skapar tyst zon för ITF-14 med Aspose.BarCode för .NET](/barcode/sv/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hur man genererar streckkod – Code 39‑konfiguration med Aspose.BarCode](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

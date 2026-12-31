@@ -193,6 +193,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [创建条码 PNG – DataMatrix 长宽比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [如何使用 DataMatrix C40 保存 PNG – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [barcode generator tutorial c# – 使用 Aspose.BarCode 为 .NET 定制 Code 16K 条码长宽比](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [创建条码 PNG – DataMatrix 长宽比 – Aspose.BarCode](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [如何使用 DataMatrix C40 保存 PNG – Aspose.BarCode](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [barcode generator tutorial c# – 使用 Aspose.BarCode 为 .NET 定制 Code 16K 条码长宽比](/barcode/zh/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

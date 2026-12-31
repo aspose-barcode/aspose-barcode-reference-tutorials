@@ -222,6 +222,6 @@ Wir haben einen vollständigen, produktionsbereiten Weg gezeigt, um **create bar
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man PNG mit DataMatrix C40 speichert mit Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man PNG mit DataMatrix C40 speichert mit Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -172,6 +172,6 @@ generator.save("output/PlanetYellowBackground.png", BarCodeImageFormat.PNG)
 
 以下教學涵蓋與本指南技術密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [在 Python 中建立條碼 PNG – 完整 Aspose.Barcode 指南](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [在 Python 中建立條碼 PNG – 步驟說明指南](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [如何使用填充與空白條紋建立 planet barcode](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [在 Python 中建立條碼 PNG – 完整 Aspose.Barcode 指南](/barcode/zh-hant/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [在 Python 中建立條碼 PNG – 步驟說明指南](/barcode/zh-hant/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [如何使用填充與空白條紋建立 planet barcode](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

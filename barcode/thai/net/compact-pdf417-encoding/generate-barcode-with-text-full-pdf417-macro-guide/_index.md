@@ -227,6 +227,6 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส PDF417 แบบกะทัดรัด](/barcode/english/net/compact-pdf417-encoding/)
-- [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดหนึ่งมิติ](/barcode/english/net/one-dimensional-barcode-types/)
+- [วิธีสร้างบาร์โค้ด PDF417 – การเข้ารหัส PDF417 แบบกะทัดรัด](/barcode/th/net/compact-pdf417-encoding/)
+- [วิธีสร้างบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [วิธีสร้างบาร์โค้ด - ประเภทบาร์โค้ดหนึ่งมิติ](/barcode/th/net/one-dimensional-barcode-types/)

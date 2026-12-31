@@ -242,6 +242,6 @@ class Program
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni nasıl oluşturulur](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [c# ile barkod görüntüsü oluşturma – Codablock F Satır ve Sütunlarını Yapılandırma](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni nasıl oluşturulur](/barcode/tr/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [c# ile barkod görüntüsü oluşturma – Codablock F Satır ve Sütunlarını Yapılandırma](/barcode/tr/net/codablock-f-encoding/codablock-f-row-column-configuration/)

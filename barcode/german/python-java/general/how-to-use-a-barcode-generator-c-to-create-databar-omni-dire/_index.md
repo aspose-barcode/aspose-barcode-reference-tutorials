@@ -192,6 +192,6 @@ Viel Spaß beim Coden, und mögen Ihre Scans stets schnell sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Barcode‑Höhe für eindimensionale Databar mit Aspose.BarCode für .NET generiert und anpasst](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Eindimensionale Databar‑2D‑Barcodes mit Aspose.BarCode .NET API generieren](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Wie man die Barcode‑Höhe für eindimensionale Databar mit Aspose.BarCode für .NET generiert und anpasst](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Eindimensionale Databar‑2D‑Barcodes mit Aspose.BarCode .NET API generieren](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/datamatrix-barcode-configuration/)

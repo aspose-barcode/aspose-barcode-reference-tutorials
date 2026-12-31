@@ -234,6 +234,6 @@ Selamat coding, dan silakan sesuaikan contoh ini agar cocok dengan alur kerja An
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membaca barcode macro PDF417 di C# dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Cara membaca PDF417 barcode di C# – panduan lengkap pembaca barcode](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-- [Cara Membuat PDF417 Barcode dengan Aspose – Panduan Langkah‑per‑Langkah Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Cara membaca barcode macro PDF417 di C# dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Cara membaca PDF417 barcode di C# – panduan lengkap pembaca barcode](/barcode/id/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
+- [Cara Membuat PDF417 Barcode dengan Aspose – Panduan Langkah‑per‑Langkah Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

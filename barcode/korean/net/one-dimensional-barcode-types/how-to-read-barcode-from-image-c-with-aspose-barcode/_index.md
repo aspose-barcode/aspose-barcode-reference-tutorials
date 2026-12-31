@@ -208,6 +208,6 @@ Console.WriteLine($"Combined Text: {combinedText}");
 
 다음 튜토리얼에서는 이 가이드에서 배운 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [C#에서 Aspose.BarCode로 매크로 PDF417 바코드 읽는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [C#에서 PDF417 바코드를 디코딩하고 바코드 이미지 읽는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [C#에서 Aspose.BarCode로 PDF417 바코드 이미지 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [C#에서 Aspose.BarCode로 매크로 PDF417 바코드 읽는 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [C#에서 PDF417 바코드를 디코딩하고 바코드 이미지 읽는 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [C#에서 Aspose.BarCode로 PDF417 바코드 이미지 생성 – 단계별 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

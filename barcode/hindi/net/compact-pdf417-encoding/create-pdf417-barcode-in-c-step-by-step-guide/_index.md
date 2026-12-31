@@ -146,9 +146,9 @@ generator.Parameters.Barcode.Pdf417.Truncate = true; // Enable compact mode
 अब जब आप PDF417 बारकोड जेनरेट और सहेज सकते हैं, तो आप संबंधित क्षमताओं का अन्वेषण कर सकते हैं जैसे QR कोड बनाना, PDF दस्तावेज़ों में बारकोड एम्बेड करना, या ब्रांड एलाइनमेंट के लिए रंग कस्टमाइज़ करना। इन सभी के लिए वही `BarcodeGenerator` API उपयोग होता है, इसलिए आप नमूने को न्यूनतम प्रयास से विस्तारित कर सकते हैं।
 
 ## संबंधित गाइड
-- [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [कैसे जनरेट करें DataMatrix बारकोड (ECC 200) Aspose.BarCode for .NET के साथ](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [कैसे जनरेट करें Aztec बारकोड कस्टम एस्पेक्ट रेशियो के साथ Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [कैसे जनरेट करें DataMatrix बारकोड (ECC 200) Aspose.BarCode for .NET के साथ](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [कैसे जनरेट करें Aztec बारकोड कस्टम एस्पेक्ट रेशियो के साथ Aspose.BarCode for .NET का उपयोग करके](/barcode/hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

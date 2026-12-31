@@ -174,6 +174,6 @@ Känn dig fri att experimentera med olika datavärden, bildstorlekar och utdataf
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa streckkod png i Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Skapa streckkod PNG i Python – steg‑för‑steg‑guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Hur man skapar planet streckkod med fyllda och tomma staplar](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Skapa streckkod png i Python – Full Aspose.Barcode Guide](/barcode/sv/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Skapa streckkod PNG i Python – steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Hur man skapar planet streckkod med fyllda och tomma staplar](/barcode/sv/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

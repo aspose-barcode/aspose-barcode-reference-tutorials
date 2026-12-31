@@ -225,6 +225,6 @@ Postępując zgodnie z tym przewodnikiem opanowałeś przepływ pracy **databar 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generowanie obrazu kodu kreskowego – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Utwórz obraz kodu kreskowego DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Jak generować kod kreskowy – typy jednowymiarowe](/barcode/english/net/one-dimensional-barcode-types/)
+- [Generowanie obrazu kodu kreskowego – GS1 Coupon UPC-A Databar](/barcode/pl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Utwórz obraz kodu kreskowego DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/pl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Jak generować kod kreskowy – typy jednowymiarowe](/barcode/pl/net/one-dimensional-barcode-types/)

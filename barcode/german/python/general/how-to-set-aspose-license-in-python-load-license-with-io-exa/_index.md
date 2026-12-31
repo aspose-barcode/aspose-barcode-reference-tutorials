@@ -206,5 +206,5 @@ Wenden Sie diese Muster auf jedes Aspose‑Produkt an, das Python .NET unterst
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/de/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/de/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

@@ -240,6 +240,6 @@ Experimentera med olika kolumn‑ och radvärden för att se hur de påverkar sk
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa DotCode streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Skapa streckkodsbild c# – Konfigurera Codablock F rader & kolumner](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [En-dimensionell Databar streckkodshöjdsjustering](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Skapa DotCode streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/sv/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Skapa streckkodsbild c# – Konfigurera Codablock F rader & kolumner](/barcode/sv/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [En-dimensionell Databar streckkodshöjdsjustering](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

@@ -193,9 +193,9 @@ Miłego kodowania i niech twoje kody kreskowe zawsze będą odczytywane za pierw
 ## Co powinieneś nauczyć się dalej?
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy – zwarty PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak wygenerować obraz kodu kreskowego w Javie z Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generowanie kodu kreskowego Java – ustaw rozdzielczość obrazu z Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Jak utworzyć kod kreskowy – zwarty PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak wygenerować obraz kodu kreskowego w Javie z Aspose.BarCode](/barcode/pl/java/barcode-rendering-techniques/)
+- [Generowanie kodu kreskowego Java – ustaw rozdzielczość obrazu z Aspose.BarCode](/barcode/pl/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Najczęściej zadawane pytania
 

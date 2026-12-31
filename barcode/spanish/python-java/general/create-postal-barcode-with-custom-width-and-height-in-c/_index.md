@@ -194,6 +194,6 @@ Siéntete libre de experimentar con diferentes dimensiones, codificaciones y for
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear imagen de código de barras postal en C# – Guía completa paso a paso](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Crear código de barras postal en C# – Ejemplo completo del generador](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Ejemplo de generador de códigos de barras en C# – establecer ancho y altura](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Crear imagen de código de barras postal en C# – Guía completa paso a paso](/barcode/es/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Crear código de barras postal en C# – Ejemplo completo del generador](/barcode/es/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Ejemplo de generador de códigos de barras en C# – establecer ancho y altura](/barcode/es/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

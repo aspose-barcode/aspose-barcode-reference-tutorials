@@ -222,6 +222,6 @@ O que vem a seguir? Tente adicionar legendas de texto abaixo do barcode, experim
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Barcode PNG – Proporção do DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Como salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Como criar imagens de barcode code128 em Java com Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Criar Barcode PNG – Proporção do DataMatrix – Aspose.BarCode](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Como salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Como criar imagens de barcode code128 em Java com Aspose.BarCode](/barcode/pt/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

@@ -182,6 +182,6 @@ Ora sai come **creare un codice a barre PDF417** in C# **abilitando la modalità
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea codice a barre PDF417 in C# – Guida completa passo‑per‑passo](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Come impostare il livello di errore nel codice a barre PDF417 – Guida completa](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Crea codice a barre PDF417 in C# – Guida completa passo‑per‑passo](/barcode/it/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Come impostare il livello di errore nel codice a barre PDF417 – Guida completa](/barcode/it/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/it/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

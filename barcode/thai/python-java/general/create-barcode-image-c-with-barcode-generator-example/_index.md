@@ -188,6 +188,6 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณเอง
 
-- [ตัวอย่างเครื่องสร้างบาร์โค้ดใน C# – ตั้งค่าคอลัมน์, แถว & ส่งออกภาพ](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [ตัวอย่างเครื่องสร้างบาร์โค้ด – สร้างภาพ DataBar ใน C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [ตัวอย่างเครื่องสร้างบาร์โค้ดใน C# – ตั้งค่าคอลัมน์, แถว & ส่งออกภาพ](/barcode/th/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [สร้างภาพบาร์โค้ด C# – ตัวอย่าง GS1 DataMatrix](/barcode/th/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [ตัวอย่างเครื่องสร้างบาร์โค้ด – สร้างภาพ DataBar ใน C#](/barcode/th/python-java/general/barcode-generator-example-build-databar-image-in-c/)

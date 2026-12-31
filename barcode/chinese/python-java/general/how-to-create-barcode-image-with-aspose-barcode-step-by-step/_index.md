@@ -205,6 +205,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步发挥 API 功能并探索替代实现方式，每篇均提供完整可运行的代码示例和逐步解释。
 
-- [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/zh/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/zh/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Create postal barcode image in C# – step‑by‑step guide](/barcode/zh/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

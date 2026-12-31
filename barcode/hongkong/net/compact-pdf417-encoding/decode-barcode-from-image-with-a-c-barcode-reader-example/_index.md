@@ -212,6 +212,6 @@ namespace BarcodeDemo
 
 以下教學與本指南緊密相關，能進一步深化您在本主題的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能與替代實作方式。
 
-- [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [產生帶文字的條碼 – 完整 PDF417 Macro 教學](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [產生帶文字的條碼 – 完整 PDF417 Macro 教學](/barcode/zh-hant/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

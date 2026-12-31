@@ -182,6 +182,6 @@ Następnie, odkryj opcje generowania kodów kreskowych, takie jak QR, DataMatrix
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić licencję w Aspose.BarCode dla Pythona – Kompletny przewodnik](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Jak wyświetlić wersję Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Jak wygenerować obraz QR Code w Pythonie z Aspose.Barcode – Pełny przewodnik](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak ustawić licencję w Aspose.BarCode dla Pythona – Kompletny przewodnik](/barcode/pl/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Jak wyświetlić wersję Aspose.Barcode (Python)](/barcode/pl/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Jak wygenerować obraz QR Code w Pythonie z Aspose.Barcode – Pełny przewodnik](/barcode/pl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

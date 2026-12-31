@@ -258,9 +258,9 @@ Silakan bereksperimen dengan dimensi, pengaturan kolom, dan tipe enkode yang ber
 ## Apa yang harus Anda pelajari selanjutnya?
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Cara Menghasilkan Barcode – Tipe Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
+- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cara Menghasilkan Barcode – Tipe Barcode Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/)
 
 ## Pertanyaan yang sering diajukan
 

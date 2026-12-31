@@ -208,6 +208,6 @@ BarcodeHelper.CreateMicroPdf417Image(
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您在项目中进一步扩展技巧。每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/zh/net/compact-pdf417-encoding/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/zh/net/gs1-barcode-encoding/gs1-datamatrix-example/)

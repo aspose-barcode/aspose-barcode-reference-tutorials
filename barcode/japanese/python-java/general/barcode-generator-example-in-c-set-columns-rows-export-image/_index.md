@@ -268,6 +268,6 @@ C# でバーコード画像を作成する際の質問や、特定のラベル�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能や別実装アプローチを自分のプロジェクトに取り入れる際に役立ちます。
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/ja/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/ja/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/ja/net/gs1-barcode-encoding/gs1-datamatrix-example/)

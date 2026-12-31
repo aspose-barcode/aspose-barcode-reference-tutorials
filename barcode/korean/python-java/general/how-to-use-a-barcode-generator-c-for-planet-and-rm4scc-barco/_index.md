@@ -230,6 +230,6 @@ foreach (var val in values)
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 API 기능을 마스터하고 프로젝트에 적용할 수 있습니다.
 
-- [C#에서 Planet 바코드의 너비를 설정하고 생성하는 방법](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Barcode Generator C#로 바코드 이미지를 저장하는 방법 – 단계별 가이드](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C#에서 Planet 바코드의 너비를 설정하고 생성하는 방법](/barcode/ko/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C# 바코드 생성기 예제 – 너비와 높이 설정](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator C#로 바코드 이미지를 저장하는 방법 – 단계별 가이드](/barcode/ko/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

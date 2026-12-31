@@ -182,6 +182,6 @@ Barcode saved to: C:\Users\YourName\Desktop\PlanetEmptyBars.png
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [Barcode generator C# – generate barcode image](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – generate barcode image](/barcode/th/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/th/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/th/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

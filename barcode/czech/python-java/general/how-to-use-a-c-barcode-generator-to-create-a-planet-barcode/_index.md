@@ -166,6 +166,6 @@ Odtud můžete experimentovat s hromadným generováním, různými výstupními
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit šířku a vygenerovat Planet čárový kód v C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Jak použít barcode generator C# pro Planet čárový kód](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
+- [Jak nastavit šířku a vygenerovat Planet čárový kód v C#](/barcode/cs/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/cs/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Jak použít barcode generator C# pro Planet čárový kód](/barcode/cs/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)

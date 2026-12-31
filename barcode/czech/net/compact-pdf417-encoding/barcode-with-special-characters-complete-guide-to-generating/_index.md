@@ -238,6 +238,6 @@ Jste připraveni na další krok? Zkuste změnit formát obrázku na SVG, experi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Rozpoznávání PDF417 čárového kódu s čínskými znaky v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Rozpoznávání PDF417 čárového kódu s tureckými znaky v Javě](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Rozpoznávání PDF417 čárového kódu s čínskými znaky v Javě](/barcode/cs/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Rozpoznávání PDF417 čárového kódu s tureckými znaky v Javě](/barcode/cs/java/multilingual-support/recognizing-pdf417-turkish-characters/)

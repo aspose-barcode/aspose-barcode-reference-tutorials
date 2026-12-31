@@ -224,6 +224,6 @@ Happy coding, and feel free to drop a comment if you hit any snags—your feedba
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Генерация штрих‑кода Java — Установка текста кода с помощью Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Создание штрих‑кода aspose .net — Настройка текста DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Кодирование текста Aztec с Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Генерация штрих‑кода Java — Установка текста кода с помощью Aspose.BarCode](/barcode/ru/java/text-and-styling/setting-code-text/)
+- [Создание штрих‑кода aspose .net — Настройка текста DataMatrix](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Кодирование текста Aztec с Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-code-text-encoding/)

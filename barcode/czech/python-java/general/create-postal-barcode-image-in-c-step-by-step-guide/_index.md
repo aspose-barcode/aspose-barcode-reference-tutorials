@@ -194,6 +194,6 @@ Dále můžete prozkoumat **přizpůsobení barev čárových kódů**, přidán
 
 Následující návody pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
-- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/cs/net/one-dimensional-barcode-types/)
+- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/cs/java/barcode-configuration/generating-australia-post-barcode/)

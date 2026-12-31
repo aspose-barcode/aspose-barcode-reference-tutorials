@@ -148,9 +148,9 @@ Dessa variationer låter dig anpassa streckkoden för specifika enheter eller va
 Nu när du kan generera och spara en PDF417‑streckkod kan du utforska relaterade funktioner som att generera QR‑koder, bädda in streckkoder i PDF‑dokument eller anpassa färger för varumärkesanpassning. Alla dessa använder samma `BarcodeGenerator`‑API, så du kan utöka exemplet med minimal ansträngning.
 
 ## Relaterade guider
-- [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man genererar DataMatrix‑streckkoder (ECC 200) med Aspose.BarCode för .NET](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Vanliga frågor
 

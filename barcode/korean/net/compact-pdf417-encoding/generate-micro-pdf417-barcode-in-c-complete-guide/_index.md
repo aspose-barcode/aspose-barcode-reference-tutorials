@@ -248,6 +248,6 @@ Happy coding, and may your scans always be error‑free!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [바코드 만들기 – Compact PDF417 (Aspose.BarCode 사용)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [DataMatrix 바코드 생성 – Aspose.BarCode 프로 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
+- [바코드 만들기 – Compact PDF417 (Aspose.BarCode 사용)](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DotCode 바코드 이미지 만들기 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [DataMatrix 바코드 생성 – Aspose.BarCode 프로 가이드](/barcode/ko/net/datamatrix-barcode-configuration/)

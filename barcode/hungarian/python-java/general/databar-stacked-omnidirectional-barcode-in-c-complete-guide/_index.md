@@ -227,6 +227,6 @@ Jó kódolást, és legyenek a címkéid mindig első próbálkozásra beolvasva
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
-- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/hu/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

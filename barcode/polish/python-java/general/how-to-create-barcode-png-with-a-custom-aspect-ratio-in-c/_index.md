@@ -168,6 +168,6 @@ Następnie możesz zbadać **jak ustawić współczynnik proporcji** dla innych 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć obrazy PNG databar w C# i Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Jak utworzyć stosowany kod databar w C# z Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Dostosuj stosowany omnidirectional Aspect Ratio dla databar w .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Jak utworzyć obrazy PNG databar w C# i Aspose.Barcode](/barcode/pl/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Jak utworzyć stosowany kod databar w C# z Aspose.Barcode](/barcode/pl/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Dostosuj stosowany omnidirectional Aspect Ratio dla databar w .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

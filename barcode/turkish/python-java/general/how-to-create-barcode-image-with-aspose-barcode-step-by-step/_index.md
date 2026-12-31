@@ -204,6 +204,6 @@ Kodlamaktan keyif alın ve barkod resimlerinin sizin için çalışmasına izin 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Barcode ile C#'ta barkod resmi nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [C#'ta barkod oluşturma, özel boyut ayarlama ve resmi kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [C#'ta posta barkodu resmi oluşturma – adım adım rehber](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Aspose.Barcode ile C#'ta barkod resmi nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [C#'ta barkod oluşturma, özel boyut ayarlama ve resmi kaydetme](/barcode/tr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [C#'ta posta barkodu resmi oluşturma – adım adım rehber](/barcode/tr/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

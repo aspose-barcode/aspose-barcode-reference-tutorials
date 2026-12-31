@@ -273,6 +273,6 @@ using (MemoryStream ms = new MemoryStream())
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сохранить PNG, используя DataMatrix C40 с Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Как создать тихую зону штрихкода для Code 16K с использованием Aspose.BarCode для .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Генерация изображения штрихкода – Code 93 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Как сохранить PNG, используя DataMatrix C40 с Aspose.BarCode](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Как создать тихую зону штрихкода для Code 16K с использованием Aspose.BarCode для .NET](/barcode/ru/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Генерация изображения штрихкода – Code 93 с Aspose.BarCode](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

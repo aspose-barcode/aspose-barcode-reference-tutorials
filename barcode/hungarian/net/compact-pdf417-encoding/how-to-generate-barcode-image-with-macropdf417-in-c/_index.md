@@ -184,6 +184,6 @@ A képfájl mérete nagyjából 30‑40 KB lesz, a választott `XDimension` é
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [PDF417 vonalkód kép generálása Aspose.BarCode használatával C#‑ban – lépésről lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Hogyan generáljunk vonalkódot egyedi szöveggel az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [Hogyan olvassunk vonalkódokat képből C#‑ban az Aspose.BarCode használatával – lépésről lépésre útmutató](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [PDF417 vonalkód kép generálása Aspose.BarCode használatával C#‑ban – lépésről lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Hogyan generáljunk vonalkódot egyedi szöveggel az Aspose.BarCode for .NET használatával](/barcode/hu/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [Hogyan olvassunk vonalkódokat képből C#‑ban az Aspose.BarCode használatával – lépésről lépésre útmutató](/barcode/hu/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

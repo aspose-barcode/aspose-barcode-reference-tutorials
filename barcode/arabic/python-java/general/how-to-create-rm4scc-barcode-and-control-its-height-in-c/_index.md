@@ -243,6 +243,6 @@ namespace PostalBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء رمز شريطي بريدي في C# بأبعاد مخصصة](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [كيفية إنشاء رمز شريطي Planet بصيغة PNG باستخدام C# – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [كيفية تعيين العرض وإنشاء رمز شريطي Planet في C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [كيفية إنشاء رمز شريطي بريدي في C# بأبعاد مخصصة](/barcode/ar/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [كيفية إنشاء رمز شريطي Planet بصيغة PNG باستخدام C# – دليل خطوة بخطوة](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [كيفية تعيين العرض وإنشاء رمز شريطي Planet في C#](/barcode/ar/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

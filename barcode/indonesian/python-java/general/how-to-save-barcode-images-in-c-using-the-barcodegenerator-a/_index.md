@@ -238,5 +238,5 @@ Selamat coding, dan biarkan aplikasi Anda mulai menyediakan barcode yang dapat d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat gambar barcode dan menyesuaikan rasio aspeknya di C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Cara menggunakan generator barcode C# untuk membuat barcode DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Cara membuat gambar barcode dan menyesuaikan rasio aspeknya di C#](/barcode/id/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Cara menggunakan generator barcode C# untuk membuat barcode DataBar](/barcode/id/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

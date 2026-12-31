@@ -196,6 +196,6 @@ dotnet run
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как сгенерировать Aztec‑barcode с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Как создать расширенный код текста dotcode с помощью Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Как генерировать DataMatrix штрих‑коды (ECC 200) с помощью Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как сгенерировать Aztec‑barcode с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как создать расширенный код текста dotcode с помощью Aspose.BarCode for .NET](/barcode/ru/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Как генерировать DataMatrix штрих‑коды (ECC 200) с помощью Aspose.BarCode for .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

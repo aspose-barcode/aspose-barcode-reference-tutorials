@@ -243,6 +243,6 @@ output_path = os.path.join(output_dir, "extended
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat obrázek čárového kódu s přizpůsobením doplňkového prostoru pomocí Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Jak generovat DataMatrix čárový kód s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Jak generovat obrázek čárového kódu s přizpůsobením doplňkového prostoru pomocí Aspose.BarCode](/barcode/cs/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)
+- [Jak generovat DataMatrix čárový kód s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

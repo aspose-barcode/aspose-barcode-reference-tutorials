@@ -229,6 +229,6 @@ Miłego kodowania i niech Twoje aplikacje mówią uniwersalnym językiem kodów 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod 128 z GS1 przy użyciu Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Jak utworzyć strefę ciszy (Quiet Zone) dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Jak utworzyć kod ITF-14 .NET – Kompleksowe tutoriale Aspose.BarCode](/barcode/english/net/)
+- [Jak utworzyć kod 128 z GS1 przy użyciu Aspose.BarCode](/barcode/pl/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Jak utworzyć strefę ciszy (Quiet Zone) dla ITF-14 przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Jak utworzyć kod ITF-14 .NET – Kompleksowe tutoriale Aspose.BarCode](/barcode/pl/net/)

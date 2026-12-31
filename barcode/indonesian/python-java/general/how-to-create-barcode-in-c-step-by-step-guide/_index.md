@@ -172,6 +172,6 @@ Dari sini Anda dapat menjelajahi simbolologi lain, mengintegrasikan gambar ke da
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat gambar barcode di C# dengan tinggi yang dapat disesuaikan](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Cara Mengubah Tinggi Barcode di C# – Panduan Lengkap](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Cara membuat barcode PDF417 di C# dengan generator barcode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Cara membuat gambar barcode di C# dengan tinggi yang dapat disesuaikan](/barcode/id/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Cara Mengubah Tinggi Barcode di C# – Panduan Lengkap](/barcode/id/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Cara membuat barcode PDF417 di C# dengan generator barcode](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

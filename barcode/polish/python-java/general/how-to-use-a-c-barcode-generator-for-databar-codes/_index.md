@@ -261,6 +261,6 @@ Eksperymentuj z różnymi wartościami `AspectRatio`, rozmiarami wymiaru X i for
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Jak dostosować rozmiar kodu kreskowego – współczynnik proporcji Codablock F przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Jak generować i dostosować wysokość kodu DataBar jednowymiarowego przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak dostosować rozmiar kodu kreskowego – współczynnik proporcji Codablock F przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Jak generować i dostosować wysokość kodu DataBar jednowymiarowego przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

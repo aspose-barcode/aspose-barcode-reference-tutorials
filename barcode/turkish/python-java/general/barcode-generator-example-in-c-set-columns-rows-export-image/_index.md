@@ -271,6 +271,6 @@ C# programlarıyla barkod görüntüsü oluşturma hakkında sorularınız mı v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [DotCode barkod görüntüsü oluştur – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [C# ile barkod görüntüsü oluştur – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [C# ile barkod görüntüsü oluştur – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [DotCode barkod görüntüsü oluştur – satırlar & sütunlar (Aspose.BarCode)](/barcode/tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [C# ile barkod görüntüsü oluştur – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/tr/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [C# ile barkod görüntüsü oluştur – GS1 DataMatrix Örneği](/barcode/tr/net/gs1-barcode-encoding/gs1-datamatrix-example/)

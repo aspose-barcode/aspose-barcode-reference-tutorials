@@ -188,6 +188,6 @@ Postępując zgodnie z tym **poradnikiem generatora kodów kreskowych**, wiesz j
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, pomagając opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć kod planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Jak generować kod kreskowy w Pythonie – kompletny przewodnik krok po kroku](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Jak stworzyć kod planet z wypełnionymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Jak stworzyć kod planet PNG w Pythonie](/barcode/pl/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak generować kod kreskowy w Pythonie – kompletny przewodnik krok po kroku](/barcode/pl/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Jak stworzyć kod planet z wypełnionymi i pustymi paskami](/barcode/pl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

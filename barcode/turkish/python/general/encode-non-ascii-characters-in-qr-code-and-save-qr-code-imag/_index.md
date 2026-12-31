@@ -200,6 +200,6 @@ Bundan sonra keşfedebilecekleriniz:
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/tr/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [display product name using Python barcode library – step‑by‑step guide](/barcode/tr/python/general/display-product-name-using-python-barcode-library-step-by-st/)

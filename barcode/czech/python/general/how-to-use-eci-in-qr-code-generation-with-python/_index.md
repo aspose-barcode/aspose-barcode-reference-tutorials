@@ -240,5 +240,5 @@ Nyní víte **how to use eci** při vytváření QR kódů, jak **clear the QR b
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód s ECI pomocí Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [Jak generovat QR kód jako obrázek v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak generovat čárový kód s ECI pomocí Aspose.Barcode Python](/barcode/cs/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Jak generovat QR kód jako obrázek v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

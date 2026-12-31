@@ -239,6 +239,6 @@ Có câu hỏi về các tiêu chuẩn mã vạch khác hoặc cần trợ giúp
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/)
-- [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/vi/net/one-dimensional-barcode-types/)
+- [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

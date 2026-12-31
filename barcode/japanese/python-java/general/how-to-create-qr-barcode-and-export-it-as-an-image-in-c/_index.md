@@ -198,6 +198,6 @@ using (MemoryStream ms = new MemoryStream())
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Python で Aspose.Barcode を使用して QR コード画像を生成する方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Java で Aspose.BarCode ライブラリを使用して QR コードを生成する方法](/barcode/english/java/barcode-rendering-techniques/)
-- [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Python で Aspose.Barcode を使用して QR コード画像を生成する方法 – 完全ガイド](/barcode/ja/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Java で Aspose.BarCode ライブラリを使用して QR コードを生成する方法](/barcode/ja/java/barcode-rendering-techniques/)
+- [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

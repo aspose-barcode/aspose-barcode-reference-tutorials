@@ -201,6 +201,6 @@ Siéntete libre de experimentar con distintas cadenas de datos, números de colu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear códigos de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo generar códigos de barras PDF417 – Codificación PDF417 compacto](/barcode/english/net/compact-pdf417-encoding/)
-- [Cómo crear códigos de barras Aztec con Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [Cómo crear códigos de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo generar códigos de barras PDF417 – Codificación PDF417 compacto](/barcode/es/net/compact-pdf417-encoding/)
+- [Cómo crear códigos de barras Aztec con Aspose.BarCode para .NET](/barcode/es/net/aztec-barcode-encoding/)

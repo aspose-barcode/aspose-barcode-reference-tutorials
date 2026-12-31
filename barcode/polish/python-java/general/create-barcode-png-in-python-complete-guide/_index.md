@@ -188,6 +188,6 @@ Miłego kodowania i niech twoje skany zawsze będą wolne od błędów!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [How to create code128 barcode Java and set bar height](/barcode/pl/java/barcode-configuration/setting-bars-height/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/pl/java/barcode-basics/creating-image-exact-barcode/)
+- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

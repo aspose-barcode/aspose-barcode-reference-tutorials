@@ -196,6 +196,6 @@ Marka yönergelerinize uygun şekilde farklı X‑dimension değerleri, renkler 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta Aspose.BarCode kullanarak posta barkodu görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [C#'ta barkodu özel boyuta ayarlama ve görüntüyü kaydetme](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [C#'ta Aspose.BarCode kullanarak posta barkodu görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/tr/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [C#'ta barkodu özel boyuta ayarlama ve görüntüyü kaydetme](/barcode/tr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

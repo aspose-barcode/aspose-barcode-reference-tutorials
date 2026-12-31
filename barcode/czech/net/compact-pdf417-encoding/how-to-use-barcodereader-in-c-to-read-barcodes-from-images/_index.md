@@ -239,6 +239,6 @@ Neváhejte experimentovat s různými typy čárových kódů a zdroji obrázků
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [c# tutorial čtečky čárových kódů – čtení Macro PDF417 kódů krok za krokem pomocí GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Jak použít generátor čárových kódů C# pro Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [Čtení čárového kódu z obrázku C# – kompletní průvodce s Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# tutorial čtečky čárových kódů – čtení Macro PDF417 kódů krok za krokem pomocí GroupDocs.Barcode](/barcode/cs/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Jak použít generátor čárových kódů C# pro Macro PDF417](/barcode/cs/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [Čtení čárového kódu z obrázku C# – kompletní průvodce s Macro PDF417](/barcode/cs/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

@@ -192,6 +192,6 @@ Boldog kódolást, és legyenek a beolvasásaid mindig gyorsak!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Egy dimenziós Databar 2D vonalkódok generálása az Aspose.BarCode .NET API-val](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Egy dimenziós Databar 2D vonalkódok generálása az Aspose.BarCode .NET API-val](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/hu/net/datamatrix-barcode-configuration/)

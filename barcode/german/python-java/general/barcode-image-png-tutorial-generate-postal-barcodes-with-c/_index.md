@@ -249,6 +249,6 @@ Viel Spaß beim Coden, und möge Ihr Barcode immer korrekt funktionieren.
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET generieren](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Barcode‑Bild C# erstellen – GS1 DataMatrix Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET generieren](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Barcode‑Bild C# erstellen – GS1 DataMatrix Beispiel](/barcode/de/net/gs1-barcode-encoding/gs1-datamatrix-example/)

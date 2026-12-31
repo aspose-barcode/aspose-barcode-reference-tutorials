@@ -216,6 +216,6 @@ foreach (var file in files)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [生成条形码图像 – GS1 优惠券 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条形码安静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [生成条形码图像 – GS1 优惠券 UPC-A Databar](/barcode/zh/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [创建 DotCode 条形码图像 – 行与列 (Aspose.BarCode)](/barcode/zh/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条形码安静区](/barcode/zh/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

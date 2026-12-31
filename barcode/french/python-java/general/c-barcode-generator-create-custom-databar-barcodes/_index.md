@@ -238,6 +238,6 @@ Ensuite, explorez des sujets connexes comme **comment générer des PDF de code-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer et ajuster la hauteur du code-barres pour Databar unidimensionnel avec Aspose.BarCode pour .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Générer des codes-barres Databar 2D unidimensionnels en utilisant l’API Aspose.BarCode .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Générer un code-barres Aspose.BarCode Databar avec l’API .NET – Configuration des lignes et colonnes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Comment générer et ajuster la hauteur du code-barres pour Databar unidimensionnel avec Aspose.BarCode pour .NET](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Générer des codes-barres Databar 2D unidimensionnels en utilisant l’API Aspose.BarCode .NET](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Générer un code-barres Aspose.BarCode Databar avec l’API .NET – Configuration des lignes et colonnes](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

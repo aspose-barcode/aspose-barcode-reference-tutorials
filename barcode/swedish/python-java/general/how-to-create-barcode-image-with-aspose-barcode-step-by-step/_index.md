@@ -209,6 +209,6 @@ Lycka till med kodandet, och låt streckkodsbilderna arbeta för dig!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/sv/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/sv/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Create postal barcode image in C# – step‑by‑step guide](/barcode/sv/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

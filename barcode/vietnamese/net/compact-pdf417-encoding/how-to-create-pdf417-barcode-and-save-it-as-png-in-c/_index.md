@@ -247,6 +247,6 @@ Chúc lập trình vui vẻ!
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch pdf417 trong C# – hướng dẫn từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cách tạo mã vạch micro pdf417 trong C# – hướng dẫn từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cách tạo mã vạch PDF417 trong C# với chế độ gọn](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Cách tạo mã vạch pdf417 trong C# – hướng dẫn từng bước](/barcode/vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cách tạo mã vạch micro pdf417 trong C# – hướng dẫn từng bước](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cách tạo mã vạch PDF417 trong C# với chế độ gọn](/barcode/vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

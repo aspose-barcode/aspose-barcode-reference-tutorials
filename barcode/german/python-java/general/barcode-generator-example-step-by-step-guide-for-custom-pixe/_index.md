@@ -282,6 +282,6 @@ Führen Sie das Programm mit `dotnet run` aus. Nach der Ausführung finden Sie d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/de/java/barcode-basics/creating-image-exact-barcode/)
+- [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/de/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [How to create code128 barcode Java and set bar height](/barcode/de/java/barcode-configuration/setting-bars-height/)

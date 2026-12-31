@@ -233,6 +233,6 @@ Ao abrir os arquivos PNG gerados, você verá:
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como gerar código de barras – Tipos de código de barras unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
-- [Como gerar código de barras – Configuração do Code 39 com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Como gerar códigos DataMatrix (ECC 200) com Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Como gerar código de barras – Tipos de código de barras unidimensionais](/barcode/pt/net/one-dimensional-barcode-types/)
+- [Como gerar código de barras – Configuração do Code 39 com Aspose.BarCode](/barcode/pt/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Como gerar códigos DataMatrix (ECC 200) com Aspose.BarCode for .NET](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

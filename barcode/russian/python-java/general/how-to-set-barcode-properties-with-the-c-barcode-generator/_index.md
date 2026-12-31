@@ -171,6 +171,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить штрихкод в C# – Генерация PDF417 штрихкодов](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Руководство по генератору штрихкодов: Как сгенерировать штрихкод PDF417 в C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Как установить уровень ошибки в штрихкоде PDF417 – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Как сохранить штрихкод в C# – Генерация PDF417 штрихкодов](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Руководство по генератору штрихкодов: Как сгенерировать штрихкод PDF417 в C#](/barcode/ru/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Как установить уровень ошибки в штрихкоде PDF417 – Полное руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

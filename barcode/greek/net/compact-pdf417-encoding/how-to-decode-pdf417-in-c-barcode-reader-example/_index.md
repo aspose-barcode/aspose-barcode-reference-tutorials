@@ -243,6 +243,6 @@ MacroPdf417Terminator: False
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να εξοικειωθείτε με πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Διαβάσετε PDF417 σε C# – Πλήρες Παράδειγμα Αναγνώστη Barcode](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Πώς να Δημιουργήσετε Barcode PDF417 με το Aspose – Πλήρης Οδηγός Βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Ανάγνωση barcode PDF417 σε C# – Παράδειγμα Αναγνώστη Barcode](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
+- [Πώς να Διαβάσετε PDF417 σε C# – Πλήρες Παράδειγμα Αναγνώστη Barcode](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Πώς να Δημιουργήσετε Barcode PDF417 με το Aspose – Πλήρης Οδηγός Βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Ανάγνωση barcode PDF417 σε C# – Παράδειγμα Αναγνώστη Barcode](/barcode/el/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)

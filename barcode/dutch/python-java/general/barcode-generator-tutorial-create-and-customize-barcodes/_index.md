@@ -180,6 +180,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Leer hoe je barcode‑tekst genereert en positioneert in Java met Aspose.BarCode – Tekst en styling aanpassen](/barcode/english/java/text-and-styling/)
-- [Hoe code128‑barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Hoe een barcode‑afbeelding te genereren in Java met Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Leer hoe je barcode‑tekst genereert en positioneert in Java met Aspose.BarCode – Tekst en styling aanpassen](/barcode/nl/java/text-and-styling/)
+- [Hoe code128‑barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/nl/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hoe een barcode‑afbeelding te genereren in Java met Aspose.BarCode](/barcode/nl/java/barcode-rendering-techniques/)

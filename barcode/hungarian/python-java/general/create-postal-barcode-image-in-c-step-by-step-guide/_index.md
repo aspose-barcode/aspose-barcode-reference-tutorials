@@ -192,6 +192,6 @@ Ezután fedezd fel a **vonalkód színek testreszabását**, a **ember által ol
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot – Egy-dimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hogyan generáljunk vonalkódot Java‑ban – Australia Post vonalkód az Aspose‑val](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [Hogyan generáljunk vonalkódot – Egy-dimenziós vonalkód típusok](/barcode/hu/net/one-dimensional-barcode-types/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generáljunk vonalkódot Java‑ban – Australia Post vonalkód az Aspose‑val](/barcode/hu/java/barcode-configuration/generating-australia-post-barcode/)

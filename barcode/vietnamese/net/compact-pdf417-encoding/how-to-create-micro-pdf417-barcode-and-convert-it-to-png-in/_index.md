@@ -181,6 +181,6 @@ Bây giờ bạn đã biết cách **tạo mã vạch micro PDF417** trong C# v�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch micro pdf417 trong C# và lưu dưới dạng PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [Tạo PNG mã vạch trong C# – hướng dẫn đầy đủ về GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Tạo Mã Vạch Micro PDF417 trong C# – Hướng Dẫn Toàn Diện](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [Cách tạo mã vạch micro pdf417 trong C# và lưu dưới dạng PNG](/barcode/vi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [Tạo PNG mã vạch trong C# – hướng dẫn đầy đủ về GS1 Micro PDF417](/barcode/vi/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Tạo Mã Vạch Micro PDF417 trong C# – Hướng Dẫn Toàn Diện](/barcode/vi/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

@@ -208,6 +208,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **tạo mã vạch
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách Tạo Mã Vạch PDF417 – Mã Hoá PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách Tạo Mã Vạch PDF417 – Mã Hoá PDF417 Compact](/barcode/vi/net/compact-pdf417-encoding/)
+- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/vi/net/gs1-barcode-encoding/gs1-datamatrix-example/)

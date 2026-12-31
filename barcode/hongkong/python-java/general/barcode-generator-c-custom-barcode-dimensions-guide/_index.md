@@ -240,6 +240,6 @@ foreach (int h in heights)
 
 以下教學與本指南緊密相關，能進一步深化你在專案中運用的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能與替代實作方式。
 
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/zh-hant/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

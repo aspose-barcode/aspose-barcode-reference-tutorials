@@ -226,6 +226,6 @@ Farklı görüntü kaynaklarıyla denemeler yapmaktan, konsol çıktısını aya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [C#'ta PDF417'ı bir barkod okuyucu örneği ile nasıl çözümleyeceğiniz](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Aspose.BarCode ile C#'ta PDF417 barkodları nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Aspose.BarCode kullanarak C#'ta görüntüden barkod nasıl okunur](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [C#'ta PDF417'ı bir barkod okuyucu örneği ile nasıl çözümleyeceğiniz](/barcode/tr/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Aspose.BarCode ile C#'ta PDF417 barkodları nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Aspose.BarCode kullanarak C#'ta görüntüden barkod nasıl okunur](/barcode/tr/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

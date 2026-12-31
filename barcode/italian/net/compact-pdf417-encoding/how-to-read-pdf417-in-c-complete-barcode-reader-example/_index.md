@@ -269,6 +269,6 @@ Buona programmazione, e che le tue scansioni siano sempre pulite!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Come leggere i codici DataMatrix con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come creare la zona silenziosa del codice a barre per Code 16K usando Aspose.BarCode per .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Come leggere i codici DataMatrix con Aspose.BarCode per .NET](/barcode/it/net/datamatrix-barcode-reading/)
+- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come creare la zona silenziosa del codice a barre per Code 16K usando Aspose.BarCode per .NET](/barcode/it/net/code-16k-encoding/code-16k-quiet-zone-settings/)

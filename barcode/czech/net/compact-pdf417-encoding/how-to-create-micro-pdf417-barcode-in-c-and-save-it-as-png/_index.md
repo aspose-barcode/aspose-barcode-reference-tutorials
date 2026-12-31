@@ -203,6 +203,6 @@ Experimentujte s nastavením, otestujte výstup na reálných skenerech a přizp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit barcode PNG v C# – kompletní průvodce GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Jak generovat micro pdf417 čárový kód v C# – krok za krokem](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Jak vytvořit PDF417 obrázek čárového kódu v C# s možnostmi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Vytvořit barcode PNG v C# – kompletní průvodce GS1 Micro PDF417](/barcode/cs/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Jak generovat micro pdf417 čárový kód v C# – krok za krokem](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Jak vytvořit PDF417 obrázek čárového kódu v C# s možnostmi Macro PDF417](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

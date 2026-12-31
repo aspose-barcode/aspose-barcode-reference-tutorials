@@ -201,6 +201,6 @@ Decoding finished. Press any key to exit.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 PDF417 읽는 방법 – 전체 바코드 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Aspose로 PDF417 바코드 생성하기 – 전체 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [PDF417 바코드 오류 수준 설정 – 전체 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [C#에서 PDF417 읽는 방법 – 전체 바코드 예제](/barcode/ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Aspose로 PDF417 바코드 생성하기 – 전체 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [PDF417 바코드 오류 수준 설정 – 전체 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

@@ -235,9 +235,9 @@ Cet exemple **Aspose.BarCode** vous montre comment **créer un code‑barres PDF
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Comment créer la zone silencieuse d'un code‑barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Comment créer la zone silencieuse d'un code‑barres pour ITF-14 avec Aspose.BarCode pour .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Comment créer la zone silencieuse d'un code‑barres pour Code 16K avec Aspose.BarCode pour .NET](/barcode/fr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Comment créer la zone silencieuse d'un code‑barres pour ITF-14 avec Aspose.BarCode pour .NET](/barcode/fr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
 ---
 

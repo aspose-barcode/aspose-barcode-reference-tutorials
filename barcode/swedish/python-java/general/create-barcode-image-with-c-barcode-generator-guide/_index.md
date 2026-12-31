@@ -211,6 +211,6 @@ Nästa steg kan vara att utforska:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa streckkod PNG – DataMatrix Bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [barcode generator tutorial c# – Anpassa Code 16K streckkod bildförhållanden med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Skapa streckkod PNG – DataMatrix Bildförhållande – Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [barcode generator tutorial c# – Anpassa Code 16K streckkod bildförhållanden med Aspose.BarCode för .NET](/barcode/sv/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

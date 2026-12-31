@@ -218,6 +218,6 @@ Abaixo está o programa completo que incorpora todas as etapas, da inicializaç�
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Gerar imagem de código de barras – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Gerar imagem de código de barras – GS1 Coupon UPC-A Databar](/barcode/pt/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Criar imagem de código de barras DotCode – linhas & colunas (Aspose.BarCode)](/barcode/pt/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/pt/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

@@ -234,6 +234,6 @@ Silakan bereksperimen dengan kombinasi baris/kolom yang berbeda, dan bagikan has
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan lengkap C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [panduan barcode databar expanded stacked – cara menghasilkan dan mengukurnya di C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Contoh Barcode Generator di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan lengkap C#](/barcode/id/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [panduan barcode databar expanded stacked – cara menghasilkan dan mengukurnya di C#](/barcode/id/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Contoh Barcode Generator di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/id/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -221,6 +221,6 @@ Nyugodtan módosítsa a szkriptet, ossza meg eredményeit, és tudassa velünk, 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan menthetünk PNG-t egy vonalkód-generátor példából Pythonban](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hogyan használjunk C# vonalkód-generátort egy Planet vonalkód létrehozásához](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Hogyan menthetünk PNG-t egy vonalkód-generátor példából Pythonban](/barcode/hu/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/hu/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hogyan használjunk C# vonalkód-generátort egy Planet vonalkód létrehozásához](/barcode/hu/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

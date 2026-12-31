@@ -210,6 +210,6 @@ foreach (int ratio in ratios)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود PNG – نسبة عرض DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [دروس مولد الباركود c# – تخصيص نسب عرض باركود Code 16K مع Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-- [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [إنشاء باركود PNG – نسبة عرض DataMatrix – Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [دروس مولد الباركود c# – تخصيص نسب عرض باركود Code 16K مع Aspose.BarCode for .NET](/barcode/ar/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode for .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

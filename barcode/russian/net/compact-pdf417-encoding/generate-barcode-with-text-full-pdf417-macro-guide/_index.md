@@ -227,6 +227,6 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/ru/net/compact-pdf417-encoding/)
+- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/ru/net/one-dimensional-barcode-types/)

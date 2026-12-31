@@ -242,6 +242,6 @@ print("Barcode generated – if you see a high‑resolution image, the license i
 
 以下教學與本指南緊密相關，能進一步深化你對 API 的掌握，並提供在實務專案中可替代的實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-reading/)
-- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [如何在 .NET 中建立具錯誤更正的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/zh-hant/net/datamatrix-barcode-reading/)
+- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何在 .NET 中建立具錯誤更正的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-error-level-example/)

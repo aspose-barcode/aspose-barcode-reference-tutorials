@@ -238,6 +238,6 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla den officiella 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa DotCode‑streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Skapa streckkodsbild c# – konfigurera Codablock F‑rader & kolumner](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Generera streckkodsbild – GS1‑kupong UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Skapa DotCode‑streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/sv/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Skapa streckkodsbild c# – konfigurera Codablock F‑rader & kolumner](/barcode/sv/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Generera streckkodsbild – GS1‑kupong UPC‑A Databar](/barcode/sv/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

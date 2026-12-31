@@ -197,6 +197,6 @@ Mindkét kép hasonló lesz, de a második észrevehetően hosszabb vonalakkal r
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generálj Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hogyan hozz létre dotcode kiterjesztett kódszöveget az Aspose.BarCode for .NET segítségével](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Hogyan generálj DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan generálj Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan hozz létre dotcode kiterjesztett kódszöveget az Aspose.BarCode for .NET segítségével](/barcode/hu/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Hogyan generálj DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

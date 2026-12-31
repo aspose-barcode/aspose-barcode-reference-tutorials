@@ -221,6 +221,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [바코드 만들기 – Compact PDF417 (Aspose.BarCode 사용)](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DataMatrix C40를 사용하여 PNG 저장하기 (Aspose.BarCode)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [.NET용 Aspose.BarCode로 사용자 정의 종횡비를 사용해 Aztec 바코드 생성하기](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [바코드 만들기 – Compact PDF417 (Aspose.BarCode 사용)](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DataMatrix C40를 사용하여 PNG 저장하기 (Aspose.BarCode)](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [.NET용 Aspose.BarCode로 사용자 정의 종횡비를 사용해 Aztec 바코드 생성하기](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

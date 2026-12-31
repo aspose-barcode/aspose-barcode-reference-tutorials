@@ -266,6 +266,6 @@ class BatchGenerator
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/english/net/one-dimensional-barcode-types/)
-- [Πώς να Δημιουργήσετε Barcode – Διαμόρφωση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/el/net/one-dimensional-barcode-types/)
+- [Πώς να Δημιουργήσετε Barcode – Διαμόρφωση Code 39 με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

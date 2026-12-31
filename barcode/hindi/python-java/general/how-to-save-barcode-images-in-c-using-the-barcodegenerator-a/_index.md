@@ -236,5 +236,5 @@ Aspose.BarCode क्रॉस‑प्लेटफ़ॉर्म है। व
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [C# में बारकोड इमेज कैसे बनाएं और उसका aspect ratio कैसे समायोजित करें](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [C# में बारकोड जेनरेटर का उपयोग करके DataBar बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [C# में बारकोड इमेज कैसे बनाएं और उसका aspect ratio कैसे समायोजित करें](/barcode/hi/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [C# में बारकोड जेनरेटर का उपयोग करके DataBar बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

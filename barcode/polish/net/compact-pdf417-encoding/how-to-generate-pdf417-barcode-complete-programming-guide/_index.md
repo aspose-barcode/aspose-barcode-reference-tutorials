@@ -190,6 +190,6 @@ Miłego kodowania i niech Twoje skany zawsze będą trafione!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować kody PDF417 – Kompaktowe kodowanie PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak wygenerować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak wygenerować kody PDF417 – Kompaktowe kodowanie PDF417](/barcode/pl/net/compact-pdf417-encoding/)
+- [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak wygenerować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

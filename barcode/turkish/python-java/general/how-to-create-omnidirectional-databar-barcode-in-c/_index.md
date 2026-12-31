@@ -180,6 +180,6 @@ Sonra, QR kodları için **generate barcode image**, **DataBar stacked omnidirec
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [C#'ta bir barkod jeneratörü kullanarak DataBar Omni‑directional barkodları nasıl oluşturulur](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [C#'ta databar stacked omnidirectional barkod – Tam Kılavuz](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [C#'ta barkod nasıl oluşturulur – DataBar Expanded ile barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [C#'ta bir barkod jeneratörü kullanarak DataBar Omni‑directional barkodları nasıl oluşturulur](/barcode/tr/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C#'ta databar stacked omnidirectional barkod – Tam Kılavuz](/barcode/tr/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [C#'ta barkod nasıl oluşturulur – DataBar Expanded ile barkod görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

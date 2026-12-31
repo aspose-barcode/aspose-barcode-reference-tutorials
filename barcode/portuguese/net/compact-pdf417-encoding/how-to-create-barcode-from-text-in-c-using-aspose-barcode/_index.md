@@ -209,6 +209,6 @@ Feliz codificação, e aproveite integrar códigos de barras em suas soluções 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Gerar código de barras PDF417 em C# – Criar código de barras PDF417 C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
-- [Como gerar código de barras PDF417 com Aspose.BarCode em C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-- [Como criar imagem de código de barras PDF417 em C# – guia completo](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Gerar código de barras PDF417 em C# – Criar código de barras PDF417 C#](/barcode/pt/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
+- [Como gerar código de barras PDF417 com Aspose.BarCode em C#](/barcode/pt/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
+- [Como criar imagem de código de barras PDF417 em C# – guia completo](/barcode/pt/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

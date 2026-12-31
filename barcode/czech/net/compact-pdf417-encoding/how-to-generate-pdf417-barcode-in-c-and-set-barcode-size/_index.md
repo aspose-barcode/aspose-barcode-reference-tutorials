@@ -187,6 +187,6 @@ Nyní víte, jak **generovat PDF417 čárový kód** v C#, přesně **nastavit v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat PDF417 čárový kód – Kompaktní kódování PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Průvodce krok za krokem](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Jak generovat PDF417 čárový kód – Kompaktní kódování PDF417](/barcode/cs/net/compact-pdf417-encoding/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generovat DataMatrix čárové kódy pomocí Aspose.BarCode pro .NET – Průvodce krok za krokem](/barcode/cs/net/datamatrix-barcode-configuration/)

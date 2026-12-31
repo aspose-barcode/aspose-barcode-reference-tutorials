@@ -148,9 +148,9 @@ Te warianty pozwalają dostosować kod kreskowy do konkretnych urządzeń lub wy
 Teraz, gdy możesz generować i zapisywać kod PDF417, możesz zbadać powiązane możliwości, takie jak generowanie kodów QR, osadzanie kodów kreskowych w dokumentach PDF lub dostosowywanie kolorów pod kątem identyfikacji marki. Wszystkie te funkcje korzystają z tego samego API `BarcodeGenerator`, więc możesz rozbudować przykład przy minimalnym nakładzie pracy.
 
 ## Powiązane przewodniki
-- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generować kody DataMatrix (ECC 200) z Aspose.BarCode dla .NET](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak generować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Najczęściej zadawane pytania
 

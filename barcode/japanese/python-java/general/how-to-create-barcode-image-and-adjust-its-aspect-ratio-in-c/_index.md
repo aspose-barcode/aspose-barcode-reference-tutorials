@@ -198,6 +198,6 @@ foreach (var gtin in gtins)
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/ja/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/ja/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/ja/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

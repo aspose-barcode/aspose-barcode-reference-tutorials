@@ -164,6 +164,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Panduan barcode databar expanded stacked – cara menghasilkan dan mengatur ukurannya di C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Cara membuat barcode Databar omnidirectional di C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/id/java/barcode-basics/creating-image-exact-barcode/)
+- [Panduan barcode databar expanded stacked – cara menghasilkan dan mengatur ukurannya di C#](/barcode/id/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Cara membuat barcode Databar omnidirectional di C#](/barcode/id/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

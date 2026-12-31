@@ -224,6 +224,6 @@ Decoding complete.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση σας.
 
-- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα barcode reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Πώς να δημιουργήσετε εικόνα PDF417 barcode σε C# με Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Ανάγνωση barcode από εικόνα – Παράδειγμα C# barcode reader](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
+- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα barcode reader](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Πώς να δημιουργήσετε εικόνα PDF417 barcode σε C# με Aspose](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Ανάγνωση barcode από εικόνα – Παράδειγμα C# barcode reader](/barcode/el/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)

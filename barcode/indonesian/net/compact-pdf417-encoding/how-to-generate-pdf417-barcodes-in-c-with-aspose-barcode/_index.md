@@ -244,6 +244,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Generate barcode with text – Panduan Lengkap Macro PDF417](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [adjust barcode size – Panduan C# untuk menghasilkan barcode PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [How to Generate PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Generate barcode with text – Panduan Lengkap Macro PDF417](/barcode/id/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [adjust barcode size – Panduan C# untuk menghasilkan barcode PDF417](/barcode/id/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [How to Generate PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

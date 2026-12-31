@@ -238,6 +238,6 @@ Happy coding, and enjoy the flexibility that comes with programmatic barcode gen
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Aspose.BarCode を使用した バーコード生成 – Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET を使用した 1 次元 Databar のバーコード高さの生成と調整方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Aspose.BarCode を使用した バーコード生成 – Code 39 設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成 – ステップバイステップガイド](/barcode/ja/net/datamatrix-barcode-configuration/)

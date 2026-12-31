@@ -203,4 +203,4 @@ Tem dúvidas sobre um caso de uso específico ou encontrou um erro? Deixe um com
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/pt/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

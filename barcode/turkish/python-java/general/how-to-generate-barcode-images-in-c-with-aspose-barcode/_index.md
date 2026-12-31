@@ -286,6 +286,6 @@ Sonraki adım olarak diğer simgolojileri (Code128, QR, DataMatrix) keşfedebili
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [C# ile Aspose.BarCode kullanarak posta barkodu görüntüsü oluşturma](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [C# ile özel boyutlarda posta barkodu oluşturma](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [C# ile Aspose.BarCode kullanarak barkod görüntüsü oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [C# ile Aspose.BarCode kullanarak posta barkodu görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [C# ile özel boyutlarda posta barkodu oluşturma](/barcode/tr/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [C# ile Aspose.BarCode kullanarak barkod görüntüsü oluşturma](/barcode/tr/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

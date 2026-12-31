@@ -180,6 +180,6 @@ PNG を生成した後、iText7 や Aspose.PDF などの PDF ライブラリで�
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。これらを活用して、API の追加機能をマスターし、プロジェクトで代替実装アプローチを探求してください。
 
-- [C# で PDF417 バーコードメタデータを作成 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [C# で PDF417 を読み取る – 完全バーコード例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [C# で PDF417 バーコードを作成 – 完全プログラミングガイド](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [C# で PDF417 バーコードメタデータを作成 – 完全ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [C# で PDF417 を読み取る – 完全バーコード例](/barcode/ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [C# で PDF417 バーコードを作成 – 完全プログラミングガイド](/barcode/ja/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

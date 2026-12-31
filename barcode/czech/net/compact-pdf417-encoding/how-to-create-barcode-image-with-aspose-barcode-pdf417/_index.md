@@ -227,6 +227,6 @@ Odtud můžete dále zkoumat další **tutorial generátoru čárových kódů**
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvořit PDF417 čárový kód v C# pomocí Aspose.BarCode – krok za krokem](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-- [Jak vytvořit PDF417 čárový kód obrázek v C# s možnostmi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Jak číst čárové kódy z obrázku v C# pomocí Aspose.BarCode – krok za krokem](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Vytvořit PDF417 čárový kód v C# pomocí Aspose.BarCode – krok za krokem](/barcode/cs/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [Jak vytvořit PDF417 čárový kód obrázek v C# s možnostmi Macro PDF417](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Jak číst čárové kódy z obrázku v C# pomocí Aspose.BarCode – krok za krokem](/barcode/cs/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

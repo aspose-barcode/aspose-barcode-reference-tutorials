@@ -258,6 +258,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [C#でPDF417を読む方法 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [C#でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [C#でPDF417を読む方法 – 完全ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

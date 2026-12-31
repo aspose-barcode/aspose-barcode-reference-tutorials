@@ -268,6 +268,6 @@ Nyní máte pevný základ pro **create barcode python**
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/cs/java/barcode-basics/creating-image-exact-barcode/)
+- [How to create code128 barcode Java and set bar height](/barcode/cs/java/barcode-configuration/setting-bars-height/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

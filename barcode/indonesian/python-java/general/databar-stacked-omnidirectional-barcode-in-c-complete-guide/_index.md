@@ -227,6 +227,6 @@ Selamat coding, semoga label Anda selalu ter‑scan pada percobaan pertama!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/id/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

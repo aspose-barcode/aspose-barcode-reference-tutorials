@@ -160,6 +160,6 @@ Odtud můžete zkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Generování čárového kódu Code128 s Aspose.Barcode v Pythonu – Kompletní průvodce](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Jak generovat čárový kód v Pythonu – kompletní průvodce krok za krokem](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Jak vygenerovat QR kód v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Generování čárového kódu Code128 s Aspose.Barcode v Pythonu – Kompletní průvodce](/barcode/cs/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Jak generovat čárový kód v Pythonu – kompletní průvodce krok za krokem](/barcode/cs/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Jak vygenerovat QR kód v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

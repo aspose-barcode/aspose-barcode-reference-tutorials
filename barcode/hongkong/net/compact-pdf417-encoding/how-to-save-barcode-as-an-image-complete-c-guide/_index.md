@@ -208,9 +208,9 @@ A: 請檢查 X‑dimension 與欄位設定，確保對比度足夠，必要時�
 
 以下教學與本指南緊密相關，進一步說明相同技術的其他應用。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索不同的實作方式。
 
-- [如何使用 DataMatrix C40 以 PNG 儲存（Aspose.BarCode）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [如何為 ITF-14 條碼自訂設定邊框](/barcode/english/net/itf-14-barcode-customization/)
-- [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 DataMatrix C40 以 PNG 儲存（Aspose.BarCode）](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [如何為 ITF-14 條碼自訂設定邊框](/barcode/zh-hant/net/itf-14-barcode-customization/)
+- [如何使用 Aspose.BarCode for .NET 產生具自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

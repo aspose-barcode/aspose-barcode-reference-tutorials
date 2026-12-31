@@ -265,6 +265,6 @@ Artık Aspose.BarCode kullanarak C# içinde **barkod oluşturmayı** ve özellik
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose ile C#'ta PDF417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/tr/net/datamatrix-barcode-configuration/)
+- [Aspose ile C#'ta PDF417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

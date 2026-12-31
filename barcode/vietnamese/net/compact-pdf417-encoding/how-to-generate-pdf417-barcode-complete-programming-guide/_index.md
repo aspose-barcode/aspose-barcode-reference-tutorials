@@ -178,6 +178,6 @@ Mở `MacroPdf417ECI.png` bằng bất kỳ trình xem ảnh nào. Mã vạch s�
 
 Bây giờ bạn đã có một mã vạch macro hoạt động, bạn có thể khám phá:
 
-- [Cách Tạo Mã Vạch PDF417 – Mã Hóa PDF417 Nén](/barcode/english/net/compact-pdf417-encoding/)
-- [Cách Tạo Mã Vạch – PDF417 Nén với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cách Tạo Mã Vạch PDF417 – Mã Hóa PDF417 Nén](/barcode/vi/net/compact-pdf417-encoding/)
+- [Cách Tạo Mã Vạch – PDF417 Nén với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách Tạo Mã Vạch DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

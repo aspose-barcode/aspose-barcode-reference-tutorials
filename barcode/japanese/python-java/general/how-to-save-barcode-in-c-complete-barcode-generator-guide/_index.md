@@ -245,6 +245,6 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.BarCode を使用した DataMatrix C40 の PNG 保存方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [.NET 用 Aspose.BarCode で DataMatrix バーコード（ECC 200）を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Aspose.BarCode でバーコード – Code 39 の設定方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode を使用した DataMatrix C40 の PNG 保存方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [.NET 用 Aspose.BarCode で DataMatrix バーコード（ECC 200）を生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode でバーコード – Code 39 の設定方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

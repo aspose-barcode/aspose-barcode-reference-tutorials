@@ -219,6 +219,6 @@ namespace BarcodeDemo
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как сгенерировать изображение PDF417 штрих‑кода в C# с Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Как создать PDF417 штрих‑код с Aspose — полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Как сохранить штрих‑код в C# — генерация PDF417 штрих‑кодов](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Как сгенерировать изображение PDF417 штрих‑кода в C# с Aspose](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Как создать PDF417 штрих‑код с Aspose — полное пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Как сохранить штрих‑код в C# — генерация PDF417 штрих‑кодов](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

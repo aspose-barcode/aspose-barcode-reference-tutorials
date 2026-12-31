@@ -218,6 +218,6 @@ Hieronder staat het volledige programma dat alle stappen van initialisatie tot v
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode‑afbeelding genereren – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Hoe een Barcode Quiet Zone te maken voor ITF‑14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Barcode‑afbeelding genereren – GS1 Coupon UPC‑A Databar](/barcode/nl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Hoe een Barcode Quiet Zone te maken voor ITF‑14 met Aspose.BarCode voor .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

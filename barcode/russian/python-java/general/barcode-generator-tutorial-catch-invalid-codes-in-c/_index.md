@@ -241,6 +241,6 @@ namespace BarcodeDemo
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сгенерировать изображение штрих‑кода с настройкой дополнительного пространства с помощью Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Как генерировать DataMatrix штрих‑коды с помощью Aspose.BarCode for .NET – пошаговое руководство](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как сгенерировать изображение штрих‑кода с настройкой дополнительного пространства с помощью Aspose.BarCode](/barcode/ru/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Как генерировать DataMatrix штрих‑коды с помощью Aspose.BarCode for .NET – пошаговое руководство](/barcode/ru/net/datamatrix-barcode-configuration/)
+- [Как сгенерировать Aztec штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

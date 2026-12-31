@@ -265,6 +265,6 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每篇资源都提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.BarCode for .NET 的 DataMatrix 读取器编程](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-- [使用 Aspose.BarCode for .NET 的 DotCode 读取器初始化](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-- [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条形码](/barcode/english/net/datamatrix-barcode-reading/)
+- [使用 Aspose.BarCode for .NET 的 DataMatrix 读取器编程](/barcode/zh/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
+- [使用 Aspose.BarCode for .NET 的 DotCode 读取器初始化](/barcode/zh/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
+- [如何使用 Aspose.BarCode for .NET 读取 DataMatrix 条形码](/barcode/zh/net/datamatrix-barcode-reading/)

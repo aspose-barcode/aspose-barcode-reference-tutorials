@@ -207,6 +207,6 @@ Expérimentez avec différentes valeurs de `XDimension` et le drapeau `FilledBar
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un code‑barres Planet en C# – Guide complet étape par étape](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Générateur de code‑barres C# – créer un code‑barres Planet et un exemple RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Générer un code‑barres postal en C# – Guide complet avec le code‑barres Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Créer un code‑barres Planet en C# – Guide complet étape par étape](/barcode/fr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Générateur de code‑barres C# – créer un code‑barres Planet et un exemple RM4SCC](/barcode/fr/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Générer un code‑barres postal en C# – Guide complet avec le code‑barres Planet](/barcode/fr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

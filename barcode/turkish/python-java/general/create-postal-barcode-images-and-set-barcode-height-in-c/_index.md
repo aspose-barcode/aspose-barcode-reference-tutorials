@@ -258,6 +258,6 @@ Each
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaştırabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barkod üreticisi – barkod yüksekliğini değiştir](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [C#'ta Posta Barkodu Oluşturma – Tam Üretici Örneği](/barcode/tr/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barkod üreticisi – barkod yüksekliğini değiştir](/barcode/tr/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Barkod Özel Yüksekliği Oluşturma – Tek Boyutlu Barkodlar](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

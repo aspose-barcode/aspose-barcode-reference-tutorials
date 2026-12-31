@@ -184,6 +184,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Python 建立 planet barcode PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [如何在 Python 中產生 barcode – 完整逐步指南](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [如何建立帶實心與空白條的 planet barcode](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [如何使用 Python 建立 planet barcode PNG](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [如何在 Python 中產生 barcode – 完整逐步指南](/barcode/zh-hant/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [如何建立帶實心與空白條的 planet barcode](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

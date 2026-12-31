@@ -144,6 +144,6 @@ Zkopírujte následující kód do `Program.cs`. Sestavte a spusťte projekt; ve
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit code128 čárový kód v Java a nastavit výšku pruhu](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Jak vytvořit tichou zónu čárového kódu .NET pro Code 16K pomocí Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Jak vytvořit Aztec čárový kód s Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [Jak vytvořit code128 čárový kód v Java a nastavit výšku pruhu](/barcode/cs/java/barcode-configuration/setting-bars-height/)
+- [Jak vytvořit tichou zónu čárového kódu .NET pro Code 16K pomocí Aspose.BarCode](/barcode/cs/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak vytvořit Aztec čárový kód s Aspose.BarCode pro .NET](/barcode/cs/net/aztec-barcode-encoding/)

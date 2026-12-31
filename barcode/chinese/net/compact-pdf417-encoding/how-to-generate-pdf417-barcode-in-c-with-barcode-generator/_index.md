@@ -186,6 +186,6 @@ namespace Pdf417Demo
 
 以下教程与本指南的技术紧密相关，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/zh/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java barcode library – Add barcode to PDF using Aspose](/barcode/zh/java/barcode-basics/adding-barcode-to-pdf-document/)

@@ -220,5 +220,5 @@ namespace BarcodeSpecialCharsDemo
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [특수 문자를 포함한 바코드 – PDF417 생성 완전 가이드](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Aspose와 함께 C#에서 PDF417 바코드 이미지 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [특수 문자를 포함한 바코드 – PDF417 생성 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [Aspose와 함께 C#에서 PDF417 바코드 이미지 생성하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

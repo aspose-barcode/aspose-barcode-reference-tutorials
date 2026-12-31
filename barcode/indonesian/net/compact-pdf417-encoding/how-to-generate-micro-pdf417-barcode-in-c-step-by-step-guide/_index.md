@@ -206,6 +206,6 @@ Happy coding, and enjoy the flexibility that the Aspose.BarCode library brings t
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tutorial Generator Barcode: Cara Menghasilkan PDF417 Barcode di C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Cara Menyimpan Barcode di C# – Menghasilkan PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Tutorial Generator Barcode: Cara Menghasilkan PDF417 Barcode di C#](/barcode/id/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Cara Menyimpan Barcode di C# – Menghasilkan PDF417 Barcodes](/barcode/id/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

@@ -242,6 +242,6 @@ generator.Save("MacroPdf417.png", BarCodeImageFormat.Png);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود مع نص – دليل كامل لـ PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [ضبط حجم الباركود – دليل C# لإنشاء باركود PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [كيفية إنشاء باركود PDF417 – دليل برمجة شامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [إنشاء باركود مع نص – دليل كامل لـ PDF417 Macro](/barcode/ar/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [ضبط حجم الباركود – دليل C# لإنشاء باركود PDF417](/barcode/ar/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [كيفية إنشاء باركود PDF417 – دليل برمجة شامل](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

@@ -210,6 +210,6 @@ Nästa steg, utforska relaterade ämnen såsom **ändra streckkodshöjd** dynami
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa GS1‑streckkods bilder i C# – Hur man snabbt genererar streckkod i C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hur man genererar streckkodbild i C# – MicroPdf417‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [Skapa GS1‑streckkods bilder i C# – Hur man snabbt genererar streckkod i C#](/barcode/sv/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Hur man genererar och justerar streckkodshöjd för endimensionell Databar med Aspose.BarCode för .NET](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hur man genererar streckkodbild i C# – MicroPdf417‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

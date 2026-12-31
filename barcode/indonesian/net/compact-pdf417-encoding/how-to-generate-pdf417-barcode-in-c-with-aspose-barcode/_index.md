@@ -220,6 +220,6 @@ Silakan bereksperimen dengan level koreksi error, format gambar, dan payload dat
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [Cara menghasilkan barcode PDF417 dan merendernya sebagai PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [Cara menghasilkan barcode PDF417 di C# dan mengatur ukuran barcode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode BarcodeGenerator](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [Cara menghasilkan barcode PDF417 dan merendernya sebagai PNG](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [Cara menghasilkan barcode PDF417 di C# dan mengatur ukuran barcode](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

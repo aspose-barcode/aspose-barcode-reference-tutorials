@@ -216,6 +216,6 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Пример генератора штрихкодов в C# – установка колонок, строк и экспорт изображения](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Генерация Databar штрихкода Aspose.BarCode с помощью .NET API – настройка строк и колонок](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Пример генератора штрихкодов в C# – установка ширины и высоты](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Пример генератора штрихкодов в C# – установка колонок, строк и экспорт изображения](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Генерация Databar штрихкода Aspose.BarCode с помощью .NET API – настройка строк и колонок](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Пример генератора штрихкодов в C# – установка ширины и высоты](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

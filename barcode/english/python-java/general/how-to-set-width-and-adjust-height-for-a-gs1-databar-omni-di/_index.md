@@ -235,6 +235,6 @@ Happy coding, and may your barcodes always scan cleanly!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [How to Change Barcode Height in C# – Complete Guide](/barcode/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator example in C# – set width and height](/barcode/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

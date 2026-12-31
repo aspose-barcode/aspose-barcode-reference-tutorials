@@ -158,6 +158,6 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [สร้างบาร์โค้ด Code128 ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [วิธีสร้างบาร์โค้ดใน Python – คู่มือขั้นตอนเต็ม](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [สร้างบาร์โค้ด Code128 ด้วย Aspose.Barcode Python – คู่มือเต็ม](/barcode/th/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [วิธีสร้างบาร์โค้ดใน Python – คู่มือขั้นตอนเต็ม](/barcode/th/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

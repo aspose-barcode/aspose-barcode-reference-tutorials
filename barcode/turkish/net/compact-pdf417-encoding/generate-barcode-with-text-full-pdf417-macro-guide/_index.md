@@ -229,6 +229,6 @@ Deneyin, parametreleri ayarlayın ve barkodun iş senaryonuzda çalışmasına i
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [PDF417 Barkodları Nasıl Oluşturulur – Kompakt PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode for .NET ile DataMatrix barkodu nasıl oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
+- [PDF417 Barkodları Nasıl Oluşturulur – Kompakt PDF417 Kodlaması](/barcode/tr/net/compact-pdf417-encoding/)
+- [Aspose.BarCode for .NET ile DataMatrix barkodu nasıl oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Türleri](/barcode/tr/net/one-dimensional-barcode-types/)

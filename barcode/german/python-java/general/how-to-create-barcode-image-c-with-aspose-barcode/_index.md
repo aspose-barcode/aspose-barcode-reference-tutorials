@@ -209,6 +209,6 @@ Passen Sie den Code gerne an Ihren spezifischen Workflow an – egal, ob Sie ein
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode‑Bild mit Aspose.Barcode in C# erstellt](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Barcode‑Generator‑Beispiel in C# – Spalten, Zeilen festlegen & Bild exportieren](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Wie man ein Post‑Barcode‑Bild in C# mit Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Wie man Barcode‑Bild mit Aspose.Barcode in C# erstellt](/barcode/de/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Barcode‑Generator‑Beispiel in C# – Spalten, Zeilen festlegen & Bild exportieren](/barcode/de/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Wie man ein Post‑Barcode‑Bild in C# mit Aspose.BarCode erstellt](/barcode/de/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)

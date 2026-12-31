@@ -243,6 +243,6 @@ catch (Exception ex)
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose를 사용한 PDF417 바코드 생성 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [C#에서 컴팩트 설정으로 PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-- [C#에서 Aspose로 바코드 저장 및 PDF417 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Aspose를 사용한 PDF417 바코드 생성 – 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [C#에서 컴팩트 설정으로 PDF417 바코드 생성](/barcode/ko/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [C#에서 Aspose로 바코드 저장 및 PDF417 생성 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)

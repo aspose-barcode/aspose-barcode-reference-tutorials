@@ -242,6 +242,6 @@ print("Barcode generated – if you see a high‑resolution image, the license i
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。 それぞれ、完全な動作コードとステップバイステップの解説が含まれているので、API の追加機能習得や代替実装の検討に役立ちます。
 
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/ja/net/datamatrix-barcode-reading/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to create Aztec barcode with error correction in .NET](/barcode/ja/net/aztec-barcode-encoding/aztec-error-level-example/)

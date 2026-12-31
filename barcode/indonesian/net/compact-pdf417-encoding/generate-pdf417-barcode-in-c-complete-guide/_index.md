@@ -193,9 +193,9 @@ Selamat coding, dan semoga barcode Anda selalu dapat dipindai pada percobaan per
 ## Apa yang harus Anda pelajari selanjutnya?
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Menghasilkan Barcode Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)
+- [Menghasilkan Barcode Java – Atur Resolusi Gambar dengan Aspose.BarCode](/barcode/id/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Pertanyaan yang Sering Diajukan
 

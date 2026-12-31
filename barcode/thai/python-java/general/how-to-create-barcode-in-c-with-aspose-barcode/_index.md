@@ -261,6 +261,6 @@ catch (ArgumentException ex)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ.  
 
-- [วิธีสร้างและปรับความสูงบาร์โค้ดสำหรับ One-Dimensional Databar ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
-- [วิธีสร้างไฟล์ PNG ของบาร์โค้ดพร้อมความสูงที่ปรับได้ใน C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
-- [วิธีสร้างบาร์โค้ดใน C# – คู่มือ Aspose.BarCode ฉบับสมบูรณ์](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  
+- [วิธีสร้างและปรับความสูงบาร์โค้ดสำหรับ One-Dimensional Databar ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
+- [วิธีสร้างไฟล์ PNG ของบาร์โค้ดพร้อมความสูงที่ปรับได้ใน C#](/barcode/th/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
+- [วิธีสร้างบาร์โค้ดใน C# – คู่มือ Aspose.BarCode ฉบับสมบูรณ์](/barcode/th/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  

@@ -196,6 +196,6 @@ Saved barcode with aspect ratio 30 to: C:\YourPath\Barcodes\DatabarAspectRatio30
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [databar 扩展堆叠条码指南 – 如何在 C# 中生成和设置大小](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [如何在 C# 中使用 Aspose.BarCode 生成条形码图像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [databar 扩展堆叠条码指南 – 如何在 C# 中生成和设置大小](/barcode/zh/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条码高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何在 C# 中使用 Aspose.BarCode 生成条形码图像](/barcode/zh/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

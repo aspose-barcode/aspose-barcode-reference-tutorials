@@ -249,6 +249,6 @@ Vi har precis gått igenom **hur man skapar PDF417**‑streckkod med Aspose frå
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man skapar tyst zon för streckkod för Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Skapa streckkod PNG – DataMatrix bildförhållande – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man skapar tyst zon för streckkod för Code 16K med Aspose.BarCode för .NET](/barcode/sv/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Skapa streckkod PNG – DataMatrix bildförhållande – Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

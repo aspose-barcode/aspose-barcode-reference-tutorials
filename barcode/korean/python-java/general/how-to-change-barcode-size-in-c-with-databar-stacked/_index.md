@@ -197,6 +197,6 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [바코드 크기 조정 방법 – Codablock F 종횡비 조정 with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [맞춤 종횡비를 사용한 Aztec 바코드 생성 방법 with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [One-Dimensional Databar의 바코드 높이 생성 및 조정 방법 with Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [바코드 크기 조정 방법 – Codablock F 종횡비 조정 with Aspose.BarCode for .NET](/barcode/ko/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [맞춤 종횡비를 사용한 Aztec 바코드 생성 방법 with Aspose.BarCode for .NET](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [One-Dimensional Databar의 바코드 높이 생성 및 조정 방법 with Aspose.BarCode for .NET](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

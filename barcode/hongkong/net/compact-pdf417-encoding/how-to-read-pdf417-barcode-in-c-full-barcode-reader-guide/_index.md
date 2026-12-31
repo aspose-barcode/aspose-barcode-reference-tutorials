@@ -236,6 +236,6 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整的可執行程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器指南](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
-- [如何在 C# 中使用條碼閱讀器範例解碼 PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼圖像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
+- [如何在 C# 中使用條碼閱讀器範例解碼 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [如何在 C# 中使用 Macro PDF417 選項建立 PDF417 條碼圖像](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

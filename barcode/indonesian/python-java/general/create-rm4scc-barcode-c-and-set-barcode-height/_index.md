@@ -143,6 +143,6 @@ Salin kode berikut ke dalam `Program.cs`. Bangun dan jalankan proyek; tiga file 
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat barcode code128 Java dan mengatur tinggi bar](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Cara membuat zona diam barcode .NET untuk Code 16K menggunakan Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Cara membuat barcode Aztec dengan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [Cara membuat barcode code128 Java dan mengatur tinggi bar](/barcode/id/java/barcode-configuration/setting-bars-height/)
+- [Cara membuat zona diam barcode .NET untuk Code 16K menggunakan Aspose.BarCode](/barcode/id/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cara membuat barcode Aztec dengan Aspose.BarCode untuk .NET](/barcode/id/net/aztec-barcode-encoding/)

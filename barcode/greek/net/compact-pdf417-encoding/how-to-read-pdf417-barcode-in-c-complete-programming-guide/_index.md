@@ -234,6 +234,6 @@ using (BarCodeReader reader = new BarCodeReader(imagePath, DecodeType.AllSupport
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να διαβάσετε macro PDF417 barcode σε C# με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Πώς να διαβάσετε PDF417 barcode σε C# – πλήρης οδηγός αναγνώστη barcode](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-- [Πώς να δημιουργήσετε PDF417 Barcode με Aspose – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Πώς να διαβάσετε macro PDF417 barcode σε C# με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Πώς να διαβάσετε PDF417 barcode σε C# – πλήρης οδηγός αναγνώστη barcode](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
+- [Πώς να δημιουργήσετε PDF417 Barcode με Aspose – Πλήρης οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

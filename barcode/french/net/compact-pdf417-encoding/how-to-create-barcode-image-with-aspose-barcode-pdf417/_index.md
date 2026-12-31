@@ -225,6 +225,6 @@ Ce tutoriel vous a montré comment **créer une image de code-barres** en utilis
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un code-barres PDF417 en C# avec Aspose.BarCode – guide pas à pas](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-- [Comment créer une image de code-barres PDF417 en C# avec les options Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Comment lire des codes-barres à partir d’une image en C# avec Aspose.BarCode – guide pas à pas](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Créer un code-barres PDF417 en C# avec Aspose.BarCode – guide pas à pas](/barcode/fr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [Comment créer une image de code-barres PDF417 en C# avec les options Macro PDF417](/barcode/fr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Comment lire des codes-barres à partir d’une image en C# avec Aspose.BarCode – guide pas à pas](/barcode/fr/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

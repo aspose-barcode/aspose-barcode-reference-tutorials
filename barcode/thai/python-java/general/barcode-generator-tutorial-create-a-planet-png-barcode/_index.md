@@ -208,6 +208,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้าง planet barcode PNG ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [คู่มือเต็มการสร้างบาร์โค้ดสำหรับสร้าง Planet barcode ด้วย Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
-- [วิธีบันทึก PNG จากตัวอย่าง barcode generator ใน Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [วิธีสร้าง planet barcode PNG ด้วย Python](/barcode/th/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [คู่มือเต็มการสร้างบาร์โค้ดสำหรับสร้าง Planet barcode ด้วย Python](/barcode/th/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
+- [วิธีบันทึก PNG จากตัวอย่าง barcode generator ใน Python](/barcode/th/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)

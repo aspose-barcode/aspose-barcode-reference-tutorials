@@ -220,6 +220,6 @@ Känn dig fri att experimentera med olika bildkällor, justera konsolutskriften 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man avkodar PDF417 i C# med ett streckkodsläsare‑exempel](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Hur man genererar PDF417‑streckkoder i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Hur man läser streckkod från bild c# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Hur man avkodar PDF417 i C# med ett streckkodsläsare‑exempel](/barcode/sv/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Hur man genererar PDF417‑streckkoder i C# med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Hur man läser streckkod från bild c# med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

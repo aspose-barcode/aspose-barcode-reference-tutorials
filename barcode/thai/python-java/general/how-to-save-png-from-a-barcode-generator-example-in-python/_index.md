@@ -187,6 +187,6 @@ else:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนเต็ม](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [วิธีสร้าง PNG ของบาร์โค้ดด้วยอัตราส่วนภาพกำหนดเองใน C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [วิธีกำหนดขนาดบาร์โค้ดแบบกำหนดเองและบันทึกภาพใน C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [วิธีบันทึกภาพบาร์โค้ดด้วย Barcode Generator C# – คู่มือขั้นตอนเต็ม](/barcode/th/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [วิธีสร้าง PNG ของบาร์โค้ดด้วยอัตราส่วนภาพกำหนดเองใน C#](/barcode/th/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [วิธีกำหนดขนาดบาร์โค้ดแบบกำหนดเองและบันทึกภาพใน C#](/barcode/th/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

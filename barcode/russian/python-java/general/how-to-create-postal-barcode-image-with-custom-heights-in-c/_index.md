@@ -210,6 +210,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать изображение почтового штрихкода в C# – пошаговое руководство](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Создание почтовых штрихкодов – легко изменить высоту штрихкода](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [Как сгенерировать почтовый штрихкод в C# с пользовательскими размерами](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Создать изображение почтового штрихкода в C# – пошаговое руководство](/barcode/ru/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Создание почтовых штрихкодов – легко изменить высоту штрихкода](/barcode/ru/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [Как сгенерировать почтовый штрихкод в C# с пользовательскими размерами](/barcode/ru/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

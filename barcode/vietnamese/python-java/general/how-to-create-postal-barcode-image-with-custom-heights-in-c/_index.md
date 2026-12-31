@@ -208,6 +208,6 @@ Chúc lập trình vui vẻ, và mong các nhãn của bạn luôn được qué
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo hình ảnh mã vạch bưu chính trong C# – hướng dẫn chi tiết](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Tạo hình ảnh mã vạch bưu chính – Thay đổi chiều cao mã vạch một cách dễ dàng](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Tạo hình ảnh mã vạch bưu chính trong C# – hướng dẫn chi tiết](/barcode/vi/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Tạo hình ảnh mã vạch bưu chính – Thay đổi chiều cao mã vạch một cách dễ dàng](/barcode/vi/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh](/barcode/vi/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

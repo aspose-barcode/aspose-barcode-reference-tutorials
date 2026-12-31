@@ -289,6 +289,6 @@ Dit programma uitvoeren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode met aangepaste hoogte maken – Eén-dimensionale barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Barcode‑afbeelding maken C# – GS1 DataMatrix‑voorbeeld](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [DotCode‑barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Barcode met aangepaste hoogte maken – Eén-dimensionale barcodes](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Barcode‑afbeelding maken C# – GS1 DataMatrix‑voorbeeld](/barcode/nl/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [DotCode‑barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

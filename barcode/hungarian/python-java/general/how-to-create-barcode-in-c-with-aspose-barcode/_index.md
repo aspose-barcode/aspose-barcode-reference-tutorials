@@ -264,6 +264,6 @@ Boldog kódolást, és élvezd az Aspose.BarCode által nyújtott rugalmasságot
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode .NET számára](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hogyan hozzunk létre vonalkód PNG fájlt állítható magassággal C#-ban](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [Hogyan generáljunk vonalkódot C#-ban – Teljes Aspose.BarCode útmutató](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode .NET számára](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hogyan hozzunk létre vonalkód PNG fájlt állítható magassággal C#-ban](/barcode/hu/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [Hogyan generáljunk vonalkódot C#-ban – Teljes Aspose.BarCode útmutató](/barcode/hu/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

@@ -208,6 +208,6 @@ Chúc lập trình vui vẻ, và hy vọng mã vạch của bạn luôn được
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch planet PNG với Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hướng dẫn tạo mã vạch đầy đủ để tạo mã vạch Planet trong Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
-- [Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Cách tạo mã vạch planet PNG với Python](/barcode/vi/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hướng dẫn tạo mã vạch đầy đủ để tạo mã vạch Planet trong Python](/barcode/vi/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
+- [Cách lưu PNG từ ví dụ trình tạo mã vạch trong Python](/barcode/vi/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)

@@ -198,6 +198,6 @@ Nyugodtan kísérletezzen különböző képarányokkal és képpformátumokkal,
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthassa a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezzen fel saját projektjeiben.
 
-- [Hogyan generáljunk vonalkód képet C#-ban DataBar Stacked Omni‑Directional használatával](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [Hogyan hozzunk létre vonalkód képet és állítsuk be annak képarányát C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Hogyan menthetünk vonalkód képeket C#-ban a BarcodeGenerator API használatával](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [Hogyan generáljunk vonalkód képet C#-ban DataBar Stacked Omni‑Directional használatával](/barcode/hu/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [Hogyan hozzunk létre vonalkód képet és állítsuk be annak képarányát C#-ban](/barcode/hu/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Hogyan menthetünk vonalkód képeket C#-ban a BarcodeGenerator API használatával](/barcode/hu/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

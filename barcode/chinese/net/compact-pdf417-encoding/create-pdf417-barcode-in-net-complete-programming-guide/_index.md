@@ -188,6 +188,6 @@ Console.WriteLine($"Barcode saved to: {path}");
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [如何使用 Aspose.BarCode 创建紧凑的 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何使用 Aspose.BarCode 创建紧凑的 PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 (ECC 200)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

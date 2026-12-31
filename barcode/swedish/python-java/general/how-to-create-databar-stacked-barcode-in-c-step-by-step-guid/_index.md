@@ -201,6 +201,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar databar PNG‑bilder med C# och Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Hur man ställer in kolumner för en Databar Expanded Stacked‑streckkod – komplett C#‑guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar staplad omnidirektionell streckkod i C# – komplett guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Hur man skapar databar PNG‑bilder med C# och Aspose.BarCode](/barcode/sv/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Hur man ställer in kolumner för en Databar Expanded Stacked‑streckkod – komplett C#‑guide](/barcode/sv/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar staplad omnidirektionell streckkod i C# – komplett guide](/barcode/sv/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

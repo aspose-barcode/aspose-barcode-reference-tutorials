@@ -234,6 +234,6 @@ Odtud můžete:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak změnit výšku čárového kódu v C# – Kompletní průvodce](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Jak použít generátor čárových kódů v C# k vytvoření DataBar Omni‑directional čárových kódů](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Jak změnit výšku čárového kódu v C# – Kompletní průvodce](/barcode/cs/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Jak použít generátor čárových kódů v C# k vytvoření DataBar Omni‑directional čárových kódů](/barcode/cs/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

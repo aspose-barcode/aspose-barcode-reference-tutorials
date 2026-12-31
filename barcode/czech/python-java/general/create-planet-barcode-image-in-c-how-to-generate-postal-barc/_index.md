@@ -272,6 +272,6 @@ Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/cs/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

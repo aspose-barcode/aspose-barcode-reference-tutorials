@@ -220,6 +220,6 @@ namespace Pdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء شيفرة PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
-- [كيفية إنشاء شيفرة – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية إنشاء شيفرة PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [كيفية إنشاء شيفرة PDF417 – ترميز PDF417 المدمج](/barcode/ar/net/compact-pdf417-encoding/)
+- [كيفية إنشاء شيفرة – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية إنشاء شيفرة PDF417 باستخدام Aspose – دليل كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

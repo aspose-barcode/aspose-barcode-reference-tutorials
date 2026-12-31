@@ -257,6 +257,6 @@ catch (Exception ex)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.BarCode를 사용한 보조 공간 맞춤화로 바코드 이미지 생성 방법](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Aspose.BarCode for .NET을 사용해 맞춤 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode를 사용한 보조 공간 맞춤화로 바코드 이미지 생성 방법](/barcode/ko/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Aspose.BarCode for .NET을 사용해 맞춤 종횡비로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

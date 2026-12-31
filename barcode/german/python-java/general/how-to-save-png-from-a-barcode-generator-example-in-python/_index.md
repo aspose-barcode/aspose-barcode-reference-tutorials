@@ -187,6 +187,6 @@ Viel Spaß beim Programmieren und genießen Sie die Flexibilität der programmge
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode‑Bilder mit Barcode Generator C# speichert – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Wie man Barcode‑PNG mit einem benutzerdefinierten Seitenverhältnis in C# erstellt](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Wie man Barcode‑Satz mit benutzerdefinierter Größe erzeugt und Bild in C# speichert](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Wie man Barcode‑Bilder mit Barcode Generator C# speichert – Schritt‑für‑Schritt‑Anleitung](/barcode/de/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Wie man Barcode‑PNG mit einem benutzerdefinierten Seitenverhältnis in C# erstellt](/barcode/de/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Wie man Barcode‑Satz mit benutzerdefinierter Größe erzeugt und Bild in C# speichert](/barcode/de/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

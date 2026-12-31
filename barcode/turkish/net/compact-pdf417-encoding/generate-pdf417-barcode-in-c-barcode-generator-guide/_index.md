@@ -96,6 +96,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaştırmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.BarCode ile Barkod Oluşturma – Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 Barkodları Oluşturma – Kompakt PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode ile Barkod Oluşturma – Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 Barkodları Oluşturma – Kompakt PDF417 Kodlaması](/barcode/tr/net/compact-pdf417-encoding/)
+- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec barkod oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -143,6 +143,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 تغطي الدروس التالية مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء رمز شريطي code128 بلغة Java وتعيين ارتفاع الشريط](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [كيفية إنشاء منطقة صمت للرمز الشريطي .NET لـ Code 16K باستخدام Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [كيفية إنشاء رمز شريطي Aztec باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [كيفية إنشاء رمز شريطي code128 بلغة Java وتعيين ارتفاع الشريط](/barcode/ar/java/barcode-configuration/setting-bars-height/)
+- [كيفية إنشاء منطقة صمت للرمز الشريطي .NET لـ Code 16K باستخدام Aspose.BarCode](/barcode/ar/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [كيفية إنشاء رمز شريطي Aztec باستخدام Aspose.BarCode for .NET](/barcode/ar/net/aztec-barcode-encoding/)

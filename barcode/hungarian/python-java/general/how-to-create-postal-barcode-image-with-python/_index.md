@@ -211,6 +211,6 @@ Ezután érdemes lehet **generate planet barcode**-t kipróbálni tömeges címl
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre postai vonalkódot Pythonban az Aspose.BarCode segítségével](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hogyan hozzunk létre vonalkód képet Pythonban az Aspose.BarCode segítségével](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Hogyan hozzunk létre postai vonalkódot Pythonban az Aspose.BarCode segítségével](/barcode/hu/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Hogyan hozzunk létre planet vonalkód PNG-t Pythonban](/barcode/hu/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hogyan hozzunk létre vonalkód képet Pythonban az Aspose.BarCode segítségével](/barcode/hu/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

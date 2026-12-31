@@ -203,4 +203,4 @@ Belirli bir kullanım durumu hakkında sorunuz mu var ya da bir hatayla mı kar�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/tr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

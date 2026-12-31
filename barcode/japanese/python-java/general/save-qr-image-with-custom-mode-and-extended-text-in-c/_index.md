@@ -228,6 +228,6 @@ QR モードを制御しながら **QR 画像を保存** し、外観プロパ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や別実装アプローチの探求に役立ちます。
 
-- [How to save barcode as an image – complete C# guide](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to save barcode as an image – complete C# guide](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/ja/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/ja/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

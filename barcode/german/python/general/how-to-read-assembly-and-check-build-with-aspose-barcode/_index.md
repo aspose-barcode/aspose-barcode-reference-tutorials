@@ -247,5 +247,5 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [How to Set License in Aspose.Barcode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [How to Print Version of Aspose.Barcode (Python)](/barcode/de/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [How to Set License in Aspose.Barcode for Python – Complete Guide](/barcode/de/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

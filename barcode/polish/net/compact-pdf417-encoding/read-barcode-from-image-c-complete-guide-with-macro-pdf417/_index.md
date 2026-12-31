@@ -221,5 +221,5 @@ Masz teraz **kompletne, samodzielne rozwiązanie** do odczytu kodu Macro PDF41
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Odczyt kodu kreskowego z obrazu w C# – tutorial BarCodeReader](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
-- [Jak wygenerować obraz kodu PDF417 w C# przy użyciu Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Odczyt kodu kreskowego z obrazu w C# – tutorial BarCodeReader](/barcode/pl/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
+- [Jak wygenerować obraz kodu PDF417 w C# przy użyciu Aspose](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

@@ -241,6 +241,6 @@ Nyugodtan kísérletezz különböző vonalkódtípusokkal és képforrásokkal.
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [c# vonalkód olvasó tutorial – Macro PDF417 vonalkódok lépésről‑lépésre olvasása a GroupDocs.Barcode használatával](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Hogyan használjunk vonalkód generátort C#-ban Macro PDF417-hez](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [Vonalkód olvasása képből C#‑ban – teljes útmutató Macro PDF417‑val](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# vonalkód olvasó tutorial – Macro PDF417 vonalkódok lépésről‑lépésre olvasása a GroupDocs.Barcode használatával](/barcode/hu/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Hogyan használjunk vonalkód generátort C#-ban Macro PDF417-hez](/barcode/hu/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [Vonalkód olvasása képből C#‑ban – teljes útmutató Macro PDF417‑val](/barcode/hu/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

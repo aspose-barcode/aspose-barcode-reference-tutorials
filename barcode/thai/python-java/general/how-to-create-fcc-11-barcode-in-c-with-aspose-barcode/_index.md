@@ -220,6 +220,6 @@ Australia Post กำหนดตารางการเข้ารหัส�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีสร้างบาร์โค้ด java – บาร์โค้ด Australia Post ด้วย Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [สร้าง One-Dimensional Databar การเข้ารหัส GS1 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [วิธีสร้าง quiet zone ของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [วิธีสร้างบาร์โค้ด java – บาร์โค้ด Australia Post ด้วย Aspose](/barcode/th/java/barcode-configuration/generating-australia-post-barcode/)
+- [สร้าง One-Dimensional Databar การเข้ารหัส GS1 ด้วย Aspose.BarCode](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [วิธีสร้าง quiet zone ของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode](/barcode/th/net/code-16k-encoding/code-16k-quiet-zone-settings/)

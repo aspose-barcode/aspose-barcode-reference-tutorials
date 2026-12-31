@@ -147,6 +147,6 @@ Dále prozkoumejte další symbologie (`EncodeTypes.QR`, `EncodeTypes.Code128`) 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Jak vytvořit rozšířený kódový text dotcode s Aspose.BarCode pro .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Jak nastavit okraj pro přizpůsobení čárového kódu ITF-14](/barcode/english/net/itf-14-barcode-customization/)
+- [Jak vytvořit tichou zónu čárového kódu pro Code 16K pomocí Aspose.BarCode pro .NET](/barcode/cs/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak vytvořit rozšířený kódový text dotcode s Aspose.BarCode pro .NET](/barcode/cs/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Jak nastavit okraj pro přizpůsobení čárového kódu ITF-14](/barcode/cs/net/itf-14-barcode-customization/)

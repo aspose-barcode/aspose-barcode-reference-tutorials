@@ -182,6 +182,6 @@ Aspose.BarCode는 PDF417 전용 매개변수를 다수 제공합니다. 아래�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose로 PDF417 바코드 생성 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Aspose를 사용한 C# PDF417 바코드 이미지 생성](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Aspose.BarCode로 C#에서 바코드 생성 및 메타데이터 추가](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
+- [Aspose로 PDF417 바코드 생성 – 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Aspose를 사용한 C# PDF417 바코드 이미지 생성](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Aspose.BarCode로 C#에서 바코드 생성 및 메타데이터 추가](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)

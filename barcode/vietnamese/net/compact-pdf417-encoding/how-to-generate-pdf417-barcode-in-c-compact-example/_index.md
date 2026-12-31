@@ -180,6 +180,6 @@ Chúc lập trình vui vẻ, và hy vọng mã vạch của bạn luôn được
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu mã vạch trong C# – Tạo mã PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Điều chỉnh kích thước mã vạch – Hướng dẫn C# tạo mã PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Tạo mã vạch PDF417 trong C# – Hướng dẫn lập trình đầy đủ](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [Cách lưu mã vạch trong C# – Tạo mã PDF417](/barcode/vi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Điều chỉnh kích thước mã vạch – Hướng dẫn C# tạo mã PDF417](/barcode/vi/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Tạo mã vạch PDF417 trong C# – Hướng dẫn lập trình đầy đủ](/barcode/vi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

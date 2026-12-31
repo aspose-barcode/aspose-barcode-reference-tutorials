@@ -192,6 +192,6 @@ PNG 파일을 어떤 이미지 뷰어로든 열어 바코드가 올바르게 렌
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명이 포함된 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 스택형 데이터바 바코드 만들기 – 단계별 가이드](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [C#에서 스택형 전방향 데이터바 바코드 – 완전 가이드](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [C#와 Aspose.BarCode를 사용해 데이터바 PNG 이미지 만들기](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [C#에서 스택형 데이터바 바코드 만들기 – 단계별 가이드](/barcode/ko/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [C#에서 스택형 전방향 데이터바 바코드 – 완전 가이드](/barcode/ko/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [C#와 Aspose.BarCode를 사용해 데이터바 PNG 이미지 만들기](/barcode/ko/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

@@ -219,6 +219,6 @@ Release date: 2024-03-15
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java でバーコードを生成する方法 – 完全設定ガイド](/barcode/english/java/barcode-configuration/)
-- [Java で Aspose.BarCode を使用してバーコードにキャプションを追加する方法](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Java で Aspose.BarCode を使ってバーコード画像を生成する方法](/barcode/english/java/barcode-rendering-techniques/)
+- [Java でバーコードを生成する方法 – 完全設定ガイド](/barcode/ja/java/barcode-configuration/)
+- [Java で Aspose.BarCode を使用してバーコードにキャプションを追加する方法](/barcode/ja/java/text-and-styling/adding-caption-barcode/)
+- [Java で Aspose.BarCode を使ってバーコード画像を生成する方法](/barcode/ja/java/barcode-rendering-techniques/)

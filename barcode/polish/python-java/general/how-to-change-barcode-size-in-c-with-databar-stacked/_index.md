@@ -197,6 +197,6 @@ Dostosuj fragmenty kodu do architektury swojego projektu i pozwól, aby regulacj
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dostosować rozmiar kodu kreskowego – proporcje Codablock F z Aspose.BarCode dla .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Jak wygenerować kod Aztec z niestandardową proporcją przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Jak generować i dostosować wysokość kodu kreskowego One-Dimensional Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Jak dostosować rozmiar kodu kreskowego – proporcje Codablock F z Aspose.BarCode dla .NET](/barcode/pl/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Jak wygenerować kod Aztec z niestandardową proporcją przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak generować i dostosować wysokość kodu kreskowego One-Dimensional Databar przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

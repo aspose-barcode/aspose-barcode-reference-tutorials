@@ -205,6 +205,6 @@ class PlanetBarcodeDemo
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать Planet Barcode в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Barcode generator C# – пример создания Planet barcode и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Генерация почтового штрихкода в C# – Полное руководство с Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Создать Planet Barcode в C# – Полное пошаговое руководство](/barcode/ru/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – пример создания Planet barcode и RM4SCC](/barcode/ru/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Генерация почтового штрихкода в C# – Полное руководство с Planet Barcode](/barcode/ru/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

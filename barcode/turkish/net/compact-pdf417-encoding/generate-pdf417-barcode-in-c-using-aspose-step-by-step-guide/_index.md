@@ -296,6 +296,6 @@ class Program
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [C#’ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Aspose ile C#’ta PDF417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C#’ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Aspose ile C#’ta PDF417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

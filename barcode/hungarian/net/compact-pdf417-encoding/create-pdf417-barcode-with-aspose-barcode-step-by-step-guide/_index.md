@@ -213,6 +213,6 @@ Nyugodtan kísérletezzen az oszlopszámokkal, X‑dimenzió értékekkel és ki
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre vonalkódot – kompakt PDF417 az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk PDF417 vonalkódot – kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan olvassunk be vonalkódot PDF‑ből Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Hogyan hozzunk létre vonalkódot – kompakt PDF417 az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk PDF417 vonalkódot – kompakt PDF417 kódolás](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan olvassunk be vonalkódot PDF‑ből Java‑ban az Aspose.BarCode segítségével](/barcode/hu/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

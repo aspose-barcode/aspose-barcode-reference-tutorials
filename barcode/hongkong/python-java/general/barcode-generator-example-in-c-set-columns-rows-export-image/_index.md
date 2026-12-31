@@ -268,6 +268,6 @@ static void Main(string[] args)
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [建立 DotCode 條碼影像 – 列與欄 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [建立條碼影像 C# – 設定 Codablock F 列與欄](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [建立條碼影像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [建立 DotCode 條碼影像 – 列與欄 (Aspose.BarCode)](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [建立條碼影像 C# – 設定 Codablock F 列與欄](/barcode/zh-hant/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [建立條碼影像 C# – GS1 DataMatrix 範例](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-datamatrix-example/)

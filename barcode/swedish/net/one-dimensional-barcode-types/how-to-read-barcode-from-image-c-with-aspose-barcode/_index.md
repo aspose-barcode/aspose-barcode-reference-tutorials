@@ -208,6 +208,6 @@ Nästa steg, utforska relaterade ämnen som **C# streckkodavkodning** för QR‑
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man läser macro PDF417 streckkod i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Hur man avkodar PDF417 streckkoder i C# och läser streckkod bild C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Generera PDF417 streckkod bild med Aspose.BarCode i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Hur man läser macro PDF417 streckkod i C# med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Hur man avkodar PDF417 streckkoder i C# och läser streckkod bild C#](/barcode/sv/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Generera PDF417 streckkod bild med Aspose.BarCode i C# – steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

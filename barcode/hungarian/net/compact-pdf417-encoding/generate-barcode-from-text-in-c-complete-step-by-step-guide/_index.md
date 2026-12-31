@@ -259,9 +259,9 @@ Nyugodtan kísérletezz különböző méretekkel, oszlopbeállításokkal és k
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/english/net/one-dimensional-barcode-types/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan generáljunk vonalkódot – Egydimenziós vonalkód típusok](/barcode/hu/net/one-dimensional-barcode-types/)
 
 ## Gyakran ismételt kérdések
 

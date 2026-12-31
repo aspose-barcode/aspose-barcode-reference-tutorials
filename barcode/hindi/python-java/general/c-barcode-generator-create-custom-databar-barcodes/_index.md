@@ -237,6 +237,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.BarCode for .NET का उपयोग करके वन‑डायमेंशनल Databar के लिए बारकोड ऊँचाई कैसे जेनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Aspose.BarCode .NET API का उपयोग करके वन‑डायमेंशनल Databar 2D बारकोड जेनरेट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [.NET API का उपयोग करके Aspose.BarCode Databar बारकोड जेनरेट करें – पंक्ति और कॉलम कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Aspose.BarCode for .NET का उपयोग करके वन‑डायमेंशनल Databar के लिए बारकोड ऊँचाई कैसे जेनरेट और एडजस्ट करें](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Aspose.BarCode .NET API का उपयोग करके वन‑डायमेंशनल Databar 2D बारकोड जेनरेट करें](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [.NET API का उपयोग करके Aspose.BarCode Databar बारकोड जेनरेट करें – पंक्ति और कॉलम कॉन्फ़िगरेशन](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

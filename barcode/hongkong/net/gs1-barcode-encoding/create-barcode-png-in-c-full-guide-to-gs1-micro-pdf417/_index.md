@@ -224,6 +224,6 @@ using (var ms = new MemoryStream())
 
 以下教學涵蓋與本指南緊密相關的主題，建立在已示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何建立條碼 – 緊湊 PDF417（使用 Aspose.BarCode）](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 DataMatrix C40 以 Aspose.BarCode 儲存 PNG](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [如何產生條碼 – Code 39 設定（使用 Aspose.BarCode）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [如何建立條碼 – 緊湊 PDF417（使用 Aspose.BarCode）](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 DataMatrix C40 以 Aspose.BarCode 儲存 PNG](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [如何產生條碼 – Code 39 設定（使用 Aspose.BarCode）](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

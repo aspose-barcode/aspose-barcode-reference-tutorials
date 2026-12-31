@@ -207,6 +207,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PDF417 バーコードの生成 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [バーコードの作成 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
+- [PDF417 バーコードの生成 – コンパクト PDF417 エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [バーコードの作成 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコード生成 – ステップバイステップガイド](/barcode/ja/net/datamatrix-barcode-configuration/)

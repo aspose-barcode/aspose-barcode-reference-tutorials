@@ -244,6 +244,6 @@ Jika panduan ini membantu, beri bintang di GitHub, bagikan kepada rekan tim, ata
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Tinggi Barcode Kustom – Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Penyesuaian Tinggi Barcode Databar Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [tutorial generator barcode c# – Kustomisasi Rasio Aspek Barcode Code 16K dengan Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Buat Tinggi Barcode Kustom – Barcode Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Penyesuaian Tinggi Barcode Databar Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [tutorial generator barcode c# – Kustomisasi Rasio Aspek Barcode Code 16K dengan Aspose.BarCode for .NET](/barcode/id/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

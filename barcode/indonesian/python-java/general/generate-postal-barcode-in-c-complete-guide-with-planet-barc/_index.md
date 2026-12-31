@@ -241,6 +241,6 @@ Cobalah, ubah lebar bar, bermain dengan warna, dan Anda akan cepat menguasai pem
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghasilkan barcode java – Barcode Australia Post dengan Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Hasilkan gambar barcode – Code 93 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cara menghasilkan barcode java – Barcode Australia Post dengan Aspose](/barcode/id/java/barcode-configuration/generating-australia-post-barcode/)
+- [Hasilkan gambar barcode – Code 93 dengan Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Cara Menghasilkan Barcode – Konfigurasi Code 39 dengan Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

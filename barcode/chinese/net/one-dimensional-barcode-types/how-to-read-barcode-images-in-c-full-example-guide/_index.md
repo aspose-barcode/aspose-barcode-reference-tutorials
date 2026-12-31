@@ -251,6 +251,6 @@ Terminator:END
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [从图像读取条形码 C# – 包含 Macro PDF417 的完整指南](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [如何在 C# 中使用 Aspose.BarCode 创建 Macro PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [如何在 C# 中读取 PDF417 – 完整条形码读取示例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [从图像读取条形码 C# – 包含 Macro PDF417 的完整指南](/barcode/zh/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [如何在 C# 中使用 Aspose.BarCode 创建 Macro PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [如何在 C# 中读取 PDF417 – 完整条形码读取示例](/barcode/zh/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)

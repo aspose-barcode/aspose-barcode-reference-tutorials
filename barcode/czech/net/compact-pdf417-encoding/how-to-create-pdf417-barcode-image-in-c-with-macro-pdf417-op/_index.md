@@ -246,6 +246,6 @@ namespace Pdf417BarcodeDemo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Vytvořit PDF417 čárový kód v C# – Kompletní krok‑za‑krokem průvodce](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Vytvořit metadata PDF417 čárového kódu v C# – Kompletní krok‑za‑krokem průvodce](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Generovat čárový kód s textem – Kompletní PDF417 Macro průvodce](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Vytvořit PDF417 čárový kód v C# – Kompletní krok‑za‑krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Vytvořit metadata PDF417 čárového kódu v C# – Kompletní krok‑za‑krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Generovat čárový kód s textem – Kompletní PDF417 Macro průvodce](/barcode/cs/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)

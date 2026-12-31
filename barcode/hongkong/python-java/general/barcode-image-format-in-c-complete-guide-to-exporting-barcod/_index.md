@@ -206,6 +206,6 @@ namespace BarcodeDemo
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸技術。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [建立條碼圖像 C# – GS1 DataMatrix 範例](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [建立 DotCode 條碼圖像 – 行列設定 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [建立條碼圖像 C# – GS1 DataMatrix 範例](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [建立 DotCode 條碼圖像 – 行列設定 (Aspose.BarCode)](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

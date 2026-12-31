@@ -221,6 +221,6 @@ Ada pertanyaan tentang kasus tepi atau alternatif perpustakaan? Tinggalkan komen
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengubah Border – Generasi Tipe Border Barcode ITF-14](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Cara Menghasilkan Barcode - Tipe Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
-- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cara Mengubah Border – Generasi Tipe Border Barcode ITF-14](/barcode/id/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Cara Menghasilkan Barcode - Tipe Barcode Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/)
+- [Cara menghasilkan barcode Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

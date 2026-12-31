@@ -227,6 +227,6 @@ Buon coding, e goditi i codici a barre nitidi e stampabili che ora puoi generare
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come salvare PNG da un esempio di generatore di codici a barre in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Come creare PNG di codice a barre Planet con Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Come creare codice a barre con testo usando il formato Planet in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Come salvare PNG da un esempio di generatore di codici a barre in Python](/barcode/it/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Come creare PNG di codice a barre Planet con Python](/barcode/it/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Come creare codice a barre con testo usando il formato Planet in Python](/barcode/it/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)

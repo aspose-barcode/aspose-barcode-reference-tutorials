@@ -171,6 +171,6 @@ Härifrån kan du experimentera med olika dimensionsvärden, integrera koden i e
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in kantlinje för ITF-14‑streckkodsanpassning](/barcode/english/net/itf-14-barcode-customization/)
-- [Hur man konfigurerar Patch Code‑streckkoder med Aspose.BarCode för .NET](/barcode/english/net/patch-code-configuration/)
-- [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hur man ställer in kantlinje för ITF-14‑streckkodsanpassning](/barcode/sv/net/itf-14-barcode-customization/)
+- [Hur man konfigurerar Patch Code‑streckkoder med Aspose.BarCode för .NET](/barcode/sv/net/patch-code-configuration/)
+- [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/sv/net/datamatrix-barcode-configuration/)

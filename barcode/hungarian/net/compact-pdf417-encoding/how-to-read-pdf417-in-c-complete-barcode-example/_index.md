@@ -253,6 +253,6 @@ Ha a kép több mint egy vonalkódot tartalmaz,
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan generáljunk PDF417 vonalkódokat – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-reading/)
+- [Hogyan generáljunk PDF417 vonalkódokat – Compact PDF417 Encoding](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-reading/)

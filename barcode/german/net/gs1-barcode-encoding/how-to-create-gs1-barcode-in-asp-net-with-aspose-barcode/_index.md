@@ -231,6 +231,6 @@ Viel Spaß beim Coden, und lassen Sie Ihre Anwendungen die universelle Sprache d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Code‑128‑Barcode mit GS1 unter Verwendung von Aspose.BarCode erstellt](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Wie man den Quiet‑Zone‑Bereich für ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Wie man einen ITF‑14‑Barcode in .NET erstellt – Umfassende Aspose.BarCode‑Tutorials](/barcode/english/net/)
+- [Wie man einen Code‑128‑Barcode mit GS1 unter Verwendung von Aspose.BarCode erstellt](/barcode/de/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Wie man den Quiet‑Zone‑Bereich für ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/de/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Wie man einen ITF‑14‑Barcode in .NET erstellt – Umfassende Aspose.BarCode‑Tutorials](/barcode/de/net/)

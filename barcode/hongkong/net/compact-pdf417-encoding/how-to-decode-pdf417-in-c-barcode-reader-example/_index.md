@@ -240,6 +240,6 @@ MacroPdf417Terminator: False
 
 以下教學與本指南所示技術密切相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能並探索在專案中的其他實作方式。
 
-- [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [在 C# 中讀取 PDF417 條碼 – 條碼閱讀器範例](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
+- [如何在 C# 中讀取 PDF417 – 完整條碼閱讀器範例](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [如何使用 Aspose 建立 PDF417 條碼 – 完整步驟指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [在 C# 中讀取 PDF417 條碼 – 條碼閱讀器範例](/barcode/zh-hant/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)

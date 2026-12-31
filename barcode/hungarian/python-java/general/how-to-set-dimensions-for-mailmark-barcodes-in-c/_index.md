@@ -172,6 +172,6 @@ Innen tovább kísérletezhetsz különböző dimenzióértékekkel, beépíthet
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess a saját projektjeidben.
 
-- [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
-- [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/english/net/patch-code-configuration/)
-- [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/english/net/datamatrix-barcode-configuration/)
+- [How to Set Border for ITF-14 Barcode Customization](/barcode/hu/net/itf-14-barcode-customization/)
+- [How to Configure Patch Code Barcodes with Aspose.BarCode for .NET](/barcode/hu/net/patch-code-configuration/)
+- [How to Generate DataMatrix Barcodes Using Aspose.BarCode for .NET – Step‑by‑Step Guide](/barcode/hu/net/datamatrix-barcode-configuration/)

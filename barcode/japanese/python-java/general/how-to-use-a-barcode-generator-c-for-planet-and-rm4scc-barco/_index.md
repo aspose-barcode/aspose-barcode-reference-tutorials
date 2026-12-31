@@ -322,6 +322,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [How to set width and generate a Planet barcode in C#](/barcode/ja/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Barcode generator example in C# – set width and height](/barcode/ja/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/ja/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

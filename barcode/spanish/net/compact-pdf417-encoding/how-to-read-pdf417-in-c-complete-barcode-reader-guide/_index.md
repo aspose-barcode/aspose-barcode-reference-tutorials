@@ -196,6 +196,6 @@ Poblar el modelo:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo leer códigos de barras DataMatrix con Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Cómo crear códigos de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Leer código de barras DataMatrix C# – Generar modo DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Cómo leer códigos de barras DataMatrix con Aspose.BarCode for .NET](/barcode/es/net/datamatrix-barcode-reading/)
+- [Cómo crear códigos de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Leer código de barras DataMatrix C# – Generar modo DataMatrix (Auto)](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)

@@ -246,6 +246,6 @@ Running the program produces four PNG files:
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [एक-आयामी डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [बारकोड आकार कैसे समायोजित करें – Codablock F पहलू अनुपात Aspose.BarCode for .NET के साथ](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET का उपयोग करके कस्टम पहलू अनुपात के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [एक-आयामी डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और समायोजित करें Aspose.BarCode for .NET का उपयोग करके](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [बारकोड आकार कैसे समायोजित करें – Codablock F पहलू अनुपात Aspose.BarCode for .NET के साथ](/barcode/hi/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET का उपयोग करके कस्टम पहलू अनुपात के साथ Aztec बारकोड कैसे जनरेट करें](/barcode/hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

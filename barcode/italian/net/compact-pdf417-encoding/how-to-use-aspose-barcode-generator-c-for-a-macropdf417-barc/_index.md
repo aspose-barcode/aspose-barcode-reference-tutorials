@@ -206,6 +206,6 @@ Esplorare questi argomenti approfondisce la tua comprensione di **come generare 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un codice a barre macro PDF417 in C# usando Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Come generare un codice a barre PDF417 in C# con Barcode Generator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
-- [Esempio Aspose barcode: generare Macro PDF417 in C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Come creare un codice a barre macro PDF417 in C# usando Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Come generare un codice a barre PDF417 in C# con Barcode Generator](/barcode/it/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
+- [Esempio Aspose barcode: generare Macro PDF417 in C#](/barcode/it/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)

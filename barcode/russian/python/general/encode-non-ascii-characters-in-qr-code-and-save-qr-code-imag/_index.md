@@ -198,6 +198,6 @@ QR code saved to output/qr_extended.png
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Создать штрихкод Code128 с Aspose.Barcode Python – Полное руководство](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Отображение названия продукта с помощью библиотеки Python barcode – пошаговое руководство](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/ru/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Создать штрихкод Code128 с Aspose.Barcode Python – Полное руководство](/barcode/ru/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Отображение названия продукта с помощью библиотеки Python barcode – пошаговое руководство](/barcode/ru/python/general/display-product-name-using-python-barcode-library-step-by-st/)

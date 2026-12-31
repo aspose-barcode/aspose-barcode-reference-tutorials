@@ -169,6 +169,6 @@ Từ đây, bạn có thể thử nghiệm tạo hàng loạt, các định dạ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [How to use barcode generator C# for Planet barcode](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
+- [How to set width and generate a Planet barcode in C#](/barcode/vi/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/vi/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [How to use barcode generator C# for Planet barcode](/barcode/vi/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)

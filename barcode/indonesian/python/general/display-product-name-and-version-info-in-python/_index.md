@@ -238,6 +238,6 @@ Silakan bereksperimen dengan format output yang berbeda atau memperluas skrip un
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [menampilkan nama produk menggunakan pustaka Python barcode – panduan langkah‑demi‑langkah](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Cara Menampilkan Versi Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Cara menghasilkan barcode dengan Aspose.BarCode di Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [menampilkan nama produk menggunakan pustaka Python barcode – panduan langkah‑demi‑langkah](/barcode/id/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Cara Menampilkan Versi Aspose.Barcode (Python)](/barcode/id/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Cara menghasilkan barcode dengan Aspose.BarCode di Python](/barcode/id/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

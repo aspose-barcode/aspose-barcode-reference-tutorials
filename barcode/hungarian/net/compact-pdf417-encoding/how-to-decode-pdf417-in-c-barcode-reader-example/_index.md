@@ -242,6 +242,6 @@ Innen tovább:
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan olvassuk be a PDF417-et C#‑ban – Teljes vonalkódolvasó példa](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Hogyan hozzunk létre PDF417 vonalkódot Aspose‑szal – Teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [PDF417 vonalkód olvasása C#‑ban – vonalkódolvasó példa](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
+- [Hogyan olvassuk be a PDF417-et C#‑ban – Teljes vonalkódolvasó példa](/barcode/hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Hogyan hozzunk létre PDF417 vonalkódot Aspose‑szal – Teljes lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [PDF417 vonalkód olvasása C#‑ban – vonalkódolvasó példa](/barcode/hu/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)

@@ -195,6 +195,6 @@ QR code saved to output/qr_extended.png
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Python에서 Aspose.Barcode으로 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Python 바코드 라이브러리로 제품 이름 표시 – 단계별 가이드](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Python에서 Aspose.Barcode으로 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/ko/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Python 바코드 라이브러리로 제품 이름 표시 – 단계별 가이드](/barcode/ko/python/general/display-product-name-using-python-barcode-library-step-by-st/)

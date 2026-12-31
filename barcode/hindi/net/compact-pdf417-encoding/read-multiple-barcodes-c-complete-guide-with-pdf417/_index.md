@@ -250,9 +250,9 @@ license.SetLicense("Aspose.BarCode.lic");
 **उ:** एक ही लाइसेंस फ़ाइल को कई सर्वरों पर उपयोग किया जा सकता है, बशर्ते कुल समवर्ती इंस्टेंस की संख्या खरीदे गए सीट काउंट से अधिक न हो।
 
 ## संबंधित लेख
-- [PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/english/net/datamatrix-barcode-reading/)
+- [PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/hi/net/compact-pdf417-encoding/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/hi/net/datamatrix-barcode-reading/)
 
 **अंतिम अपडेट:** 2026-10-04  
 **परीक्षण किया गया:** Aspose.BarCode 23.9 for .NET  

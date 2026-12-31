@@ -263,6 +263,6 @@ Bạn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [How to create Aztec barcode with error correction in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/vi/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/vi/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [How to create Aztec barcode with error correction in .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-error-level-example/)

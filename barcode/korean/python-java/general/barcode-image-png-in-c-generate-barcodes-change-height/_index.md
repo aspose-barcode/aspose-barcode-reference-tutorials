@@ -170,6 +170,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 동작 코드를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [바코드 맞춤 높이 만들기 – 일차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [바코드 PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [바코드 이미지 C# 만들기 – GS1 DataMatrix 예제](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [바코드 맞춤 높이 만들기 – 일차원 바코드](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [바코드 PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [바코드 이미지 C# 만들기 – GS1 DataMatrix 예제](/barcode/ko/net/gs1-barcode-encoding/gs1-datamatrix-example/)

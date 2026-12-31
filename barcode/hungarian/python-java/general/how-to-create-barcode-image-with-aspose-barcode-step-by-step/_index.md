@@ -210,6 +210,6 @@ Boldog kódolást, és hagyd, hogy a vonalkód képek a szolgálatodra álljanak
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode segítségével C#‑ban](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Hogyan generáljunk vonalkódot egyedi mérettel és mentsük el a képet C#‑ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Postai vonalkód kép létrehozása C#‑ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode segítségével C#‑ban](/barcode/hu/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Hogyan generáljunk vonalkódot egyedi mérettel és mentsük el a képet C#‑ban](/barcode/hu/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Postai vonalkód kép létrehozása C#‑ban – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

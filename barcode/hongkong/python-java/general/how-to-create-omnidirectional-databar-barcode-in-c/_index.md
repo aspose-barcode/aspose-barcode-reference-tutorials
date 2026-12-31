@@ -178,6 +178,6 @@ foreach (var ratio in ratios)
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 C# 中使用條碼產生器建立 DataBar 全向條碼](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [C# 中的 DataBar 堆疊全向條碼 – 完整指南](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [如何在 C# 中產生條碼 – 使用 DataBar Expanded 建立條碼影像](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [如何在 C# 中使用條碼產生器建立 DataBar 全向條碼](/barcode/zh-hant/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C# 中的 DataBar 堆疊全向條碼 – 完整指南](/barcode/zh-hant/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [如何在 C# 中產生條碼 – 使用 DataBar Expanded 建立條碼影像](/barcode/zh-hant/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

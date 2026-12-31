@@ -194,6 +194,6 @@ Nyní, když můžete **vytvořit vrstvený čárový kód DataBar** s vlastním
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit vrstvený čárový kód DataBar v C# – krok za krokem](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [DataBar stacked omnidirectional barcode v C# – kompletní průvodce](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Jak vytvořit PNG obrázky DataBar s C# a Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Vytvořit vrstvený čárový kód DataBar v C# – krok za krokem](/barcode/cs/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [DataBar stacked omnidirectional barcode v C# – kompletní průvodce](/barcode/cs/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Jak vytvořit PNG obrázky DataBar s C# a Aspose.BarCode](/barcode/cs/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

@@ -261,6 +261,6 @@ print("Python:", sys.version.split()[0])
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [แสดงชื่อผลิตภัณฑ์โดยใช้ไลบรารี Python barcode – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [วิธีสร้าง Barcode ใน C# – คู่มือ Aspose.Barcode ฉบับสมบูรณ์](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [แสดงชื่อผลิตภัณฑ์โดยใช้ไลบรารี Python barcode – คู่มือขั้นตอนโดยละเอียด](/barcode/th/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [วิธีสร้าง Barcode ใน C# – คู่มือ Aspose.Barcode ฉบับสมบูรณ์](/barcode/th/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

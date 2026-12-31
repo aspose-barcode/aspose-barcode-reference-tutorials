@@ -206,6 +206,6 @@ Spróbuj, zmodyfikuj parametry i niech kod kreskowy działa na korzyść Twojego
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/pl/net/compact-pdf417-encoding/)
+- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/pl/net/one-dimensional-barcode-types/)

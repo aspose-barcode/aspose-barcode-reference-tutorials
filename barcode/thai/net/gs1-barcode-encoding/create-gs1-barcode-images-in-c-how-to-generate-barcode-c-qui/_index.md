@@ -181,6 +181,6 @@ foreach (var line in lines)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [วิธีสร้าง quiet zone ของบาร์โค้ดสำหรับ Code 16K ด้วย Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [วิธีสร้างบาร์โค้ด – การตั้งค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [วิธีสร้าง quiet zone ของบาร์โค้ดสำหรับ Code 16K ด้วย Aspose.BarCode for .NET](/barcode/th/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode for .NET](/barcode/th/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [วิธีสร้างบาร์โค้ด – การตั้งค่า Code 39 ด้วย Aspose.BarCode](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

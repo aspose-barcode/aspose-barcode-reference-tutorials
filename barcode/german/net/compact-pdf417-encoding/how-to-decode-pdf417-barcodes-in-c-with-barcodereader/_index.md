@@ -217,6 +217,6 @@ Viel Spaß beim Coden und fühlen Sie sich frei, mit verschiedenen Bildern und B
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417 in C# liest – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [Wie man PDF417 in C# liest – Vollständiges Barcode‑Reader‑Beispiel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Wie man PDF417‑Barcode erzeugt – Vollständiger Programmier‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Wie man PDF417 in C# liest – Vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Wie man PDF417 in C# liest – Vollständiges Barcode‑Reader‑Beispiel](/barcode/de/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Wie man PDF417‑Barcode erzeugt – Vollständiger Programmier‑Leitfaden](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

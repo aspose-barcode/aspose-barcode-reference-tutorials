@@ -272,6 +272,6 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本教學示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
-- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/zh-hant/java/barcode-configuration/)
+- [Create Barcode with Aspose - Set X & Y Dimensions in Java](/barcode/zh-hant/java/barcode-configuration/managing-x-y-dimension-barcode/)

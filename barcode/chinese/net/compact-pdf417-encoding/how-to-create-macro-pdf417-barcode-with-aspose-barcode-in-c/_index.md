@@ -251,6 +251,6 @@ CCITT‑16 校验和 (`MacroPdf417Checksum`) 提供额外的错误检查层。�
 
 以下教程涵盖与本指南技术密切相关的主题，构建在所示技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何在 C# 中使用宏 PDF417 选项创建 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [C# 从图像读取条形码 – 完整指南（含宏 PDF417）](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [如何使用 Aspose 创建 PDF417 条形码 – 完整分步指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [如何在 C# 中使用宏 PDF417 选项创建 PDF417 条形码图像](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C# 从图像读取条形码 – 完整指南（含宏 PDF417）](/barcode/zh/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [如何使用 Aspose 创建 PDF417 条形码 – 完整分步指南](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

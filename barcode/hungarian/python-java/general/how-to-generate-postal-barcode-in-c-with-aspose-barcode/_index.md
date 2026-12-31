@@ -198,6 +198,6 @@ Nyugodtan kísérletezzen különböző szimbólumokkal (pl. `EncodeTypes.Postne
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljunk vonalkód képet kiegészítő térköz testreszabásával az Aspose.BarCode használatával](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan generáljunk vonalkód képet kiegészítő térköz testreszabásával az Aspose.BarCode használatával](/barcode/hu/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

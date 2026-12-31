@@ -244,6 +244,6 @@ Als je tegen problemen aanloopt, controleer dan het pad, zorg dat je het juiste 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DataMatrix‑barcodes lezen met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Hoe DataMatrix‑barcodes (ECC 200) genereren met Aspose.BarCode voor .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hoe een Aztec‑barcode te maken met foutcorrectie in .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Hoe DataMatrix‑barcodes lezen met Aspose.BarCode voor .NET](/barcode/nl/net/datamatrix-barcode-reading/)
+- [Hoe DataMatrix‑barcodes (ECC 200) genereren met Aspose.BarCode voor .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hoe een Aztec‑barcode te maken met foutcorrectie in .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-error-level-example/)

@@ -186,6 +186,6 @@ Chúc lập trình vui vẻ, và hy vọng các lần quét của bạn luôn kh
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo barcode code128 Java và đặt chiều cao thanh](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Cách tạo barcode java: Tạo hình ảnh barcode chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Tạo Barcode PNG – Tỷ lệ khung DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Cách tạo barcode code128 Java và đặt chiều cao thanh](/barcode/vi/java/barcode-configuration/setting-bars-height/)
+- [Cách tạo barcode java: Tạo hình ảnh barcode chính xác](/barcode/vi/java/barcode-basics/creating-image-exact-barcode/)
+- [Tạo Barcode PNG – Tỷ lệ khung DataMatrix – Aspose.BarCode](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

@@ -258,6 +258,6 @@ Heb je vragen of wil je je eigen tweaks delen? Laat een reactie achter hieronder
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Aztec‑barcode genereren met aangepaste beeldverhouding met Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hoe een barcode‑quiet‑zone maken voor ITF-14 met Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hoe een barcode‑quiet‑zone maken voor Code 16K met Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hoe een Aztec‑barcode genereren met aangepaste beeldverhouding met Aspose.BarCode for .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe een barcode‑quiet‑zone maken voor ITF-14 met Aspose.BarCode for .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hoe een barcode‑quiet‑zone maken voor Code 16K met Aspose.BarCode for .NET](/barcode/nl/net/code-16k-encoding/code-16k-quiet-zone-settings/)

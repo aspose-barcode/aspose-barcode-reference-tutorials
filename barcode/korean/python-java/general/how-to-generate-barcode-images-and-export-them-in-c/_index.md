@@ -268,6 +268,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.BarCode를 사용한 .NET용 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
-- [C#에서 GS1 바코드 이미지 만들기 – 빠르게 바코드 C# 생성](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [C#에서 Aspose.BarCode로 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Aspose.BarCode를 사용한 .NET용 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/ko/net/datamatrix-barcode-configuration/)
+- [C#에서 GS1 바코드 이미지 만들기 – 빠르게 바코드 C# 생성](/barcode/ko/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [C#에서 Aspose.BarCode로 바코드 이미지 생성 방법](/barcode/ko/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

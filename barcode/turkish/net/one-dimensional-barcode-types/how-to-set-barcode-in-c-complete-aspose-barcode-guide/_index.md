@@ -148,6 +148,6 @@ Kodlamaktan keyif alın ve farklı makro değerleri, boyutlar ve çıktı format
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Code 16K için Aspose.BarCode kullanarak barkod sessiz bölgesi oluşturma](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni oluşturma](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [ITF-14 Barkod Özelleştirme için Kenar Ayarlama](/barcode/english/net/itf-14-barcode-customization/)
+- [Code 16K için Aspose.BarCode kullanarak barkod sessiz bölgesi oluşturma](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET ile dotcode genişletilmiş kod metni oluşturma](/barcode/tr/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [ITF-14 Barkod Özelleştirme için Kenar Ayarlama](/barcode/tr/net/itf-14-barcode-customization/)

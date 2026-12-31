@@ -258,6 +258,6 @@ class PostalBarcodeDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโครงการของคุณเอง
 
-- [สร้างบาร์โค้ดไปรษณีย์ใน C# – ตัวอย่างเต็มของตัวสร้าง](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barcode generator – เปลี่ยนความสูงของบาร์โค้ด](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดมิติเดียว](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [สร้างบาร์โค้ดไปรษณีย์ใน C# – ตัวอย่างเต็มของตัวสร้าง](/barcode/th/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barcode generator – เปลี่ยนความสูงของบาร์โค้ด](/barcode/th/python-java/general/net-barcode-generator-change-barcode-height/)
+- [สร้างบาร์โค้ดความสูงกำหนดเอง – บาร์โค้ดมิติเดียว](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

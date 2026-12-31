@@ -128,6 +128,6 @@ Postal scanners often specify a minimum module width (e.g., 0.013 inches). If 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C# でプラネットバーコード PNG を作成する方法 – ステップバイステップガイド](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [C# で郵便バーコードを生成する – Planet バーコード付き完全ガイド](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Aspose.BarCode を使用して C# で郵便バーコードを生成する方法](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [C# でプラネットバーコード PNG を作成する方法 – ステップバイステップガイド](/barcode/ja/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [C# で郵便バーコードを生成する – Planet バーコード付き完全ガイド](/barcode/ja/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Aspose.BarCode を使用して C# で郵便バーコードを生成する方法](/barcode/ja/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

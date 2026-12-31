@@ -195,6 +195,6 @@ Nyugodtan kísérletezz a paraméterekkel, és engedd, hogy a kód megbízható 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan használjunk egy barcode generator C#-t DataBar vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [Hogyan használjunk egy barcode generator C#-t DataBar Omni‑directional vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [Hogyan hozzunk létre databar stacked vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [Hogyan használjunk egy barcode generator C#-t DataBar vonalkódok létrehozásához](/barcode/hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Hogyan használjunk egy barcode generator C#-t DataBar Omni‑directional vonalkódok létrehozásához](/barcode/hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Hogyan hozzunk létre databar stacked vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

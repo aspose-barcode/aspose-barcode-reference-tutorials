@@ -187,6 +187,6 @@ Artık C#'ta **PDF417 barkod oluşturma** ve özel düzen gereksinimlerini karş
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose ile C#'ta barkod kaydetme ve PDF417 oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [Aspose – Tam Kılavuz ile PDF417 Barkod Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [C#'ta özel boyutlarla PDF417 barkod oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Aspose ile C#'ta barkod kaydetme ve PDF417 oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Aspose – Tam Kılavuz ile PDF417 Barkod Oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [C#'ta özel boyutlarla PDF417 barkod oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

@@ -192,6 +192,6 @@ Vervolgens kun je **barcode‑kleuren aanpassen**, **menselijk leesbare tekst** 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode te genereren – één-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hoe een barcode te genereren in Java – Australia Post‑barcode met Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [Hoe een barcode te genereren – één-dimensionale barcode‑typen](/barcode/nl/net/one-dimensional-barcode-types/)
+- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe een barcode te genereren in Java – Australia Post‑barcode met Aspose](/barcode/nl/java/barcode-configuration/generating-australia-post-barcode/)

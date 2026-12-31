@@ -207,6 +207,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स करीबी संबंधित विषयों को कवर करते हैं, जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Create postal barcode image in C# – step‑by‑step guide](/barcode/hi/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/hi/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [How to generate postal barcode in C# with custom dimensions](/barcode/hi/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

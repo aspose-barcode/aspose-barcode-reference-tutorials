@@ -199,6 +199,6 @@ namespace Pdf417MacroDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Macro PDF417를 사용한 C# 바코드 생성 – 전체 예제](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
-- [PDF417 바코드 생성 방법 – 완전한 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [맞춤형 차원으로 C#에서 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Macro PDF417를 사용한 C# 바코드 생성 – 전체 예제](/barcode/ko/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
+- [PDF417 바코드 생성 방법 – 완전한 프로그래밍 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [맞춤형 차원으로 C#에서 PDF417 바코드 생성 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

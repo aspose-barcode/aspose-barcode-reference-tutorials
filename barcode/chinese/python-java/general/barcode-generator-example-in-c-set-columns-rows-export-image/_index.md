@@ -268,6 +268,6 @@ static void Main(string[] args)
 
 以下教程与本指南紧密相关，进一步扩展了本篇所示技术。每篇资源均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/zh/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/zh/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/zh/net/gs1-barcode-encoding/gs1-datamatrix-example/)

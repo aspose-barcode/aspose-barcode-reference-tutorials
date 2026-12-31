@@ -180,6 +180,6 @@ using (var generator = new BarcodeGenerator(...))
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Databar Expanded Stacked バーコードの列設定方法 – 完全 C# ガイド](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [DataBar Stacked を使用した C# でのバーコードサイズ変更方法](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: C# でバーコード画像を生成する](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [Databar Expanded Stacked バーコードの列設定方法 – 完全 C# ガイド](/barcode/ja/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [DataBar Stacked を使用した C# でのバーコードサイズ変更方法](/barcode/ja/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: C# でバーコード画像を生成する](/barcode/ja/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

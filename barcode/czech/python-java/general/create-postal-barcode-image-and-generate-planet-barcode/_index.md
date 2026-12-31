@@ -167,6 +167,6 @@ Zkopírujte níže uvedený kód do nového C# konzolového projektu. Kompiluje 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak vytvořit obrázek poštovního čárového kódu s vlastní výškou v C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [Jak vytvořit RM4SCC čárový kód a generovat planet barcode v C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Vytvoření obrázku poštovního čárového kódu v C# – krok za krokem](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Jak vytvořit obrázek poštovního čárového kódu s vlastní výškou v C#](/barcode/cs/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [Jak vytvořit RM4SCC čárový kód a generovat planet barcode v C#](/barcode/cs/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Vytvoření obrázku poštovního čárového kódu v C# – krok za krokem](/barcode/cs/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

@@ -259,9 +259,9 @@ Feel free to experiment with different dimensions, column settings, and encode t
 ## Que devriez‑vous apprendre ensuite ?
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Comment générer un code‑barres – Configuration Code 39 avec Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Comment générer un code‑barres - Types de codes‑barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
+- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Comment générer un code‑barres – Configuration Code 39 avec Aspose.BarCode](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Comment générer un code‑barres - Types de codes‑barres unidimensionnels](/barcode/fr/net/one-dimensional-barcode-types/)
 
 ## Foire aux questions
 

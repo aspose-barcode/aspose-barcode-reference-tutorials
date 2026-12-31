@@ -246,6 +246,6 @@ Decoded text: Layout test
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как сгенерировать штрих‑код PDF417 с Aspose – Полное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [регулировка размера штрих‑кода – руководство C# по генерации штрих‑кодов PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Как сохранить штрих‑код в C# – генерация штрих‑кодов PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Как сгенерировать штрих‑код PDF417 с Aspose – Полное руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [регулировка размера штрих‑кода – руководство C# по генерации штрих‑кодов PDF417](/barcode/ru/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Как сохранить штрих‑код в C# – генерация штрих‑кодов PDF417](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

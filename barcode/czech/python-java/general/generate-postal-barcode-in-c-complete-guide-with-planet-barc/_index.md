@@ -241,6 +241,6 @@ Vyzkoušejte to, upravte šířku pruhu, pohrávejte si s barvami a rychle ovlá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Jak generovat čárový kód – Code 39 konfigurace s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Jak generovat čárový kód v Java – Australia Post Barcode s Aspose](/barcode/cs/java/barcode-configuration/generating-australia-post-barcode/)
+- [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Jak generovat čárový kód – Code 39 konfigurace s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

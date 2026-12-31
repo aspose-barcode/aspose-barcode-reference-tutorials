@@ -213,6 +213,6 @@ public IActionResult GetPdf417([FromQuery] string data)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε PDF417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Πώς να αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Πώς να δημιουργήσετε PDF417 Barcode – Πλήρης προγραμματιστικός οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Πώς να δημιουργήσετε PDF417 barcode σε C# – οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Πώς να αποθηκεύσετε Barcode σε C# – Δημιουργία PDF417 Barcodes](/barcode/el/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Πώς να δημιουργήσετε PDF417 Barcode – Πλήρης προγραμματιστικός οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

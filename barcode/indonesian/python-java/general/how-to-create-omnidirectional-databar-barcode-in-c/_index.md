@@ -180,6 +180,6 @@ Selanjutnya, jelajahi topik terkait seperti **generate barcode image** untuk kod
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menggunakan generator barcode C# untuk membuat barcode DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [databar stacked omnidirectional barcode di C# – Panduan Lengkap](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Cara menghasilkan barcode di C# – membuat gambar barcode c# dengan DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [Cara menggunakan generator barcode C# untuk membuat barcode DataBar Omni‑directional](/barcode/id/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [databar stacked omnidirectional barcode di C# – Panduan Lengkap](/barcode/id/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Cara menghasilkan barcode di C# – membuat gambar barcode c# dengan DataBar Expanded](/barcode/id/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

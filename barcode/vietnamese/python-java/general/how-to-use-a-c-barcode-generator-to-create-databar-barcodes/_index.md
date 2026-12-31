@@ -247,6 +247,6 @@ Mỗi chủ đề này dựa trên nền tảng đã được trình bày ở đ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt cột và hàng cho mã vạch với C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Ví dụ Trình tạo mã vạch trong C# – Đặt Cột, Hàng & Xuất Hình ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Cách sử dụng trình tạo mã vạch C# để tạo mã vạch DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Cách đặt cột và hàng cho mã vạch với C# BarcodeGenerator](/barcode/vi/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Ví dụ Trình tạo mã vạch trong C# – Đặt Cột, Hàng & Xuất Hình ảnh](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Cách sử dụng trình tạo mã vạch C# để tạo mã vạch DataBar](/barcode/vi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

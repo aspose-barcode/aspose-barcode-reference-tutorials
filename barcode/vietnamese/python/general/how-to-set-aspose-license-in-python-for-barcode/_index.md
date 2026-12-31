@@ -220,6 +220,6 @@ Nếu bạn quan tâm đến các sản phẩm Aspose khác, mẫu cấp phép t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Hướng dẫn cấp phép Aspose barcode – thiết lập và xác minh giấy phép của bạn trong Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Cách thiết lập giấy phép Aspose trong Python – tải giấy phép bằng ví dụ io](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [Cách tạo hình ảnh mã vạch trong Python bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Hướng dẫn cấp phép Aspose barcode – thiết lập và xác minh giấy phép của bạn trong Python](/barcode/vi/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Cách thiết lập giấy phép Aspose trong Python – tải giấy phép bằng ví dụ io](/barcode/vi/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [Cách tạo hình ảnh mã vạch trong Python bằng Aspose.BarCode](/barcode/vi/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

@@ -200,6 +200,6 @@ Cada uno de estos temas amplía naturalmente el conocimiento que adquiriste al *
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Codificación de bytes Aztec usando el generador de códigos de barras .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Codificación de bytes Aztec usando el generador de códigos de barras .net](/barcode/es/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

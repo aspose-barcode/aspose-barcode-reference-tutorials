@@ -194,6 +194,6 @@ Varje av dessa ämnen bygger naturligt på den kunskap du fått när du lärde d
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aztec Bytes Encoding using barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aztec Bytes Encoding using barcode generator .net](/barcode/sv/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

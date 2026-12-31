@@ -197,6 +197,6 @@ Boldog kódolást, és legyenek a beolvasások mindig hibamentesek!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljunk vonalkód képeket Pythonban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [Hogyan mentsünk PNG-t egy vonalkód generátor példából Pythonban](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode‑dal – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hogyan generáljunk vonalkód képeket Pythonban az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Hogyan mentsünk PNG-t egy vonalkód generátor példából Pythonban](/barcode/hu/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode‑dal – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

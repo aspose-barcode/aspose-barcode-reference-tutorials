@@ -172,6 +172,6 @@ generator.save("output/PlanetYellowBackground.png", BarCodeImageFormat.PNG)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [PythonでバーコードPNGを作成 – 完全なAspose.Barcodeガイド](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [PythonでバーコードPNGを作成 – ステップバイステップガイド](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [filledとemptyバーでPlanetバーコードを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [PythonでバーコードPNGを作成 – 完全なAspose.Barcodeガイド](/barcode/ja/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [PythonでバーコードPNGを作成 – ステップバイステップガイド](/barcode/ja/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [filledとemptyバーでPlanetバーコードを作成する方法](/barcode/ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

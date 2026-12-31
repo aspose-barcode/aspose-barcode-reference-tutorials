@@ -212,6 +212,6 @@ Neváhejte experimentovat s počtem sloupců, hodnotami X‑dimenze a výstupní
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generovat PDF417 čárový kód – Kompaktní PDF417 kódování](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak číst čárový kód z PDF v Javě pomocí Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generovat PDF417 čárový kód – Kompaktní PDF417 kódování](/barcode/cs/net/compact-pdf417-encoding/)
+- [Jak číst čárový kód z PDF v Javě pomocí Aspose.BarCode](/barcode/cs/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

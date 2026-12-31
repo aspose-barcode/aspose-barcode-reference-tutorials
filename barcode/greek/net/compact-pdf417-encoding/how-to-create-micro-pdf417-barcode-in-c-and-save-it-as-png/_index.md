@@ -206,6 +206,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία barcode PNG σε C# – πλήρης οδηγός για GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Πώς να δημιουργήσετε μικρό pdf417 barcode σε C# – οδηγός βήμα προς βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# με επιλογές Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Δημιουργία barcode PNG σε C# – πλήρης οδηγός για GS1 Micro PDF417](/barcode/el/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Πώς να δημιουργήσετε μικρό pdf417 barcode σε C# – οδηγός βήμα προς βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# με επιλογές Macro PDF417](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

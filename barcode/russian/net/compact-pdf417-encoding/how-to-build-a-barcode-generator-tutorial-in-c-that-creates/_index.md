@@ -229,6 +229,6 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить штрихкод в C# – Генерация PDF417 штрихкодов](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Как сгенерировать PDF417 штрихкод в C# с пользовательскими размерами](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [Генерация PDF417 штрихкода с компактными настройками в C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Как сохранить штрихкод в C# – Генерация PDF417 штрихкодов](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Как сгенерировать PDF417 штрихкод в C# с пользовательскими размерами](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Генерация PDF417 штрихкода с компактными настройками в C#](/barcode/ru/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

@@ -232,6 +232,6 @@ Tüm bunlar, herhangi bir .NET projesine uyarlayabileceğiniz özlü, dört‑ad
 
 Artık **GS1 barkod** görüntüleri oluşturabildiğinize göre, aşağıdaki konuları keşfetmeyi düşünün:
 
-- [C# ile barkod görüntüsü oluştur – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [DotCode barkod görüntüsü oluştur – satır ve sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Aspose.BarCode for .NET kullanarak ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [C# ile barkod görüntüsü oluştur – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/tr/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [DotCode barkod görüntüsü oluştur – satır ve sütunlar (Aspose.BarCode)](/barcode/tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Aspose.BarCode for .NET kullanarak ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

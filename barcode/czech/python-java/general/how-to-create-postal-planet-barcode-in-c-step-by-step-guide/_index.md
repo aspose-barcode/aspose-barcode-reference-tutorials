@@ -168,6 +168,6 @@ Chcete se dozvědět víc? Vyzkoušejte generování dalších poštovních symb
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Create Planet Barcode Image in C# – How to Generate Postal Barcode](/barcode/cs/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/cs/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Create Planet Barcode in C# – Full Step‑by‑Step Guide](/barcode/cs/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

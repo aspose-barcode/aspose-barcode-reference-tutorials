@@ -290,6 +290,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [बारकोड कस्टम ऊँचाई बनाएं – एक‑आयामी बारकोड](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [C# में बारकोड इमेज बनाएं – GS1 DataMatrix उदाहरण](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [DotCode बारकोड इमेज बनाएं – पंक्तियाँ एवं स्तंभ (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [बारकोड कस्टम ऊँचाई बनाएं – एक‑आयामी बारकोड](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [C# में बारकोड इमेज बनाएं – GS1 DataMatrix उदाहरण](/barcode/hi/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [DotCode बारकोड इमेज बनाएं – पंक्तियाँ एवं स्तंभ (Aspose.BarCode)](/barcode/hi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

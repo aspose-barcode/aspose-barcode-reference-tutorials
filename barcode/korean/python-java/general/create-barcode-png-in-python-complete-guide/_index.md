@@ -188,6 +188,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하도록 돕습니다.
 
-- [Java에서 code128 바코드 생성 및 바 높이 설정 방법](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Java에서 바코드 생성: 정확한 바코드 이미지 만들기](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Barcode PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Java에서 code128 바코드 생성 및 바 높이 설정 방법](/barcode/ko/java/barcode-configuration/setting-bars-height/)
+- [Java에서 바코드 생성: 정확한 바코드 이미지 만들기](/barcode/ko/java/barcode-basics/creating-image-exact-barcode/)
+- [Barcode PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

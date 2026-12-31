@@ -197,6 +197,6 @@ Ahora sabes **how to decode pdf417** códigos de barras en C# usando Aspose.BarC
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo leer PDF417 en C# – Ejemplo completo de código de barras](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Cómo establecer el nivel de error en el código de barras PDF417 – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Cómo leer PDF417 en C# – Ejemplo completo de código de barras](/barcode/es/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Cómo generar código de barras PDF417 con Aspose – Guía completa](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Cómo establecer el nivel de error en el código de barras PDF417 – Guía completa](/barcode/es/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

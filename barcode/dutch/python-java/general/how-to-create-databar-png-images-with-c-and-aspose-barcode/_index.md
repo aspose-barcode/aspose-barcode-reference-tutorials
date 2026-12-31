@@ -143,6 +143,6 @@ Open de gegenereerde PNG‑bestanden in een willekeurige afbeeldingsviewer. Je z
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe de barcode‑hoogte te genereren en aan te passen voor één‑dimensionale Databar met Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Maak één‑dimensionale Databar GS1‑codering met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Genereer Aspose.BarCode Databar barcode met .NET API – Rij‑ en kolomconfiguratie](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Hoe de barcode‑hoogte te genereren en aan te passen voor één‑dimensionale Databar met Aspose.BarCode for .NET](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Maak één‑dimensionale Databar GS1‑codering met Aspose.BarCode](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Genereer Aspose.BarCode Databar barcode met .NET API – Rij‑ en kolomconfiguratie](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

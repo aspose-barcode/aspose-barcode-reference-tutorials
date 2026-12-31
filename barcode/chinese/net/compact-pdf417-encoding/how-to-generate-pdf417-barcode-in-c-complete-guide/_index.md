@@ -158,6 +158,6 @@ dotnet run
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都提供完整的可运行代码示例和逐步说明，助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [在 C# 中生成 PDF417 条码 – 带紧凑布局的完整指南](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Aspose 条码示例：在 C# 中生成宏 PDF417](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [如何在 C# 中保存条码 – 生成 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [在 C# 中生成 PDF417 条码 – 带紧凑布局的完整指南](/barcode/zh/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Aspose 条码示例：在 C# 中生成宏 PDF417](/barcode/zh/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [如何在 C# 中保存条码 – 生成 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

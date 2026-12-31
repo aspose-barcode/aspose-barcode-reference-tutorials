@@ -213,5 +213,5 @@ print(f"  Release date     : {version_info.RELEASE_DATE}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة QR Code في Python باستخدام Aspose.Barcode – الدليل الكامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [كيفية إنشاء باركود DataMatrix في Python باستخدام Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [كيفية إنشاء صورة QR Code في Python باستخدام Aspose.Barcode – الدليل الكامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [كيفية إنشاء باركود DataMatrix في Python باستخدام Aspose.BarCode](/barcode/ar/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)

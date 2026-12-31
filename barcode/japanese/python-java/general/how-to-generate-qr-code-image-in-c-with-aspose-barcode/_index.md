@@ -173,6 +173,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Python で Aspose.Barcode を使用して QR コード画像を生成する方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [C# でバーコードのカスタムサイズを設定し画像を保存する方法](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Python で Aspose.Barcode を使用して QR コード画像を生成する方法 – 完全ガイド](/barcode/ja/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/ja/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [C# でバーコードのカスタムサイズを設定し画像を保存する方法](/barcode/ja/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

@@ -229,6 +229,6 @@ Odtud můžete zkusit vyměnit `eci_encoding=3` za jiné jazykové identifikáto
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Generovat čárový kód v Javě – Nastavit text kódu pomocí Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Vytvořit čárový kód aspose .net – Konfigurace textu DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Kódování textu Aztec Code s Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Generovat čárový kód v Javě – Nastavit text kódu pomocí Aspose.BarCode](/barcode/cs/java/text-and-styling/setting-code-text/)
+- [Vytvořit čárový kód aspose .net – Konfigurace textu DataMatrix](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Kódování textu Aztec Code s Aspose.BarCode pro .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-code-text-encoding/)

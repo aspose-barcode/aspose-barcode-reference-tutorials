@@ -207,6 +207,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.BarCode for .NET을 사용한 Code 16K 바코드 Quiet Zone 생성 방법](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode for .NET을 사용한 ITF-14 바코드 Quiet Zone 생성 방법](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [.NET에서 오류 수정이 포함된 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Aspose.BarCode for .NET을 사용한 Code 16K 바코드 Quiet Zone 생성 방법](/barcode/ko/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET을 사용한 ITF-14 바코드 Quiet Zone 생성 방법](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [.NET에서 오류 수정이 포함된 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-error-level-example/)

@@ -183,6 +183,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας barcode PDF417 με Aspose.BarCode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Πώς να δημιουργήσετε barcode με προσαρμοσμένο κείμενο χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [Πώς να διαβάσετε barcodes από εικόνα χρησιμοποιώντας C# με Aspose.BarCode – οδηγός βήμα‑βήμα](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Δημιουργία εικόνας barcode PDF417 με Aspose.BarCode σε C# – οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Πώς να δημιουργήσετε barcode με προσαρμοσμένο κείμενο χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [Πώς να διαβάσετε barcodes από εικόνα χρησιμοποιώντας C# με Aspose.BarCode – οδηγός βήμα‑βήμα](/barcode/el/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

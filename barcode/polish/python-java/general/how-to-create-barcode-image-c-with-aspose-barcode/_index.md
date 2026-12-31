@@ -205,6 +205,6 @@ Teraz wiesz, jak **utworzyć obraz kodu kreskowego c#** przy użyciu Aspose.BarC
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć obraz kodu kreskowego z Aspose.Barcode w C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Jak utworzyć obraz kodu pocztowego w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Jak utworzyć obraz kodu kreskowego z Aspose.Barcode w C#](/barcode/pl/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Jak utworzyć obraz kodu pocztowego w C# przy użyciu Aspose.BarCode](/barcode/pl/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)

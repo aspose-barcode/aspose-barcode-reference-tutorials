@@ -294,6 +294,6 @@ python aspose_metered_demo.py
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/zh/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/zh/java/text-and-styling/setting-code-text/)
+- [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/zh/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

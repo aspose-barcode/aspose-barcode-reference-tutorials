@@ -219,9 +219,9 @@ Aspose.BarCode สามารถถอดรหัส **บาร์โค้�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีอ่านบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [อ่านบาร์โค้ด DataMatrix C# – สร้างโหมด DataMatrix (อัตโนมัติ)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [อ่านบาร์โค้ดจากภาพ – เชี่ยวชาญการสกัดพื้นที่บาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [วิธีอ่านบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/th/net/datamatrix-barcode-reading/)
+- [อ่านบาร์โค้ด DataMatrix C# – สร้างโหมด DataMatrix (อัตโนมัติ)](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [อ่านบาร์โค้ดจากภาพ – เชี่ยวชาญการสกัดพื้นที่บาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/th/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## คำถามที่พบบ่อย
 

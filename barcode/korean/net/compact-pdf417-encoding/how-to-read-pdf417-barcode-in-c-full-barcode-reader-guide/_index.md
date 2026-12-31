@@ -238,6 +238,6 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [C#에서 PDF417 읽는 방법 – 전체 바코드 리더 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
-- [C#에서 바코드 리더 예제로 PDF417 디코딩하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [C#에서 Macro PDF417 옵션으로 PDF417 바코드 이미지 생성하는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C#에서 PDF417 읽는 방법 – 전체 바코드 리더 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
+- [C#에서 바코드 리더 예제로 PDF417 디코딩하는 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [C#에서 Macro PDF417 옵션으로 PDF417 바코드 이미지 생성하는 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

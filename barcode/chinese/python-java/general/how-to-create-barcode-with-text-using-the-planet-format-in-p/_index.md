@@ -227,6 +227,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Python 中生成条形码 – 完整分步指南](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [在 Python 中创建条形码 PNG – 分步指南](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [如何使用 Python 创建 Planet 条形码 PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [如何在 Python 中生成条形码 – 完整分步指南](/barcode/zh/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [在 Python 中创建条形码 PNG – 分步指南](/barcode/zh/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [如何使用 Python 创建 Planet 条形码 PNG](/barcode/zh/python-java/general/how-to-create-planet-barcode-png-with-python/)

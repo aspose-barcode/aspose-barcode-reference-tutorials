@@ -223,6 +223,6 @@ A continuación, explore temas relacionados como **incrustar códigos de barras 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo generar códigos de barras PDF417 – Codificación PDF417 compacta](/barcode/english/net/compact-pdf417-encoding/)
-- [Cómo guardar PNG usando DataMatrix C40 con Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Cómo generar códigos de barras - Tipos de códigos de barras unidimensionales](/barcode/english/net/one-dimensional-barcode-types/)
+- [Cómo generar códigos de barras PDF417 – Codificación PDF417 compacta](/barcode/es/net/compact-pdf417-encoding/)
+- [Cómo guardar PNG usando DataMatrix C40 con Aspose.BarCode](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Cómo generar códigos de barras - Tipos de códigos de barras unidimensionales](/barcode/es/net/one-dimensional-barcode-types/)

@@ -236,5 +236,5 @@ Kodlamaktan keyif alın ve uygulamalarınızın anında taranabilir barkodlar su
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta barkod görüntüsü oluşturma ve en‑boy oranını ayarlama](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [C# barcode generator kullanarak DataBar barkodları oluşturma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [C#'ta barkod görüntüsü oluşturma ve en‑boy oranını ayarlama](/barcode/tr/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [C# barcode generator kullanarak DataBar barkodları oluşturma](/barcode/tr/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

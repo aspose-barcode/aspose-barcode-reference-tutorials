@@ -145,6 +145,6 @@ using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MicroPdf417
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/zh/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/zh/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [How to Set Border for ITF-14 Barcode Customization](/barcode/zh/net/itf-14-barcode-customization/)

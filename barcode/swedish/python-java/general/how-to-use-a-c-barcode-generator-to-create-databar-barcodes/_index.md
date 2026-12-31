@@ -247,6 +247,6 @@ Each of these topics builds on the foundation covered here and helps you create 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hur man ställer in streckkodskolumner och -rader med C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Hur man använder en streckkodsgenerator C# för att skapa DataBar‑streckkoder](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Hur man ställer in streckkodskolumner och -rader med C# BarcodeGenerator](/barcode/sv/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Hur man använder en streckkodsgenerator C# för att skapa DataBar‑streckkoder](/barcode/sv/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

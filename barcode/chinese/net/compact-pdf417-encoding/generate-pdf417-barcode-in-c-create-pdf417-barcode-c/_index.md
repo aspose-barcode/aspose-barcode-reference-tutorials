@@ -206,6 +206,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你在此基础上进一步学习。每个资源都提供完整的可运行代码示例和逐步解释，助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.BarCode 创建条形码 – 紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Java 条形码库 – 使用 Aspose 将条形码添加到 PDF](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [如何使用 Aspose.BarCode 创建条形码 – 紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Java 条形码库 – 使用 Aspose 将条形码添加到 PDF](/barcode/zh/java/barcode-basics/adding-barcode-to-pdf-document/)

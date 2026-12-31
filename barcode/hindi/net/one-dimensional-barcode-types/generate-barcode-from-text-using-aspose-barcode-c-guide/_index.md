@@ -226,6 +226,6 @@ generator.Save(outputPath, BarCodeImageFormat.Jpeg);
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित निकट संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [बारकोड कैसे जेनरेट करें – Aspose.BarCode के साथ Code 39 कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [बारकोड इमेज जेनरेट करें – Aspose.BarCode के साथ Code 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [बारकोड कैसे जेनरेट करें – Aspose.BarCode के साथ Code 39 कॉन्फ़िगरेशन](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [बारकोड इमेज जेनरेट करें – Aspose.BarCode के साथ Code 93](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

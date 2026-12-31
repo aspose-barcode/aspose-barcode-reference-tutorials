@@ -261,6 +261,6 @@ Happy coding, and enjoy the flexibility that Aspose.BarCode brings to your C# ba
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、関連するトピックを詳しく解説しています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [One‑Dimensional Databar のバーコード高さを調整する方法（Aspose.BarCode for .NET）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C# で調整可能な高さのバーコード PNG ファイルを作成する方法](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [C# でのバーコード生成完全ガイド（Aspose.BarCode）](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [One‑Dimensional Databar のバーコード高さを調整する方法（Aspose.BarCode for .NET）](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C# で調整可能な高さのバーコード PNG ファイルを作成する方法](/barcode/ja/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [C# でのバーコード生成完全ガイド（Aspose.BarCode）](/barcode/ja/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

@@ -212,6 +212,6 @@ Sonra, **pdf417 barkod düzeni** optimizasyonu, PDF raporlarına barkod gömme v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar içeren tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [C#’ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [C#’ta Barkod Nasıl Kaydedilir – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C#’ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [C#’ta Barkod Nasıl Kaydedilir – PDF417 Barkodları Oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

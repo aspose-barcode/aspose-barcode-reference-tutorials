@@ -242,6 +242,6 @@ Kodlamaktan keyif alın ve barkodlarınızın her zaman ilk denemede taranmasın
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [C#'ta barkod oluşturma ve PDF417 barkodu özelleştirme](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [C#'ta PDF417 barkod oluşturma ve PNG olarak dışa aktarma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [C#'ta PDF417 barkod nasıl oluşturulur – adım adım rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [C#'ta barkod oluşturma ve PDF417 barkodu özelleştirme](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [C#'ta PDF417 barkod oluşturma ve PNG olarak dışa aktarma](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

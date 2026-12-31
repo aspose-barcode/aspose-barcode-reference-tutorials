@@ -228,6 +228,6 @@ Chúc lập trình vui vẻ, và hãy tự do điều chỉnh mẫu code để p
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đọc macro PDF417 barcode trong C# với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Cách đọc PDF417 barcode trong C# – hướng dẫn đầy đủ cho người đọc mã](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
-- [Cách tạo PDF417 Barcode với Aspose – Hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Cách đọc macro PDF417 barcode trong C# với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Cách đọc PDF417 barcode trong C# – hướng dẫn đầy đủ cho người đọc mã](/barcode/vi/net/compact-pdf417-encoding/how-to-read-pdf417-barcode-in-c-full-barcode-reader-guide/)
+- [Cách tạo PDF417 Barcode với Aspose – Hướng dẫn chi tiết từng bước](/barcode/vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

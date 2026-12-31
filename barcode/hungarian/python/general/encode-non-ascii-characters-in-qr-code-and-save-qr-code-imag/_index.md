@@ -198,6 +198,6 @@ Boldog kódolást, és élvezd a többnyelvű QR-kódok létrehozását!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk QR-kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Code128 vonalkód generálása Aspose.Barcode Python – Teljes útmutató](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Termék nevének megjelenítése Python vonalkód könyvtárral – lépésről‑lépésre útmutató](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Hogyan generáljunk QR-kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Code128 vonalkód generálása Aspose.Barcode Python – Teljes útmutató](/barcode/hu/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Termék nevének megjelenítése Python vonalkód könyvtárral – lépésről‑lépésre útmutató](/barcode/hu/python/general/display-product-name-using-python-barcode-library-step-by-st/)

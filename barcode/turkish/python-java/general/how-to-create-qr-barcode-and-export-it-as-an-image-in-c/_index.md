@@ -201,6 +201,6 @@ Fiziksel medyada baskı için **create QR barcode** yaptığınızda, bir vektö
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python ile QR Kod Görüntüsü Nasıl Oluşturulur – Aspose.Barcode – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Java ile QR kod nasıl oluşturulur – Aspose.BarCode kütüphanesi kullanarak](/barcode/english/java/barcode-rendering-techniques/)
-- [C#'ta PDF417 barkod görüntüsü nasıl oluşturulur – tam kılavuz](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Python ile QR Kod Görüntüsü Nasıl Oluşturulur – Aspose.Barcode – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Java ile QR kod nasıl oluşturulur – Aspose.BarCode kütüphanesi kullanarak](/barcode/tr/java/barcode-rendering-techniques/)
+- [C#'ta PDF417 barkod görüntüsü nasıl oluşturulur – tam kılavuz](/barcode/tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

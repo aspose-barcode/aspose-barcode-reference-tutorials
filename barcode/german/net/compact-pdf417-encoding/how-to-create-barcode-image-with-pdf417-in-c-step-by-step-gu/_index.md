@@ -229,6 +229,6 @@ Fühlen Sie sich frei, mit Spalten‑/Zeilen‑Verhältnissen, Fehlerkorrektur�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser Anleitung gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein PDF417‑Barcode‑Bild in C# erstellt – vollständige Anleitung](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Wie man ein PDF417‑Barcode‑Bild in C# mit Macro‑PDF417‑Optionen erstellt](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Wie man einen Micro‑PDF417‑Barcode erstellt und PNG in C# generiert](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Wie man ein PDF417‑Barcode‑Bild in C# erstellt – vollständige Anleitung](/barcode/de/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Wie man ein PDF417‑Barcode‑Bild in C# mit Macro‑PDF417‑Optionen erstellt](/barcode/de/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Wie man einen Micro‑PDF417‑Barcode erstellt und PNG in C# generiert](/barcode/de/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

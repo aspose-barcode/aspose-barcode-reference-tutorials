@@ -237,6 +237,6 @@ Planet バーコードは数値入力のみ受け付けます。文字や記号�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/ja/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to set width and generate a Planet barcode in C#](/barcode/ja/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/ja/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

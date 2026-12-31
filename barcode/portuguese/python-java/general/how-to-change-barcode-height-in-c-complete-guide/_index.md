@@ -219,6 +219,6 @@ Tem dúvidas sobre casos extremos ou alternativas de biblioteca? Deixe um coment
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Alterar a Borda – Geração de Tipo de Borda do Código de Barras ITF-14](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Como Gerar Código de Barras - Tipos de Código de Barras Unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
-- [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Como Alterar a Borda – Geração de Tipo de Borda do Código de Barras ITF-14](/barcode/pt/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Como Gerar Código de Barras - Tipos de Código de Barras Unidimensionais](/barcode/pt/net/one-dimensional-barcode-types/)
+- [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode for .NET](/barcode/pt/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

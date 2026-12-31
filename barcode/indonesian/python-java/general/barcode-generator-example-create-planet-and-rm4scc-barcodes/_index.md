@@ -217,6 +217,6 @@ Silakan sesuaikan skrip, bagikan hasil Anda, dan beri tahu kami jenis barcode ap
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyimpan PNG dari contoh generator barcode di Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Cara membuat PNG barcode planet dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Cara menggunakan generator barcode C# untuk membuat barcode Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Cara menyimpan PNG dari contoh generator barcode di Python](/barcode/id/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Cara membuat PNG barcode planet dengan Python](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cara menggunakan generator barcode C# untuk membuat barcode Planet](/barcode/id/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

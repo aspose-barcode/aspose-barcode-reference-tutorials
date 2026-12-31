@@ -165,6 +165,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [在 C# 中创建 Planet 条形码图像 – 如何生成邮政条形码](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [C# 条形码生成器 – 创建 Planet 条形码和 RM4SCC 示例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [在 C# 中创建 Planet 条形码 – 完整步骤指南](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [在 C# 中创建 Planet 条形码图像 – 如何生成邮政条形码](/barcode/zh/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [C# 条形码生成器 – 创建 Planet 条形码和 RM4SCC 示例](/barcode/zh/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [在 C# 中创建 Planet 条形码 – 完整步骤指南](/barcode/zh/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

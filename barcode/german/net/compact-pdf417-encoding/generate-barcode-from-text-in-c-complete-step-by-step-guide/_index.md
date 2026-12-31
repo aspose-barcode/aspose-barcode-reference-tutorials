@@ -258,9 +258,9 @@ Experimentieren Sie gern mit verschiedenen Dimensionen, Spalten‑Einstellungen 
 ## Was sollten Sie als Nächstes lernen?
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Wie man Barcodes – Ein‑dimensional‑Barcode‑Typen](/barcode/english/net/one-dimensional-barcode-types/)
+- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Wie man Barcodes – Ein‑dimensional‑Barcode‑Typen](/barcode/de/net/one-dimensional-barcode-types/)
 
 ## Häufig gestellte Fragen
 

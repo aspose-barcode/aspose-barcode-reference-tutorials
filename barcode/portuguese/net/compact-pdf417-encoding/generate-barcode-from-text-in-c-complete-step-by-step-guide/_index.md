@@ -256,9 +256,9 @@ Em seguida, explore os tópicos a seguir para aprofundar sua expertise em códig
 ## O que você deve aprender a seguir?
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Como gerar código de barras – Configuração Code 39 com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Como gerar código de barras - Tipos de código de barras unidimensionais](/barcode/english/net/one-dimensional-barcode-types/)
+- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como gerar código de barras – Configuração Code 39 com Aspose.BarCode](/barcode/pt/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Como gerar código de barras - Tipos de código de barras unidimensionais](/barcode/pt/net/one-dimensional-barcode-types/)
 
 ## Perguntas frequentes
 

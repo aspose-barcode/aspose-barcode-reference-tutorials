@@ -225,6 +225,6 @@ Buradan itibaren ek **barkod oluşturucu öğreticileri** keşfedebilirsiniz
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile Aspose.BarCode kullanarak PDF417 barkodu oluşturma – adım adım rehber](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
-- [C# ile Macro PDF417 seçenekleriyle PDF417 barkod görüntüsü oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [C# ile Aspose.BarCode kullanarak görüntüden barkod okuma – adım adım rehber](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [C# ile Aspose.BarCode kullanarak PDF417 barkodu oluşturma – adım adım rehber](/barcode/tr/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-using-aspose-barcode-step-by-step/)
+- [C# ile Macro PDF417 seçenekleriyle PDF417 barkod görüntüsü oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C# ile Aspose.BarCode kullanarak görüntüden barkod okuma – adım adım rehber](/barcode/tr/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

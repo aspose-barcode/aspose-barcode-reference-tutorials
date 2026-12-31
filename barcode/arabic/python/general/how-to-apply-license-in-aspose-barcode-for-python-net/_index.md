@@ -243,6 +243,6 @@ print("Barcode generated – if you see a high‑resolution image, the license i
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية قراءة رموز DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [كيفية توليد رموز DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [كيفية إنشاء رمز Aztec مع تصحيح الأخطاء في .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [كيفية قراءة رموز DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-reading/)
+- [كيفية توليد رموز DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [كيفية إنشاء رمز Aztec مع تصحيح الأخطاء في .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-error-level-example/)

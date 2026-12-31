@@ -245,6 +245,6 @@ namespace Pdf417BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [إنشاء بيانات تعريف باركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [إنشاء باركود مع نص – دليل كامل لMacro PDF417](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [إنشاء باركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/ar/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [إنشاء بيانات تعريف باركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/ar/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [إنشاء باركود مع نص – دليل كامل لMacro PDF417](/barcode/ar/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)

@@ -188,6 +188,6 @@ Selamat coding, dan nikmati fleksibilitas yang diberikan C# untuk pembuatan gamb
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Contoh Generator Barcode di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Contoh Generator Barcode – Bangun Gambar DataBar di C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Contoh Generator Barcode di C# – Atur Kolom, Baris & Ekspor Gambar](/barcode/id/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Buat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/id/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Contoh Generator Barcode – Bangun Gambar DataBar di C#](/barcode/id/python-java/general/barcode-generator-example-build-databar-image-in-c/)

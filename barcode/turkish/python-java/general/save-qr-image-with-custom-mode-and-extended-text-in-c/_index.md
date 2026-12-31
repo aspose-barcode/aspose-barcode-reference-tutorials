@@ -230,6 +230,6 @@ Farklı ECİ'ler, modül boyutları ve renklerle uygulamanızın markasına uygu
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkodu görüntü olarak kaydetme – tam C# kılavuzu](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [C# ile barkod görüntüsü oluşturma ve PNG formatında kaydetme – Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Python ile QR Kod Görüntüsü Oluşturma – Aspose.Barcode – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Barkodu görüntü olarak kaydetme – tam C# kılavuzu](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [C# ile barkod görüntüsü oluşturma ve PNG formatında kaydetme – Aspose.BarCode](/barcode/tr/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Python ile QR Kod Görüntüsü Oluşturma – Aspose.Barcode – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

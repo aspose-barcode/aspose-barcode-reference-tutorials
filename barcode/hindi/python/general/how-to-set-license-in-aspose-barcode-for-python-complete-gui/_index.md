@@ -224,6 +224,6 @@ else:
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [Java में Aspose.BarCode के साथ बारकोड इमेज कैसे जेनरेट करें](/barcode/english/java/barcode-rendering-techniques/)
-- [Java में बारकोड जेनरेट करें - Aspose.BarCode का उपयोग करके कोड टेक्स्ट सेट करें](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Aspose के साथ बारकोड बनाएं - Java में X & Y डाइमेंशन सेट करें](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Java में Aspose.BarCode के साथ बारकोड इमेज कैसे जेनरेट करें](/barcode/hi/java/barcode-rendering-techniques/)
+- [Java में बारकोड जेनरेट करें - Aspose.BarCode का उपयोग करके कोड टेक्स्ट सेट करें](/barcode/hi/java/text-and-styling/setting-code-text/)
+- [Aspose के साथ बारकोड बनाएं - Java में X & Y डाइमेंशन सेट करें](/barcode/hi/java/barcode-configuration/managing-x-y-dimension-barcode/)

@@ -251,6 +251,6 @@ print(f"Barcode saved to {output_file}")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้าง dotcode extended codetext ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [สร้าง Barcode ด้วย Aspose .NET - การกำหนดค่า DataMatrix Code Text](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [วิธีสร้าง Quiet Zone สำหรับ ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [วิธีสร้าง dotcode extended codetext ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [สร้าง Barcode ด้วย Aspose .NET - การกำหนดค่า DataMatrix Code Text](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [วิธีสร้าง Quiet Zone สำหรับ ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

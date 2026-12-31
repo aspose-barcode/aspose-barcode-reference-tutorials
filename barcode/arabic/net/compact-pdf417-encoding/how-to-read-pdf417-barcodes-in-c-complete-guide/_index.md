@@ -217,6 +217,6 @@ namespace Pdf417ReaderDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
-- [كيفية قراءة باركود PDF417 مع أحرف تركية في Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [كيفية استخدام Aspose لباركود PDF417 (الصينية) في Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [كيفية إنشاء باركود PDF417 – ترميز PDF417 المدمج](/barcode/ar/net/compact-pdf417-encoding/)
+- [كيفية قراءة باركود PDF417 مع أحرف تركية في Java](/barcode/ar/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [كيفية استخدام Aspose لباركود PDF417 (الصينية) في Java](/barcode/ar/java/multilingual-support/recognizing-pdf417-chinese-characters/)

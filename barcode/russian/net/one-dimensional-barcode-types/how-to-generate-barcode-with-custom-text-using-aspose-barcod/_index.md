@@ -236,6 +236,6 @@ catch (Exception ex)
 
 Следующие руководства охватывают близко связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать PDF417 штрих‑код с Aspose – Полное пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Генерация штрих‑кода из текста с помощью Aspose.BarCode – Руководство C#](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
-- [Как использовать Aspose.BarCode для создания текста DataMatrix кода в .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Как создать PDF417 штрих‑код с Aspose – Полное пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Генерация штрих‑кода из текста с помощью Aspose.BarCode – Руководство C#](/barcode/ru/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
+- [Как использовать Aspose.BarCode для создания текста DataMatrix кода в .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)

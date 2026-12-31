@@ -196,6 +196,6 @@ Chúc lập trình vui vẻ, và tận hưởng việc nhúng các ký hiệu PD
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lưu Mã Vạch trong C# – Tạo Mã Vạch PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Ví dụ Aspose barcode: tạo Macro PDF417 trong C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [Tạo mã vạch PDF417 C# – hướng dẫn đầy đủ với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/)
+- [Cách Lưu Mã Vạch trong C# – Tạo Mã Vạch PDF417](/barcode/vi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Ví dụ Aspose barcode: tạo Macro PDF417 trong C#](/barcode/vi/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Tạo mã vạch PDF417 C# – hướng dẫn đầy đủ với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/generate-pdf417-barcode-c-complete-guide-with-aspose-barcode/)

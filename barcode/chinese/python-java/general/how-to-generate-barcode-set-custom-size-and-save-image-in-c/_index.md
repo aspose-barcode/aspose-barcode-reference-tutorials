@@ -190,6 +190,6 @@ Saved DatabarAspectRatio15.jpg
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您在已有技巧的基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
-- [如何使用 Aspose 生成 PDF417 条码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 – 步骤指南](/barcode/zh/net/datamatrix-barcode-configuration/)
+- [如何使用 Aspose 生成 PDF417 条码 – 完整指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义纵横比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

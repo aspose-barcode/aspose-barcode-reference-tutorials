@@ -226,6 +226,6 @@ Viel Spaß beim Programmieren, und lassen Sie Ihre Anwendungen die Sprache der M
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man PNG speichert mit DataMatrix C40 mit Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Wie man Barcode generiert – Code 39 Konfiguration mit Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man PNG speichert mit DataMatrix C40 mit Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Wie man Barcode generiert – Code 39 Konfiguration mit Aspose.BarCode](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

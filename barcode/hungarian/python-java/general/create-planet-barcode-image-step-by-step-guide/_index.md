@@ -299,6 +299,6 @@ Van egy nehéz szituáció, amiben bizonytalan vagy? Írj egy megjegyzést aláb
 
 Az alábbi útmutatók szorosan kapcsolódnak a bemutatott technikákhoz, és további API funkciókat, illetve alternatív megvalósítási módokat mutatnak be a saját projektjeidben.
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/hu/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/hu/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/hu/net/codablock-f-encoding/codablock-f-row-column-configuration/)

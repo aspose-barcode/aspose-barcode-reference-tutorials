@@ -259,6 +259,6 @@ Każdy
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz kod kreskowy pocztowy w C# – Pełny przykład generatora](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net generator kodów kreskowych – zmiana wysokości kodu kreskowego](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Utwórz kod kreskowy o niestandardowej wysokości – Kody kreskowe jednowymiarowe](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Utwórz kod kreskowy pocztowy w C# – Pełny przykład generatora](/barcode/pl/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net generator kodów kreskowych – zmiana wysokości kodu kreskowego](/barcode/pl/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Utwórz kod kreskowy o niestandardowej wysokości – Kody kreskowe jednowymiarowe](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

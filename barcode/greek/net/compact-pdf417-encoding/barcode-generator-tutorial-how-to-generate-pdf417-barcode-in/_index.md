@@ -198,6 +198,6 @@ namespace Pdf417Generator
 
 Τα παρακάτω μαθήματα καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Κωδικοποίηση Byte Aztec χρησιμοποιώντας barcode generator .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Πώς να Δημιουργήσετε Barcode – Ρύθμιση Code 39 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Πώς να Δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Κωδικοποίηση Byte Aztec χρησιμοποιώντας barcode generator .net](/barcode/el/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Πώς να Δημιουργήσετε Barcode – Ρύθμιση Code 39 με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

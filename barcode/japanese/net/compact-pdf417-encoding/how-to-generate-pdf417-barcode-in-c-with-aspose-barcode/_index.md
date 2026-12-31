@@ -217,6 +217,6 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [C# と Aspose.BarCode BarcodeGenerator を使用して PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [PDF417 バーコードを生成し PNG としてレンダリングする方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [C# で PDF417 バーコードを生成し、バーコードサイズを設定する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [C# と Aspose.BarCode BarcodeGenerator を使用して PDF417 バーコードを生成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [PDF417 バーコードを生成し PNG としてレンダリングする方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [C# で PDF417 バーコードを生成し、バーコードサイズを設定する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

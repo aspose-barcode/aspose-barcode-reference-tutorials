@@ -281,6 +281,6 @@ Van kérdésed, vagy szeretnéd megosztani a saját trükkjeidet? Hagyj egy megj
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hogyan hozzunk létre vonalkódot Aspose Java‑val – Képminőség beállítása](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan hozzunk létre vonalkódot Aspose Java‑val – Képminőség beállítása](/barcode/hu/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode segítségével](/barcode/hu/java/barcode-rendering-techniques/)

@@ -193,6 +193,6 @@ Veel programmeerplezier, en geniet van de flexibiliteit die Aspose.BarCode biedt
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak gestapelde databar barcode in C# – stapsgewijze handleiding](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [databar gestapelde omnidirectionele barcode in C# – Complete gids](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Hoe maak je databar PNG‑afbeeldingen met C# en Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Maak gestapelde databar barcode in C# – stapsgewijze handleiding](/barcode/nl/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [databar gestapelde omnidirectionele barcode in C# – Complete gids](/barcode/nl/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Hoe maak je databar PNG‑afbeeldingen met C# en Aspose.BarCode](/barcode/nl/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

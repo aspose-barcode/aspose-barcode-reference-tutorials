@@ -263,6 +263,6 @@ Console.WriteLine(isValid ? "Checksum OK" : "Checksum mismatch");
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ  
 
-- [การเขียนโปรแกรม DataMatrix Reader ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)  
-- [การกำหนดค่า DotCode Reader ด้วย Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)  
-- [วิธีอ่านบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)  
+- [การเขียนโปรแกรม DataMatrix Reader ด้วย Aspose.BarCode for .NET](/barcode/th/net/datamatrix-barcode-reading/datamatrix-reader-programming/)  
+- [การกำหนดค่า DotCode Reader ด้วย Aspose.BarCode for .NET](/barcode/th/net/dotcode-barcode-configuration/dotcode-reader-initialization/)  
+- [วิธีอ่านบาร์โค้ด DataMatrix ด้วย Aspose.BarCode for .NET](/barcode/th/net/datamatrix-barcode-reading/)  

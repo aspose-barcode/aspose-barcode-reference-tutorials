@@ -209,6 +209,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [PDF417 バーコードの生成 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [バーコード作成 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET でカスタムアスペクト比の Aztec バーコードを生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [PDF417 バーコードの生成 – コンパクト PDF417 エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [バーコード作成 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET でカスタムアスペクト比の Aztec バーコードを生成](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -220,6 +220,6 @@ else:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [สร้างบาร์โค้ด Java - ตั้งค่า Code Text ด้วย Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [สร้างบาร์โค้ดด้วย Aspose - ตั้งค่า X & Y Dimensions ใน Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [วิธีสร้างภาพบาร์โค้ดใน Java ด้วย Aspose.BarCode](/barcode/th/java/barcode-rendering-techniques/)
+- [สร้างบาร์โค้ด Java - ตั้งค่า Code Text ด้วย Aspose.BarCode](/barcode/th/java/text-and-styling/setting-code-text/)
+- [สร้างบาร์โค้ดด้วย Aspose - ตั้งค่า X & Y Dimensions ใน Java](/barcode/th/java/barcode-configuration/managing-x-y-dimension-barcode/)

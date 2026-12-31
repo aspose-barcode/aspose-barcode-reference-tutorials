@@ -175,6 +175,6 @@ generator.Save("OneCode.svg", BarCodeImageFormat.Svg);
 
 以下教程涵盖与本指南技术紧密相关的主题，提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索项目中的替代实现方案。
 
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 – 步骤指南](/barcode/english/net/datamatrix-barcode-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [如何为一维 Databar 条形码生成并调整高度 – Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码 – 步骤指南](/barcode/zh/net/datamatrix-barcode-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何为一维 Databar 条形码生成并调整高度 – Aspose.BarCode for .NET](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

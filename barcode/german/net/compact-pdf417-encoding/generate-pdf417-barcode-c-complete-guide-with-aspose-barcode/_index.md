@@ -226,6 +226,6 @@ Passen Sie die Metadatenfelder an Ihre Geschäftsregeln an, und lassen Sie die B
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Barcode erstellt – Kompaktes PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man einen Barcode erstellt – Kompaktes PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Java Barcode Bibliothek – Barcode zu PDF hinzufügen mit Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Java Barcode Bibliothek – Barcode zu PDF hinzufügen mit Aspose](/barcode/de/java/barcode-basics/adding-barcode-to-pdf-document/)

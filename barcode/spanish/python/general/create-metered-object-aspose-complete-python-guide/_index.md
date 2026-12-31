@@ -297,6 +297,6 @@ Ahora puedes integrar este flujo de licenciamiento en aplicaciones más grandes�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear código de barras Codabar con Aspose.Barcode – API de generador y lector](/barcode/english/)
-- [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Generar código de barras Java – Establecer resolución de imagen con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Crear código de barras Codabar con Aspose.Barcode – API de generador y lector](/barcode/es/)
+- [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/es/java/text-and-styling/setting-code-text/)
+- [Generar código de barras Java – Establecer resolución de imagen con Aspose.BarCode](/barcode/es/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

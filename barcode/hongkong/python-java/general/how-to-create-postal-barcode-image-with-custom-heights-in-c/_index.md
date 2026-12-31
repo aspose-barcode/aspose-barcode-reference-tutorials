@@ -202,6 +202,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，進一步延伸所示技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [在 C# 中建立郵政條碼圖像 – 步驟指南](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [建立郵政條碼圖像 – 輕鬆變更條碼高度](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [如何在 C# 中使用自訂尺寸產生郵政條碼](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [在 C# 中建立郵政條碼圖像 – 步驟指南](/barcode/zh-hant/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [建立郵政條碼圖像 – 輕鬆變更條碼高度](/barcode/zh-hant/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [如何在 C# 中使用自訂尺寸產生郵政條碼](/barcode/zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

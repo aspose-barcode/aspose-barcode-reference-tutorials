@@ -193,6 +193,6 @@ Boldog kódolást, és legyenek a vonalkódjai zökkenőmentesen olvashatók!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode segítségével .NET-hez – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
-- [GS1 vonalkód képek létrehozása C#-ban – Hogyan generáljunk vonalkódot C#-ban gyorsan](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [hogyan generáljunk vonalkód képet az Aspose.BarCode használatával C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode segítségével .NET-hez – Lépésről‑lépésre útmutató](/barcode/hu/net/datamatrix-barcode-configuration/)
+- [GS1 vonalkód képek létrehozása C#-ban – Hogyan generáljunk vonalkódot C#-ban gyorsan](/barcode/hu/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [hogyan generáljunk vonalkód képet az Aspose.BarCode használatával C#-ban](/barcode/hu/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

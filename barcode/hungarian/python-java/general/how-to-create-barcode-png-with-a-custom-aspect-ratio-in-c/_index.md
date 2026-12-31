@@ -168,6 +168,6 @@ Továbbiakban felfedezheted, hogyan **állítsd be a képarányt** más vonalkó
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan hozzunk létre databar PNG képeket C#-ban és Aspose.Barcode segítségével](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Hogyan hozzunk létre stacked databar vonalkódot C#-ban Aspose.Barcode segítségével](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Databar stacked omnidirectional képarány testreszabása .NET-ben](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Hogyan hozzunk létre databar PNG képeket C#-ban és Aspose.Barcode segítségével](/barcode/hu/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Hogyan hozzunk létre stacked databar vonalkódot C#-ban Aspose.Barcode segítségével](/barcode/hu/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Databar stacked omnidirectional képarány testreszabása .NET-ben](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

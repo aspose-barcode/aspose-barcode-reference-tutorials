@@ -216,6 +216,6 @@ Jste připraveni na další krok? Zkuste vygenerovat sérii segmentovaných čá
 
 ## Co byste se měli naučit dál?
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak vytvořit čárový kód – PDF417 kompaktní s Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Jak použít Aspose.BarCode k vytvoření kompaktního PDF417 čárového kódu](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

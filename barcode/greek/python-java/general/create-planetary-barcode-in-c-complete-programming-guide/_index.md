@@ -224,6 +224,6 @@ using (BarcodeGenerator gen = new BarcodeGenerator(...))
 
 ## Τι Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Δημιουργία Barcode Προσαρμοσμένου Ύψους – Μονοδιάστατα Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο λόγο διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Δημιουργία Barcode Προσαρμοσμένου Ύψους – Μονοδιάστατα Barcodes](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένο λόγο διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/el/net/gs1-barcode-encoding/gs1-datamatrix-example/)

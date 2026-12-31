@@ -206,6 +206,6 @@ Farklı X‑dimension değerleri, veri dizileri ve çıktı formatlarıyla denem
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Code 16K için barkod sessiz bölgesi oluşturma (Aspose.BarCode for .NET kullanarak)](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [ITF-14 için Barkod Sessiz Bölgesi Oluşturma (Aspose.BarCode for .NET kullanarak)](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [.NET'te hata düzeltmeli Aztec barkodu oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Code 16K için barkod sessiz bölgesi oluşturma (Aspose.BarCode for .NET kullanarak)](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [ITF-14 için Barkod Sessiz Bölgesi Oluşturma (Aspose.BarCode for .NET kullanarak)](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [.NET'te hata düzeltmeli Aztec barkodu oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-error-level-example/)

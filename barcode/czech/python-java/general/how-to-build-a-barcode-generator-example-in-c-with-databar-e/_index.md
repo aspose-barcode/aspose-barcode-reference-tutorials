@@ -214,6 +214,6 @@ Neváhejte experimentovat s různými datovými řetězci, formáty obrázků a 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Příklad generátoru čárových kódů v C# – Nastavení sloupců, řádků a export obrázku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Generování Aspose.BarCode Databar čárového kódu pomocí .NET API – Konfigurace řádků a sloupců](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Příklad generátoru čárových kódů v C# – Nastavení sloupců, řádků a export obrázku](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generování Aspose.BarCode Databar čárového kódu pomocí .NET API – Konfigurace řádků a sloupců](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Příklad generátoru čárových kódů v C# – nastavení šířky a výšky](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

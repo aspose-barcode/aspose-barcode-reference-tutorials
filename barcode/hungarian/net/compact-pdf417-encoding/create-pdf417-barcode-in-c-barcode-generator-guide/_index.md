@@ -248,6 +248,6 @@ class Program
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan hozzunk létre dotcode kiterjesztett kódszöveget az Aspose.BarCode for .NET‑tel](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Vonalkód kép létrehozása C#‑ban – Codablock F sorok és oszlopok konfigurálása](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan hozzunk létre dotcode kiterjesztett kódszöveget az Aspose.BarCode for .NET‑tel](/barcode/hu/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Vonalkód kép létrehozása C#‑ban – Codablock F sorok és oszlopok konfigurálása](/barcode/hu/net/codablock-f-encoding/codablock-f-row-column-configuration/)

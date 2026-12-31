@@ -251,6 +251,6 @@ Kodlamanın tadını çıkarın, taramalarınız her zaman hatasız olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Nasıl Barcode Oluşturulur – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DotCode barcode görüntüsü oluşturma – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [DataMatrix Barcode Oluşturma – Aspose.BarCode ile Pro Rehber](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Nasıl Barcode Oluşturulur – Compact PDF417 with Aspose.BarCode](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DotCode barcode görüntüsü oluşturma – satırlar & sütunlar (Aspose.BarCode)](/barcode/tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [DataMatrix Barcode Oluşturma – Aspose.BarCode ile Pro Rehber](/barcode/tr/net/datamatrix-barcode-configuration/)

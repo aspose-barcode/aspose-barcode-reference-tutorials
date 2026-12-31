@@ -175,6 +175,6 @@ Dále zkuste přidat vlastní logo nebo exportovat do SVG, abyste vytvořili QR 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Jak vygenerovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [Jak vygenerovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak generovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak vygenerovat obrázek čárového kódu s Aspose.BarCode v C#](/barcode/cs/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Jak vygenerovat čárový kód s vlastní velikostí a uložit obrázek v C#](/barcode/cs/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

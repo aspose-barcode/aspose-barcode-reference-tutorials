@@ -237,6 +237,6 @@ Ahora sabe cómo **crear un código de barras databar apilado** en C# usando Asp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Generador de códigos de barras C# – Crear imágenes DataBar Expanded Stacked](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [Guía de código de barras databar expanded stacked – cómo generar y dimensionar en C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Generar código de barras Aspose.BarCode Databar usando la API .NET – Configuración de filas y columnas](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Generador de códigos de barras C# – Crear imágenes DataBar Expanded Stacked](/barcode/es/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [Guía de código de barras databar expanded stacked – cómo generar y dimensionar en C#](/barcode/es/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Generar código de barras Aspose.BarCode Databar usando la API .NET – Configuración de filas y columnas](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

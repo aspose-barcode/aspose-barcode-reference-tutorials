@@ -224,6 +224,6 @@ Kết hợp mọi thứ lại, dưới đây là một script duy nhất bạn c
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Hình Ảnh Mã Vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Tạo Mã Vạch Java - Đặt Văn Bản Mã Sử Dụng Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Tạo Mã Vạch với Aspose - Đặt Kích Thước X & Y trong Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Cách Tạo Hình Ảnh Mã Vạch trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)
+- [Tạo Mã Vạch Java - Đặt Văn Bản Mã Sử Dụng Aspose.BarCode](/barcode/vi/java/text-and-styling/setting-code-text/)
+- [Tạo Mã Vạch với Aspose - Đặt Kích Thước X & Y trong Java](/barcode/vi/java/barcode-configuration/managing-x-y-dimension-barcode/)

@@ -176,6 +176,6 @@ Ensuite, explorez des sujets connexes tels que **how to add QR codes to the same
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer une image de code-barres Planet en C# – Comment générer un code-barres postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Comment créer un code-barres Code128 avec des barres vides en Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Comment générer une image de code-barres en Java avec Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Créer une image de code-barres Planet en C# – Comment générer un code-barres postal](/barcode/fr/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Comment créer un code-barres Code128 avec des barres vides en Java](/barcode/fr/java/image-manipulation/generating-barcode-empty-bars/)
+- [Comment générer une image de code-barres en Java avec Aspose.BarCode](/barcode/fr/java/barcode-rendering-techniques/)

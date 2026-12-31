@@ -219,6 +219,6 @@ Poniżej znajduje się samodzielny program, który możesz skopiować do nowego 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować kod kreskowy java – kod kreskowy Australia Post z Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Utwórz jednowymiarowy Databar GS1 Encoding z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Jak utworzyć strefę ciszy kodu kreskowego .NET dla Code 16K przy użyciu Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak generować kod kreskowy java – kod kreskowy Australia Post z Aspose](/barcode/pl/java/barcode-configuration/generating-australia-post-barcode/)
+- [Utwórz jednowymiarowy Databar GS1 Encoding z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Jak utworzyć strefę ciszy kodu kreskowego .NET dla Code 16K przy użyciu Aspose.BarCode](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)

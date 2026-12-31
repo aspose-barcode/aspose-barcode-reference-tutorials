@@ -247,6 +247,6 @@ catch (ArgumentException ex)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で郵便バーコード画像を作成 – 完全ステップバイステップガイド](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [C# で郵便バーコードを生成 – Planet バーコード付き完全ガイド](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Aspose.BarCode を使用して C# で郵便バーコードを生成する方法](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [C# で郵便バーコード画像を作成 – 完全ステップバイステップガイド](/barcode/ja/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [C# で郵便バーコードを生成 – Planet バーコード付き完全ガイド](/barcode/ja/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Aspose.BarCode を使用して C# で郵便バーコードを生成する方法](/barcode/ja/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

@@ -213,4 +213,4 @@ Dále prozkoumejte související témata, jako je **barcode image from data** pr
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit obrázek PDF417 čárového kódu v C# – kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Jak vytvořit obrázek PDF417 čárového kódu v C# – kompletní průvodce](/barcode/cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

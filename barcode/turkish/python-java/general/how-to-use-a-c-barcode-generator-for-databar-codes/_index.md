@@ -260,6 +260,6 @@ Farklı `AspectRatio` değerleri, X‑boyut boyutları ve çıktı formatlarıyl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Barkod Boyutunu Ayarlama – Codablock F En‑boy Oranı Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama – Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur – Aspose.BarCode for .NET](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Barkod Boyutunu Ayarlama – Codablock F En‑boy Oranı Aspose.BarCode for .NET](/barcode/tr/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama – Aspose.BarCode for .NET](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

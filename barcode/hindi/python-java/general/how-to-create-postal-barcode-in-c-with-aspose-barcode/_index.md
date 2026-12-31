@@ -227,6 +227,6 @@ namespace PostalBarcodeDemo
 
 निम्नलिखित ट्यूटोरियल उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [C# में Aspose का उपयोग करके पोस्टल बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [C# – Planet उदाहरण के साथ पोस्टल बारकोड कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [C# में कस्टम साइज और PNG आउटपुट के साथ पोस्टल बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [C# में Aspose का उपयोग करके पोस्टल बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [C# – Planet उदाहरण के साथ पोस्टल बारकोड कैसे जनरेट करें](/barcode/hi/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [C# में कस्टम साइज और PNG आउटपुट के साथ पोस्टल बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

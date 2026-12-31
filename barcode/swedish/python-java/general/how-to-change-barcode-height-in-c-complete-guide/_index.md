@@ -219,6 +219,6 @@ Har du frågor om kantfall eller biblioteksalternativ? Lämna en kommentar nedan
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ändrar kant – ITF-14 streckkod kanttypsgenerering](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Hur man genererar streckkod – En-dimensionella streckkodstyper](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hur man ändrar kant – ITF-14 streckkod kanttypsgenerering](/barcode/sv/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Hur man genererar streckkod – En-dimensionella streckkodstyper](/barcode/sv/net/one-dimensional-barcode-types/)
+- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

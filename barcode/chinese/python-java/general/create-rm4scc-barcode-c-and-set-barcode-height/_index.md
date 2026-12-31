@@ -141,6 +141,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步说明。
 
-- [如何创建 code128 条形码 Java 并设置条高度](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [如何使用 Aspose.BarCode 为 .NET 创建 Code 16K 条形码的静区](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [如何使用 Aspose.BarCode for .NET 创建 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/)
+- [如何创建 code128 条形码 Java 并设置条高度](/barcode/zh/java/barcode-configuration/setting-bars-height/)
+- [如何使用 Aspose.BarCode 为 .NET 创建 Code 16K 条形码的静区](/barcode/zh/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [如何使用 Aspose.BarCode for .NET 创建 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/)

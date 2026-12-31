@@ -272,6 +272,6 @@ Des questions sur la création de programmes d’image de code‑barres en C#, o
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Créer une image de code‑barres c# – Configurer les lignes & colonnes de Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Créer une image de code‑barres C# – Exemple GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/fr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Créer une image de code‑barres c# – Configurer les lignes & colonnes de Codablock F](/barcode/fr/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Créer une image de code‑barres C# – Exemple GS1 DataMatrix](/barcode/fr/net/gs1-barcode-encoding/gs1-datamatrix-example/)

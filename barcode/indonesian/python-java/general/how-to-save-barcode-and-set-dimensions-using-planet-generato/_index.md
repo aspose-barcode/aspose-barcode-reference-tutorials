@@ -225,6 +225,6 @@ Selamat coding, dan nikmati barcode yang tajam dan dapat dicetak yang kini dapat
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menyimpan PNG dari contoh generator barcode di Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Cara membuat PNG barcode planet dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Cara membuat barcode dengan teks menggunakan format Planet di Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Cara menyimpan PNG dari contoh generator barcode di Python](/barcode/id/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Cara membuat PNG barcode planet dengan Python](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cara membuat barcode dengan teks menggunakan format Planet di Python](/barcode/id/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)

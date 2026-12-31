@@ -212,6 +212,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 RM4SCC 바코드 생성 – 높이 설정 전체 가이드](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [바코드 생성기 C# – 플래닛 바코드 및 RM4SCC 예제 생성](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [C#에서 우편 바코드 생성 – 플래닛 바코드 포함 전체 가이드](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C#에서 RM4SCC 바코드 생성 – 높이 설정 전체 가이드](/barcode/ko/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [바코드 생성기 C# – 플래닛 바코드 및 RM4SCC 예제 생성](/barcode/ko/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [C#에서 우편 바코드 생성 – 플래닛 바코드 포함 전체 가이드](/barcode/ko/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

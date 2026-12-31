@@ -212,6 +212,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [生成条形码图像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [生成 DataMatrix 条形码 – Aspose.BarCode 专业指南](/barcode/english/net/datamatrix-barcode-configuration/)
+- [生成条形码图像 – GS1 Coupon UPC-A Databar](/barcode/zh/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [生成 DataMatrix 条形码 – Aspose.BarCode 专业指南](/barcode/zh/net/datamatrix-barcode-configuration/)

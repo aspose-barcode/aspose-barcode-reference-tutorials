@@ -222,6 +222,6 @@ Co dál? Zkuste přidat textové popisky pod čárový kód, experimentujte s ba
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit čárový kód PNG – Poměr stran DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Vytvořit čárový kód PNG – Poměr stran DataMatrix – Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Jak uložit PNG pomocí DataMatrix C40 s Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

@@ -139,6 +139,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何在 Java 中建立 Code128 條碼並設定條碼高度](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [如何在 .NET 中使用 Aspose.BarCode 為 Code 16K 建立條碼靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [如何使用 Aspose.BarCode for .NET 建立 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/)
+- [如何在 Java 中建立 Code128 條碼並設定條碼高度](/barcode/zh-hant/java/barcode-configuration/setting-bars-height/)
+- [如何在 .NET 中使用 Aspose.BarCode 為 Code 16K 建立條碼靜區](/barcode/zh-hant/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [如何使用 Aspose.BarCode for .NET 建立 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/)

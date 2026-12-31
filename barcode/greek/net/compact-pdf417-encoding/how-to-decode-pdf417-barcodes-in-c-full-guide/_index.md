@@ -199,6 +199,6 @@ Decoding finished. Press any key to exit.
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα Barcode](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Πώς να δημιουργήσετε κωδικό PDF417 με Aspose – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Πώς να ορίσετε επίπεδο σφάλματος σε κωδικό PDF417 – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα Barcode](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Πώς να δημιουργήσετε κωδικό PDF417 με Aspose – Πλήρης οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Πώς να ορίσετε επίπεδο σφάλματος σε κωδικό PDF417 – Πλήρης οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

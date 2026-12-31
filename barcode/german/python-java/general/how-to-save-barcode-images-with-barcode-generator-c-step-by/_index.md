@@ -256,6 +256,6 @@ Viel Spaß beim Programmieren, und möge Ihr Barcode immer beim ersten Versuch g
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Leitfaden](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Wie man Aztec‑Barcodes mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Wie man die Barcode‑Höhe für eindimensionale Databar mit Aspose.BarCode für .NET erzeugt und anpasst](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET erzeugt – Schritt‑für‑Schritt‑Leitfaden](/barcode/de/net/datamatrix-barcode-configuration/)
+- [Wie man Aztec‑Barcodes mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man die Barcode‑Höhe für eindimensionale Databar mit Aspose.BarCode für .NET erzeugt und anpasst](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

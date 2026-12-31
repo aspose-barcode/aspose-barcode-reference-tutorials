@@ -219,6 +219,6 @@ Australia Post يحدد ثلاثة جداول ترميز:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء باركود جافا – باركود أستراليا بوست باستخدام Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [إنشاء ترميز Databar أحادي البعد GS1 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [كيفية إنشاء منطقة هادئة للباركود .NET لتشفير Code 16K باستخدام Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [كيفية إنشاء باركود جافا – باركود أستراليا بوست باستخدام Aspose](/barcode/ar/java/barcode-configuration/generating-australia-post-barcode/)
+- [إنشاء ترميز Databar أحادي البعد GS1 باستخدام Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [كيفية إنشاء منطقة هادئة للباركود .NET لتشفير Code 16K باستخدام Aspose.BarCode](/barcode/ar/net/code-16k-encoding/code-16k-quiet-zone-settings/)

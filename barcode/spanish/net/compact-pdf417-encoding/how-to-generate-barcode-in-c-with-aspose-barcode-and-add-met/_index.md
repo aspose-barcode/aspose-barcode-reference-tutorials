@@ -261,5 +261,5 @@ A continuación, explora temas relacionados como **how to generate pdf417** sin 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar código de barras PDF417 – Guía completa de programación](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [Cómo guardar código de barras en C# – Generar códigos de barras PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cómo generar código de barras PDF417 – Guía completa de programación](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Cómo guardar código de barras en C# – Generar códigos de barras PDF417](/barcode/es/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

@@ -207,6 +207,6 @@ Ejecuta el código, ajusta los números y observa cómo el escáner responde. Si
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Personalizar la relación de aspecto del databar stacked omnidirectional en .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-- [Ajuste de altura del código de barras One-Dimensional Databar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generar imagen de código de barras – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Personalizar la relación de aspecto del databar stacked omnidirectional en .NET](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Ajuste de altura del código de barras One-Dimensional Databar](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generar imagen de código de barras – GS1 Coupon UPC-A Databar](/barcode/es/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

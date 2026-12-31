@@ -208,6 +208,6 @@ Viel Spaß beim Coden und möge Ihre Post reibungslos gescannt werden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Post‑Barcode‑Bild in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Post‑Barcode‑Bilder erstellen – Barcode‑Höhe einfach ändern](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [Wie man einen Post‑Barcode in C# mit benutzerdefinierten Abmessungen generiert](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Post‑Barcode‑Bild in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/de/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Post‑Barcode‑Bilder erstellen – Barcode‑Höhe einfach ändern](/barcode/de/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [Wie man einen Post‑Barcode in C# mit benutzerdefinierten Abmessungen generiert](/barcode/de/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

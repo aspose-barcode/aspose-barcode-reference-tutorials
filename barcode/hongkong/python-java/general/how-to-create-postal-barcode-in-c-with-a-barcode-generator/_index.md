@@ -195,6 +195,6 @@ class Program
 
 以下教學與本指南緊密相關，能進一步深化您對相關 API 功能的掌握，並提供其他實作方式的範例程式碼與步驟說明。
 
-- [如何在 C# 中使用 Aspose.BarCode 建立郵政條碼影像](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [如何在 C# 中使用自訂尺寸與 PNG 輸出建立郵政條碼](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [建立郵政條碼影像 – 輕鬆變更條碼高度](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [如何在 C# 中使用 Aspose.BarCode 建立郵政條碼影像](/barcode/zh-hant/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [如何在 C# 中使用自訂尺寸與 PNG 輸出建立郵政條碼](/barcode/zh-hant/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [建立郵政條碼影像 – 輕鬆變更條碼高度](/barcode/zh-hant/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

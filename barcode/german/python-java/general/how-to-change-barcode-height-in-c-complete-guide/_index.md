@@ -221,6 +221,6 @@ Haben Sie Fragen zu Randfällen oder Bibliotheksalternativen? Hinterlassen Sie u
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man den Rand ändert – ITF-14 Barcode Randtyp-Generierung](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Wie man Barcodes generiert – Ein‑dimensionalen Barcode‑Typen](/barcode/english/net/one-dimensional-barcode-types/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man den Rand ändert – ITF-14 Barcode Randtyp-Generierung](/barcode/de/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Wie man Barcodes generiert – Ein‑dimensionalen Barcode‑Typen](/barcode/de/net/one-dimensional-barcode-types/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

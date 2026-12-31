@@ -202,6 +202,6 @@ Ao dominar **create QR barcode**, **generate QR code image**, **how to enable EC
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como gerar imagem de código QR em Python com Aspose.Barcode – Guia completo](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Como gerar código QR em Java usando a biblioteca Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Como criar imagem de código de barras PDF417 em C# – guia completo](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Como gerar imagem de código QR em Python com Aspose.Barcode – Guia completo](/barcode/pt/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Como gerar código QR em Java usando a biblioteca Aspose.BarCode](/barcode/pt/java/barcode-rendering-techniques/)
+- [Como criar imagem de código de barras PDF417 em C# – guia completo](/barcode/pt/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

@@ -159,6 +159,6 @@ PNG 파일을 이미지 뷰어로 열면, 2픽셀 너비의 바가 있는 데이
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 PDF417 바코드 생성 – 컴팩트 레이아웃 완전 가이드](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Aspose 바코드 예제: C#에서 매크로 PDF417 생성](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [C#에서 바코드 저장 방법 – PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [C#에서 PDF417 바코드 생성 – 컴팩트 레이아웃 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Aspose 바코드 예제: C#에서 매크로 PDF417 생성](/barcode/ko/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [C#에서 바코드 저장 방법 – PDF417 바코드 생성](/barcode/ko/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

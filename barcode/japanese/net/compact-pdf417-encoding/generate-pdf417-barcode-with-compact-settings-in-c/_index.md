@@ -220,6 +220,6 @@ namespace Pdf417Demo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [PDF417バーコード生成方法 – コンパクトPDF417エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [バーコード作成方法 – Aspose.BarCodeでコンパクトPDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [AsposeでPDF417バーコード生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [PDF417バーコード生成方法 – コンパクトPDF417エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [バーコード作成方法 – Aspose.BarCodeでコンパクトPDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [AsposeでPDF417バーコード生成 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

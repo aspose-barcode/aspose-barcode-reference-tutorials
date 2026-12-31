@@ -166,6 +166,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود بريدي بارتفاعات مخصصة في C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [كيفية إنشاء باركود RM4SCC وتوليد باركود بلانيت في C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [كيفية إنشاء صورة باركود بريدي بارتفاعات مخصصة في C#](/barcode/ar/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [كيفية إنشاء باركود RM4SCC وتوليد باركود بلانيت في C#](/barcode/ar/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [إنشاء صورة باركود بريدي في C# – دليل خطوة بخطوة](/barcode/ar/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

@@ -179,6 +179,6 @@ Barcode generation complete.
 
 以下教學涵蓋與本指南密切相關的主題，延伸所示技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 C# 中建立微型 pdf417 條碼並儲存為 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [在 C# 中建立條碼 PNG – 完整的 GS1 Micro PDF417 指南](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [在 C# 中產生 Micro PDF417 條碼 – 完整指南](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [如何在 C# 中建立微型 pdf417 條碼並儲存為 PNG](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [在 C# 中建立條碼 PNG – 完整的 GS1 Micro PDF417 指南](/barcode/zh-hant/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [在 C# 中產生 Micro PDF417 條碼 – 完整指南](/barcode/zh-hant/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

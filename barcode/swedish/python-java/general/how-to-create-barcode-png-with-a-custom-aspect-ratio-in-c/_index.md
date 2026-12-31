@@ -169,6 +169,6 @@ Nästa steg kan vara att utforska **hur man ställer in bildförhållandet** fö
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar databar PNG‑bilder med C# och Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Hur man skapar staplad databar‑streckkod i C# med Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Anpassa staplad omnidirektionell databar‑aspect ratio i .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Hur man skapar databar PNG‑bilder med C# och Aspose.Barcode](/barcode/sv/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Hur man skapar staplad databar‑streckkod i C# med Aspose.Barcode](/barcode/sv/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Anpassa staplad omnidirektionell databar‑aspect ratio i .NET](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

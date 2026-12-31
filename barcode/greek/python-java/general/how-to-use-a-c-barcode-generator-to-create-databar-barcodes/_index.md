@@ -247,6 +247,6 @@ namespace DatabarDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε στήλες και γραμμές barcode με C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Παράδειγμα Barcode Generator σε C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar barcode](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Πώς να ορίσετε στήλες και γραμμές barcode με C# BarcodeGenerator](/barcode/el/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Παράδειγμα Barcode Generator σε C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/el/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για τη δημιουργία DataBar barcode](/barcode/el/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

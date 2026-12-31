@@ -244,6 +244,6 @@ namespace DatabarDemo
 
 以下教程涵盖与本指南紧密相关的主题，构建在此处演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 C# BarcodeGenerator 设置条码列和行](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [C# 条码生成器示例 – 设置列、行并导出图像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [如何使用 C# 条码生成器创建 DataBar 条码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [如何使用 C# BarcodeGenerator 设置条码列和行](/barcode/zh/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [C# 条码生成器示例 – 设置列、行并导出图像](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [如何使用 C# 条码生成器创建 DataBar 条码](/barcode/zh/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

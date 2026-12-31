@@ -172,6 +172,6 @@ Feliz codificação, e deixe seus códigos de barras fazerem o trabalho pesado!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como gerar código de barras PDF417 em C# – guia completo passo a passo](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Como gerar código de barras micro PDF417 em C# – guia passo a passo](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Como definir o nível de erro no código de barras PDF417 – guia completo](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Como gerar código de barras PDF417 em C# – guia completo passo a passo](/barcode/pt/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Como gerar código de barras micro PDF417 em C# – guia passo a passo](/barcode/pt/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Como definir o nível de erro no código de barras PDF417 – guia completo](/barcode/pt/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

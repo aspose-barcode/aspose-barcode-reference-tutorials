@@ -274,9 +274,9 @@ Lycklig kodning, och njut av den pålitlighet som Aspose.BarCode ger till dina .
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man genererar DataMatrix‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Generera streckkod Java – ange kodtext med Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Hur man skapar streckkod – kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man genererar DataMatrix‑streckkod med Aspose.BarCode för .NET](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Generera streckkod Java – ange kodtext med Aspose.BarCode](/barcode/sv/java/text-and-styling/setting-code-text/)
 
 ---
 

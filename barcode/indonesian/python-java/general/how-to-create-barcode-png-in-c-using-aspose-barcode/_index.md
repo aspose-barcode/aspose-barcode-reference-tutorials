@@ -223,6 +223,6 @@ Dari sini Anda dapat menjelajahi simbol lain, menambahkan teks yang dapat dibaca
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat barcode PNG di C# – panduan langkah‑demi‑langkah](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Cara membuat barcode PNG dengan rasio aspek khusus di C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Cara menggunakan generator barcode C# untuk membuat barcode Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Cara membuat barcode PNG di C# – panduan langkah‑demi‑langkah](/barcode/id/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Cara membuat barcode PNG dengan rasio aspek khusus di C#](/barcode/id/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Cara menggunakan generator barcode C# untuk membuat barcode Planet](/barcode/id/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

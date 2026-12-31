@@ -175,6 +175,6 @@ Voel je vrij om te experimenteren met verschillende datawaarden, afbeeldingsgroo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode PNG maken in Python – volledige Aspose.Barcode‑gids](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Barcode PNG maken in Python – stap‑voor‑stap gids](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Hoe maak je een planet barcode met gevulde en lege strepen](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Barcode PNG maken in Python – volledige Aspose.Barcode‑gids](/barcode/nl/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Barcode PNG maken in Python – stap‑voor‑stap gids](/barcode/nl/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Hoe maak je een planet barcode met gevulde en lege strepen](/barcode/nl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

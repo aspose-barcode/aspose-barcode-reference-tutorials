@@ -261,6 +261,6 @@ Buona programmazione, e che i tuoi codici a barre siano sempre leggibili!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esempio di generatore di codici a barre – Creare immagine DataBar in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Come generare e regolare l'altezza del codice a barre per Databar unidimensionale usando Aspose.BarCode per .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Esempio di generatore di codici a barre in C# – impostare larghezza e altezza](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Esempio di generatore di codici a barre – Creare immagine DataBar in C#](/barcode/it/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Come generare e regolare l'altezza del codice a barre per Databar unidimensionale usando Aspose.BarCode per .NET](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Esempio di generatore di codici a barre in C# – impostare larghezza e altezza](/barcode/it/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

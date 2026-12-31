@@ -182,6 +182,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [C# में Aspose.BarCode के साथ PDF417 बारकोड इमेज जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Aspose.BarCode for .NET का उपयोग करके कस्टम टेक्स्ट के साथ बारकोड कैसे जनरेट करें](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [C# में Aspose.BarCode के साथ इमेज से बारकोड पढ़ें – चरण‑दर‑चरण गाइड](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [C# में Aspose.BarCode के साथ PDF417 बारकोड इमेज जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Aspose.BarCode for .NET का उपयोग करके कस्टम टेक्स्ट के साथ बारकोड कैसे जनरेट करें](/barcode/hi/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [C# में Aspose.BarCode के साथ इमेज से बारकोड पढ़ें – चरण‑दर‑चरण गाइड](/barcode/hi/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

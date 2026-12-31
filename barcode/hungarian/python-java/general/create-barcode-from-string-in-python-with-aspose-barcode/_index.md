@@ -211,4 +211,4 @@ Boldog kódolást, és élvezd a programozott vonalkód-generálás egyszerűsé
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

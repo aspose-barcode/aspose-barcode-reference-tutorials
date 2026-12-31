@@ -215,6 +215,6 @@ Voel je vrij om te experimenteren met verschillende data‑strings, afbeeldingsf
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode Generator Voorbeeld in C# – Stel Kolommen, Rijen in & Exporteer Afbeelding](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Genereer Aspose.BarCode Databar barcode met .NET API – Rij‑ en Kolomconfiguratie](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Barcode generator voorbeeld in C# – stel breedte en hoogte in](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator Voorbeeld in C# – Stel Kolommen, Rijen in & Exporteer Afbeelding](/barcode/nl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Genereer Aspose.BarCode Databar barcode met .NET API – Rij‑ en Kolomconfiguratie](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode generator voorbeeld in C# – stel breedte en hoogte in](/barcode/nl/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

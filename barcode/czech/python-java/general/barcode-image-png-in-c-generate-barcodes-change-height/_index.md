@@ -171,6 +171,6 @@ class Program
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit čárový kód s vlastní výškou – jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Vytvořit čárový kód PNG – poměr stran DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Vytvořit obrázek čárového kódu C# – příklad GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Vytvořit čárový kód s vlastní výškou – jednorozměrné čárové kódy](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Vytvořit čárový kód PNG – poměr stran DataMatrix – Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Vytvořit obrázek čárového kódu C# – příklad GS1 DataMatrix](/barcode/cs/net/gs1-barcode-encoding/gs1-datamatrix-example/)

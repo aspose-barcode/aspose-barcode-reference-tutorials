@@ -248,6 +248,6 @@ Từ đây bạn có thể:
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Đọc PDF417 trong C# – Ví dụ Mã Vạch Hoàn Chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Cách Đọc PDF417 trong C# – Ví dụ Trình Đọc Mã Vạch Hoàn Chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Cách Tạo Hình Ảnh Mã Vạch PDF417 trong C# với Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Cách Đọc PDF417 trong C# – Ví dụ Mã Vạch Hoàn Chỉnh](/barcode/vi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Cách Đọc PDF417 trong C# – Ví dụ Trình Đọc Mã Vạch Hoàn Chỉnh](/barcode/vi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Cách Tạo Hình Ảnh Mã Vạch PDF417 trong C# với Aspose](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

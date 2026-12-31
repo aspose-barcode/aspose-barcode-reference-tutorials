@@ -164,6 +164,6 @@ Happy coding!
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/ru/java/barcode-basics/creating-image-exact-barcode/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/ru/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [How to create omnidirectional Databar barcode in C#](/barcode/ru/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

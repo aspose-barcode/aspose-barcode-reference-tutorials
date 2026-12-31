@@ -196,6 +196,6 @@ Teraz wiesz, jak **create barcode image** w C# przy użyciu biblioteki Barcode G
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [Jak utworzyć stacked DataBar w C# – przewodnik krok po kroku](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar](/barcode/pl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar Omni‑directional](/barcode/pl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Jak utworzyć stacked DataBar w C# – przewodnik krok po kroku](/barcode/pl/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

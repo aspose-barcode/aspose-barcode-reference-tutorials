@@ -188,6 +188,6 @@ foreach (BarCodeResult result in reader.ReadBarCodes())
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Παράδειγμα Δημιουργού Barcode σε C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Παράδειγμα Δημιουργού Barcode – Δημιουργία Εικόνας DataBar σε C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Παράδειγμα Δημιουργού Barcode σε C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/el/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/el/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Παράδειγμα Δημιουργού Barcode – Δημιουργία Εικόνας DataBar σε C#](/barcode/el/python-java/general/barcode-generator-example-build-databar-image-in-c/)

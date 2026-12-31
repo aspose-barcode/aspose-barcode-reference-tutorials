@@ -193,9 +193,9 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود – PDF417 مضغوط مع Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [إنشاء باركود Java – ضبط دقة الصورة مع Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [كيفية إنشاء باركود – PDF417 مضغوط مع Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية توليد صورة باركود في Java باستخدام Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)
+- [إنشاء باركود Java – ضبط دقة الصورة مع Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## الأسئلة المتكررة
 

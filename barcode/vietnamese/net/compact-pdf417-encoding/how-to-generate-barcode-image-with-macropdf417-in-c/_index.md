@@ -182,6 +182,6 @@ Kích thước tệp ảnh sẽ khoảng 30‑40 KB, tùy thuộc vào `XDimen
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo hình ảnh mã vạch PDF417 với Aspose.BarCode trong C# – hướng dẫn chi tiết](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Cách tạo mã vạch với văn bản tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [Cách đọc mã vạch từ ảnh bằng C# với Aspose.BarCode – hướng dẫn chi tiết](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Tạo hình ảnh mã vạch PDF417 với Aspose.BarCode trong C# – hướng dẫn chi tiết](/barcode/vi/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Cách tạo mã vạch với văn bản tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [Cách đọc mã vạch từ ảnh bằng C# với Aspose.BarCode – hướng dẫn chi tiết](/barcode/vi/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

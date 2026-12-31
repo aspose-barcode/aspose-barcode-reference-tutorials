@@ -206,6 +206,6 @@ Od tego momentu możesz eksplorować dodatkowe funkcje, takie jak dodawanie teks
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz pusty kod kreskowy planet, wygeneruj pocztowy kod kreskowy w C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Jak stworzyć kod kreskowy planet z pełnymi i pustymi paskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Jak wygenerować pocztowy kod kreskowy w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Utwórz pusty kod kreskowy planet, wygeneruj pocztowy kod kreskowy w C#](/barcode/pl/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Jak stworzyć kod kreskowy planet z pełnymi i pustymi paskami](/barcode/pl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Jak wygenerować pocztowy kod kreskowy w C# przy użyciu Aspose.BarCode](/barcode/pl/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

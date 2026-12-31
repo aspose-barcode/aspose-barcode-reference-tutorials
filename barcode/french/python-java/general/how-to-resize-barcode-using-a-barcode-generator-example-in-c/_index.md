@@ -241,6 +241,6 @@ Ce modèle s’adapte bien au traitement par lots de catalogues produits.
 
 Les tutoriels suivants abordent des sujets étroitement liés qui prolongent les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exemple de générateur de code‑barres en C# – définir la largeur et la hauteur](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Comment redimensionner un code‑barres en C# avec Aspose.BarCode – guide pas à pas](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [Comment enregistrer des images de code‑barres avec Barcode Generator C# – guide pas à pas](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Exemple de générateur de code‑barres en C# – définir la largeur et la hauteur](/barcode/fr/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Comment redimensionner un code‑barres en C# avec Aspose.BarCode – guide pas à pas](/barcode/fr/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [Comment enregistrer des images de code‑barres avec Barcode Generator C# – guide pas à pas](/barcode/fr/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

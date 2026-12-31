@@ -162,6 +162,6 @@ Databar Expanded는 스택 레이아웃에서 열 수를 제어할 수 있게 �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 바코드 생성하기: 정확한 바코드 이미지 만들기](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Databar Expanded Stacked 바코드 가이드 – C#에서 생성 및 크기 조정 방법](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C#에서 전방위 Databar 바코드 만들기](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Java에서 바코드 생성하기: 정확한 바코드 이미지 만들기](/barcode/ko/java/barcode-basics/creating-image-exact-barcode/)
+- [Databar Expanded Stacked 바코드 가이드 – C#에서 생성 및 크기 조정 방법](/barcode/ko/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C#에서 전방위 Databar 바코드 만들기](/barcode/ko/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

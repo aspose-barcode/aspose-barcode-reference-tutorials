@@ -203,6 +203,6 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/ja/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to create planet barcode with filled and empty bars](/barcode/ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/ja/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

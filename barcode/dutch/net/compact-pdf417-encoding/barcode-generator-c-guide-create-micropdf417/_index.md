@@ -202,5 +202,5 @@ Kopieer de code naar een nieuw console‑project, herstel de NuGet‑pakketten e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode‑afbeelding te genereren in C# – MicroPdf417 gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-- [Hoe PDF417‑barcode te genereren in C# met aangepaste afmetingen](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Hoe een barcode‑afbeelding te genereren in C# – MicroPdf417 gids](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [Hoe PDF417‑barcode te genereren in C# met aangepaste afmetingen](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

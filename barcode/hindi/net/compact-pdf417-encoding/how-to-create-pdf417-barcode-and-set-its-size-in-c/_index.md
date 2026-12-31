@@ -228,6 +228,6 @@ class Program
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.BarCode के साथ कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 बारकोड में एरर लेवल कैसे सेट करें – पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [C# में PDF417 बारकोड मेटाडाटा बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Aspose.BarCode के साथ कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 बारकोड में एरर लेवल कैसे सेट करें – पूर्ण गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [C# में PDF417 बारकोड मेटाडाटा बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/hi/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)

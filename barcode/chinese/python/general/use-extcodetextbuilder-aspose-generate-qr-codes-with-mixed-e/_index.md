@@ -226,6 +226,6 @@ Happy coding, and feel free to drop a comment if you hit any snags—your feedba
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [生成条形码 Java - 使用 Aspose.BarCode 设置代码文本](/barcode/english/java/text-and-styling/setting-code-text/)
-- [创建条形码 aspose .net - 配置 DataMatrix 代码文本](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aztec 代码文本编码使用 Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [生成条形码 Java - 使用 Aspose.BarCode 设置代码文本](/barcode/zh/java/text-and-styling/setting-code-text/)
+- [创建条形码 aspose .net - 配置 DataMatrix 代码文本](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aztec 代码文本编码使用 Aspose.BarCode for .NET](/barcode/zh/net/aztec-barcode-encoding/aztec-code-text-encoding/)

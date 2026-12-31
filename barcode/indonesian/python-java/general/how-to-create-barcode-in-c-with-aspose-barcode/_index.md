@@ -261,6 +261,6 @@ Selamat coding, dan nikmati fleksibilitas yang dibawa Aspose.BarCode ke proyek b
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk Databar Satu Dimensi menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Cara membuat file PNG barcode dengan tinggi yang dapat disesuaikan di C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [Cara Menghasilkan Barcode di C# – Panduan Lengkap Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk Databar Satu Dimensi menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Cara membuat file PNG barcode dengan tinggi yang dapat disesuaikan di C#](/barcode/id/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [Cara Menghasilkan Barcode di C# – Panduan Lengkap Aspose.BarCode](/barcode/id/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

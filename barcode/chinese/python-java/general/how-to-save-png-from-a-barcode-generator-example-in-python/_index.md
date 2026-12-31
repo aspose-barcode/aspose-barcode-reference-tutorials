@@ -186,5 +186,5 @@ else:
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [如何使用 Barcode Generator C# 保存条码图像 – 步骤指南](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by-step/)
-- [如何在 C# 中使用自定义宽高比创建条码 PNG](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [如何在 C# 中生成自定义尺寸的条码并保存图像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [如何在 C# 中使用自定义宽高比创建条码 PNG](/barcode/zh/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [如何在 C# 中生成自定义尺寸的条码并保存图像](/barcode/zh/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

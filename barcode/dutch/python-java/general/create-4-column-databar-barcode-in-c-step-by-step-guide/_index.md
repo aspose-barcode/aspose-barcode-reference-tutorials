@@ -226,6 +226,6 @@ Voel je vrij om de code aan te passen voor ASP.NET Core, Windows Forms of Xamari
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak DotCode barcode‑afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Maak barcode‑afbeelding c# – Configureer Codablock F rijen & kolommen](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Hoe maak je dotcode uitgebreide codetext met Aspose.BarCode voor .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Maak DotCode barcode‑afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Maak barcode‑afbeelding c# – Configureer Codablock F rijen & kolommen](/barcode/nl/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Hoe maak je dotcode uitgebreide codetext met Aspose.BarCode voor .NET](/barcode/nl/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

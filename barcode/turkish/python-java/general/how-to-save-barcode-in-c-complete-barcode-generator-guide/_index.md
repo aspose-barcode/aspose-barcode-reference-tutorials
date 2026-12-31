@@ -249,6 +249,6 @@ Aynı desen, `Code128`, `QR` veya `DataMatrix` gibi diğer `EncodeTypes` için d
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [DataMatrix C40 ile PNG Kaydetme (Aspose.BarCode kullanarak)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Aspose.BarCode ile .NET için DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Barkod Oluşturma – Code 39 Konfigürasyonu (Aspose.BarCode ile)](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [DataMatrix C40 ile PNG Kaydetme (Aspose.BarCode kullanarak)](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Aspose.BarCode ile .NET için DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Barkod Oluşturma – Code 39 Konfigürasyonu (Aspose.BarCode ile)](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

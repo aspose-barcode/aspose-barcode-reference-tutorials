@@ -160,6 +160,6 @@ Bon codage, et n’hésitez pas à expérimenter d’autres symbologies et forma
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Générer un code‑barres Code128 avec Aspose.Barcode Python – Guide complet](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Comment générer un code‑barres en Python – guide complet étape par étape](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Comment générer une image de code QR en Python avec Aspose.Barcode – Guide complet](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Générer un code‑barres Code128 avec Aspose.Barcode Python – Guide complet](/barcode/fr/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Comment générer un code‑barres en Python – guide complet étape par étape](/barcode/fr/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Comment générer une image de code QR en Python avec Aspose.Barcode – Guide complet](/barcode/fr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

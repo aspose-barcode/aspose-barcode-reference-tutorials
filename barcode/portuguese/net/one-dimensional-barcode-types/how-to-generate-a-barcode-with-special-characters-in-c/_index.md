@@ -181,5 +181,5 @@ Copie o programa completo abaixo para um novo projeto de console e execute-o. Ne
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Código de barras com caracteres especiais – Guia completo para gerar PDF417 usando](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Como gerar imagem de código de barras PDF417 em C# com Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Código de barras com caracteres especiais – Guia completo para gerar PDF417 usando](/barcode/pt/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [Como gerar imagem de código de barras PDF417 em C# com Aspose](/barcode/pt/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

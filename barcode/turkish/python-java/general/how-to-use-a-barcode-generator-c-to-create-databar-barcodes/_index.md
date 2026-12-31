@@ -189,6 +189,6 @@ Farklı veri dizeleri, boyutlar ve görüntü formatları (ör. JPEG, BMP) ile d
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# barcode oluşturma – DataBar barkodu oluşturma](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
-- [Barcode Generator örneği – C#'ta DataBar görüntüsü oluşturma](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [C#'ta Barcode Generator örneği – Sütunları, Satırları ayarla ve Görüntüyü dışa aktar](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [C# barcode oluşturma – DataBar barkodu oluşturma](/barcode/tr/python-java/general/generate-barcode-c-create-databar-barcode/)
+- [Barcode Generator örneği – C#'ta DataBar görüntüsü oluşturma](/barcode/tr/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [C#'ta Barcode Generator örneği – Sütunları, Satırları ayarla ve Görüntüyü dışa aktar](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

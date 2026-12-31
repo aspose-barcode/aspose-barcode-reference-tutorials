@@ -226,6 +226,6 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 
 以下教學涵蓋與本指南緊密相關的主題，建立在已示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.BarCode 建立帶 GS1 的 Code 128 條碼](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [如何使用 Aspose.BarCode for .NET 建立 ITF-14 條碼的靜默區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [如何建立 ITF-14 條碼（.NET）– 完整 Aspose.BarCode 教學](/barcode/english/net/)
+- [如何使用 Aspose.BarCode 建立帶 GS1 的 Code 128 條碼](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [如何使用 Aspose.BarCode for .NET 建立 ITF-14 條碼的靜默區](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [如何建立 ITF-14 條碼（.NET）– 完整 Aspose.BarCode 教學](/barcode/zh-hant/net/)

@@ -157,6 +157,6 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Python에서 바코드 생성 방법 – 완전 단계별 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Aspose.Barcode를 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/ko/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Python에서 바코드 생성 방법 – 완전 단계별 가이드](/barcode/ko/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Aspose.Barcode를 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

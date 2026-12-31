@@ -192,6 +192,6 @@ Bu konuların her biri, Yunan karakterlerle **generate PDF417 barcode** öğreni
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417 Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aztec Bayt Kodlaması – barcode generator .net Kullanarak](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Barkod Oluşturma – Aspose.BarCode ile Code 39 Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Barkod Oluşturma – Aspose.BarCode ile Kompakt PDF417 Nasıl Oluşturulur](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aztec Bayt Kodlaması – barcode generator .net Kullanarak](/barcode/tr/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Barkod Oluşturma – Aspose.BarCode ile Code 39 Yapılandırması](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

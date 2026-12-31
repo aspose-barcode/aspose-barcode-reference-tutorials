@@ -219,6 +219,6 @@ Masz pytania dotyczące przypadków brzegowych lub alternatyw bibliotek? Dodaj k
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Change Border – ITF-14 Barcode Border Type Generation](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Change Border – ITF-14 Barcode Border Type Generation](/barcode/pl/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/pl/net/one-dimensional-barcode-types/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

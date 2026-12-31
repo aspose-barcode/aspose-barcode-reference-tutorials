@@ -289,6 +289,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в собственных проектах.
 
-- [Создать штрих‑код с пользовательской высотой – Одномерные штрих‑коды](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Создать изображение штрих‑кода C# – Пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Создать изображение штрих‑кода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Создать штрих‑код с пользовательской высотой – Одномерные штрих‑коды](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Создать изображение штрих‑кода C# – Пример GS1 DataMatrix](/barcode/ru/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Создать изображение штрих‑кода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

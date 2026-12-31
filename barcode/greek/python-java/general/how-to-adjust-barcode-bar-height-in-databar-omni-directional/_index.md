@@ -198,6 +198,6 @@ python adjust_barcode_height.py
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις ώστε να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε το πλάτος και να προσαρμόσετε το ύψος για ένα GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Δημιουργία omni directional databar και εικόνας barcode σε Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
-- [.net barcode generator – αλλαγή ύψους barcode](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Πώς να ορίσετε το πλάτος και να προσαρμόσετε το ύψος για ένα GS1 DataBar Omni‑Directional barcode](/barcode/el/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Δημιουργία omni directional databar και εικόνας barcode σε Python](/barcode/el/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
+- [.net barcode generator – αλλαγή ύψους barcode](/barcode/el/python-java/general/net-barcode-generator-change-barcode-height/)

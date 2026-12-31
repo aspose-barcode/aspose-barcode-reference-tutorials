@@ -231,6 +231,6 @@ A partir de aquí puedes explorar otras simbologías GS1 (p. ej., GS1 DataMatr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un código de barras code 128 con GS1 usando Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Cómo crear una zona silenciosa para códigos de barras ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cómo crear códigos de barras ITF-14 en .NET – Tutoriales completos de Aspose.BarCode](/barcode/english/net/)
+- [Cómo crear un código de barras code 128 con GS1 usando Aspose.BarCode](/barcode/es/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Cómo crear una zona silenciosa para códigos de barras ITF-14 usando Aspose.BarCode para .NET](/barcode/es/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cómo crear códigos de barras ITF-14 en .NET – Tutoriales completos de Aspose.BarCode](/barcode/es/net/)

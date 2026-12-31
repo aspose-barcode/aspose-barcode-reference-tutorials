@@ -200,6 +200,6 @@ namespace Pdf417MacroDemo
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία γραμμωτού κώδικα C# με Macro PDF417 – πλήρες παράδειγμα](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 – Πλήρης οδηγός προγραμματισμού](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# με προσαρμοσμένες διαστάσεις](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Δημιουργία γραμμωτού κώδικα C# με Macro PDF417 – πλήρες παράδειγμα](/barcode/el/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 – Πλήρης οδηγός προγραμματισμού](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# με προσαρμοσμένες διαστάσεις](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

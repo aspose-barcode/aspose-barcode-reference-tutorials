@@ -221,5 +221,5 @@ PNG는 손실 없는 품질을 제공하므로, 특히 바코드를 인쇄할 �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 PDF417 바코드를 생성하고 PNG로 내보내는 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [Aspose.BarCode를 사용해 C#에서 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [C#에서 PDF417 바코드를 생성하고 PNG로 내보내는 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Aspose.BarCode를 사용해 C#에서 PDF417 바코드 생성하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

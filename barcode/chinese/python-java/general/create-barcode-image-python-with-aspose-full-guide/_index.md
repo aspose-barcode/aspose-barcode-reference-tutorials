@@ -179,5 +179,5 @@ Barcode saved to output/PostalPlanetBarHeight100.png
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助您掌握更多 API 功能或探索项目中的替代实现方式。
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/zh/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to create barcode from string in Python using Aspose](/barcode/zh/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)

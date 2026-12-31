@@ -147,6 +147,6 @@ Lycka till med kodandet, och känn dig fri att experimentera med olika makrovär
 
 De följande handledningarna täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar tyst zon för streckkod Code 16K med Aspose.BarCode för .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hur man skapar dotcode utökad kodtext med Aspose.BarCode för .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Hur man ställer in kant för ITF-14 streckkodsanpassning](/barcode/english/net/itf-14-barcode-customization/)
+- [Hur man skapar tyst zon för streckkod Code 16K med Aspose.BarCode för .NET](/barcode/sv/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hur man skapar dotcode utökad kodtext med Aspose.BarCode för .NET](/barcode/sv/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Hur man ställer in kant för ITF-14 streckkodsanpassning](/barcode/sv/net/itf-14-barcode-customization/)

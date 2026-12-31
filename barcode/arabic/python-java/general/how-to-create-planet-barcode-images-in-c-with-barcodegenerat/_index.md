@@ -203,6 +203,6 @@ class PlanetBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود كوكب في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [مولد باركود C# – إنشاء باركود كوكب ومثال RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [إنشاء باركود بريد في C# – دليل كامل مع باركود كوكب](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [إنشاء باركود كوكب في C# – دليل كامل خطوة بخطوة](/barcode/ar/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [مولد باركود C# – إنشاء باركود كوكب ومثال RM4SCC](/barcode/ar/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [إنشاء باركود بريد في C# – دليل كامل مع باركود كوكب](/barcode/ar/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

@@ -239,6 +239,6 @@ print(f"Row layout saved to {row_path}")
 
 以下教學涵蓋與本指南緊密相關的主題，能在本篇示範的技巧之上，協助您掌握更多 API 功能並探索其他實作方式：
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/zh-hant/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

@@ -147,6 +147,6 @@ Chúc lập trình vui vẻ, và hãy thoải mái thử nghiệm với các gi�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo vùng yên tĩnh cho mã vạch Code 16K bằng Aspose.BarCode cho .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Cách tạo dotcode với văn bản mã mở rộng bằng Aspose.BarCode cho .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Cách đặt viền cho tùy chỉnh mã vạch ITF-14](/barcode/english/net/itf-14-barcode-customization/)
+- [Cách tạo vùng yên tĩnh cho mã vạch Code 16K bằng Aspose.BarCode cho .NET](/barcode/vi/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cách tạo dotcode với văn bản mã mở rộng bằng Aspose.BarCode cho .NET](/barcode/vi/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Cách đặt viền cho tùy chỉnh mã vạch ITF-14](/barcode/vi/net/itf-14-barcode-customization/)

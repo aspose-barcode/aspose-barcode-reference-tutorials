@@ -198,6 +198,6 @@ Sentiti libero di sperimentare con i parametri e condividere i tuoi risultati ne
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Genera codice a barre C# con Macro PDF417 – esempio completo](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
-- [Come generare PDF417 Barcode – Guida completa alla programmazione](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [Come generare PDF417 barcode in C# con dimensioni personalizzate](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Genera codice a barre C# con Macro PDF417 – esempio completo](/barcode/it/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
+- [Come generare PDF417 Barcode – Guida completa alla programmazione](/barcode/it/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Come generare PDF417 barcode in C# con dimensioni personalizzate](/barcode/it/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

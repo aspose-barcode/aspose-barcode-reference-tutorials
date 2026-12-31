@@ -281,6 +281,6 @@ Masz pytania lub chcesz podzielić się własnymi modyfikacjami? zostaw komentar
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Jak utworzyć kod kreskowy Aspose Java – dostosowanie jakości obrazu](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Jak wygenerować obraz kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak utworzyć kod kreskowy Aspose Java – dostosowanie jakości obrazu](/barcode/pl/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Jak wygenerować obraz kodu kreskowego w Javie przy użyciu Aspose.BarCode](/barcode/pl/java/barcode-rendering-techniques/)

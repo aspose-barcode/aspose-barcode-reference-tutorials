@@ -214,6 +214,6 @@ qr_generator.save(os.path.join(output_dir, "qr_example.png"), BarCodeImageFormat
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [كيفية توليد باركود DataMatrix في بايثون باستخدام Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [توليد باركود Code128 باستخدام Aspose.Barcode بايثون – دليل كامل](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [كيفية إنشاء صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [كيفية توليد باركود DataMatrix في بايثون باستخدام Aspose.BarCode](/barcode/ar/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [توليد باركود Code128 باستخدام Aspose.Barcode بايثون – دليل كامل](/barcode/ar/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

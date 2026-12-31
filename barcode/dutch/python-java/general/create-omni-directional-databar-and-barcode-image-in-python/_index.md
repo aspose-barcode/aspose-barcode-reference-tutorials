@@ -205,6 +205,6 @@ Vervolgens kun je QR‑codes genereren, de barcode toevoegen aan PDF‑facturen,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Genereer barcode‑afbeelding – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Maak DotCode barcode‑afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Hoe maak je een barcode‑afbeelding en render je deze in Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [Genereer barcode‑afbeelding – GS1 Coupon UPC-A Databar](/barcode/nl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Maak DotCode barcode‑afbeelding – rijen & kolommen (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Hoe maak je een barcode‑afbeelding en render je deze in Java](/barcode/nl/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

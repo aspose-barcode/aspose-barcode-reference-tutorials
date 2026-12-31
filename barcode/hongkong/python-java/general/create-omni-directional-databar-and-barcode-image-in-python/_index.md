@@ -203,6 +203,6 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 
 以下教學涵蓋與本指南技術緊密相關的主題，每篇都提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [產生條碼圖像 – GS1 Coupon UPC-A DataBar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [建立 DotCode 條碼圖像 – 行與列（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [如何在 Java 中建立條碼圖像並渲染](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [產生條碼圖像 – GS1 Coupon UPC-A DataBar](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [建立 DotCode 條碼圖像 – 行與列（Aspose.BarCode）](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [如何在 Java 中建立條碼圖像並渲染](/barcode/zh-hant/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

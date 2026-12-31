@@ -176,6 +176,6 @@ Both barcodes generated successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας κώδικα Planet σε C# – Πώς να δημιουργήσετε ταχυδρομικό κώδικα](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Πώς να δημιουργήσετε κώδικα Code128 με κενές γραμμές σε Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Πώς να δημιουργήσετε εικόνα κώδικα σε Java με το Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Δημιουργία εικόνας κώδικα Planet σε C# – Πώς να δημιουργήσετε ταχυδρομικό κώδικα](/barcode/el/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Πώς να δημιουργήσετε κώδικα Code128 με κενές γραμμές σε Java](/barcode/el/java/image-manipulation/generating-barcode-empty-bars/)
+- [Πώς να δημιουργήσετε εικόνα κώδικα σε Java με το Aspose.BarCode](/barcode/el/java/barcode-rendering-techniques/)

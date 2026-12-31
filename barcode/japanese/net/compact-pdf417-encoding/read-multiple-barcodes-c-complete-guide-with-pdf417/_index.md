@@ -249,9 +249,9 @@ A: ライブラリは最大 **200 MP**（約 20 000 × 20 000 ピク�
 A: ライセンスファイルは複数サーバーで共有可能です。ただし、同時に使用できるインスタンス数は購入したシート数を超えてはいけません。
 
 ## 関連記事
-- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET で DataMatrix バーコードを読み取る方法](/barcode/english/net/datamatrix-barcode-reading/)
+- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET で DataMatrix バーコードを読み取る方法](/barcode/ja/net/datamatrix-barcode-reading/)
 
 ---
 

@@ -231,6 +231,6 @@ foreach (var val in values)
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर मास्टर करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच खोजने में मदद करती हैं।
 
-- [C# में Planet बारकोड के लिए चौड़ाई सेट करना और जेनरेट करना](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करना](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [बारकोड इमेजेज को बारकोड जेनरेटर C# के साथ सहेजना – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C# में Planet बारकोड के लिए चौड़ाई सेट करना और जेनरेट करना](/barcode/hi/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C# में बारकोड जेनरेटर उदाहरण – चौड़ाई और ऊँचाई सेट करना](/barcode/hi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [बारकोड इमेजेज को बारकोड जेनरेटर C# के साथ सहेजना – चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

@@ -192,6 +192,6 @@ Ahora sabes cómo **generar una imagen de código de barras** para la simbologí
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear código de barras Planet con barras rellenas y vacías](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Crear imagen de código de barras Planet – Guía paso a paso](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Cómo generar código de barras java: Crear una imagen de código de barras exacta](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [Cómo crear código de barras Planet con barras rellenas y vacías](/barcode/es/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Crear imagen de código de barras Planet – Guía paso a paso](/barcode/es/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Cómo generar código de barras java: Crear una imagen de código de barras exacta](/barcode/es/java/barcode-basics/creating-image-exact-barcode/)

@@ -230,6 +230,6 @@ namespace PostalBarcodeDemo
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre planet vonalkódot kitöltött és üres sávokkal](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot C#‑ban](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Hogyan hozzunk létre planet vonalkódot kitöltött és üres sávokkal](/barcode/hu/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot C#‑ban](/barcode/hu/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/hu/python-java/general/create-postal-barcode-in-c-full-generator-example/)

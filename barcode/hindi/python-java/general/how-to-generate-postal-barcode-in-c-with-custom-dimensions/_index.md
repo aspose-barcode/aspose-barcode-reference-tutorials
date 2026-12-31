@@ -227,6 +227,6 @@ class Program
 
 निम्न ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [Aspose.BarCode for .NET का उपयोग करके वन-डायमेंशनल डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और एडजस्ट करें](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [बारकोड इमेज जनरेट करें – कोड 93 Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ एज़टेक बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET का उपयोग करके वन-डायमेंशनल डेटाबार के लिए बारकोड ऊँचाई कैसे जनरेट और एडजस्ट करें](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [बारकोड इमेज जनरेट करें – कोड 93 Aspose.BarCode के साथ](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Aspose.BarCode for .NET का उपयोग करके कस्टम एस्पेक्ट रेशियो के साथ एज़टेक बारकोड कैसे जनरेट करें](/barcode/hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

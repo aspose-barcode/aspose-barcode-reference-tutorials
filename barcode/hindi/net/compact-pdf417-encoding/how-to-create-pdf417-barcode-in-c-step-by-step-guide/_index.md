@@ -183,6 +183,6 @@ namespace Pdf417Demo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# में PDF417 बारकोड मेटाडाटा बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड उदाहरण](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [C# में PDF417 बारकोड बनाएं – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [C# में PDF417 बारकोड मेटाडाटा बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/hi/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [C# में PDF417 कैसे पढ़ें – पूर्ण बारकोड उदाहरण](/barcode/hi/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [C# में PDF417 बारकोड बनाएं – पूर्ण प्रोग्रामिंग गाइड](/barcode/hi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

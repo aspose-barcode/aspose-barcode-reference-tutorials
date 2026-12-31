@@ -242,6 +242,6 @@ Happy coding!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [텍스트와 함께 바코드 생성 – 전체 PDF417 매크로 가이드](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [바코드 크기 조정 – PDF417 바코드 생성 C# 가이드](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [PDF417 바코드 생성 방법 – 완전 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [텍스트와 함께 바코드 생성 – 전체 PDF417 매크로 가이드](/barcode/ko/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [바코드 크기 조정 – PDF417 바코드 생성 C# 가이드](/barcode/ko/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [PDF417 바코드 생성 방법 – 완전 프로그래밍 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

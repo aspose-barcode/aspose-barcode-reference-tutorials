@@ -254,6 +254,6 @@ class PostalBarcodeDemo
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net 条形码生成器 – 更改条形码高度](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [创建自定义高度条形码 – 一维条形码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/zh/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net 条形码生成器 – 更改条形码高度](/barcode/zh/python-java/general/net-barcode-generator-change-barcode-height/)
+- [创建自定义高度条形码 – 一维条形码](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

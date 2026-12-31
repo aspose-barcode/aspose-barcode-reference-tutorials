@@ -234,6 +234,6 @@ Lycka till med kodandet, och må dina streckkoder alltid skannas utan problem!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ändrar streckkodshöjd i C# – Komplett guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Exempel på streckkodsgenerator i C# – ställ in bredd och höjd](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Hur man använder en streckkodsgenerator i C# för att skapa DataBar Omni‑directional streckkoder](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Hur man ändrar streckkodshöjd i C# – Komplett guide](/barcode/sv/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Exempel på streckkodsgenerator i C# – ställ in bredd och höjd](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Hur man använder en streckkodsgenerator i C# för att skapa DataBar Omni‑directional streckkoder](/barcode/sv/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

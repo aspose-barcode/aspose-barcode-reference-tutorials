@@ -191,6 +191,6 @@ Both postal barcodes have been saved.
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方案。每篇资源均提供完整的可运行代码示例和逐步说明。
 
-- [在 C# 中创建邮政条形码图像 – 完整分步指南](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [C# 条形码生成器示例 – 设置宽度和高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [在 C# 中创建邮政条形码图像 – 完整分步指南](/barcode/zh/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/zh/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [C# 条形码生成器示例 – 设置宽度和高度](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

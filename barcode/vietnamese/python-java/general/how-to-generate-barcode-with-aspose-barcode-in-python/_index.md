@@ -242,6 +242,6 @@ Bạn cứ thoải mái để lại bình luận nếu gặp bất kỳ khó kh�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh hoạt động cùng với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/)
-- [Cách tạo hình ảnh mã vạch code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Cách tô màu hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/vi/net/one-dimensional-barcode-types/)
+- [Cách tạo hình ảnh mã vạch code128 trong Java với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Cách tô màu hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/image-manipulation/colorizing-barcode-image/)

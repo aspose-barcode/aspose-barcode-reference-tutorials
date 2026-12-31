@@ -212,6 +212,6 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как генерировать штрих‑код PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Как считывать штрих‑код из PDF на Java с помощью Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как генерировать штрих‑код PDF417 – Compact PDF417 Encoding](/barcode/ru/net/compact-pdf417-encoding/)
+- [Как считывать штрих‑код из PDF на Java с помощью Aspose.BarCode](/barcode/ru/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

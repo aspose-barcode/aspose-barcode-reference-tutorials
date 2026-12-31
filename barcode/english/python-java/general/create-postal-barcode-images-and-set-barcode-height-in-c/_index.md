@@ -258,6 +258,6 @@ Each
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barcode generator – change barcode height](/barcode/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

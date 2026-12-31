@@ -222,6 +222,6 @@ dotnet run
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود PNG في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [كيفية إنشاء صورة باركود PNG بنسبة أبعاد مخصصة في C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [كيفية استخدام مولد باركود C# لإنشاء باركود Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [كيفية إنشاء صورة باركود PNG في C# – دليل خطوة بخطوة](/barcode/ar/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [كيفية إنشاء صورة باركود PNG بنسبة أبعاد مخصصة في C#](/barcode/ar/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [كيفية استخدام مولد باركود C# لإنشاء باركود Planet](/barcode/ar/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

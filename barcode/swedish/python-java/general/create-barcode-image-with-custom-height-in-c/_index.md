@@ -213,6 +213,6 @@ Nästa steg, utforska relaterade ämnen som **hur man justerar bredd**, **lägge
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ändrar streckkodshöjd i C# – Komplett guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator‑exempel – skapa Planet‑ och RM4SCC‑streckkoder med anpassad höjd](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [Hur man skapar rm4scc‑streckkod och kontrollerar dess höjd i C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [Hur man ändrar streckkodshöjd i C# – Komplett guide](/barcode/sv/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator‑exempel – skapa Planet‑ och RM4SCC‑streckkoder med anpassad höjd](/barcode/sv/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [Hur man skapar rm4scc‑streckkod och kontrollerar dess höjd i C#](/barcode/sv/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

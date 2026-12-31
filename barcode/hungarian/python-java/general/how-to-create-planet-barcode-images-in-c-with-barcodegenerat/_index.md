@@ -204,6 +204,6 @@ Kísérletezz különböző `XDimension` értékekkel és a `FilledBars` jelzőv
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Barcode generator C# – Planet vonalkód és RM4SCC példa](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Postai vonalkód generálása C#‑ban – Teljes útmutató Planet vonalkóddal](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – Planet vonalkód és RM4SCC példa](/barcode/hu/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Postai vonalkód generálása C#‑ban – Teljes útmutató Planet vonalkóddal](/barcode/hu/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

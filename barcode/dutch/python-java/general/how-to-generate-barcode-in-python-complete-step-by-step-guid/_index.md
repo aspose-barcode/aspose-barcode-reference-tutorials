@@ -239,6 +239,6 @@ Veel plezier met coderen, en voel je vrij om het voorbeeld aan te passen aan je 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode‑afbeelding te genereren in Java met Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Hoe een barcode te genereren in Java – Complete configuratie‑gids](/barcode/english/java/barcode-configuration/)
-- [Hoe code128‑barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hoe een barcode‑afbeelding te genereren in Java met Aspose.BarCode](/barcode/nl/java/barcode-rendering-techniques/)
+- [Hoe een barcode te genereren in Java – Complete configuratie‑gids](/barcode/nl/java/barcode-configuration/)
+- [Hoe code128‑barcode‑afbeeldingen te maken in Java met Aspose.BarCode](/barcode/nl/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

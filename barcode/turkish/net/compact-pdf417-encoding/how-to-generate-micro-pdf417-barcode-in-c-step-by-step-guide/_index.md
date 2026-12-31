@@ -206,6 +206,6 @@ Kodlamanın tadını çıkarın ve Aspose.BarCode kütüphanesinin C#'ta barkod 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Barkod Üreteci Öğreticisi: C#'ta PDF417 Barkod Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [C#'ta Barkodu Kaydetme – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Barkod Üreteci Öğreticisi: C#'ta PDF417 Barkod Nasıl Oluşturulur](/barcode/tr/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [C#'ta Barkodu Kaydetme – PDF417 Barkodları Oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Rehberi](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

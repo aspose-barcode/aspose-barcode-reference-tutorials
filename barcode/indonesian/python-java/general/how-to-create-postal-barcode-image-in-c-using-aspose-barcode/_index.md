@@ -249,6 +249,6 @@ Dalam tutorial ini Anda belajar cara **membuat file gambar barcode pos** dalam C
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Gambar Barcode Pos dalam C# – Panduan Langkah‑per‑Langkah Lengkap](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Hasilkan Barcode Pos dalam C# – Panduan Lengkap dengan Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Cara menghasilkan barcode pos dalam C# dengan Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Buat Gambar Barcode Pos dalam C# – Panduan Langkah‑per‑Langkah Lengkap](/barcode/id/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Hasilkan Barcode Pos dalam C# – Panduan Lengkap dengan Planet Barcode](/barcode/id/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Cara menghasilkan barcode pos dalam C# dengan Aspose.BarCode](/barcode/id/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

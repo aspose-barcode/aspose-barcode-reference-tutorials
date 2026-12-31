@@ -230,6 +230,6 @@ Voel je vrij om te experimenteren met kolom/rij‑verhoudingen, fout‑correctie
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een PDF417‑barcode‑afbeelding te maken in C# – volledige gids](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Hoe een PDF417‑barcode‑afbeelding te maken in C# met Macro PDF417‑opties](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Hoe een micro‑pdf417‑barcode te maken en PNG te genereren in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Hoe een PDF417‑barcode‑afbeelding te maken in C# – volledige gids](/barcode/nl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Hoe een PDF417‑barcode‑afbeelding te maken in C# met Macro PDF417‑opties](/barcode/nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Hoe een micro‑pdf417‑barcode te maken en PNG te genereren in C#](/barcode/nl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

@@ -230,6 +230,6 @@ namespace PostalBarcodeDemo
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar planet‑streckkod med fyllda och tomma staplar](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Hur man ställer in bredd och genererar en Planet‑streckkod i C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Skapa poststreckkod i C# – fullständigt generatorexempel](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Hur man skapar planet‑streckkod med fyllda och tomma staplar](/barcode/sv/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hur man ställer in bredd och genererar en Planet‑streckkod i C#](/barcode/sv/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Skapa poststreckkod i C# – fullständigt generatorexempel](/barcode/sv/python-java/general/create-postal-barcode-in-c-full-generator-example/)

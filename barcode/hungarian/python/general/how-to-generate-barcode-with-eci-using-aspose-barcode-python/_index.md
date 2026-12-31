@@ -243,6 +243,6 @@ output_path = os.path.join(output_dir, "extended
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkód képet kiegészítő tér testreszabásával az Aspose.BarCode használatával](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode használatával](/barcode/english/java/barcode-rendering-techniques/)
-- [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode .NET számára](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Hogyan generáljunk vonalkód képet kiegészítő tér testreszabásával az Aspose.BarCode használatával](/barcode/hu/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode használatával](/barcode/hu/java/barcode-rendering-techniques/)
+- [Hogyan generáljunk DataMatrix vonalkódot az Aspose.BarCode .NET számára](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

@@ -215,6 +215,6 @@ Release date: 2024-03-15
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在本教程的基础上进一步提升。每个资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Java 生成条形码 – 完整配置指南](/barcode/english/java/barcode-configuration/)
-- [如何在 Java 中使用 Aspose.BarCode 添加标题](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [如何使用 Aspose.BarCode 在 Java 中生成条形码图像](/barcode/english/java/barcode-rendering-techniques/)
+- [如何使用 Java 生成条形码 – 完整配置指南](/barcode/zh/java/barcode-configuration/)
+- [如何在 Java 中使用 Aspose.BarCode 添加标题](/barcode/zh/java/text-and-styling/adding-caption-barcode/)
+- [如何使用 Aspose.BarCode 在 Java 中生成条形码图像](/barcode/zh/java/barcode-rendering-techniques/)

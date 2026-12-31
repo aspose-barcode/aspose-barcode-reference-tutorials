@@ -229,6 +229,6 @@ Boa codificação, e sinta‑se à vontade para compartilhar suas próprias vari
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar código de barras em C# – Gerar códigos PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Como gerar código de barras PDF417 em C# com dimensões personalizadas](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [Gerar código de barras PDF417 com configurações compactas em C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Como salvar código de barras em C# – Gerar códigos PDF417](/barcode/pt/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Como gerar código de barras PDF417 em C# com dimensões personalizadas](/barcode/pt/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Gerar código de barras PDF417 com configurações compactas em C#](/barcode/pt/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

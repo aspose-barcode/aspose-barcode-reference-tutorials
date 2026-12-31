@@ -231,6 +231,6 @@ Nyugodtan kísérletezz a paraméterekkel, és integráld a kódot a szállítá
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Planet vonalkód C#‑ban – komplett programozási útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Vonalkód generátor C# – Planet vonalkód és RM4SCC példa](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Planet vonalkód C#‑ban – komplett programozási útmutató](/barcode/hu/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Vonalkód generátor C# – Planet vonalkód és RM4SCC példa](/barcode/hu/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

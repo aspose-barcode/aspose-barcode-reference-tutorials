@@ -211,6 +211,6 @@ Ten **przykład generatora kodów kreskowych** pokazuje, jak ustawić szerokoś�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować kod kreskowy – typy kodów jednowymiarowych](/barcode/english/net/one-dimensional-barcode-types/)
-- [Jak ustawić obramowanie dla dostosowywania kodu ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-- [Jak generować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak generować kod kreskowy – typy kodów jednowymiarowych](/barcode/pl/net/one-dimensional-barcode-types/)
+- [Jak ustawić obramowanie dla dostosowywania kodu ITF-14](/barcode/pl/net/itf-14-barcode-customization/)
+- [Jak generować kody DataMatrix (ECC 200) przy użyciu Aspose.BarCode for .NET](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

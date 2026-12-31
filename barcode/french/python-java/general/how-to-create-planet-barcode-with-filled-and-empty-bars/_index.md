@@ -232,6 +232,6 @@ N’hésitez pas à expérimenter avec les paramètres et à intégrer le code d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un code‑barres Planet en C# – Guide complet étape par étape](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Créer un code‑barres planet en C# – guide complet de programmation](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Générateur de code‑barres C# – créer un code‑barres Planet et exemple RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Créer un code‑barres Planet en C# – Guide complet étape par étape](/barcode/fr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Créer un code‑barres planet en C# – guide complet de programmation](/barcode/fr/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Générateur de code‑barres C# – créer un code‑barres Planet et exemple RM4SCC](/barcode/fr/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

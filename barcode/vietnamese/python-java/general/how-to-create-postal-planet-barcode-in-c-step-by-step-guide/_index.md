@@ -166,6 +166,6 @@ Sẵn sàng khám phá thêm? Hãy thử tạo các ký hiệu bưu chính khác
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo hình ảnh mã vạch Planet trong C# – Cách tạo mã vạch bưu chính](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Trình tạo mã vạch C# – ví dụ tạo mã vạch Planet và RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Tạo mã vạch Planet trong C# – Hướng dẫn đầy đủ từng bước](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Tạo hình ảnh mã vạch Planet trong C# – Cách tạo mã vạch bưu chính](/barcode/vi/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Trình tạo mã vạch C# – ví dụ tạo mã vạch Planet và RM4SCC](/barcode/vi/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Tạo mã vạch Planet trong C# – Hướng dẫn đầy đủ từng bước](/barcode/vi/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

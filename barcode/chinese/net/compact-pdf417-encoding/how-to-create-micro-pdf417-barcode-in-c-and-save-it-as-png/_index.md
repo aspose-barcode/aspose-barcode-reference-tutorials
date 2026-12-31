@@ -202,6 +202,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索项目中的其他实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [How to generate micro pdf417 barcode in C# – step‑by‑step guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Create barcode PNG in C# – full guide to GS1 Micro PDF417](/barcode/zh/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [How to generate micro pdf417 barcode in C# – step‑by‑step guide](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [How to create PDF417 barcode image in C# with Macro PDF417 options](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

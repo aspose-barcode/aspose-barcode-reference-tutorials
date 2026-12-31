@@ -223,6 +223,6 @@ class FullExample
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與步驟說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [建立 DotCode 條碼影像 – 行與欄 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [建立條碼影像 C# – 設定 Codablock F 行與欄](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [如何使用 Aspose.BarCode for .NET 建立 DotCode 延伸代碼文字](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [建立 DotCode 條碼影像 – 行與欄 (Aspose.BarCode)](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [建立條碼影像 C# – 設定 Codablock F 行與欄](/barcode/zh-hant/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [如何使用 Aspose.BarCode for .NET 建立 DotCode 延伸代碼文字](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

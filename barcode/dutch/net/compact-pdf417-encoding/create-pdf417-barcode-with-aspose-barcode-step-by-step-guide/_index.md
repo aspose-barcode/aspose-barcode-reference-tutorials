@@ -212,6 +212,6 @@ Voel je vrij om te experimenteren met kolomtellingen, X‑dimension‑waarden en
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hoe PDF417 barcode te genereren – Compact PDF417 codering](/barcode/english/net/compact-pdf417-encoding/)
-- [Hoe een barcode uit PDF te lezen in Java met Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe PDF417 barcode te genereren – Compact PDF417 codering](/barcode/nl/net/compact-pdf417-encoding/)
+- [Hoe een barcode uit PDF te lezen in Java met Aspose.BarCode](/barcode/nl/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

@@ -232,6 +232,6 @@ namespace PostalBarcodeDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как генерировать штрихкоды — одноразмерные типы штрихкодов](/barcode/english/net/one-dimensional-barcode-types/)
-- [Как генерировать штрихкоды — конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как генерировать штрихкоды — одноразмерные типы штрихкодов](/barcode/ru/net/one-dimensional-barcode-types/)
+- [Как генерировать штрихкоды — конфигурация Code 39 с Aspose.BarCode](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Как генерировать DataMatrix штрихкоды (ECC 200) с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

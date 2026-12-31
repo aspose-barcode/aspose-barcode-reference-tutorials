@@ -220,9 +220,9 @@ Aspose.BarCode có thể giải mã **hơn 30 loại mã vạch** và xử lý h
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đọc DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Đọc mã DataMatrix C# – Tạo chế độ DataMatrix (Tự động)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Đọc mã vạch từ hình ảnh – Thành thạo việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Cách đọc DataMatrix với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-reading/)
+- [Đọc mã DataMatrix C# – Tạo chế độ DataMatrix (Tự động)](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Đọc mã vạch từ hình ảnh – Thành thạo việc trích xuất vùng mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Câu hỏi thường gặp
 

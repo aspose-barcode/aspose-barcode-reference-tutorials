@@ -182,6 +182,6 @@ Bom código e aproveite o poder do Aspose.Barcode nos seus projetos Python!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/pt/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/pt/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [How to print library version in Python using Aspose.Barcode](/barcode/pt/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

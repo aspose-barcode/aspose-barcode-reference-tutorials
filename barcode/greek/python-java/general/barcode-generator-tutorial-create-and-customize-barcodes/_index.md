@@ -179,6 +179,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μάθετε πώς να δημιουργήσετε και να τοποθετήσετε κείμενο barcode σε Java με Aspose.BarCode – Προσαρμογή κειμένου και στυλ](/barcode/english/java/text-and-styling/)
-- [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Πώς να δημιουργήσετε εικόνα barcode σε Java με Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Μάθετε πώς να δημιουργήσετε και να τοποθετήσετε κείμενο barcode σε Java με Aspose.BarCode – Προσαρμογή κειμένου και στυλ](/barcode/el/java/text-and-styling/)
+- [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Πώς να δημιουργήσετε εικόνα barcode σε Java με Aspose.BarCode](/barcode/el/java/barcode-rendering-techniques/)

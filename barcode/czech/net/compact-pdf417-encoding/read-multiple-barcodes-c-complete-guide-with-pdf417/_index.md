@@ -252,9 +252,9 @@ A: Knihovna dokáže zpracovat obrázky až do **200 MP** (přibližně 20 0
 A: Jediný licenční soubor může být použit na více serverech, pokud celkový počet současně běžících instancí nepřesáhne zakoupený počet licencí.
 
 ## Související články
-- [Jak generovat PDF417 čárové kódy – kompaktní kódování PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak vytvořit čárový kód – kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Jak generovat PDF417 čárové kódy – kompaktní kódování PDF417](/barcode/cs/net/compact-pdf417-encoding/)
+- [Jak vytvořit čárový kód – kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-reading/)
 
 ---
 

@@ -258,6 +258,6 @@ class PostalBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء باركود بريدي في C# – مثال مولّد كامل](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net مولّد باركود – تغيير ارتفاع الباركود](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [إنشاء ارتفاع مخصص للباركود – باركودات أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [إنشاء باركود بريدي في C# – مثال مولّد كامل](/barcode/ar/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net مولّد باركود – تغيير ارتفاع الباركود](/barcode/ar/python-java/general/net-barcode-generator-change-barcode-height/)
+- [إنشاء ارتفاع مخصص للباركود – باركودات أحادية البعد](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

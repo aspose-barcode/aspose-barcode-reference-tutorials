@@ -228,6 +228,6 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 
 ## आगे आप क्या सीखें?
 
-- [C# में Planet Barcode बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [C# में planet barcode बनाएं – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Barcode generator C# – Planet barcode और RM4SCC उदाहरण बनाएं](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [C# में Planet Barcode बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [C# में planet barcode बनाएं – पूर्ण प्रोग्रामिंग गाइड](/barcode/hi/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Barcode generator C# – Planet barcode और RM4SCC उदाहरण बनाएं](/barcode/hi/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

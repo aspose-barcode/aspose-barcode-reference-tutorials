@@ -177,6 +177,6 @@ N'hésitez pas à modifier l'exemple, essayer des hauteurs de barres supplément
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment définir la largeur et ajuster la hauteur d'un code-barres GS1 DataBar omnidirectionnel](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Comment définir la hauteur du code-barres, générer un code-barres DataBar en C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [Comment créer un code-barres Databar omnidirectionnel en C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Comment définir la largeur et ajuster la hauteur d'un code-barres GS1 DataBar omnidirectionnel](/barcode/fr/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Comment définir la hauteur du code-barres, générer un code-barres DataBar en C#](/barcode/fr/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [Comment créer un code-barres Databar omnidirectionnel en C#](/barcode/fr/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

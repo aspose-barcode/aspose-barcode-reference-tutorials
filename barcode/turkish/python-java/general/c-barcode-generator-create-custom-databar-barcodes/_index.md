@@ -238,6 +238,6 @@ Sonra, **how to generate barcode** PDF'leri, raporlara barkod yerleştirme veya 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Aspose.BarCode .NET API kullanarak Tek Boyutlu Databar 2D Barkodları Oluşturma](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [.NET API – Satır ve Sütun Yapılandırması ile Aspose.BarCode Databar barkodu oluşturma](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Aspose.BarCode for .NET kullanarak Tek Boyutlu Databar için Barkod Yüksekliğini Oluşturma ve Ayarlama](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Aspose.BarCode .NET API kullanarak Tek Boyutlu Databar 2D Barkodları Oluşturma](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [.NET API – Satır ve Sütun Yapılandırması ile Aspose.BarCode Databar barkodu oluşturma](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

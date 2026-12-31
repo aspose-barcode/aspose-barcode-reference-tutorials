@@ -39,7 +39,7 @@ Har du någonsin behövt **generera PDF417‑streckkod** men varit osäker på v
 
 I den här handledningen går vi igenom hur du **genererar streckkod från text**, justerar streckkodens storlek och ställer in anpassade streckkodsdimensioner — allt med det populära Aspose.BarCode‑biblioteket. När du är klar har du ett färdigt exempel som du kan klistra in i vilket .NET‑projekt som helst.
 
-[Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
+[Generate PDF417 barcode example](og-image.png "Generate PDF417 barcode example")
 
 ## Snabba svar
 - **Vilket bibliotek skapar PDF417‑streckkoder i .NET?** Aspose.BarCode for .NET.
@@ -208,9 +208,9 @@ A: `BarcodeGenerator` implementerar `IDisposable`. Använd en `using`‑block el
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra fler API‑funktioner och utforska alternativa implementeringssätt i egna projekt.
 
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/sv/net/one-dimensional-barcode-types/)
+- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/sv/net/datamatrix-barcode-configuration/)
 
 ---
 

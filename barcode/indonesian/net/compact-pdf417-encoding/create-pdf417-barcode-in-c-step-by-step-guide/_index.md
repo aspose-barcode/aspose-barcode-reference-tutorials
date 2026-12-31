@@ -146,9 +146,9 @@ Berbagai skenario mungkin memerlukan penyesuaian pada pengaturan generator. Di b
 Sekarang Anda dapat menghasilkan dan menyimpan kode batang PDF417, Anda mungkin ingin menjelajahi kemampuan terkait seperti menghasilkan kode QR, menyematkan kode batang dalam dokumen PDF, atau menyesuaikan warna untuk keselarasan merek. Semua ini menggunakan API `BarcodeGenerator` yang sama, sehingga Anda dapat memperluas contoh dengan usaha minimal.
 
 ## Panduan terkait
-- [Cara Membuat Kode Batang – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Menghasilkan Kode Batang DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Cara menghasilkan kode batang Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cara Membuat Kode Batang – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Menghasilkan Kode Batang DataMatrix (ECC 200) dengan Aspose.BarCode untuk .NET](/barcode/id/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cara menghasilkan kode batang Aztec dengan rasio aspek khusus menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Pertanyaan yang sering diajukan
 

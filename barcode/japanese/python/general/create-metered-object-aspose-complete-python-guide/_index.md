@@ -292,6 +292,6 @@ python aspose_metered_demo.py
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Barcode で Codabar バーコードを作成 – ジェネレータ＆リーダー API](/barcode/english/)
-- [Java でバーコード生成 - Aspose.BarCode を使用してコードテキストを設定](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Java でバーコード生成 – Aspose.BarCode で画像解像度を設定](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Aspose.Barcode で Codabar バーコードを作成 – ジェネレータ＆リーダー API](/barcode/ja/)
+- [Java でバーコード生成 - Aspose.BarCode を使用してコードテキストを設定](/barcode/ja/java/text-and-styling/setting-code-text/)
+- [Java でバーコード生成 – Aspose.BarCode で画像解像度を設定](/barcode/ja/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

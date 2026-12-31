@@ -234,6 +234,6 @@ Happy coding, and enjoy the power of multilingual barcode generation!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ की खोज कर सकें।
 
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose.BarCode for .NET (C#) में ASCII मोड के साथ DataMatrix बारकोड जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-- [Aspose.BarCode for .NET में DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे जेनरेट करें – चरण‑दर‑चरण गाइड](/barcode/hi/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET (C#) में ASCII मोड के साथ DataMatrix बारकोड जेनरेट करें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
+- [Aspose.BarCode for .NET में DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

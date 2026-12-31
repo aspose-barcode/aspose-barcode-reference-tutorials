@@ -252,9 +252,9 @@ A: Thư viện có thể xử lý ảnh lên tới **200 MP** (khoảng 20 0
 A: Một file giấy phép duy nhất có thể dùng trên nhiều server miễn là tổng số instance đồng thời không vượt quá số seat đã mua.
 
 ## Bài viết liên quan
-- [Cách tạo mã vạch PDF417 – Mã hóa PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Cách tạo Barcode – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách đọc DataMatrix Barcode với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Cách tạo mã vạch PDF417 – Mã hóa PDF417 Compact](/barcode/vi/net/compact-pdf417-encoding/)
+- [Cách tạo Barcode – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách đọc DataMatrix Barcode với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-reading/)
 
 ---
 

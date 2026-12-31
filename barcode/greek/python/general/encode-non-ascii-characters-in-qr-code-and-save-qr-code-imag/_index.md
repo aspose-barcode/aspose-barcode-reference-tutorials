@@ -202,6 +202,6 @@ QR code saved to output/qr_extended.png
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Οδηγός πλήρης](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Δημιουργία barcode Code128 με Aspose.Barcode Python – Οδηγός πλήρης](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη barcode Python – Οδηγός βήμα‑βήμα](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Οδηγός πλήρης](/barcode/el/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Δημιουργία barcode Code128 με Aspose.Barcode Python – Οδηγός πλήρης](/barcode/el/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Εμφάνιση ονόματος προϊόντος χρησιμοποιώντας τη βιβλιοθήκη barcode Python – Οδηγός βήμα‑βήμα](/barcode/el/python/general/display-product-name-using-python-barcode-library-step-by-st/)

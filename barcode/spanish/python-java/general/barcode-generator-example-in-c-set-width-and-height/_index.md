@@ -208,6 +208,6 @@ Este **ejemplo de generador de códigos de barras** demuestra cómo establecer e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar códigos de barras - Tipos de códigos de barras unidimensionales](/barcode/english/net/one-dimensional-barcode-types/)
-- [Cómo establecer borde para la personalización de códigos de barras ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-- [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cómo generar códigos de barras - Tipos de códigos de barras unidimensionales](/barcode/es/net/one-dimensional-barcode-types/)
+- [Cómo establecer borde para la personalización de códigos de barras ITF-14](/barcode/es/net/itf-14-barcode-customization/)
+- [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode para .NET](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

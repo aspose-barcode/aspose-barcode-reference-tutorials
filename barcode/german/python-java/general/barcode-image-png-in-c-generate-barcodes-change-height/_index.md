@@ -172,6 +172,6 @@ class Program
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Barcode mit benutzerdefinierter Höhe erstellen – Ein‑dimensionaler Barcode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Barcode‑Bild C# erstellen – GS1 DataMatrix Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Barcode mit benutzerdefinierter Höhe erstellen – Ein‑dimensionaler Barcode](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Barcode PNG erstellen – DataMatrix Seitenverhältnis – Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Barcode‑Bild C# erstellen – GS1 DataMatrix Beispiel](/barcode/de/net/gs1-barcode-encoding/gs1-datamatrix-example/)

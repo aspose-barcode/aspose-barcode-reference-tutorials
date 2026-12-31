@@ -223,6 +223,6 @@ namespace BarcodeHeightDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα-βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αλλάξετε το περίγραμμα – Δημιουργία τύπου περιγράμματος ITF-14 Barcode](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Πώς να δημιουργήσετε Barcode - Τύποι μονοδιάστατων Barcode](/barcode/english/net/one-dimensional-barcode-types/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να αλλάξετε το περίγραμμα – Δημιουργία τύπου περιγράμματος ITF-14 Barcode](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Πώς να δημιουργήσετε Barcode - Τύποι μονοδιάστατων Barcode](/barcode/el/net/one-dimensional-barcode-types/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

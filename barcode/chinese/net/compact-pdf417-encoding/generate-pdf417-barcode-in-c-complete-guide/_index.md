@@ -188,9 +188,9 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 ## 接下来应该学习什么？
 以下教程涵盖与本指南紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [如何使用 Aspose.BarCode 创建条码 – 紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 在 Java 中生成条码图像](/barcode/english/java/barcode-rendering-techniques/)
-- [在 Java 中生成条码 – 使用 Aspose.BarCode 设置图像分辨率](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [如何使用 Aspose.BarCode 创建条码 – 紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 在 Java 中生成条码图像](/barcode/zh/java/barcode-rendering-techniques/)
+- [在 Java 中生成条码 – 使用 Aspose.BarCode 设置图像分辨率](/barcode/zh/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## 常见问题
 

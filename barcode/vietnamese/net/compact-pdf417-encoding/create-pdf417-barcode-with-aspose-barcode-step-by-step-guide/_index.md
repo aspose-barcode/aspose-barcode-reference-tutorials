@@ -212,6 +212,6 @@ Bạn có thể tự do thử nghiệm với số cột, giá trị X‑dimensio
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách tạo mã vạch PDF417 – Mã hoá PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Cách đọc mã vạch từ PDF trong Java bằng Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách tạo mã vạch PDF417 – Mã hoá PDF417 Compact](/barcode/vi/net/compact-pdf417-encoding/)
+- [Cách đọc mã vạch từ PDF trong Java bằng Aspose.BarCode](/barcode/vi/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

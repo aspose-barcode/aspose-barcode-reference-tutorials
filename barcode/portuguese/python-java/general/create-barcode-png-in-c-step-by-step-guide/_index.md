@@ -201,6 +201,6 @@ A partir daqui, você pode explorar outros tipos de códigos de barras, experime
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar PNG de código de barras – Proporção do DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Como personalizar a proporção do código de barras Codablock F com Aspose.BarCode para .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Criar PNG de código de barras – Proporção do DataMatrix – Aspose.BarCode](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Como gerar código de barras Aztec com proporção personalizada usando Aspose.BarCode para .NET](/barcode/pt/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Como personalizar a proporção do código de barras Codablock F com Aspose.BarCode para .NET](/barcode/pt/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

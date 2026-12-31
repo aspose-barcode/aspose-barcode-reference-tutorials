@@ -231,6 +231,6 @@ if not data.isdigit() or len(data) > 6:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود Planet بصيغة PNG باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [كيفية إنشاء باركود بنص باستخدام تنسيق Planet في بايثون](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [كيفية إنشاء باركود Planet بأشرطة مملوءة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [كيفية إنشاء باركود Planet بصيغة PNG باستخدام بايثون](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [كيفية إنشاء باركود بنص باستخدام تنسيق Planet في بايثون](/barcode/ar/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [كيفية إنشاء باركود Planet بأشرطة مملوءة وفارغة](/barcode/ar/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

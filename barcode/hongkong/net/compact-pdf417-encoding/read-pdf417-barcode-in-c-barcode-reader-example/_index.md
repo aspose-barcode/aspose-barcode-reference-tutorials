@@ -217,9 +217,9 @@ Aspose.BarCode 能解碼 **30+ 條碼類型**，且可處理高達 **200 MP** 
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源都包含完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-reading/)
-- [讀取 DataMatrix 條碼 C# – 產生 DataMatrix 模式（自動）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [從影像讀取條碼 – 精通 Java 中 Aspose.BarCode 的條碼區域擷取](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/zh-hant/net/datamatrix-barcode-reading/)
+- [讀取 DataMatrix 條碼 C# – 產生 DataMatrix 模式（自動）](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [從影像讀取條碼 – 精通 Java 中 Aspose.BarCode 的條碼區域擷取](/barcode/zh-hant/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## 常見問題
 

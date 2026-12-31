@@ -193,6 +193,6 @@ Känn dig fri att experimentera med olika dimensioner, kodningar och utdataforma
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa poststreckkod bild i C# – Fullständig steg‑för‑steg‑guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Skapa poststreckkod i C# – Fullt generator‑exempel](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Streckkodsgenerator‑exempel i C# – ange bredd och höjd](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Skapa poststreckkod bild i C# – Fullständig steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Skapa poststreckkod i C# – Fullt generator‑exempel](/barcode/sv/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Streckkodsgenerator‑exempel i C# – ange bredd och höjd](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

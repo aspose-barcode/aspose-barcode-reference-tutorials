@@ -221,6 +221,6 @@ for idx, data in enumerate(data_list, start=1):
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [बारकोड PNG बनाएं – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Aspose.BarCode के साथ Java में code128 बारकोड इमेज कैसे बनाएं](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [बारकोड PNG बनाएं – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Aspose.BarCode के साथ Java में code128 बारकोड इमेज कैसे बनाएं](/barcode/hi/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

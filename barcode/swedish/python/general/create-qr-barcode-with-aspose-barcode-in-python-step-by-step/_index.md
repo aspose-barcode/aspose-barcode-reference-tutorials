@@ -249,6 +249,6 @@ Experimentera med olika datapayloads och visuella inställningar för att passa 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar dotcode utökad kodtext med Aspose.BarCode för .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Skapa streckkod Aspose .NET – Konfigurera DataMatrix‑kodtext](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Hur man skapar tyst zon för ITF-14‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hur man skapar dotcode utökad kodtext med Aspose.BarCode för .NET](/barcode/sv/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Skapa streckkod Aspose .NET – Konfigurera DataMatrix‑kodtext](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Hur man skapar tyst zon för ITF-14‑streckkod med Aspose.BarCode för .NET](/barcode/sv/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

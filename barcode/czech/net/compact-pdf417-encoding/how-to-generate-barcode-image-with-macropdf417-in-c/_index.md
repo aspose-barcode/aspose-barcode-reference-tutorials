@@ -184,6 +184,6 @@ Velikost souboru obrázku bude přibližně 30‑40 KB, v závislosti na zvole
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vygenerovat obrázek PDF417 čárového kódu pomocí Aspose.BarCode v C# – krok za krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Jak vygenerovat čárový kód s vlastním textem pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [Jak číst čárové kódy z obrázku pomocí C# s Aspose.BarCode – krok za krokem průvodce](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Vygenerovat obrázek PDF417 čárového kódu pomocí Aspose.BarCode v C# – krok za krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Jak vygenerovat čárový kód s vlastním textem pomocí Aspose.BarCode pro .NET](/barcode/cs/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [Jak číst čárové kódy z obrázku pomocí C# s Aspose.BarCode – krok za krokem průvodce](/barcode/cs/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

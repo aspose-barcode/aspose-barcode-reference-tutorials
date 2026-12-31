@@ -256,6 +256,6 @@ Feliz codificação, e que seus códigos de barras sejam sempre escaneáveis!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Criar Barcode PNG – Proporção de Aspecto DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Como Gerar Códigos de Barras DataMatrix (ECC 200) com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Criar imagem de código de barras C# – Exemplo GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Criar Barcode PNG – Proporção de Aspecto DataMatrix – Aspose.BarCode](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Como Gerar Códigos de Barras DataMatrix (ECC 200) com Aspose.BarCode para .NET](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Criar imagem de código de barras C# – Exemplo GS1 DataMatrix](/barcode/pt/net/gs1-barcode-encoding/gs1-datamatrix-example/)

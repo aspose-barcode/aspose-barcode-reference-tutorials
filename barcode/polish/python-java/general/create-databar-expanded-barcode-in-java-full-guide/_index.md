@@ -164,6 +164,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować kod kreskowy w Javie: Utwórz dokładny obraz kodu kreskowego](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Przewodnik po kodzie Databar Expanded Stacked – jak generować i rozmiarować w C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Jak utworzyć omnidirectional Databar barcode w C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Jak generować kod kreskowy w Javie: Utwórz dokładny obraz kodu kreskowego](/barcode/pl/java/barcode-basics/creating-image-exact-barcode/)
+- [Przewodnik po kodzie Databar Expanded Stacked – jak generować i rozmiarować w C#](/barcode/pl/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Jak utworzyć omnidirectional Databar barcode w C#](/barcode/pl/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

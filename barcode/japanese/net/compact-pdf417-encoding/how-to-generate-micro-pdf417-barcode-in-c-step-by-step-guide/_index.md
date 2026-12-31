@@ -204,6 +204,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を拡張し、関連するトピックを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [バーコードジェネレータチュートリアル: C# で PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [C# でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [PDF417 バーコードの生成方法 – 完全プログラミングガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [バーコードジェネレータチュートリアル: C# で PDF417 バーコードを生成する方法](/barcode/ja/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [C# でバーコードを保存する方法 – PDF417 バーコードの生成](/barcode/ja/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417 バーコードの生成方法 – 完全プログラミングガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

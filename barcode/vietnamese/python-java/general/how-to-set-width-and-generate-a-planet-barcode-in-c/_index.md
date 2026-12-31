@@ -175,6 +175,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **cách thêm mã 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được minh họa trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo hình ảnh mã vạch Planet trong C# – Cách tạo mã vạch bưu chính](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Cách tạo mã vạch Code128 với thanh trống trong Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Tạo hình ảnh mã vạch Planet trong C# – Cách tạo mã vạch bưu chính](/barcode/vi/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Cách tạo mã vạch Code128 với thanh trống trong Java](/barcode/vi/java/image-manipulation/generating-barcode-empty-bars/)
+- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)

@@ -238,6 +238,6 @@ Teraz wiesz, jak **wyświetlić nazwę produktu**, **wydrukować datę wydania**
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [wyświetlanie nazwy produktu przy użyciu biblioteki Python barcode – przewodnik krok po kroku](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Jak wydrukować wersję Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Jak generować kod kreskowy przy użyciu Aspose.BarCode w Pythonie](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [wyświetlanie nazwy produktu przy użyciu biblioteki Python barcode – przewodnik krok po kroku](/barcode/pl/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Jak wydrukować wersję Aspose.Barcode (Python)](/barcode/pl/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Jak generować kod kreskowy przy użyciu Aspose.BarCode w Pythonie](/barcode/pl/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -273,9 +273,9 @@ Barcode saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية إنشاء باركود DataMatrix مع Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [إنشاء باركود Java - تعيين نص الكود باستخدام Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [كيفية إنشاء باركود – Compact PDF417 with Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية إنشاء باركود DataMatrix مع Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [إنشاء باركود Java - تعيين نص الكود باستخدام Aspose.BarCode](/barcode/ar/java/text-and-styling/setting-code-text/)
 
 **آخر تحديث:** 2026-10-14  
 **تم الاختبار مع:** Aspose.BarCode 24.11 for .NET  

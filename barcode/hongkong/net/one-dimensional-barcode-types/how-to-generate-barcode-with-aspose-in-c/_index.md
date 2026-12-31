@@ -268,6 +268,6 @@ generator.Parameters.Barcode.BackColor = System.Drawing.Color.White;
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟說明指南](/barcode/english/net/datamatrix-barcode-configuration/)
-- [如何在 C# 使用 Aspose 產生 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟說明指南](/barcode/zh-hant/net/datamatrix-barcode-configuration/)
+- [如何在 C# 使用 Aspose 產生 PDF417 條碼影像](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

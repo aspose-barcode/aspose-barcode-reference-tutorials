@@ -203,6 +203,6 @@ Thử nghiệm với các giá trị `XDimension` khác nhau và cờ `FilledBar
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có thể chạy được kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Mã Vạch Planet trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Trình tạo mã vạch C# – ví dụ tạo Planet barcode và RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Đầy Đủ với Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Tạo Mã Vạch Planet trong C# – Hướng Dẫn Chi Tiết Từng Bước](/barcode/vi/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Trình tạo mã vạch C# – ví dụ tạo Planet barcode và RM4SCC](/barcode/vi/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Đầy Đủ với Planet Barcode](/barcode/vi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

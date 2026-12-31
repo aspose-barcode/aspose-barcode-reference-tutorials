@@ -167,6 +167,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试不同实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 C# 和 Aspose.Barcode 创建 databar PNG 图像](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [如何在 C# 中使用 Aspose.Barcode 创建堆叠式 databar 条码](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [在 .NET 中自定义堆叠式全向 DataBar 的宽高比](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [如何使用 C# 和 Aspose.Barcode 创建 databar PNG 图像](/barcode/zh/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [如何在 C# 中使用 Aspose.Barcode 创建堆叠式 databar 条码](/barcode/zh/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [在 .NET 中自定义堆叠式全向 DataBar 的宽高比](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

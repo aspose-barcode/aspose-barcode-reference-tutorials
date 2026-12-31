@@ -220,6 +220,6 @@ Nyugodtan kísérletezz a sávvastagsággal, színekkel és kép felbontással, 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [PNG vonalkód generálása Aspose.BarCode for .NET‑tel: Egy‑dimenziós kitöltött sávok](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/hu/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [PNG vonalkód generálása Aspose.BarCode for .NET‑tel: Egy‑dimenziós kitöltött sávok](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

@@ -227,6 +227,6 @@ QR barcode saved to QRVersionM4.png
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Barcode로 바코드 이미지 생성 – 단계별 가이드](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [C#에서 Aspose.BarCode를 사용해 바코드 이미지 생성 및 PNG 형식 저장](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [C#에서 마이크로 PDF417 바코드 생성 및 PNG 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Aspose.Barcode로 바코드 이미지 생성 – 단계별 가이드](/barcode/ko/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [C#에서 Aspose.BarCode를 사용해 바코드 이미지 생성 및 PNG 형식 저장](/barcode/ko/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [C#에서 마이크로 PDF417 바코드 생성 및 PNG 생성 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

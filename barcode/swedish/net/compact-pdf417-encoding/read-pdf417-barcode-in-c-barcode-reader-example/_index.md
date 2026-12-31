@@ -220,9 +220,9 @@ Aspose.BarCode kan avkoda **30+ barcode types** och bearbetar bilder upp till **
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Läs DataMatrix‑streckkod C# – Generera DataMatrix‑läge (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Läs streckkod från bild – Mästra extrahering av streckkodsområde i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/sv/net/datamatrix-barcode-reading/)
+- [Läs DataMatrix‑streckkod C# – Generera DataMatrix‑läge (Auto)](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Läs streckkod från bild – Mästra extrahering av streckkodsområde i Java med Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Vanliga frågor
 

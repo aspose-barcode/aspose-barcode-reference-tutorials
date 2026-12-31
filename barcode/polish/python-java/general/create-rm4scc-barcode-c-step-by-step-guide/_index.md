@@ -208,6 +208,6 @@ Następnie rozważ eksplorację innych symbologii pocztowych, takich jak **POSTN
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generator kodów kreskowych C# – utwórz przykład kodu Planet i RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Utwórz kod kreskowy RM4SCC C# i ustaw wysokość kodu](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [Utwórz kod kreskowy Planet w C# — pełny przewodnik krok po kroku](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Generator kodów kreskowych C# – utwórz przykład kodu Planet i RM4SCC](/barcode/pl/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Utwórz kod kreskowy RM4SCC C# i ustaw wysokość kodu](/barcode/pl/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [Utwórz kod kreskowy Planet w C# — pełny przewodnik krok po kroku](/barcode/pl/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

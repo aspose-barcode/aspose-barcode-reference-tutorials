@@ -187,6 +187,6 @@ Buona programmazione, e che le tue scansioni siano sempre prive di errori!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare barcode code128 in Java e impostare l'altezza della barra](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Come generare barcode in Java: Creare un'immagine barcode esatta](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Crea Barcode PNG – Rapporto d'aspetto DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Come creare barcode code128 in Java e impostare l'altezza della barra](/barcode/it/java/barcode-configuration/setting-bars-height/)
+- [Come generare barcode in Java: Creare un'immagine barcode esatta](/barcode/it/java/barcode-basics/creating-image-exact-barcode/)
+- [Crea Barcode PNG – Rapporto d'aspetto DataMatrix – Aspose.BarCode](/barcode/it/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

@@ -243,6 +243,6 @@ Silakan bereksperimen dengan nilai `XDimension` yang berbeda, warna, atau gambar
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghasilkan barcode pos di C# dengan dimensi khusus](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [Cara membuat barcode planet PNG dengan C# – panduan langkah demi langkah](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Cara mengatur lebar dan menghasilkan barcode Planet di C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Cara menghasilkan barcode pos di C# dengan dimensi khusus](/barcode/id/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Cara membuat barcode planet PNG dengan C# – panduan langkah demi langkah](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Cara mengatur lebar dan menghasilkan barcode Planet di C#](/barcode/id/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

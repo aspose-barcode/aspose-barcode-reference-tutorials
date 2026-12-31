@@ -240,6 +240,6 @@ Nyní víte, **jak generovat čárový kód** v Pythonu pomocí Aspose.BarCode, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Jak generovat čárový kód v Javě – Kompletní průvodce konfigurací](/barcode/english/java/barcode-configuration/)
-- [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)
+- [Jak generovat čárový kód v Javě – Kompletní průvodce konfigurací](/barcode/cs/java/barcode-configuration/)
+- [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

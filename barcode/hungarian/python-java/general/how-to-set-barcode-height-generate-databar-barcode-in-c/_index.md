@@ -196,6 +196,6 @@ Az ugyanazon `BarcodeGenerator` példány újrafelhasználásával elkerülhető
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar számára az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hogyan hozzunk létre databar PNG képeket C#-ban és az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Hogyan generáljunk egyedi méretű vonalkódot és mentsük el a képet C#-ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Hogyan generáljunk és állítsunk be vonalkód magasságot egy dimenziós Databar számára az Aspose.BarCode for .NET használatával](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hogyan hozzunk létre databar PNG képeket C#-ban és az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Hogyan generáljunk egyedi méretű vonalkódot és mentsük el a képet C#-ban](/barcode/hu/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

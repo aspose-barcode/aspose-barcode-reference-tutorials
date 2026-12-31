@@ -305,9 +305,9 @@ namespace Pdf417ReaderDemo
 - **Integrate with ASP.NET Core** – 建立接受上傳圖像並回傳解碼欄位 JSON 的 Web 端點。  
 
 ### 其他實用連結
-- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-reading/)  
-- [如何使用 Aspose.BarCode 建立條碼 – Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
-- [讀取 DataMatrix 條碼 C# – 產生 DataMatrix 模式（自動）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [如何使用 Aspose.BarCode for .NET 讀取 DataMatrix 條碼](/barcode/zh-hant/net/datamatrix-barcode-reading/)  
+- [如何使用 Aspose.BarCode 建立條碼 – Compact PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
+- [讀取 DataMatrix 條碼 C# – 產生 DataMatrix 模式（自動）](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 
 隨意試驗：更改圖像路徑、在同一資料夾放入普通 PDF417，或調整 `DecodeType` 旗標以觀察函式庫的行為。你玩得越多，就會越熟悉 **read barcode image c#** 的情境。
 

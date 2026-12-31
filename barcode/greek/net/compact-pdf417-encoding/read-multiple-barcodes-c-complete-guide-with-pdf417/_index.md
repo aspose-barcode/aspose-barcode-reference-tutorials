@@ -255,9 +255,9 @@ license.SetLicense("Aspose.BarCode.lic");
 Α: Ένα μόνο αρχείο άδειας μπορεί να χρησιμοποιηθεί σε πολλούς διακομιστές, εφόσον ο συνολικός αριθμός ταυτόχρονων στιγμιοτύπων δεν υπερβαίνει τον αγορασμένο αριθμό θέσεων.
 
 ## Σχετικά άρθρα
-- [Πώς να δημιουργήσετε PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Πώς να διαβάσετε DataMatrix Barcodes με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Πώς να δημιουργήσετε PDF417 Barcodes – Compact PDF417 Encoding](/barcode/el/net/compact-pdf417-encoding/)
+- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να διαβάσετε DataMatrix Barcodes με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-reading/)
 
 **Τελευταία ενημέρωση:** 2026-10-04  
 **Δοκιμάστηκε με:** Aspose.BarCode 23.9 for .NET  

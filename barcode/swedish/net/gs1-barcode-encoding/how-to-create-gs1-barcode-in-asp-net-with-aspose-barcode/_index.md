@@ -228,6 +228,6 @@ Lycka till med kodningen, och låt dina applikationer tala det universella språ
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar code 128‑streckkod med GS1 med Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Hur man skapar Barcode Quiet Zone för ITF-14 med Aspose.BarCode för .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hur man skapar ITF-14‑streckkod .NET – Omfattande Aspose.BarCode‑handledningar](/barcode/english/net/)
+- [Hur man skapar code 128‑streckkod med GS1 med Aspose.BarCode](/barcode/sv/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Hur man skapar Barcode Quiet Zone för ITF-14 med Aspose.BarCode för .NET](/barcode/sv/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hur man skapar ITF-14‑streckkod .NET – Omfattande Aspose.BarCode‑handledningar](/barcode/sv/net/)

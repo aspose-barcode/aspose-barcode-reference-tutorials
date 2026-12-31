@@ -195,6 +195,6 @@ public class Pdf417Metadata
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/english/net/datamatrix-barcode-reading/)
-- [Aspose.BarCode के साथ बारकोड बनाना – कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DataMatrix बारकोड C# में पढ़ें – DataMatrix मोड (ऑटो) उत्पन्न करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/hi/net/datamatrix-barcode-reading/)
+- [Aspose.BarCode के साथ बारकोड बनाना – कॉम्पैक्ट PDF417](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DataMatrix बारकोड C# में पढ़ें – DataMatrix मोड (ऑटो) उत्पन्न करें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)

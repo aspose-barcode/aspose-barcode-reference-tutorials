@@ -204,5 +204,5 @@ Ahora sabes **cómo crear archivos de imagen de código de barras** con Aspose.B
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear una imagen de código de barras PDF417 en C# – guía completa](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Cómo crear una imagen de código de barras PDF417 en C# con opciones Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Cómo crear una imagen de código de barras PDF417 en C# – guía completa](/barcode/es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Cómo crear una imagen de código de barras PDF417 en C# con opciones Macro PDF417](/barcode/es/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

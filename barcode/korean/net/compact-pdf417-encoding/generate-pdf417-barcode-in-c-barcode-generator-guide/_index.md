@@ -94,6 +94,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 자세히 설명합니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [바코드 만들기 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 바코드 생성 – Compact PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode for .NET을 사용한 사용자 지정 종횡비 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [바코드 만들기 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 바코드 생성 – Compact PDF417 인코딩](/barcode/ko/net/compact-pdf417-encoding/)
+- [Aspose.BarCode for .NET을 사용한 사용자 지정 종횡비 Aztec 바코드 생성](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

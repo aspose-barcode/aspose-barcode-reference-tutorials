@@ -206,6 +206,6 @@ Artık **planet barkod** görüntüleri oluşturabildiğinize göre, aşağıdak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta Planet Barkod Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Barcode generator C# – Planet barkod ve RM4SCC örneği oluşturma](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [C#'ta Posta Barkodu Oluşturma – Planet Barkodlu Tam Kılavuz](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C#'ta Planet Barkod Oluşturma – Tam Adım‑Adım Kılavuz](/barcode/tr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – Planet barkod ve RM4SCC örneği oluşturma](/barcode/tr/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [C#'ta Posta Barkodu Oluşturma – Planet Barkodlu Tam Kılavuz](/barcode/tr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

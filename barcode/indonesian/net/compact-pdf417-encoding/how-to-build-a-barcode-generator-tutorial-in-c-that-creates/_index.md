@@ -229,6 +229,6 @@ Selamat coding, dan jangan ragu untuk berbagi variasi **tutorial generator barco
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Cara Menghasilkan Barcode PDF417 di C# dengan Dimensi Khusus](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [Menghasilkan Barcode PDF417 dengan Pengaturan Kompak di C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Cara Menyimpan Barcode di C# – Menghasilkan Barcode PDF417](/barcode/id/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cara Menghasilkan Barcode PDF417 di C# dengan Dimensi Khusus](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Menghasilkan Barcode PDF417 dengan Pengaturan Kompak di C#](/barcode/id/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

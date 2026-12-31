@@ -219,6 +219,6 @@ Happy coding, and feel free to tweak the example to suit your own project’s ne
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java में बारकोड जनरेट करना – पूर्ण कॉन्फ़िगरेशन गाइड](/barcode/english/java/barcode-configuration/)
-- [Java में Aspose.BarCode का उपयोग करके बारकोड में कैप्शन जोड़ना](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Java में Aspose.BarCode के साथ बारकोड इमेज जनरेट करना](/barcode/english/java/barcode-rendering-techniques/)
+- [Java में बारकोड जनरेट करना – पूर्ण कॉन्फ़िगरेशन गाइड](/barcode/hi/java/barcode-configuration/)
+- [Java में Aspose.BarCode का उपयोग करके बारकोड में कैप्शन जोड़ना](/barcode/hi/java/text-and-styling/adding-caption-barcode/)
+- [Java में Aspose.BarCode के साथ बारकोड इमेज जनरेट करना](/barcode/hi/java/barcode-rendering-techniques/)

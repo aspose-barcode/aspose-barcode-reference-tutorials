@@ -212,6 +212,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [إنشاء باركود بالنص – دليل كامل لـ PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [إنشاء باركود بالنص – دليل كامل لـ PDF417 Macro](/barcode/ar/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل خطوة بخطوة](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

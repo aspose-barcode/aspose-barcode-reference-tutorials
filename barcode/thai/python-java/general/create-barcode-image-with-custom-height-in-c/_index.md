@@ -213,6 +213,6 @@ namespace BarcodeHeightDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Change Barcode Height in C# – Complete Guide](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [How to create rm4scc barcode and control its height in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [How to Change Barcode Height in C# – Complete Guide](/barcode/th/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode generator example – create Planet and RM4SCC barcodes with custom height](/barcode/th/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [How to create rm4scc barcode and control its height in C#](/barcode/th/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

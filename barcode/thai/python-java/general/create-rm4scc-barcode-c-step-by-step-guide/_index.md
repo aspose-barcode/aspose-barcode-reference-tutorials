@@ -206,6 +206,6 @@ dotnet run
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [Barcode generator C# – สร้างบาร์โค้ด Planet และตัวอย่าง RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [สร้างบาร์โค้ด RM4SCC C# และตั้งค่าความสูงของบาร์โค้ด](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [สร้างบาร์โค้ด Planet ด้วย C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – สร้างบาร์โค้ด Planet และตัวอย่าง RM4SCC](/barcode/th/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [สร้างบาร์โค้ด RM4SCC C# และตั้งค่าความสูงของบาร์โค้ด](/barcode/th/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [สร้างบาร์โค้ด Planet ด้วย C# – คู่มือเต็มขั้นตอน](/barcode/th/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

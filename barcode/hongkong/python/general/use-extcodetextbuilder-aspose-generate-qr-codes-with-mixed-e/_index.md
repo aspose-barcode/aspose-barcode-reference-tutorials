@@ -222,6 +222,6 @@ qr_generator.save("qr_custom.png", BarCodeImageFormat.PNG, 300)  # 300 DPI
 
 以下教學與本篇內容緊密相關，能進一步擴展你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能或探索替代實作方式。
 
-- [產生條碼 Java – 使用 Aspose.BarCode 設定代碼文字](/barcode/english/java/text-and-styling/setting-code-text/)
-- [建立條碼 .NET – 設定 DataMatrix 代碼文字](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aztec 代碼文字編碼 – Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [產生條碼 Java – 使用 Aspose.BarCode 設定代碼文字](/barcode/zh-hant/java/text-and-styling/setting-code-text/)
+- [建立條碼 .NET – 設定 DataMatrix 代碼文字](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aztec 代碼文字編碼 – Aspose.BarCode for .NET](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-code-text-encoding/)

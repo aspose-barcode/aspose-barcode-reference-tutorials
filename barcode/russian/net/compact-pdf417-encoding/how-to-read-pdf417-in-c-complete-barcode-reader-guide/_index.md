@@ -196,6 +196,6 @@ Populate the model:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в своих проектах.
 
-- [Как читать DataMatrix штрихкоды с помощью Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Как создать штрихкод – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Чтение DataMatrix штрихкода C# – Генерация режима DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Как читать DataMatrix штрихкоды с помощью Aspose.BarCode for .NET](/barcode/ru/net/datamatrix-barcode-reading/)
+- [Как создать штрихкод – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Чтение DataMatrix штрихкода C# – Генерация режима DataMatrix (Auto)](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)

@@ -238,6 +238,6 @@ Farklı çıktı formatlarıyla denemeler yapmaktan veya betiği bilgileri denet
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerinde uzmanlaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Python barcode kütüphanesini kullanarak ürün adını göster – adım adım rehber](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Aspose.BarCode ile Python'da barkod oluşturma](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Python barcode kütüphanesini kullanarak ürün adını göster – adım adım rehber](/barcode/tr/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/tr/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Aspose.BarCode ile Python'da barkod oluşturma](/barcode/tr/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

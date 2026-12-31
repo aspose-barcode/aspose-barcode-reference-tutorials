@@ -193,6 +193,6 @@ Parametrelerle özgürce deney yapın; kod, gelecekteki tüm barkod‑ile‑ilgi
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C# ile bir barkod jeneratörü kullanarak DataBar barkodları oluşturma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [C# ile bir barkod jeneratörü kullanarak DataBar Omni‑directional barkodları oluşturma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [C#’ta databar yığılmış barkod oluşturma – adım adım kılavuz](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [C# ile bir barkod jeneratörü kullanarak DataBar barkodları oluşturma](/barcode/tr/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [C# ile bir barkod jeneratörü kullanarak DataBar Omni‑directional barkodları oluşturma](/barcode/tr/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C#’ta databar yığılmış barkod oluşturma – adım adım kılavuz](/barcode/tr/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

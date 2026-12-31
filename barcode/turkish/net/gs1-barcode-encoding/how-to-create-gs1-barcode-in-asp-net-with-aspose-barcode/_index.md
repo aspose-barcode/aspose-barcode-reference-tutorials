@@ -228,6 +228,6 @@ Happy coding, and let your applications speak the universal language of barcodes
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [GS1 ile kod 128 barkod nasıl oluşturulur Aspose.BarCode kullanarak](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur Aspose.BarCode for .NET Kullanarak](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [ITF-14 Barkod .NET Nasıl Oluşturulur – Kapsamlı Aspose.BarCode Öğreticileri](/barcode/english/net/)
+- [GS1 ile kod 128 barkod nasıl oluşturulur Aspose.BarCode kullanarak](/barcode/tr/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur Aspose.BarCode for .NET Kullanarak](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [ITF-14 Barkod .NET Nasıl Oluşturulur – Kapsamlı Aspose.BarCode Öğreticileri](/barcode/tr/net/)

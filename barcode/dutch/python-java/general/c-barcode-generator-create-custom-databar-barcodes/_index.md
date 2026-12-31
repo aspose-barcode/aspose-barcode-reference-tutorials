@@ -235,6 +235,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **hoe barcode**‑PD
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode‑hoogte te genereren en aan te passen voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Genereer één‑dimensionale Databar 2D‑barcodes met Aspose.BarCode .NET‑API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Genereer Aspose.BarCode Databar‑barcode met .NET‑API – rij‑ en kolomconfiguratie](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Hoe barcode‑hoogte te genereren en aan te passen voor één‑dimensionale Databar met Aspose.BarCode voor .NET](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Genereer één‑dimensionale Databar 2D‑barcodes met Aspose.BarCode .NET‑API](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Genereer Aspose.BarCode Databar‑barcode met .NET‑API – rij‑ en kolomconfiguratie](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

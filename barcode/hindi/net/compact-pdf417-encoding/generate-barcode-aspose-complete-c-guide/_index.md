@@ -275,9 +275,9 @@ Barcode saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 
 निम्न ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/hi/java/text-and-styling/setting-code-text/)
 
 ---
 

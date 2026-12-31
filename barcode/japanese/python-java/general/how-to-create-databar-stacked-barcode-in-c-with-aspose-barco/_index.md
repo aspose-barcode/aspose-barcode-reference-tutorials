@@ -234,6 +234,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [バーコードジェネレータ C# – DataBar Expanded Stacked 画像の作成](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [databar expanded stacked バーコードガイド – C# での生成とサイズ設定方法](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [.NET API を使用した Aspose.BarCode Databar バーコード生成 – 行と列の設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [バーコードジェネレータ C# – DataBar Expanded Stacked 画像の作成](/barcode/ja/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [databar expanded stacked バーコードガイド – C# での生成とサイズ設定方法](/barcode/ja/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [.NET API を使用した Aspose.BarCode Databar バーコード生成 – 行と列の設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

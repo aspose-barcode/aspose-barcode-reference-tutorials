@@ -210,4 +210,4 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как генерировать штрих‑код с ECI, используя Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Как генерировать штрих‑код с ECI, используя Aspose.Barcode Python](/barcode/ru/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)

@@ -200,6 +200,6 @@ Känn dig fri att anpassa exemplet, dela dina resultat eller ställa följdfråg
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar databar staplad streckkod i C# med Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Hur man skapar streckkodsbild med Aspose.Barcode i C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Hur man justerar streckkodsstorlek – Codablock F-aspektförhållande med Aspose.BarCode för .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Hur man skapar databar staplad streckkod i C# med Aspose.Barcode](/barcode/sv/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Hur man skapar streckkodsbild med Aspose.Barcode i C#](/barcode/sv/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Hur man justerar streckkodsstorlek – Codablock F-aspektförhållande med Aspose.BarCode för .NET](/barcode/sv/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

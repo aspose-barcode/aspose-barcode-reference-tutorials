@@ -258,5 +258,5 @@ A: Aspose.BarCode does not expose arbitrary user fields for Macro PDF417. If you
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 작업 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [PDF417 바코드 생성 방법 – 완전한 프로그래밍 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [C#에서 바코드 저장 방법 – PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417 바코드 생성 방법 – 완전한 프로그래밍 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C#에서 바코드 저장 방법 – PDF417 바코드 생성](/barcode/ko/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

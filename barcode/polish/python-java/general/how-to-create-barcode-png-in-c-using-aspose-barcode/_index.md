@@ -226,6 +226,6 @@ Od tego momentu możesz eksplorować inne symbologie, dodać tekst czytelny dla 
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć PNG z kodem kreskowym w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Jak utworzyć PNG z kodem kreskowym o niestandardowym stosunku wymiarów w C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Jak używać generatora kodów kreskowych w C# do tworzenia kodu Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Jak utworzyć PNG z kodem kreskowym w C# – przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Jak utworzyć PNG z kodem kreskowym o niestandardowym stosunku wymiarów w C#](/barcode/pl/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Jak używać generatora kodów kreskowych w C# do tworzenia kodu Planet](/barcode/pl/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

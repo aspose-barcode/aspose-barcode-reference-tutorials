@@ -230,6 +230,6 @@ namespace PostalBarcodeDemo
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Cách đặt độ rộng và tạo mã vạch Planet trong C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Tạo mã vạch bưu chính trong C# – Ví dụ đầy đủ về trình tạo](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/vi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Cách đặt độ rộng và tạo mã vạch Planet trong C#](/barcode/vi/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Tạo mã vạch bưu chính trong C# – Ví dụ đầy đủ về trình tạo](/barcode/vi/python-java/general/create-postal-barcode-in-c-full-generator-example/)

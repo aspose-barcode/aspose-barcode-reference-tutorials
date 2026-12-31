@@ -153,6 +153,6 @@ Készen áll a további felfedezésre? Próbáljon QR-kódokat hozzáadni ugyana
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre ITF-14 vonalkódot .NET-ben – Átfogó Aspose.BarCode oktatóanyagok](/barcode/english/net/)
-- [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hogyan hozzunk létre vonalkód csendes zónát .NET-ben a Code 16K-hoz az Aspose.BarCode használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hogyan hozzunk létre ITF-14 vonalkódot .NET-ben – Átfogó Aspose.BarCode oktatóanyagok](/barcode/hu/net/)
+- [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/hu/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hogyan hozzunk létre vonalkód csendes zónát .NET-ben a Code 16K-hoz az Aspose.BarCode használatával](/barcode/hu/net/code-16k-encoding/code-16k-quiet-zone-settings/)

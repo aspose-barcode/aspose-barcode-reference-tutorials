@@ -241,6 +241,6 @@ namespace QrBytesExample
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Barcode Generator .NET 編碼 Aztec 位元組](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [如何在 C# 中使用 Aspose 條碼產生自訂條碼大小](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [條碼產生器教學：建立與自訂條碼](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [如何使用 Barcode Generator .NET 編碼 Aztec 位元組](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [如何在 C# 中使用 Aspose 條碼產生自訂條碼大小](/barcode/zh-hant/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [條碼產生器教學：建立與自訂條碼](/barcode/zh-hant/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

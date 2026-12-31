@@ -211,6 +211,6 @@ Nyugodtan kísérletezz különböző adatkarakterláncokkal, képformátumokkal
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása & kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Aspose.BarCode Databar vonalkód generálása .NET API-val – Sor és oszlop konfiguráció](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Vonalkód generátor példa C#-ban – szélesség és magasság beállítása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása & kép exportálása](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Aspose.BarCode Databar vonalkód generálása .NET API-val – Sor és oszlop konfiguráció](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Vonalkód generátor példa C#-ban – szélesség és magasság beállítása](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

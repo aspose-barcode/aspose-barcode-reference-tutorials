@@ -235,6 +235,6 @@ namespace BarcodeDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как изменить высоту штрих‑кода в C# – Полное руководство](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Пример генератора штрих‑кода в C# – установка ширины и высоты](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Как использовать генератор штрих‑кода C# для создания штрих‑кодов DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Как изменить высоту штрих‑кода в C# – Полное руководство](/barcode/ru/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Пример генератора штрих‑кода в C# – установка ширины и высоты](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Как использовать генератор штрих‑кода C# для создания штрих‑кодов DataBar Omni‑directional](/barcode/ru/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

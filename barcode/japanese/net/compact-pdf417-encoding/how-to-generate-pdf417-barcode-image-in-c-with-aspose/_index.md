@@ -181,9 +181,9 @@ A: はい、UTF‑8 文字列をエンコードできます。Aspose は自動�
 
 以下のチュートリアルは、本稿で示した手法を拡張し、他のバーコードシンボルの統合方法を示します。
 
-- [コンパクト PDF417 バーコードの作成方法 – Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DataMatrix バーコード (ECC 200) の生成方法 – Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [カスタムアスペクト比で Aztec バーコードを生成する方法 – Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [コンパクト PDF417 バーコードの作成方法 – Aspose.BarCode](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DataMatrix バーコード (ECC 200) の生成方法 – Aspose.BarCode for .NET](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [カスタムアスペクト比で Aztec バーコードを生成する方法 – Aspose.BarCode for .NET](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 **最終更新日:** 2026-10-04  
 **テスト対象:** Aspose.BarCode 24.11 for .NET  

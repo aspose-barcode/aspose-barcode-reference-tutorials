@@ -228,6 +228,6 @@ namespace PostalBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود Planet بأشرطة مملوءة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [كيفية ضبط العرض وإنشاء باركود Planet في C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [إنشاء باركود بريدي في C# – مثال مولد كامل](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [كيفية إنشاء باركود Planet بأشرطة مملوءة وفارغة](/barcode/ar/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [كيفية ضبط العرض وإنشاء باركود Planet في C#](/barcode/ar/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [إنشاء باركود بريدي في C# – مثال مولد كامل](/barcode/ar/python-java/general/create-postal-barcode-in-c-full-generator-example/)

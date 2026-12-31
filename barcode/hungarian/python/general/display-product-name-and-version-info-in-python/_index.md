@@ -239,6 +239,6 @@ Nyugodtan kísérletezzen különböző kimeneti formátumokkal, vagy bővítse 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [termék nevének megjelenítése Python barcode könyvtárral – lépésről‑lépésre útmutató](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Hogyan nyomtassuk ki az Aspose.Barcode verzióját (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Hogyan generáljunk vonalkódot Aspose.BarCode segítségével Pythonban](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [termék nevének megjelenítése Python barcode könyvtárral – lépésről‑lépésre útmutató](/barcode/hu/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Hogyan nyomtassuk ki az Aspose.Barcode verzióját (Python)](/barcode/hu/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Hogyan generáljunk vonalkódot Aspose.BarCode segítségével Pythonban](/barcode/hu/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

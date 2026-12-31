@@ -184,9 +184,9 @@ A: Ja, Sie können UTF‑8‑Zeichenketten kodieren; Aspose wechselt automatisch
 ## Was sollten Sie als Nächstes erkunden?
 Die folgenden Tutorials erweitern die hier gezeigten Techniken und zeigen, wie andere Barcode‑Symbologien integriert werden können:
 
-- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mithilfe von Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET erzeugt](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mithilfe von Aspose.BarCode für .NET erzeugt](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

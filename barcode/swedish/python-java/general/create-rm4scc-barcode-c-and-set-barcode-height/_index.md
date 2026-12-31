@@ -143,6 +143,6 @@ Kopiera följande kod till `Program.cs`. Bygg och kör projektet; tre PNG‑file
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar code128 streckkod Java och anger stapelhöjd](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Hur man skapar tyst zon för streckkod .NET för Code 16K med Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hur man skapar Aztec‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [Hur man skapar code128 streckkod Java och anger stapelhöjd](/barcode/sv/java/barcode-configuration/setting-bars-height/)
+- [Hur man skapar tyst zon för streckkod .NET för Code 16K med Aspose.BarCode](/barcode/sv/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hur man skapar Aztec‑streckkod med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/)

@@ -221,6 +221,6 @@ Berikut adalah program mandiri yang dapat Anda salin ke proyek konsol baru (`dot
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/id/java/barcode-configuration/generating-australia-post-barcode/)
+- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/id/net/code-16k-encoding/code-16k-quiet-zone-settings/)

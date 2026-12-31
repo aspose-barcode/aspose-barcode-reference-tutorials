@@ -147,9 +147,9 @@ generator.Parameters.Barcode.Pdf417.Truncate = true; // Enable compact mode
 ตอนนี้คุณสามารถสร้างและบันทึกบาร์โค้ด PDF417 ได้แล้ว คุณอาจสำรวจความสามารถที่เกี่ยวข้อง เช่น การสร้าง QR code, ฝังบาร์โค้ดในเอกสาร PDF, หรือปรับสีให้สอดคล้องกับแบรนด์ ทั้งหมดนี้ใช้ API `BarcodeGenerator` เดียวกัน ดังนั้นคุณสามารถขยายตัวอย่างได้โดยใช้ความพยายามเพียงเล็กน้อย
 
 ## คู่มือที่เกี่ยวข้อง
-- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้างบาร์โค้ด DataMatrix (ECC 200) ด้วย Aspose.BarCode for .NET](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [วิธีสร้างบาร์โค้ด Aztec ด้วยอัตราส่วนภาพที่กำหนดเองโดยใช้ Aspose.BarCode for .NET](/barcode/th/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## คำถามที่พบบ่อย
 

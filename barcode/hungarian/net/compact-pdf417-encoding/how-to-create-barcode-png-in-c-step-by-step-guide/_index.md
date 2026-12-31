@@ -270,6 +270,6 @@ Boldog kódolást, és élvezd a programozott módon generált, éles vonalkód 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk PDF417 vonalkódot és mentsük PNG‑ként C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Hogyan készítsünk PDF417 vonalkódot és állítsuk be a méretét C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [Hogyan készítsünk PDF417 vonalkódot C#‑ban kompakt móddal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Hogyan készítsünk PDF417 vonalkódot és mentsük PNG‑ként C#‑ban](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Hogyan készítsünk PDF417 vonalkódot és állítsuk be a méretét C#‑ban](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [Hogyan készítsünk PDF417 vonalkódot C#‑ban kompakt móddal](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

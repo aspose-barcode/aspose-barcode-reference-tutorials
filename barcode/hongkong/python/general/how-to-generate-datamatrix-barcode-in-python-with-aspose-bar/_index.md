@@ -232,6 +232,6 @@ Barcode saved as YOUR_DIRECTORY/extended_codetext.png
 
 以下教學涵蓋與本指南技術密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟指南](/barcode/english/net/datamatrix-barcode-configuration/)
-- [在 Aspose.BarCode for .NET (C#) 中以 ASCII 模式產生 DataMatrix 條碼](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
-- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 – 步驟指南](/barcode/zh-hant/net/datamatrix-barcode-configuration/)
+- [在 Aspose.BarCode for .NET (C#) 中以 ASCII 模式產生 DataMatrix 條碼](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-ascii/)
+- [如何使用 Aspose.BarCode for .NET 產生 DataMatrix 條碼 (ECC 200)](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

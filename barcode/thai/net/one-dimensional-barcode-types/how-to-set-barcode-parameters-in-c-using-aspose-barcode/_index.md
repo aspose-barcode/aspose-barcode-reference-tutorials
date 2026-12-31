@@ -190,6 +190,6 @@ qrGenerator.Save("qr.png", BarCodeImageFormat.Png);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีสร้าง Quiet Zone สำหรับบาร์โค้ด ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [วิธีสร้างบาร์โค้ด Aztec ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/aztec-barcode-encoding/)
-- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้าง Quiet Zone สำหรับบาร์โค้ด ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [วิธีสร้างบาร์โค้ด Aztec ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/aztec-barcode-encoding/)
+- [วิธีสร้างบาร์โค้ด – Compact PDF417 ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

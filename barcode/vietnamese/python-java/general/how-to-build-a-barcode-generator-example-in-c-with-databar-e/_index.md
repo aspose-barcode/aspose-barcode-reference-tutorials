@@ -215,6 +215,6 @@ Hãy tự do thử nghiệm với các chuỗi dữ liệu khác nhau, định d
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ví dụ tạo mã vạch trong C# – Đặt cột, hàng & Xuất ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Tạo mã Databar Aspose.BarCode bằng .NET API – Cấu hình hàng & cột](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Ví dụ tạo mã vạch trong C# – Đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Ví dụ tạo mã vạch trong C# – Đặt cột, hàng & Xuất ảnh](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Tạo mã Databar Aspose.BarCode bằng .NET API – Cấu hình hàng & cột](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Ví dụ tạo mã vạch trong C# – Đặt chiều rộng và chiều cao](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

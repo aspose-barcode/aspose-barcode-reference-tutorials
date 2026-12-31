@@ -258,9 +258,9 @@ Hãy tự do thử nghiệm với các kích thước, cài đặt cột và lo�
 ## Bạn nên học gì tiếp theo?
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách Tạo Mã Vạch – Cấu Hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Cách Tạo Mã Vạch - Các Loại Mã Vạch Một Chiều](/barcode/english/net/one-dimensional-barcode-types/)
+- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách Tạo Mã Vạch – Cấu Hình Code 39 với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cách Tạo Mã Vạch - Các Loại Mã Vạch Một Chiều](/barcode/vi/net/one-dimensional-barcode-types/)
 
 ## Câu hỏi thường gặp
 

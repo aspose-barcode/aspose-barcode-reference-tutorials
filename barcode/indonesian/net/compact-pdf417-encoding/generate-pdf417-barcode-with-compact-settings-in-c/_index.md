@@ -220,6 +220,6 @@ Selamat coding, dan silakan sesuaikan pengaturan untuk mencocokkan lingkungan pe
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menghasilkan Kode Batang PDF417 – Enkoding PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
-- [Cara Membuat Kode Batang – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Menghasilkan Kode Batang PDF417 dengan Aspose – Panduan Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Cara Menghasilkan Kode Batang PDF417 – Enkoding PDF417 Kompak](/barcode/id/net/compact-pdf417-encoding/)
+- [Cara Membuat Kode Batang – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Menghasilkan Kode Batang PDF417 dengan Aspose – Panduan Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

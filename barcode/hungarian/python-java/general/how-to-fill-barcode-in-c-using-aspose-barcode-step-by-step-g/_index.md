@@ -206,6 +206,6 @@ Innen tovább felfedezheti a további funkciókat, például emberi olvasható s
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Üres planet vonalkód létrehozása, postai vonalkód generálása C#-ban](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Hogyan hozzunk létre planet vonalkódot kitöltött és üres vonalakkal](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Üres planet vonalkód létrehozása, postai vonalkód generálása C#-ban](/barcode/hu/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Hogyan hozzunk létre planet vonalkódot kitöltött és üres vonalakkal](/barcode/hu/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hogyan generáljunk postai vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

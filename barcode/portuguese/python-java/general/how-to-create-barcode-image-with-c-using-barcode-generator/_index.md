@@ -180,6 +180,6 @@ Sinta‑se à vontade para experimentar diferentes valores de `XDimension`, prop
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar imagem de código de barras e ajustar sua proporção em C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Como gerar conjunto de códigos de barras com tamanho personalizado e salvar a imagem em C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Como usar um gerador de código de barras C# para criar códigos DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Como criar imagem de código de barras e ajustar sua proporção em C#](/barcode/pt/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Como gerar conjunto de códigos de barras com tamanho personalizado e salvar a imagem em C#](/barcode/pt/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Como usar um gerador de código de barras C# para criar códigos DataBar](/barcode/pt/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

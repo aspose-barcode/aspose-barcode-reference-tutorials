@@ -243,6 +243,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Metin ile barkod oluşturma – Tam PDF417 Macro Kılavuzu](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [barkod boyutunu ayarlama – C# ile PDF417 barkod oluşturma rehberi](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Kılavuzu](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Metin ile barkod oluşturma – Tam PDF417 Macro Kılavuzu](/barcode/tr/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [barkod boyutunu ayarlama – C# ile PDF417 barkod oluşturma rehberi](/barcode/tr/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [PDF417 Barkod Nasıl Oluşturulur – Tam Programlama Kılavuzu](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

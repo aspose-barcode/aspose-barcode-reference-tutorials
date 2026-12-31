@@ -174,6 +174,6 @@ Desde aquí puedes explorar otras simbologías, integrar las imágenes en inform
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear una imagen de código de barras en C# con altura ajustable](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Cómo cambiar la altura del código de barras en C# – Guía completa](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Cómo crear un código de barras PDF417 en C# con un generador de códigos de barras](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Cómo crear una imagen de código de barras en C# con altura ajustable](/barcode/es/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Cómo cambiar la altura del código de barras en C# – Guía completa](/barcode/es/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Cómo crear un código de barras PDF417 en C# con un generador de códigos de barras](/barcode/es/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

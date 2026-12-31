@@ -242,6 +242,6 @@ PDF417 text: 0987654321
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每篇资源都提供完整的可运行代码示例，并配有逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/zh/net/datamatrix-barcode-reading/)
+- [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Read Barcode from Image – Mastering Barcode Region Extraction in Java with Aspose.BarCode](/barcode/zh/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

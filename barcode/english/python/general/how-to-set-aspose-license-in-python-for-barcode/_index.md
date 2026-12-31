@@ -220,6 +220,6 @@ If you’re interested in other Aspose products, the same licensing pattern (`Li
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [How to set Aspose license in Python – load license with io example](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [How to set Aspose license in Python – load license with io example](/barcode/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [How to generate barcode images in Python using Aspose.BarCode](/barcode/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

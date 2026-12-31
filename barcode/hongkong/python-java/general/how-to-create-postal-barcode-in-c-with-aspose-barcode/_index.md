@@ -224,6 +224,6 @@ namespace PostalBarcodeDemo
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 C# 中使用 Aspose 建立郵政條碼](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [如何在 C# 中產生郵政條碼 – Planet 範例](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [如何在 C# 中以自訂尺寸與 PNG 輸出建立郵政條碼](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [如何在 C# 中使用 Aspose 建立郵政條碼](/barcode/zh-hant/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [如何在 C# 中產生郵政條碼 – Planet 範例](/barcode/zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [如何在 C# 中以自訂尺寸與 PNG 輸出建立郵政條碼](/barcode/zh-hant/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

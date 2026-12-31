@@ -221,6 +221,6 @@ namespace DatabarExpandedStackedDemo
 
 以下教學與本指南示範的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能並在專案中探索替代實作方式。
 
-- [產生條碼圖像 – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [建立 DotCode 條碼圖像 – 列與欄 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [如何產生條碼 – 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
+- [產生條碼圖像 – GS1 Coupon UPC-A Databar](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [建立 DotCode 條碼圖像 – 列與欄 (Aspose.BarCode)](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [如何產生條碼 – 一維條碼類型](/barcode/zh-hant/net/one-dimensional-barcode-types/)

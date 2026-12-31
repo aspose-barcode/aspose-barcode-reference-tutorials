@@ -176,6 +176,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [مثال مولد الباركود في C# – تعيين الأعمدة، الصفوف وتصدير الصورة](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [دليل باركود DataBar Expanded Stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [مثال مولد الباركود في C# – تعيين العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [مثال مولد الباركود في C# – تعيين الأعمدة، الصفوف وتصدير الصورة](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [دليل باركود DataBar Expanded Stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/ar/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [مثال مولد الباركود في C# – تعيين العرض والارتفاع](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

@@ -205,6 +205,6 @@ Buradan, insan tarafından okunabilir metin ekleme, renkleri değiştirme veya b
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Boş planet barkodu oluşturma, C#'ta postal barkod üretme](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Dolu ve boş çubuklu planet barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Aspose.BarCode ile C#'ta postal barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Boş planet barkodu oluşturma, C#'ta postal barkod üretme](/barcode/tr/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Dolu ve boş çubuklu planet barkodu nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Aspose.BarCode ile C#'ta postal barkod nasıl oluşturulur](/barcode/tr/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

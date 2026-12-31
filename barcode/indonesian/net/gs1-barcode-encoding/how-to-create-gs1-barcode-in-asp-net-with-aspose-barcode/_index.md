@@ -229,6 +229,6 @@ Selamat coding, dan biarkan aplikasi Anda berbicara dalam bahasa universal barco
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat barcode code 128 dengan GS1 menggunakan Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cara Membuat Barcode ITF-14 .NET – Tutorial Aspose.BarCode Komprehensif](/barcode/english/net/)
+- [Cara membuat barcode code 128 dengan GS1 menggunakan Aspose.BarCode](/barcode/id/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Cara Membuat Zona Tenang Barcode untuk ITF-14 Menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cara Membuat Barcode ITF-14 .NET – Tutorial Aspose.BarCode Komprehensif](/barcode/id/net/)

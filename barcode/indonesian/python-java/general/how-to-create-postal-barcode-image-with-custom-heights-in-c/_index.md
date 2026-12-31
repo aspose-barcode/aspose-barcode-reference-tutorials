@@ -203,6 +203,6 @@ Selamat coding, semoga kiriman Anda ter‑scan dengan sempurna!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Buat gambar barcode pos di C# – panduan langkah demi langkah](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Buat Gambar Barcode Pos – Ubah Tinggi Barcode dengan Mudah](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [Cara menghasilkan barcode pos di C# dengan dimensi khusus](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Buat gambar barcode pos di C# – panduan langkah demi langkah](/barcode/id/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Buat Gambar Barcode Pos – Ubah Tinggi Barcode dengan Mudah](/barcode/id/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [Cara menghasilkan barcode pos di C# dengan dimensi khusus](/barcode/id/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

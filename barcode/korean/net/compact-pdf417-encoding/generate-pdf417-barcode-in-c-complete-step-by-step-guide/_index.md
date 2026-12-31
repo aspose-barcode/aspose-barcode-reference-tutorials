@@ -39,7 +39,7 @@ PDF417 바코드를 **생성**해야 했지만 어떤 설정을 조정해야 할
 
 이 튜토리얼에서는 **텍스트에서 바코드 생성** 방법, 바코드 크기 조정, 맞춤형 바코드 차원 설정을 모두 인기 있는 Aspose.BarCode 라이브러리를 사용해 단계별로 살펴봅니다. 끝까지 진행하면 .NET 프로젝트에 바로 넣어 사용할 수 있는 실행 가능한 샘플을 얻게 됩니다.
 
-[Generate PDF417 barcode example](https://example.com/og-image.png "Generate PDF417 barcode example")
+[Generate PDF417 barcode example](og-image.png "Generate PDF417 barcode example")
 
 ## 빠른 답변
 - **.NET에서 PDF417 바코드를 생성하는 라이브러리는 무엇인가요?** Aspose.BarCode for .NET.
@@ -196,9 +196,9 @@ A: The `BarcodeGenerator` implements `IDisposable`. Wrap it in a `using` block o
 ## 다음에 배워야 할 내용은?
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.BarCode for .NET을 사용해 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-- [DataMatrix 바코드 생성 – Aspose.BarCode와 함께하는 전문가 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET을 사용해 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/ko/net/one-dimensional-barcode-types/)
+- [DataMatrix 바코드 생성 – Aspose.BarCode와 함께하는 전문가 가이드](/barcode/ko/net/datamatrix-barcode-configuration/)
 
 ---
 

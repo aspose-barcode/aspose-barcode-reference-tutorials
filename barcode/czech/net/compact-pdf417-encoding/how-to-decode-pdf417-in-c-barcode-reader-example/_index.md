@@ -244,6 +244,6 @@ Dále můžete:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak číst PDF417 v C# – kompletní příklad čtečky čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Jak vytvořit PDF417 čárový kód s Aspose – kompletní průvodce krok za krokem](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Číst PDF417 čárový kód v C# – příklad čtečky čárových kódů](/barcode/english/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)
+- [Jak číst PDF417 v C# – kompletní příklad čtečky čárových kódů](/barcode/cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Jak vytvořit PDF417 čárový kód s Aspose – kompletní průvodce krok za krokem](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Číst PDF417 čárový kód v C# – příklad čtečky čárových kódů](/barcode/cs/net/compact-pdf417-encoding/read-pdf417-barcode-in-c-barcode-reader-example/)

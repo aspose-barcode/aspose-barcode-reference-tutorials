@@ -257,9 +257,9 @@ class Program
 ## สิ่งที่คุณควรเรียนต่อ
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณเอง
 
-- [วิธีสร้าง Barcode – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [วิธี Generate Barcode – การตั้งค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [วิธี Generate Barcode - ประเภท Barcode แบบเชิงเส้น](/barcode/english/net/one-dimensional-barcode-types/)
+- [วิธีสร้าง Barcode – Compact PDF417 ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธี Generate Barcode – การตั้งค่า Code 39 ด้วย Aspose.BarCode](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [วิธี Generate Barcode - ประเภท Barcode แบบเชิงเส้น](/barcode/th/net/one-dimensional-barcode-types/)
 
 ## คำถามที่พบบ่อย
 

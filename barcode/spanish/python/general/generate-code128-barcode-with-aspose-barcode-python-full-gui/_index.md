@@ -284,6 +284,6 @@ R: No de forma fiable. Sin ECI, el código de barras asume la codificación pred
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear imágenes de código de barras code128 en Java con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Crear código de barras CODE_128 con unidad de tamaño](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cómo crear imágenes de código de barras code128 en Java con Aspose.BarCode](/barcode/es/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Crear código de barras CODE_128 con unidad de tamaño](/barcode/es/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Cómo generar código de barras – Configuración Code 39 con Aspose.BarCode](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

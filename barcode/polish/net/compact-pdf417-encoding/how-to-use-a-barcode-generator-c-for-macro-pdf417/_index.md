@@ -210,6 +210,6 @@ Uruchomienie programu tworzy plik o nazwie **MacroPdf417.png** w katalogu robocz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak odczytać kod kreskowy z PDF w Javie przy użyciu Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [Utwórz kod kreskowy Codabar z Aspose.Barcode – API generatora i czytnika](/barcode/english/)
+- [Jak utworzyć kod kreskowy – Compact PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak odczytać kod kreskowy z PDF w Javie przy użyciu Aspose.BarCode](/barcode/pl/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Utwórz kod kreskowy Codabar z Aspose.Barcode – API generatora i czytnika](/barcode/pl/)

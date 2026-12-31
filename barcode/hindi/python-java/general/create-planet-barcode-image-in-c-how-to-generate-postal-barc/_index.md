@@ -271,6 +271,6 @@ A: बिल्कुल। `generator.Parameters.Barcode.BarColor = Color.Blue;
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूरा कार्यशील कोड और स्टेप‑बाय‑स्टेप एक्सप्लेनेशन है, जिससे आप अतिरिक्त API फीचर्स सीख सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/hi/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

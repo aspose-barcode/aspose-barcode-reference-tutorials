@@ -195,6 +195,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz obraz kodu kreskowego pocztowego w C# – Pełny przewodnik krok po kroku](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Utwórz kod kreskowy pocztowy w C# – Pełny przykład generatora](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Utwórz obraz kodu kreskowego pocztowego w C# – Pełny przewodnik krok po kroku](/barcode/pl/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Utwórz kod kreskowy pocztowy w C# – Pełny przykład generatora](/barcode/pl/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

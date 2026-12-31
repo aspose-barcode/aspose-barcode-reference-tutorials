@@ -217,6 +217,6 @@ namespace Pdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ الرمز الشريطي وإنشاء PDF417 باستخدام Aspose في C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [كيفية إنشاء رمز شريطي PDF417 وعرضه كـ PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [كيفية إنشاء رمز شريطي PDF417 في C# وتحديد حجم الرمز الشريطي](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [كيفية حفظ الرمز الشريطي وإنشاء PDF417 باستخدام Aspose في C#](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [كيفية إنشاء رمز شريطي PDF417 وعرضه كـ PNG](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [كيفية إنشاء رمز شريطي PDF417 في C# وتحديد حجم الرمز الشريطي](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

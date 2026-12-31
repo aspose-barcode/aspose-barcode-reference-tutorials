@@ -228,6 +228,6 @@ Neváhejte experimentovat s většími moduly, alternativními formáty nebo dyn
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit obrázek čárového kódu s Aspose.Barcode – krok za krokem](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Vytvořit obrázek čárového kódu a uložit ve formátu PNG v C# s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Jak vytvořit micro pdf417 čárový kód a vygenerovat PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Jak vytvořit obrázek čárového kódu s Aspose.Barcode – krok za krokem](/barcode/cs/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Vytvořit obrázek čárového kódu a uložit ve formátu PNG v C# s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Jak vytvořit micro pdf417 čárový kód a vygenerovat PNG v C#](/barcode/cs/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

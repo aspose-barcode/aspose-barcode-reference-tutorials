@@ -228,6 +228,6 @@ Sentiti libero di sperimentare con i parametri e integrare il codice nel tuo sis
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea Planet Barcode in C# – Guida completa passo‑passo](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Crea planet barcode in C# – guida di programmazione completa](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Generatore di barcode C# – esempio di creazione Planet barcode e RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Crea Planet Barcode in C# – Guida completa passo‑passo](/barcode/it/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Crea planet barcode in C# – guida di programmazione completa](/barcode/it/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Generatore di barcode C# – esempio di creazione Planet barcode e RM4SCC](/barcode/it/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

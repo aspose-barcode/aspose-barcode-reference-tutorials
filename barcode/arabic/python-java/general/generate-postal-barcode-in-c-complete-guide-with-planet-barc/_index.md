@@ -239,6 +239,6 @@ namespace PostalBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود جافا – باركود البريد الأسترالي باستخدام Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [إنشاء صورة باركود – Code 93 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [كيفية إنشاء باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [كيفية إنشاء باركود جافا – باركود البريد الأسترالي باستخدام Aspose](/barcode/ar/java/barcode-configuration/generating-australia-post-barcode/)
+- [إنشاء صورة باركود – Code 93 باستخدام Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [كيفية إنشاء باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

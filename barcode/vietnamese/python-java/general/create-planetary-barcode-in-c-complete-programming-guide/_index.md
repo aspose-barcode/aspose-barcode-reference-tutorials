@@ -239,6 +239,6 @@ Có câu hỏi hoặc muốn chia sẻ mẹo mã vạch của mình? Để lại
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo chiều cao mã vạch tùy chỉnh – Mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Cách tạo mã vạch Aztec với tỷ lệ tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Tạo ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Tạo chiều cao mã vạch tùy chỉnh – Mã vạch một chiều](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Cách tạo mã vạch Aztec với tỷ lệ tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Tạo ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/vi/net/gs1-barcode-encoding/gs1-datamatrix-example/)

@@ -266,6 +266,6 @@ Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consul
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un code-barres avec Aspose - Définir les dimensions X & Y en Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Comment créer des images de code128 en Java avec Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Comment créer un code128 en Java et définir la hauteur des barres](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Créer un code-barres avec Aspose - Définir les dimensions X & Y en Java](/barcode/fr/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Comment créer des images de code128 en Java avec Aspose.BarCode](/barcode/fr/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Comment créer un code128 en Java et définir la hauteur des barres](/barcode/fr/java/barcode-configuration/setting-bars-height/)

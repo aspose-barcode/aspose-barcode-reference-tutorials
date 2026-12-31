@@ -215,6 +215,6 @@ namespace BarcodeHeightDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αλλάξετε το ύψος του Barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Παράδειγμα δημιουργού Barcode – δημιουργία Planet και RM4SCC barcodes με προσαρμοσμένο ύψος](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [Πώς να δημιουργήσετε rm4scc barcode και να ελέγξετε το ύψος του σε C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [Πώς να αλλάξετε το ύψος του Barcode σε C# – Πλήρης Οδηγός](/barcode/el/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Παράδειγμα δημιουργού Barcode – δημιουργία Planet και RM4SCC barcodes με προσαρμοσμένο ύψος](/barcode/el/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [Πώς να δημιουργήσετε rm4scc barcode και να ελέγξετε το ύψος του σε C#](/barcode/el/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

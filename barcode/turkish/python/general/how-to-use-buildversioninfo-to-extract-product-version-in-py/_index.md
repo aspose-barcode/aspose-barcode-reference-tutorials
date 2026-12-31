@@ -196,5 +196,5 @@ Sonra, şunları keşfedebilirsiniz:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Aspose.BarCode for Python’da Lisans Ayarlama – Tam Kılavuz](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/tr/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Aspose.BarCode for Python’da Lisans Ayarlama – Tam Kılavuz](/barcode/tr/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)

@@ -226,6 +226,6 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 
 以下教程涵盖与本指南技术密切相关的主题，构建在所示技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [在 C# 中创建 Planet 条形码 – 完整分步指南](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [在 C# 中创建 planet 条形码 – 完整编程指南](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [C# 条形码生成器 – 创建 Planet 条形码和 RM4SCC 示例](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [在 C# 中创建 Planet 条形码 – 完整分步指南](/barcode/zh/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [在 C# 中创建 planet 条形码 – 完整编程指南](/barcode/zh/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [C# 条形码生成器 – 创建 Planet 条形码和 RM4SCC 示例](/barcode/zh/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

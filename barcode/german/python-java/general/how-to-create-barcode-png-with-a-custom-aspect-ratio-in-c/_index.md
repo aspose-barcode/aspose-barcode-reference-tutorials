@@ -171,6 +171,6 @@ Als Nächstes können Sie **wie man das Seitenverhältnis** für andere Barcode�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Databar-PNG‑Bilder mit C# und Aspose.Barcode erstellt](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Wie man gestapelte Databar‑Barcodes in C# mit Aspose.Barcode erstellt](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Databar‑gestapeltes omnidirektionales Seitenverhältnis in .NET anpassen](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Wie man Databar-PNG‑Bilder mit C# und Aspose.Barcode erstellt](/barcode/de/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Wie man gestapelte Databar‑Barcodes in C# mit Aspose.Barcode erstellt](/barcode/de/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Databar‑gestapeltes omnidirektionales Seitenverhältnis in .NET anpassen](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

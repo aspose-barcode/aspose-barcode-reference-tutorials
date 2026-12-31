@@ -233,6 +233,6 @@ Open the images to confirm that the barcode dimensions match the configured para
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用した一次元 Databar のバーコード高さの生成と調整方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Aspose.BarCode .NET API を使用して一次元 Databar 2D バーコードを生成する](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Aspose.BarCode Databar バーコードを .NET API で生成 – 行と列の構成](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Aspose.BarCode for .NET を使用した一次元 Databar のバーコード高さの生成と調整方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Aspose.BarCode .NET API を使用して一次元 Databar 2D バーコードを生成する](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Aspose.BarCode Databar バーコードを .NET API で生成 – 行と列の構成](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

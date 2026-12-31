@@ -232,6 +232,6 @@ Veel programmeerplezier, en moge je scans altijd perfect zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een planet‑barcode PNG te maken met Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hoe een barcode met tekst te maken met het Planet‑formaat in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Hoe een planet‑barcode te maken met gevulde en lege balken](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hoe een planet‑barcode PNG te maken met Python](/barcode/nl/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hoe een barcode met tekst te maken met het Planet‑formaat in Python](/barcode/nl/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Hoe een planet‑barcode te maken met gevulde en lege balken](/barcode/nl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

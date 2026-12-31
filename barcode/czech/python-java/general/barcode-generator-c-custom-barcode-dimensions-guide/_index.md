@@ -245,6 +245,6 @@ Pokud se vám tento průvodce líbil, dejte mu hvězdičku na GitHubu, sdílejte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření čárového kódu s vlastní výškou – Jednorozměrné čárové kódy](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Jednorozměrná úprava výšky Databar čárového kódu](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Přizpůsobení poměru stran kódu 16K s Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Vytvoření čárového kódu s vlastní výškou – Jednorozměrné čárové kódy](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Jednorozměrná úprava výšky Databar čárového kódu](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Přizpůsobení poměru stran kódu 16K s Aspose.BarCode pro .NET](/barcode/cs/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

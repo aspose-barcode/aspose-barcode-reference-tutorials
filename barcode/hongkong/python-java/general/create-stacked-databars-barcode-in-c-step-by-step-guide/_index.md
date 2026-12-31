@@ -188,6 +188,6 @@ namespace StackedDataBarDemo
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 C# 中建立堆疊式 DataBar 條碼 – 步驟說明指南](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [C# 中的堆疊式全方向 DataBar 條碼 – 完整指南](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [如何使用 C# 及 Aspose.BarCode 建立 DataBar PNG 圖片](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [在 C# 中建立堆疊式 DataBar 條碼 – 步驟說明指南](/barcode/zh-hant/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [C# 中的堆疊式全方向 DataBar 條碼 – 完整指南](/barcode/zh-hant/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [如何使用 C# 及 Aspose.BarCode 建立 DataBar PNG 圖片](/barcode/zh-hant/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

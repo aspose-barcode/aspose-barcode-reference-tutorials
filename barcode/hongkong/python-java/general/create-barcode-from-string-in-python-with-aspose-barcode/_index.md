@@ -211,4 +211,4 @@ Barcode saved to output/barcode.png
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索其他實作方式。
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

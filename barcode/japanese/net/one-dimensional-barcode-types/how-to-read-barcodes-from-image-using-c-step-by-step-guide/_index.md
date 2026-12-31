@@ -256,6 +256,6 @@ using (BarCodeReader reader = new BarCodeReader(fs, DecodeType.MacroPdf417))
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能をマスターしたり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [C#でPDF417バーコードをデコードし、バーコード画像を読み取る方法](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Aspose.BarCodeを使用してC#で画像からバーコードを読み取る方法](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-- [C#で画像からバーコードを読み取る – Macro PDF417を含む完全ガイド](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [C#でPDF417バーコードをデコードし、バーコード画像を読み取る方法](/barcode/ja/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Aspose.BarCodeを使用してC#で画像からバーコードを読み取る方法](/barcode/ja/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [C#で画像からバーコードを読み取る – Macro PDF417を含む完全ガイド](/barcode/ja/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

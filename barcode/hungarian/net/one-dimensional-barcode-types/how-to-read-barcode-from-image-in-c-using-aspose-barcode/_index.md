@@ -293,6 +293,6 @@ Ebben az útmutatóban megtanultad, hogyan **olvasd be a vonalkódot egy képrő
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Vonalkód beolvasása képről C# – teljes útmutató Macro PDF417-vel](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Hogyan hozzunk létre macro PDF417 vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Hogyan olvassuk be a PDF417 vonalkódot C#-ban – teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Vonalkód beolvasása képről C# – teljes útmutató Macro PDF417-vel](/barcode/hu/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Hogyan hozzunk létre macro PDF417 vonalkódot C#-ban az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hogyan olvassuk be a PDF417 vonalkódot C#-ban – teljes lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

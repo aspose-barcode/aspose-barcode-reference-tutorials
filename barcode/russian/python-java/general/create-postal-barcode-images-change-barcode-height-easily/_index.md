@@ -208,6 +208,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Создать штрих‑код с пользовательской высотой – одноразмерные штрих‑коды](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Как создать тихую зону штрих‑кода для Code 16K с помощью Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Создать штрих‑код с пользовательской высотой – одноразмерные штрих‑коды](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Как создать тихую зону штрих‑кода для Code 16K с помощью Aspose.BarCode for .NET](/barcode/ru/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Как создать тихую зону штрих‑кода для ITF-14 с помощью Aspose.BarCode for .NET](/barcode/ru/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

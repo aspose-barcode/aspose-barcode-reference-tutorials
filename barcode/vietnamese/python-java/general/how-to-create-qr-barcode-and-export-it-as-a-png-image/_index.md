@@ -227,6 +227,6 @@ Hãy thoải mái thử nghiệm với mô-đun lớn hơn, định dạng thay 
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch với Aspose.Barcode – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Tạo hình ảnh mã vạch và lưu định dạng PNG trong C# với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Cách tạo mã vạch micro pdf417 và tạo PNG trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Cách tạo hình ảnh mã vạch với Aspose.Barcode – hướng dẫn từng bước](/barcode/vi/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Tạo hình ảnh mã vạch và lưu định dạng PNG trong C# với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Cách tạo mã vạch micro pdf417 và tạo PNG trong C#](/barcode/vi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

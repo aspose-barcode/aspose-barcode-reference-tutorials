@@ -180,6 +180,6 @@ Ezután fedezd fel a kapcsolódó témákat, mint a **generate barcode image** Q
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjunk vonalkód-generátort C#-ban DataBar omnidirekcionális vonalkódok létrehozásához](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [DataBar stacked omnidirekcionális vonalkód C#‑ban – Teljes útmutató](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Hogyan generáljunk vonalkódot C#‑ban – vonalkód kép létrehozása C#‑ban DataBar Expanded használatával](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [Hogyan használjunk vonalkód-generátort C#-ban DataBar omnidirekcionális vonalkódok létrehozásához](/barcode/hu/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [DataBar stacked omnidirekcionális vonalkód C#‑ban – Teljes útmutató](/barcode/hu/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Hogyan generáljunk vonalkódot C#‑ban – vonalkód kép létrehozása C#‑ban DataBar Expanded használatával](/barcode/hu/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

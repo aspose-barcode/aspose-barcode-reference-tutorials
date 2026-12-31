@@ -183,6 +183,6 @@ foreach (var ratio in ratios)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать генератор штрих‑кодов C# для создания DataBar Omni‑directional штрих‑кодов](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [databar stacked omnidirectional штрих‑код в C# – Полное руководство](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [Как сгенерировать штрих‑код в C# – создать изображение штрих‑кода c# с DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [Как использовать генератор штрих‑кодов C# для создания DataBar Omni‑directional штрих‑кодов](/barcode/ru/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [databar stacked omnidirectional штрих‑код в C# – Полное руководство](/barcode/ru/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Как сгенерировать штрих‑код в C# – создать изображение штрих‑кода c# с DataBar Expanded](/barcode/ru/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

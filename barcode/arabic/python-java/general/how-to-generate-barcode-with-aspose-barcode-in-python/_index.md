@@ -226,6 +226,6 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 
 إذا وجدت هذا الدليل مفيدًا، فكر في استكشاف:
 
-- [كيفية إنشاء باركود - أنواع الباركود أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/)
-- [كيفية إنشاء صور باركود code128 في جافا باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [كيفية تلوين صور الباركود في جافا باستخدام Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [كيفية إنشاء باركود - أنواع الباركود أحادية البعد](/barcode/ar/net/one-dimensional-barcode-types/)
+- [كيفية إنشاء صور باركود code128 في جافا باستخدام Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [كيفية تلوين صور الباركود في جافا باستخدام Aspose.BarCode](/barcode/ar/java/image-manipulation/colorizing-barcode-image/)

@@ -298,6 +298,6 @@ Keyifli kodlamalar, ve barkod projeleriniz her daim hatasız olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Barcode ile Codabar Barkodu Oluşturma – Üretici & Okuyucu API](/barcode/english/)
-- [Java’da Barkod Oluşturma - Aspose.BarCode ile Kod Metni Ayarlama](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Java’da Barkod Oluşturma – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Aspose.Barcode ile Codabar Barkodu Oluşturma – Üretici & Okuyucu API](/barcode/tr/)
+- [Java’da Barkod Oluşturma - Aspose.BarCode ile Kod Metni Ayarlama](/barcode/tr/java/text-and-styling/setting-code-text/)
+- [Java’da Barkod Oluşturma – Aspose.BarCode ile Görüntü Çözünürlüğü Ayarlama](/barcode/tr/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

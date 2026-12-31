@@ -297,6 +297,6 @@ namespace DatabarExpandedStackedDemo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Databar Expanded Stacked barkod için sütunları ayarlama – eksiksiz C# kılavuzu](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [DataBar Expanded Stacked ile C#'ta barkod oluşturucu örneği nasıl oluşturulur](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
-- [databar expanded stacked barkod rehberi – C#'ta nasıl oluşturulur ve boyutlandırılır](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Databar Expanded Stacked barkod için sütunları ayarlama – eksiksiz C# kılavuzu](/barcode/tr/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [DataBar Expanded Stacked ile C#'ta barkod oluşturucu örneği nasıl oluşturulur](/barcode/tr/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
+- [databar expanded stacked barkod rehberi – C#'ta nasıl oluşturulur ve boyutlandırılır](/barcode/tr/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)

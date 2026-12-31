@@ -230,6 +230,6 @@ Neváhejte experimentovat s různými ECI, velikostmi modulů a barvami, aby odp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak uložit čárový kód jako obrázek – kompletní průvodce pro C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Vytvořit obrázek čárového kódu a uložit ve formátu PNG v C# s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Jak vygenerovat QR kód v Pythonu s Aspose.Barcode – kompletní návod](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak uložit čárový kód jako obrázek – kompletní průvodce pro C#](/barcode/cs/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Vytvořit obrázek čárového kódu a uložit ve formátu PNG v C# s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Jak vygenerovat QR kód v Pythonu s Aspose.Barcode – kompletní návod](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

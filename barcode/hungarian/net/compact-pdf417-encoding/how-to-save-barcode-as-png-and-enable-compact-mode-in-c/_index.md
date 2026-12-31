@@ -220,6 +220,6 @@ Nyugodtan kísérletezzen különböző oszlopszámokkal, X‑dimenziókkal és 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse el a vonalkódot és generáljon PDF417-et Aspose-szal C#-ban](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [Hogyan hozzon létre PDF417 vonalkódot C#-ban kompakt móddal](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [Hogyan hozzon létre PDF417 vonalkódot és mentse PNG-ként C#-ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Hogyan mentse el a vonalkódot és generáljon PDF417-et Aspose-szal C#-ban](/barcode/hu/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Hogyan hozzon létre PDF417 vonalkódot C#-ban kompakt móddal](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Hogyan hozzon létre PDF417 vonalkódot és mentse PNG-ként C#-ban](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

@@ -186,6 +186,6 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как создать planet barcode PNG с помощью Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Как генерировать штрихкод в Python – полный пошаговый гид](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Как создать planet barcode со сплошными и пустыми полосами](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Как создать planet barcode PNG с помощью Python](/barcode/ru/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Как генерировать штрихкод в Python – полный пошаговый гид](/barcode/ru/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Как создать planet barcode со сплошными и пустыми полосами](/barcode/ru/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

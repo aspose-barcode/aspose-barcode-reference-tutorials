@@ -162,6 +162,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, có giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo barcode java: Tạo hình ảnh Barcode chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Hướng dẫn databar expanded stacked barcode – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Cách tạo mã vạch Databar đa hướng trong C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Cách tạo barcode java: Tạo hình ảnh Barcode chính xác](/barcode/vi/java/barcode-basics/creating-image-exact-barcode/)
+- [Hướng dẫn databar expanded stacked barcode – cách tạo và định kích thước trong C#](/barcode/vi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Cách tạo mã vạch Databar đa hướng trong C#](/barcode/vi/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

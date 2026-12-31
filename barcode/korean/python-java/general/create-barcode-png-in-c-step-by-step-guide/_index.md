@@ -200,6 +200,6 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [바코드 PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [.NET용 Aspose.BarCode를 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [.NET용 Aspose.BarCode로 Codablock F 종횡비 맞춤 설정 방법](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [바코드 PNG 만들기 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [.NET용 Aspose.BarCode를 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [.NET용 Aspose.BarCode로 Codablock F 종횡비 맞춤 설정 방법](/barcode/ko/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

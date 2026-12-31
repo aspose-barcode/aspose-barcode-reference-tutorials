@@ -310,6 +310,6 @@ A: Not reliably. Without ECI, the barcode assumes the default ISO‑8859‑1 enc
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare immagini di codici a barre code128 in Java con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Creare un codice CODE_128 con unità di dimensione](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Come generare un barcode – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Come creare immagini di codici a barre code128 in Java con Aspose.BarCode](/barcode/it/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Creare un codice CODE_128 con unità di dimensione](/barcode/it/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Come generare un barcode – Configurazione Code 39 con Aspose.BarCode](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

@@ -178,6 +178,6 @@ Hãy tự do chỉnh sửa ví dụ, thử các chiều cao thanh khác, hoặc 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt chiều rộng và điều chỉnh chiều cao cho barcode GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Cách đặt chiều cao barcode, tạo barcode DataBar trong C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [Cách tạo barcode Databar omnidirectional trong C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Cách đặt chiều rộng và điều chỉnh chiều cao cho barcode GS1 DataBar Omni‑Directional](/barcode/vi/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Cách đặt chiều cao barcode, tạo barcode DataBar trong C#](/barcode/vi/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [Cách tạo barcode Databar omnidirectional trong C#](/barcode/vi/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

@@ -241,6 +241,6 @@ output_path = os.path.join(output_dir, "extended
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch với tùy chỉnh không gian bổ sung bằng Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Cách tạo mã DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Cách tạo hình ảnh mã vạch với tùy chỉnh không gian bổ sung bằng Aspose.BarCode](/barcode/vi/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)
+- [Cách tạo mã DataMatrix với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

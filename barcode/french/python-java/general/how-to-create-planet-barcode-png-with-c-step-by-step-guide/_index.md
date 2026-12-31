@@ -223,6 +223,6 @@ N’hésitez pas à expérimenter avec l’épaisseur des barres, les couleurs e
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer une image de code-barres Planet en C# – Comment générer un code-barres postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Créer un code-barres Planet en C# – Guide complet étape par étape](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Générer un code-barres PNG avec Aspose.BarCode pour .NET : barres remplies unidimensionnelles](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Créer une image de code-barres Planet en C# – Comment générer un code-barres postal](/barcode/fr/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Créer un code-barres Planet en C# – Guide complet étape par étape](/barcode/fr/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Générer un code-barres PNG avec Aspose.BarCode pour .NET : barres remplies unidimensionnelles](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

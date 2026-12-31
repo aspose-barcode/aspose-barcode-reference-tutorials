@@ -244,6 +244,6 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/java/barcode-configuration/generating-australia-post-barcode/)
+- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/net/code-16k-encoding/code-16k-quiet-zone-settings/)

@@ -184,6 +184,6 @@ Both postal barcodes have been saved.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Δημιουργία ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Παράδειγμα γεννήτριας Barcode σε C# – ορισμός πλάτους και ύψους](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Δημιουργία εικόνας ταχυδρομικού Barcode σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/barcode/el/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Δημιουργία ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας](/barcode/el/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Παράδειγμα γεννήτριας Barcode σε C# – ορισμός πλάτους και ύψους](/barcode/el/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

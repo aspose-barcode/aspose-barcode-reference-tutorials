@@ -215,6 +215,6 @@ A continuación, explora temas relacionados como **cómo ajustar el ancho**, **a
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cambiar la altura del código de barras en C# – Guía completa](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Ejemplo de generador de códigos de barras – crear códigos Planet y RM4SCC con altura personalizada](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [Cómo crear un código de barras rm4scc y controlar su altura en C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [Cómo cambiar la altura del código de barras en C# – Guía completa](/barcode/es/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Ejemplo de generador de códigos de barras – crear códigos Planet y RM4SCC con altura personalizada](/barcode/es/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [Cómo crear un código de barras rm4scc y controlar su altura en C#](/barcode/es/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

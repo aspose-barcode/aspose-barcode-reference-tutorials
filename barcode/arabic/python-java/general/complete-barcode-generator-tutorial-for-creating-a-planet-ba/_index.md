@@ -188,6 +188,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء رمز Planet بصيغة PNG باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [كيفية توليد باركود في بايثون – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [كيفية إنشاء رمز Planet بأشرطة مملوءة وفارغة](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [كيفية إنشاء رمز Planet بصيغة PNG باستخدام بايثون](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [كيفية توليد باركود في بايثون – دليل كامل خطوة بخطوة](/barcode/ar/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [كيفية إنشاء رمز Planet بأشرطة مملوءة وفارغة](/barcode/ar/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

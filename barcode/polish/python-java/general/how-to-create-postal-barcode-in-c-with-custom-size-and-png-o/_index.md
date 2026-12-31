@@ -202,6 +202,6 @@ Kolejne kroki, które możesz rozważyć:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć obraz kodu kreskowego pocztowego w C# przy użyciu Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Utwórz kod kreskowy pocztowy w C# – pełny przykład generatora](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Jak generować kod kreskowy o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak utworzyć obraz kodu kreskowego pocztowego w C# przy użyciu Aspose.BarCode](/barcode/pl/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Utwórz kod kreskowy pocztowy w C# – pełny przykład generatora](/barcode/pl/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Jak generować kod kreskowy o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/pl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

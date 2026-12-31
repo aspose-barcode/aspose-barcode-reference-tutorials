@@ -242,6 +242,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать изображение штрих‑кода c# – Настройка строк и столбцов Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Создать изображение DotCode штрих‑кода – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Как создать Quiet Zone для штрих‑кода ITF-14 с помощью Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Создать изображение штрих‑кода c# – Настройка строк и столбцов Codablock F](/barcode/ru/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Создать изображение DotCode штрих‑кода – строки и столбцы (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Как создать Quiet Zone для штрих‑кода ITF-14 с помощью Aspose.BarCode для .NET](/barcode/ru/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

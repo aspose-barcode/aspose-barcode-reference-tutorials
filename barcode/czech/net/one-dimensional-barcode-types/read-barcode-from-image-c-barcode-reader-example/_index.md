@@ -251,6 +251,6 @@ Budete muset implementovat `AssembleSegments` a `VerifyChecksum` podle formátu 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Programování čtečky DataMatrix s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-- [Inicializace čtečky DotCode s Aspose.BarCode pro .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Programování čtečky DataMatrix s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
+- [Inicializace čtečky DotCode s Aspose.BarCode pro .NET](/barcode/cs/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
+- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-reading/)

@@ -193,6 +193,6 @@ Ensuite, explorez **la personnalisation des couleurs du code‑barres**, l’ajo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code‑barres – Types de code‑barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
-- [Comment générer un code‑barres Aztec avec un rapport d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Comment générer un code‑barres java – Code‑barres Australia Post avec Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [Comment générer un code‑barres – Types de code‑barres unidimensionnels](/barcode/fr/net/one-dimensional-barcode-types/)
+- [Comment générer un code‑barres Aztec avec un rapport d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Comment générer un code‑barres java – Code‑barres Australia Post avec Aspose](/barcode/fr/java/barcode-configuration/generating-australia-post-barcode/)

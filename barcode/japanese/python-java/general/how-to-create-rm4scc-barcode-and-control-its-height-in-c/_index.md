@@ -241,6 +241,6 @@ namespace PostalBarcodeDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [How to generate postal barcode in C# with custom dimensions](/barcode/ja/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/ja/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [How to set width and generate a Planet barcode in C#](/barcode/ja/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

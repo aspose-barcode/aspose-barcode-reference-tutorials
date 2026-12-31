@@ -180,6 +180,6 @@ foreach (var ratio in ratios)
 
 निम्नलिखित ट्यूटोरियल्स उन निकटतम संबंधित टॉपिक्स को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# में बारकोड जेनरेटर का उपयोग करके DataBar Omni‑directional बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [C# में databar stacked omnidirectional बारकोड – पूर्ण गाइड](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [C# में बारकोड कैसे जेनरेट करें – DataBar Expanded के साथ बारकोड इमेज बनाएं](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [C# में बारकोड जेनरेटर का उपयोग करके DataBar Omni‑directional बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C# में databar stacked omnidirectional बारकोड – पूर्ण गाइड](/barcode/hi/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [C# में बारकोड कैसे जेनरेट करें – DataBar Expanded के साथ बारकोड इमेज बनाएं](/barcode/hi/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

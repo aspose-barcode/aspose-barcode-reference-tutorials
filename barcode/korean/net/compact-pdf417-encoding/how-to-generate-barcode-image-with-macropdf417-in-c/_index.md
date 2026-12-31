@@ -182,6 +182,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 Aspose.BarCode로 PDF417 바코드 이미지 생성 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Aspose.BarCode for .NET을 사용해 사용자 정의 텍스트로 바코드 생성 방법](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [C#와 Aspose.BarCode로 이미지에서 바코드 읽기 – 단계별 가이드](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [C#에서 Aspose.BarCode로 PDF417 바코드 이미지 생성 – 단계별 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Aspose.BarCode for .NET을 사용해 사용자 정의 텍스트로 바코드 생성 방법](/barcode/ko/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [C#와 Aspose.BarCode로 이미지에서 바코드 읽기 – 단계별 가이드](/barcode/ko/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

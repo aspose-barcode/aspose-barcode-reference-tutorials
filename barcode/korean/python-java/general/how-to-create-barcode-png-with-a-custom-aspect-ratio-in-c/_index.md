@@ -168,6 +168,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [C#와 Aspose.Barcode를 사용하여 databar PNG 이미지 만드는 방법](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [C#와 Aspose.Barcode를 사용하여 databar 스택형 바코드 만드는 방법](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [.NET에서 databar 스택형 전방향 종횡비 맞춤 설정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [C#와 Aspose.Barcode를 사용하여 databar PNG 이미지 만드는 방법](/barcode/ko/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [C#와 Aspose.Barcode를 사용하여 databar 스택형 바코드 만드는 방법](/barcode/ko/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [.NET에서 databar 스택형 전방향 종횡비 맞춤 설정](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

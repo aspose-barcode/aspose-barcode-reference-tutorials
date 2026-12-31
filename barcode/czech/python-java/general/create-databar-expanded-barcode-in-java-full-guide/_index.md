@@ -164,6 +164,6 @@ Neváhejte experimentovat s dalšími rozvrženími, barvami nebo výstupními f
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními krok za krokem, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód v Java: Vytvořit přesný obrázek čárového kódu](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Průvodce rozšířeným stacked databar čárovým kódem – jak jej generovat a nastavit v C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Jak vytvořit omnidirekcionální Databar čárový kód v C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Jak generovat čárový kód v Java: Vytvořit přesný obrázek čárového kódu](/barcode/cs/java/barcode-basics/creating-image-exact-barcode/)
+- [Průvodce rozšířeným stacked databar čárovým kódem – jak jej generovat a nastavit v C#](/barcode/cs/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Jak vytvořit omnidirekcionální Databar čárový kód v C#](/barcode/cs/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

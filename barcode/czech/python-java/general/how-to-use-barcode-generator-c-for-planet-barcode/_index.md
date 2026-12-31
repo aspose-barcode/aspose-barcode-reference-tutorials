@@ -180,6 +180,6 @@ Tyto rozšíření prohloubí vaše pochopení automatizace čárových kódů v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Barcode generator C# – generovat obrázek čárového kódu](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Vytvořit Planet čárový kód v C# – Jak generovat poštovní čárový kód](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Příklad Barcode Generator v C# – Nastavit sloupce, řádky a exportovat obrázek](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – generovat obrázek čárového kódu](/barcode/cs/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Vytvořit Planet čárový kód v C# – Jak generovat poštovní čárový kód](/barcode/cs/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Příklad Barcode Generator v C# – Nastavit sloupce, řádky a exportovat obrázek](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

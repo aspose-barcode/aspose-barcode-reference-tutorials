@@ -242,6 +242,6 @@ Selamat coding, semoga barcode Anda selalu dapat dipindai pada percobaan pertama
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menghasilkan barcode PDF417 di C# – panduan langkah demi langkah](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Cara menghasilkan barcode dan menyesuaikan barcode PDF417 di C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [Cara membuat barcode PDF417 dan mengekspor PNG di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Cara menghasilkan barcode PDF417 di C# – panduan langkah demi langkah](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Cara menghasilkan barcode dan menyesuaikan barcode PDF417 di C#](/barcode/id/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [Cara membuat barcode PDF417 dan mengekspor PNG di C#](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

@@ -180,6 +180,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Tanulja meg, hogyan generáljon és helyezzen el vonalkód szöveget Java‑ban az Aspose.BarCode segítségével – Szöveg és stílus testreszabása](/barcode/english/java/text-and-styling/)
-- [Hogyan hozzon létre code128 vonalkód képeket Java‑ban az Aspose.BarCode használatával](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Hogyan generáljon vonalkód képet Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
+- [Tanulja meg, hogyan generáljon és helyezzen el vonalkód szöveget Java‑ban az Aspose.BarCode segítségével – Szöveg és stílus testreszabása](/barcode/hu/java/text-and-styling/)
+- [Hogyan hozzon létre code128 vonalkód képeket Java‑ban az Aspose.BarCode használatával](/barcode/hu/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hogyan generáljon vonalkód képet Java‑ban az Aspose.BarCode segítségével](/barcode/hu/java/barcode-rendering-techniques/)

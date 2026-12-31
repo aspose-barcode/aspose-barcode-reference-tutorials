@@ -201,6 +201,6 @@ Deneyin, ayarları değiştirin ve üretime hazır sağlam bir barkod motoruna s
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir:
 
-- [PDF417 Compact Barkod Oluşturma – Aspose.BarCode ile](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [ITF-14 için Barkod Sessiz Bölgesi Oluşturma – Aspose.BarCode for .NET Kullanarak](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [.NET'te Hata Düzeltmeli Aztec Barkod Oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [PDF417 Compact Barkod Oluşturma – Aspose.BarCode ile](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [ITF-14 için Barkod Sessiz Bölgesi Oluşturma – Aspose.BarCode for .NET Kullanarak](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [.NET'te Hata Düzeltmeli Aztec Barkod Oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-error-level-example/)

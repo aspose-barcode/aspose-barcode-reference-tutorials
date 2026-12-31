@@ -227,6 +227,6 @@ Viel Spaß beim Coden und möge Ihr Etikett stets beim ersten Versuch gescannt w
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Anpassen des Databar Stacked Omnidirectional Seitenverhältnisses in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-- [Ein‑dimensionaler Databar Barcode Höhenanpassung](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Barcode‑Bild erzeugen – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Anpassen des Databar Stacked Omnidirectional Seitenverhältnisses in .NET](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Ein‑dimensionaler Databar Barcode Höhenanpassung](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Barcode‑Bild erzeugen – GS1 Coupon UPC‑A Databar](/barcode/de/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

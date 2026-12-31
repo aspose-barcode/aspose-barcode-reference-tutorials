@@ -210,6 +210,6 @@ Voel je vrij om het voorbeeld aan te passen, je resultaten te delen, of vragen t
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hoe rand in te stellen voor ITF-14 barcode‑aanpassing](/barcode/english/net/itf-14-barcode-customization/)
-- [Hoe DataMatrix barcodes (ECC 200) te genereren met Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hoe barcode te genereren - Eén-dimensionale barcode‑typen](/barcode/nl/net/one-dimensional-barcode-types/)
+- [Hoe rand in te stellen voor ITF-14 barcode‑aanpassing](/barcode/nl/net/itf-14-barcode-customization/)
+- [Hoe DataMatrix barcodes (ECC 200) te genereren met Aspose.BarCode for .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

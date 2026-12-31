@@ -184,6 +184,6 @@ Python で **バーコードPNG** を作成する全プロセスを解説し、*
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Javaでcode128バーコードを作成し、バー高さを設定する方法](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Javaでバーコードを生成する方法：正確なバーコード画像を作成](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [バーコードPNG作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Javaでcode128バーコードを作成し、バー高さを設定する方法](/barcode/ja/java/barcode-configuration/setting-bars-height/)
+- [Javaでバーコードを生成する方法：正確なバーコード画像を作成](/barcode/ja/java/barcode-basics/creating-image-exact-barcode/)
+- [バーコードPNG作成 – DataMatrix アスペクト比 – Aspose.BarCode](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

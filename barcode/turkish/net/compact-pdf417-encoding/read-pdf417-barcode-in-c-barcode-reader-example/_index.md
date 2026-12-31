@@ -220,9 +220,9 @@ Aspose.BarCode **30+ barkod türünü** çözebilir ve **200 MP**'ye kadar gö
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix Barkodu C# ile Okuma – DataMatrix Modu (Otomatik) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/tr/net/datamatrix-barcode-reading/)
+- [DataMatrix Barkodu C# ile Okuma – DataMatrix Modu (Otomatik) Oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/tr/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Sıkça Sorulan Sorular
 

@@ -167,6 +167,6 @@ Sonraki adımda, diğer barkod tipleri (ör. QR Code veya Code 128) için **en
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ve Aspose.Barcode ile databar PNG görüntüleri nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [C# ve Aspose.Barcode ile databar yığılmış barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [.NET'te databar yığılmış çok yönlü En‑boy Oranını Özelleştirme](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [C# ve Aspose.Barcode ile databar PNG görüntüleri nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [C# ve Aspose.Barcode ile databar yığılmış barkod nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [.NET'te databar yığılmış çok yönlü En‑boy Oranını Özelleştirme](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

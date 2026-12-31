@@ -237,6 +237,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Δημιουργία One-Dimensional Databar 2D Barcode χρησιμοποιώντας Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Δημιουργία Aspose.BarCode Databar barcode χρησιμοποιώντας .NET API – Διαμόρφωση Γραμμής & Στήλης](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του Barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Δημιουργία One-Dimensional Databar 2D Barcode χρησιμοποιώντας Aspose.BarCode .NET API](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Δημιουργία Aspose.BarCode Databar barcode χρησιμοποιώντας .NET API – Διαμόρφωση Γραμμής & Στήλης](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

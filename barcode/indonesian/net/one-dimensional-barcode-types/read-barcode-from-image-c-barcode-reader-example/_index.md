@@ -265,6 +265,6 @@ Anda perlu mengimplementasikan `AssembleSegments` dan `VerifyChecksum` berdasark
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Pemrograman Pembaca DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
-- [Inisialisasi Pembaca DotCode dengan Aspose.BarCode untuk .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
-- [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Pemrograman Pembaca DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/id/net/datamatrix-barcode-reading/datamatrix-reader-programming/)
+- [Inisialisasi Pembaca DotCode dengan Aspose.BarCode untuk .NET](/barcode/id/net/dotcode-barcode-configuration/dotcode-reader-initialization/)
+- [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/id/net/datamatrix-barcode-reading/)

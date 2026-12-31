@@ -175,6 +175,6 @@ Both barcodes generated successfully.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать изображение штрих‑кода Planet в C# – Как сгенерировать почтовый штрих‑код](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Как создать штрих‑код Code128 с пустыми полосами в Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Как сгенерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Создать изображение штрих‑кода Planet в C# – Как сгенерировать почтовый штрих‑код](/barcode/ru/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Как создать штрих‑код Code128 с пустыми полосами в Java](/barcode/ru/java/image-manipulation/generating-barcode-empty-bars/)
+- [Как сгенерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/ru/java/barcode-rendering-techniques/)

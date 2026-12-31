@@ -202,6 +202,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk databar PNG képeket C#‑ban és az Aspose.BarCode‑dal](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – teljes C# útmutató](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar stacked omnidirectional vonalkód C#‑ban – teljes útmutató](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Hogyan készítsünk databar PNG képeket C#‑ban és az Aspose.BarCode‑dal](/barcode/hu/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – teljes C# útmutató](/barcode/hu/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar stacked omnidirectional vonalkód C#‑ban – teljes útmutató](/barcode/hu/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

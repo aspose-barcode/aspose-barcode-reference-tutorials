@@ -220,6 +220,6 @@ Australia Post는 세 가지 인코딩 테이블을 정의합니다:
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/ko/java/barcode-configuration/generating-australia-post-barcode/)
+- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/ko/net/code-16k-encoding/code-16k-quiet-zone-settings/)

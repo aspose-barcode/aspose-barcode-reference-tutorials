@@ -220,6 +220,6 @@ Selamat coding, dan silakan sesuaikan contoh ini agar cocok dengan kebutuhan pro
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghasilkan Barcode Java – Panduan Konfigurasi Lengkap](/barcode/english/java/barcode-configuration/)
-- [Cara Menambahkan Caption ke Barcode di Java Menggunakan Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Cara Menghasilkan Barcode Java – Panduan Konfigurasi Lengkap](/barcode/id/java/barcode-configuration/)
+- [Cara Menambahkan Caption ke Barcode di Java Menggunakan Aspose.BarCode](/barcode/id/java/text-and-styling/adding-caption-barcode/)
+- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)
