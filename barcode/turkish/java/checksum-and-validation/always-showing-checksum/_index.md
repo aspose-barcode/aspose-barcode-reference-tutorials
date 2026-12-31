@@ -110,6 +110,11 @@ generator.save(dataDir + "checksum.jpg");
 
 `save` metodu, oluşturulan barkod görüntüsünü belirtilen dosya yoluna seçilen formatta (ör. PNG, JPEG) yazar. Bu metodu çağırmadan önce dizinin mevcut olduğundan ve yazma izinlerine sahip olduğundan emin olun.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## Kontrol toplamını neden gösterelim?
 
 Bir checksum, barkodda kodlanan veriden hesaplanan bir hata‑tespit kodudur. Kontrol toplamını doğrudan barkodda göstermek, ek bir yazılım gerektirmeden ekstra bir doğrulama katmanı sağlar. Özellikle şu durumlarda faydalıdır:

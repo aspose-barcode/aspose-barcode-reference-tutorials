@@ -110,6 +110,11 @@ generator.save(dataDir + "checksum.jpg");
 
 The `save` method writes the generated barcode image to the specified file path in the chosen format (e.g., PNG, JPEG). Ensure the directory exists and has write permissions before invoking this method.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## Почему показывать контрольную сумму?
 
 A checksum is an error‑detecting code calculated from the data encoded in the barcode. Displaying the checksum directly on the barcode gives you an extra layer of validation without needing additional software. It’s especially useful in:

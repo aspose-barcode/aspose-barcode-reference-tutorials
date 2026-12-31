@@ -110,6 +110,11 @@ generator.save(dataDir + "checksum.jpg");
 
 Η μέθοδος `save` γράφει την παραγόμενη εικόνα barcode στη συγκεκριμένη διαδρομή αρχείου με τη μορφή που επιλέξατε (π.χ., PNG, JPEG). Βεβαιωθείτε ότι ο φάκελος υπάρχει και έχει δικαιώματα εγγραφής πριν καλέσετε αυτή τη μέθοδο.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## Γιατί να εμφανίζεται το checksum;
 
 Το checksum είναι ένας κώδικας ανίχνευσης σφαλμάτων που υπολογίζεται από τα δεδομένα που κωδικοποιούνται στο barcode. Η εμφάνιση του checksum απευθείας στο barcode σας παρέχει ένα επιπλέον επίπεδο επαλήθευσης χωρίς την ανάγκη πρόσθετου λογισμικού. Είναι ιδιαίτερα χρήσιμο σε:

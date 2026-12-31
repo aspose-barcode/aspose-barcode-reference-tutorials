@@ -109,6 +109,11 @@ generator.save(dataDir + "checksum.jpg");
 
 طريقة `save` تكتب صورة الباركود المولدة إلى مسار الملف المحدد بالتنسيق المختار (مثل PNG، JPEG). تأكد من وجود الدليل وإعطائه أذونات كتابة قبل استدعاء هذه الطريقة.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## لماذا عرض الفحص الاختباري؟
 
 الفحص الاختباري هو رمز كشف أخطاء يُحسب من البيانات المشفرة في الباركود. عرض الفحص مباشرة على الباركود يمنحك طبقة إضافية من التحقق دون الحاجة إلى برنامج إضافي. وهو مفيد بشكل خاص في:

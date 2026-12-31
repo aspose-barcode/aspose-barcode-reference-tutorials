@@ -109,6 +109,11 @@ generator.save(dataDir + "checksum.jpg");
 
 เมธอด `save` จะเขียนภาพบาร์โค้ดที่สร้างลงในเส้นทางไฟล์ที่ระบุในรูปแบบที่เลือก (เช่น PNG, JPEG). ตรวจสอบให้แน่ใจว่าไดเรกทอรีมีอยู่และมีสิทธิ์เขียนก่อนเรียกเมธอดนี้.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## ทำไมต้องแสดง checksum?
 
 checksum เป็นรหัสตรวจจับข้อผิดพลาดที่คำนวณจากข้อมูลที่เข้ารหัสในบาร์โค้ด. การแสดง checksum โดยตรงบนบาร์โค้ดให้ชั้นการตรวจสอบเพิ่มเติมโดยไม่ต้องใช้ซอฟต์แวร์เพิ่มเติม. มันมีประโยชน์เป็นพิเศษใน:

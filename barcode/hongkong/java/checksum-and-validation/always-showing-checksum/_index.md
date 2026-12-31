@@ -108,6 +108,11 @@ generator.save(dataDir + "checksum.jpg");
 
 `save` 方法會將產生的條碼影像寫入指定的檔案路徑，並以選擇的格式（例如 PNG、JPEG）儲存。呼叫此方法前，請確保目錄已存在且具有寫入權限。
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## 為何要顯示校驗碼？
 
 校驗碼是一種根據條碼中編碼資料計算出的錯誤偵測碼。直接在條碼上顯示校驗碼，可提供額外的驗證層級，無需額外軟體。此功能特別適用於：
