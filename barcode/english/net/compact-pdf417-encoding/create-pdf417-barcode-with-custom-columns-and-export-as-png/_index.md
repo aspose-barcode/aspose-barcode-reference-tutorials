@@ -27,11 +27,11 @@ tags:
 - barcode
 - C#
 - Aspose
-title: Create PDF417 barcode with Aspose.BarCode, custom columns, and export as PNG
+title: Generate PDF417 barcode using Aspose.BarCode with custom columns and export as PNG
 url: /net/compact-pdf417-encoding/create-pdf417-barcode-with-custom-columns-and-export-as-png/
 ---
 
-# Create PDF417 barcode with Aspose.BarCode, custom columns, and export as PNG
+# Generate PDF417 barcode using Aspose.BarCode with custom columns and export as PNG
 
 If you need to **create PDF417 barcode** in a .NET project, this guide shows you exactly how to do it. You’ll learn how to configure custom columns, set the module size, and export the barcode as a PNG image—all in a few lines of C#.
 

@@ -26,11 +26,11 @@ tags:
 - barcode
 - C#
 - Aspose
-title: Generate a checksum‑enabled Macro PDF417 symbol in C# using Aspose.BarCode
+title: Create a checksum‑enabled barcode in C#
 url: /net/compact-pdf417-encoding/how-to-create-barcode-with-checksum-using-aspose-barcode-for/
 ---
 
-# Generate a checksum‑enabled Macro PDF417 symbol in C#
+# Create a checksum‑enabled barcode in C#
 
 If you need to **create a symbol with checksum** in a .NET application, this guide walks you through the complete process. You’ll generate a Macro PDF417 symbol, add file‑level metadata, and embed a CCITT‑16 checksum—all with Aspose.BarCode for C#.
 
@@ -112,11 +112,11 @@ Macro PDF417 allows you to split a large data set across several symbols. The me
 
 ## Step 5: Add a checksum and additional macro information
 
-A checksum validates the integrity of the encoded data. For Macro PDF417 the default algorithm is CCITT‑16, which you can set explicitly through the `MacroPdf417Checksum` property.
+A checksum validates the integrity of the encoded data. For Macro PDF417 the default algorithm is CCITT‑16, which you enable through the `MacroPdf417Checksum` property.
 
 ```csharp
             // Step 5: Add additional macro information (checksum, size, timestamp, etc.)
-            barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417Checksum = 1234; // CCITT‑16 example
+            barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417Checksum = true; // enable CCITT‑16 checksum
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417FileSize = 400_000; // bytes
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417TimeStamp = new DateTime(2019, 11, 1);
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417Addressee = "street";
@@ -124,7 +124,7 @@ A checksum validates the integrity of the encoded data. For Macro PDF417 the def
             barcodeGenerator.Parameters.Barcode.Pdf417.MacroPdf417Terminator = Pdf417MacroTerminator.Set;
 ```
 
-**Why this matters:** The checksum (`MacroPdf417Checksum`) enables the scanner to detect transmission errors. The other fields (file size, timestamp, sender, etc.) are optional but often required in logistics or document‑management systems.
+**Why this matters:** Enabling the checksum (`MacroPdf417Checksum`) allows the scanner to detect transmission errors. The other fields (file size, timestamp, sender, etc.) are optional but often required in logistics or document‑management systems.
 
 ## Step 6: Save the barcode as a PNG image
 

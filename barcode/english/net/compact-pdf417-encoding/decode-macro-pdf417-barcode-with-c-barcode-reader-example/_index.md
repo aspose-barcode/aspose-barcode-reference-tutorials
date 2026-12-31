@@ -27,7 +27,7 @@ tags:
 - barcode
 - C#
 - PDF417
-title: Macro PDF417 barcode example in C# – full guide
+title: Decode multi-part barcode with .NET – full guide
 url: /net/compact-pdf417-encoding/decode-macro-pdf417-barcode-with-c-barcode-reader-example/
 ---
 
@@ -84,7 +84,7 @@ class Program
         string imagePath = "YOUR_DIRECTORY/ExtPDF417Meta.png";
 
         // Create a BarCodeReader for the image, specifying the MacroPdf417 decode type
-        using (BarCodeReader reader = new BarCodeReader(imagePath, DecodeType.MacroPdf417))
+        using (BarCodeReader reader = new BarCodeReader(imagePath, DecodeType.Pdf417Macro))
         {
             // Iterate through all detected barcodes in the image
             foreach (BarCodeResult result in reader.ReadBarCodes())
@@ -112,7 +112,7 @@ class Program
 
 ### Why this works
 
-* **`DecodeType.MacroPdf417`** tells the library to look for the macro variant, which contains extra metadata beyond the regular PDF417 payload.  
+* **`DecodeType.Pdf417Macro`** tells the library to look for the macro variant, which contains extra metadata beyond the regular PDF417 payload.  
 * **`result.Extended.Pdf417`** exposes the additional fields defined by the ISO/IEC 15438 standard for macro symbols. Accessing them directly eliminates the need for manual parsing.
 
 ## Step 4: Build and run the example
@@ -177,7 +177,7 @@ Console.WriteLine($"Reassembled payload: {fullPayload}");
 
 | Issue | Why it happens | Fix |
 |-------|----------------|-----|
-| **No results returned** | The image is too blurry or the `DecodeType` is set to `Pdf417` instead of `MacroPdf417`. | Ensure you pass `DecodeType.MacroPdf417` and provide a high‑resolution image (≥300 dpi). |
+| **No results returned** | The image is too blurry or the `DecodeType` is set to `Pdf417` instead of `Pdf417Macro`. | Ensure you pass `DecodeType.Pdf417Macro` and provide a high‑resolution image (≥300 dpi). |
 | **Extended properties are null** | The library version predates macro‑specific extensions. | Upgrade to the latest GroupDocs.Barcode package. |
 | **Incorrect segment order** | Relying on the order of `ReadBarCodes()` rather than the segment ID. | Use the segment ID (`MacroPdf417SegmentId`) to sort, as shown above. |
 | **Checksum mismatch** | Corrupted barcode or mismatched error‑correction level. | Validate `MacroPdf417Checksum` against a computed checksum; if it fails, request a rescanned image. |
@@ -189,7 +189,7 @@ You can combine the macro reader with other decode types in a single call:
 ```csharp
 using (BarCodeReader reader = new BarCodeReader(
     imagePath,
-    DecodeType.MacroPdf417 | DecodeType.QR | DecodeType.Code128))
+    DecodeType.Pdf417Macro | DecodeType.QR | DecodeType.Code128))
 {
     // The same loop now returns QR codes, Code128, and Macro PDF417 symbols.
 }

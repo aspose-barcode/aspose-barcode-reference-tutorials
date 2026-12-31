@@ -50,11 +50,11 @@ tags:
 - C#
 - barcode
 - image generation
-title: Generate a compact PDF417 barcode in .NET – step‑by‑step guide
+title: Compact barcode creation guide – step‑by‑step
 url: /net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-with-compact-mode-step-by-step/
 ---
 
-# Compact barcode creation in .NET – step‑by‑step guide
+# Compact barcode creation guide – step‑by‑step
 
 If you need to **generate PDF417 barcode in C#**, this guide walks you through a complete, ready‑to‑run solution. You’ll see how the Aspose.BarCode library creates a compact PDF417 symbol, customizes the module size, and saves the result as a PNG file.
 

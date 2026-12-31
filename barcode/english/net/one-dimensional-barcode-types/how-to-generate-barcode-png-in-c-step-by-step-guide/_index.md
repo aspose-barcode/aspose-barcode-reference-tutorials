@@ -48,11 +48,11 @@ tags:
 - C#
 - PNG
 - Aspose
-title: How to generate barcode PNG images in C# with Aspose.BarCode
+title: Generate barcode images in C# – step‑by‑step guide
 url: /net/one-dimensional-barcode-types/how-to-generate-barcode-png-in-c-step-by-step-guide/
 ---
 
-# How to generate barcode PNG images in C# with Aspose.BarCode
+# Generate barcode images in C# – step‑by‑step guide
 
 If you need to **generate barcode PNG** files from C# code, this guide shows you a complete solution. Whether you are building a shipping‑label system or an inventory scanner, you’ll learn how to **create barcode image C#** projects that produce crisp PNG output with just a few lines of code.
 
@@ -115,13 +115,13 @@ barcodeGenerator.Parameters.Barcode.XDimension.Pixels = 2;
 
 Increasing the pixel count makes the barcode larger and easier to scan on low‑resolution displays, while decreasing it saves space. Experiment with values between 1 and 4 to match your printer’s DPI.
 
-## Step 4: Choose the number of columns for the PDF417 layout
+## Step 4: Choose the number of columns for the MicroPdf417 layout
 
 MicroPdf417 can be rendered in 1‑4 columns. More columns produce a squarer barcode, which may fit better on a square label.
 
 ```csharp
-// Step 4: Choose the number of columns (1‑4) for the PDF417 layout
-barcodeGenerator.Parameters.Barcode.Pdf417.Columns = 4;
+// Step 4: Choose the number of columns (1‑4) for the MicroPdf417 layout
+barcodeGenerator.Parameters.Barcode.MicroPdf417.Columns = 4;
 ```
 
 If you need a taller barcode, lower the column count. The library automatically balances rows to accommodate the encoded data.
@@ -214,7 +214,7 @@ class Program
 
         // 3️⃣ Configure size and layout
         generator.Parameters.Barcode.XDimension.Pixels = 2;   // module width
-        generator.Parameters.Barcode.Pdf417.Columns = 4;    // column count
+        generator.Parameters.Barcode.MicroPdf417.Columns = 4;    // column count
 
         // 4️⃣ Save as PNG
         generator.Save(outputPath, BarCodeImageFormat.Png);
