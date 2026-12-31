@@ -167,6 +167,56 @@ using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf4
 
 아래는 모든 단계를 결합한 전체 프로그램입니다. 새 콘솔 프로젝트에 복사하고 실행하십시오.
 
+```csharp
+using System;
+using System.IO;
+using Aspose.BarCode;
+using Aspose.BarCode.Generation;
+using Aspose.BarCode.ReadRecognition;
+
+class Program
+{
+    static void Main()
+    {
+        // Define output path
+        string outputPath = Path.Combine(Environment.CurrentDirectory, "MacroPdf417.png");
+
+        // Step 1–4: Generate and save the barcode
+        using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MacroPdf417, "Åspóse.Barcóde©"))
+        {
+            generator.Parameters.Barcode.XDimension.Pixels = 2;
+
+            generator.Parameters.Barcode.Pdf417.Columns = 5;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileID = 12345678;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentID = 12;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentsCount = 20;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileName = "file01";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Checksum = 1234;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileSize = 400_000;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417TimeStamp = new DateTime(2019, 11, 1);
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Addressee = "street";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Sender = "aspose";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Terminator = Pdf417MacroTerminator.Set;
+
+            generator.Save(outputPath, BarCodeImageFormat.Png);
+        }
+
+        Console.WriteLine($"Barcode saved to: {outputPath}");
+
+        // Step 5: Verify the saved image (optional)
+        using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf417))
+        {
+            if (reader.Read())
+            {
+                Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
+                Console.WriteLine($"File ID: {reader.GetMacroPdf417FileId()}");
+                Console.WriteLine($"Segment ID: {reader.GetMacroPdf417SegmentId()}");
+            }
+        }
+    }
+}
+```
+
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.

@@ -207,7 +207,12 @@ class Program
             if (reader.Read())
             {
                 Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
-                Console.WriteLine($"File ID: {reader.Get
+                Console.WriteLine($"File ID: {reader.GetMacroPdf417FileId()}");
+                Console.WriteLine($"Segment ID: {reader.GetMacroPdf417SegmentId()}");
+            }
+        }
+    }
+}
 ```
 
 ## Bạn Nên Học Gì Tiếp Theo?

@@ -167,6 +167,56 @@ Executar este trecho imprime a string original e os campos específicos do macro
 
 Abaixo está o programa completo que combina todas as etapas. Copie‑o para um novo projeto de console e execute‑o.
 
+```csharp
+using System;
+using System.IO;
+using Aspose.BarCode;
+using Aspose.BarCode.Generation;
+using Aspose.BarCode.ReadRecognition;
+
+class Program
+{
+    static void Main()
+    {
+        // Define output path
+        string outputPath = Path.Combine(Environment.CurrentDirectory, "MacroPdf417.png");
+
+        // Step 1–4: Generate and save the barcode
+        using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MacroPdf417, "Åspóse.Barcóde©"))
+        {
+            generator.Parameters.Barcode.XDimension.Pixels = 2;
+
+            generator.Parameters.Barcode.Pdf417.Columns = 5;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileID = 12345678;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentID = 12;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentsCount = 20;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileName = "file01";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Checksum = 1234;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileSize = 400_000;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417TimeStamp = new DateTime(2019, 11, 1);
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Addressee = "street";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Sender = "aspose";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Terminator = Pdf417MacroTerminator.Set;
+
+            generator.Save(outputPath, BarCodeImageFormat.Png);
+        }
+
+        Console.WriteLine($"Barcode saved to: {outputPath}");
+
+        // Step 5: Verify the saved image (optional)
+        using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf417))
+        {
+            if (reader.Read())
+            {
+                Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
+                Console.WriteLine($"File ID: {reader.GetMacroPdf417FileId()}");
+                Console.WriteLine($"Segment ID: {reader.GetMacroPdf417SegmentId()}");
+            }
+        }
+    }
+}
+```
+
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
