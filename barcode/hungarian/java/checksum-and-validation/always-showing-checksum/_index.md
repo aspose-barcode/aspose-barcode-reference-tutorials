@@ -111,6 +111,11 @@ generator.save(dataDir + "checksum.jpg");
 
 A `save` metódus a generált vonalkód képet a megadott fájlútra a kiválasztott formátumban (pl. PNG, JPEG) írja. Győződjön meg róla, hogy a könyvtár létezik és írási jogosultsággal rendelkezik, mielőtt meghívná ezt a metódust.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## Miért jelenítsük meg az ellenőrzőösszeget?
 
 Az ellenőrzőösszeg egy hibadetektáló kód, amely a vonalkódban kódolt adatokból számítódik. Az ellenőrzőösszeg közvetlen megjelenítése a vonalkódon extra validációs réteget biztosít, anélkül, hogy további szoftverre lenne szükség. Különösen hasznos a következőkben:

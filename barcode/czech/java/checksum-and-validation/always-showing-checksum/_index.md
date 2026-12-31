@@ -110,6 +110,11 @@ generator.save(dataDir + "checksum.jpg");
 
 Metoda `save` zapíše vygenerovaný obrázek čárového kódu do zadané cesty souboru ve zvoleném formátu (např. PNG, JPEG). Před voláním této metody se ujistěte, že adresář existuje a má oprávnění k zápisu.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## Proč zobrazovat kontrolní součet?
 
 Kontrolní součet je kód pro detekci chyb vypočítaný z dat zakódovaných v čárovém kódu. Zobrazení kontrolního součtu přímo na čárovém kódu vám poskytuje další vrstvu validace bez nutnosti dalšího softwaru. Je to zvláště užitečné v:

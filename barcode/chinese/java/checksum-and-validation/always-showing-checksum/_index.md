@@ -107,6 +107,11 @@ generator.save(dataDir + "checksum.jpg");
 
 `save` 方法将生成的条形码图像写入指定文件路径，使用所选格式（如 PNG、JPEG）。在调用此方法之前，请确保目录已存在且具有写入权限。
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## 为什么显示校验和？
 
 校验和是一种从条形码中编码的数据计算得出的错误检测码。直接在条形码上显示校验和，可在无需额外软件的情况下提供额外的验证层。它在以下场景中特别有用：
