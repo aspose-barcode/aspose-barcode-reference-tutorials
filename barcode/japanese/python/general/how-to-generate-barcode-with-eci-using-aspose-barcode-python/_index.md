@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-19
 description: Aspose.Barcode for Python を使用して ECI 付きバーコードを生成する方法。ECI データの追加、プレーンテキストとの混合、画像の保存方法を一つの分かりやすいガイドで学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

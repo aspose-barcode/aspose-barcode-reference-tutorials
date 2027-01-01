@@ -5,7 +5,6 @@ date: 2026-08-06
 description: PDF417 vonalkód generálása C#-ban egy vonalkód-generátorral – C# PDF417
   útmutató. Tanulja meg, hogyan generáljon PDF417 vonalkódot, állítsa be a bináris
   módot, és mentse PNG formátumban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

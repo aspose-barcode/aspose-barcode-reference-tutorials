@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Πώς να ορίσετε άδεια στο Aspose.BarCode για Python γρήγορα, καλύπτοντας
   τη ρύθμιση της άδειας Aspose, τον καθορισμό της διαδρομής της άδειας και τη διαμόρφωση
   της άδειας barcode για απρόσκοπτη δημιουργία barcode.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

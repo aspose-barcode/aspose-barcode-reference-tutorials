@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: إنشاء باركود PDF417 في C# باستخدام مولد باركود C# – دليل PDF417. تعلم
   كيفية إنشاء باركود PDF417، ضبط وضع الثنائي، وحفظه كملف PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

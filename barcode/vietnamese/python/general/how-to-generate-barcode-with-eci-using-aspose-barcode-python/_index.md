@@ -5,7 +5,6 @@ date: 2026-08-19
 description: Cách tạo mã vạch với ECI bằng Aspose.Barcode cho Python. Tìm hiểu cách
   thêm dữ liệu ECI, kết hợp văn bản thường và lưu hình ảnh trong một hướng dẫn rõ
   ràng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

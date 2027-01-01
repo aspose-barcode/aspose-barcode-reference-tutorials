@@ -5,7 +5,6 @@ date: 2026-08-19
 description: Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode for Python használatával.
   Tanulja meg, hogyan adjon hozzá ECI adatot, keverje a sima szöveget, és mentse el
   a képet egy átfogó útmutatóban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

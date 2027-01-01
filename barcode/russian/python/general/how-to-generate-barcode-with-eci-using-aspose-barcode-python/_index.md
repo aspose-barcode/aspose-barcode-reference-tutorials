@@ -5,7 +5,6 @@ date: 2026-08-19
 description: Как создать штрих‑код с ECI с помощью Aspose.Barcode для Python. Узнайте,
   как добавить данные ECI, смешать обычный текст и сохранить изображение в одном понятном
   руководстве.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

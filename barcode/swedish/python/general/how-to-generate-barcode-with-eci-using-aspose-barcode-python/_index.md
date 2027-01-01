@@ -5,7 +5,6 @@ date: 2026-08-19
 description: Hur man genererar streckkod med ECI med Aspose.Barcode för Python. Lär
   dig hur du lägger till eci‑data, blandar vanlig text och sparar bilden i en tydlig
   guide.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

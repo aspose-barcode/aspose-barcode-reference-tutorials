@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Générez un code‑barres PDF417 en C# avec un générateur de code‑barres
   C# PDF417. Apprenez comment générer un code‑barres PDF417, activer le mode binaire
   et l’enregistrer au format PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

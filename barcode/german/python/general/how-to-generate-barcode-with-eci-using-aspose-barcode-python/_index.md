@@ -5,7 +5,6 @@ date: 2026-08-19
 description: Wie man mit Aspose.Barcode für Python einen Barcode mit ECI erzeugt.
   Erfahren Sie, wie Sie ECI‑Daten hinzufügen, Klartext mischen und das Bild in einer
   klaren Anleitung speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

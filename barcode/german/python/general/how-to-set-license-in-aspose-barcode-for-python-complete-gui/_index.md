@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Wie man die Lizenz in Aspose.BarCode Python schnell einstellt, einschließlich
   des Setzens der Aspose‑Lizenz, des Festlegens des Lizenzpfads und der Konfiguration
   der Barcode‑Lizenz für nahtlose Barcode‑Generierung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

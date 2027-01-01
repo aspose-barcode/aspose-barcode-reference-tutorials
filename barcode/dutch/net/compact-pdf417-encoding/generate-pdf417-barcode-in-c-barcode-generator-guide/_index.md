@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Genereer PDF417‑barcode in C# met een barcode‑generator C# PDF417‑tutorial.
   Leer hoe je een PDF417‑barcode genereert, de binaire modus instelt en opslaat als
   PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

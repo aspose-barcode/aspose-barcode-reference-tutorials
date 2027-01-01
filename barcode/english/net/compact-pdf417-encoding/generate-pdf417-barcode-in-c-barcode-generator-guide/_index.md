@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: Generate PDF417 barcode in C# with a barcode generator C# PDF417 tutorial.
   Learn how to generate PDF417 barcode, set binary mode, and save as PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

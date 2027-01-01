@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: बारकोड जेनरेटर C# PDF417 ट्यूटोरियल के साथ C# में PDF417 बारकोड बनाएं।
   सीखें कि PDF417 बारकोड कैसे बनाएं, बाइनरी मोड सेट करें, और PNG के रूप में सहेजें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

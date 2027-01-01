@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Vytvořte čárový kód PDF417 v C# pomocí generátoru čárových kódů – tutoriál
   PDF417 v C#. Naučte se, jak generovat čárový kód PDF417, nastavit binární režim
   a uložit jej jako PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

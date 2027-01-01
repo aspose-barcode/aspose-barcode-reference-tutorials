@@ -4,7 +4,6 @@ category: general
 date: 2026-07-27
 description: วิธีตั้งค่าไลเซนส์ใน Aspose.BarCode สำหรับ Python อย่างรวดเร็ว ครอบคลุมการตั้งค่าไลเซนส์ของ
   Aspose, การกำหนดเส้นทางไลเซนส์ และการกำหนดค่าไลเซนส์บาร์โค้ดเพื่อการสร้างบาร์โค้ดที่ราบรื่น
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

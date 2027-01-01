@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Comment définir rapidement la licence dans Aspose.BarCode Python, en
   couvrant la définition de la licence Aspose, le chemin de la licence et la configuration
   de la licence du code‑barres pour une génération de code‑barres fluide.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

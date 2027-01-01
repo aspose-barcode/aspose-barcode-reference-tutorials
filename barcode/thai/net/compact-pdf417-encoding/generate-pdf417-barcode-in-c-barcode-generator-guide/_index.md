@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: สร้างบาร์โค้ด PDF417 ด้วย C# ด้วยเครื่องมือสร้างบาร์โค้ด C# PDF417 tutorial
   เรียนรู้วิธีสร้างบาร์โค้ด PDF417 ตั้งค่าโหมดไบนารี และบันทึกเป็น PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

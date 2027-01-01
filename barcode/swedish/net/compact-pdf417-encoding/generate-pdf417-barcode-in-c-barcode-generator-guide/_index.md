@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Generera PDF417‑streckkod i C# med en streckkodsgenerator C# PDF417‑handledning.
   Lär dig hur du genererar PDF417‑streckkod, ställer in binärt läge och sparar som
   PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

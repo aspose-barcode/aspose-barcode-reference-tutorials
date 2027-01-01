@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Δημιουργήστε γραμμωτό κώδικα PDF417 σε C# με έναν γεννήτρια γραμμωτών
   κωδίκων C# PDF417 tutorial. Μάθετε πώς να δημιουργείτε γραμμωτό κώδικα PDF417, να
   ορίζετε τη δυαδική λειτουργία και να τον αποθηκεύετε ως PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

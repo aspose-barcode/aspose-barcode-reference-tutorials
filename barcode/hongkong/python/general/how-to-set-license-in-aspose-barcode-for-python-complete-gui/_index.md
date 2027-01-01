@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-27
 description: 如何在 Aspose.BarCode Python 中快速設定授權，包括設定 Aspose 授權、設定授權路徑以及配置條碼授權，以實現無縫條碼產生。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

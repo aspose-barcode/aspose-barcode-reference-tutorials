@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-06
 description: 使用条形码生成器在 C# 中生成 PDF417 条码的教程。了解如何生成 PDF417 条码、设置二进制模式并保存为 PNG。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

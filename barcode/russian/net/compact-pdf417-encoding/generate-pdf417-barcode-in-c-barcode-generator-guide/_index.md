@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Создайте штрих‑код PDF417 на C# с помощью генератора штрих‑кодов. Учебник
   C# PDF417. Узнайте, как генерировать штрих‑код PDF417, установить бинарный режим
   и сохранить его в PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

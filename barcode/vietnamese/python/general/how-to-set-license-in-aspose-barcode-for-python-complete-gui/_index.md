@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Cách thiết lập giấy phép cho Aspose.BarCode Python một cách nhanh chóng,
   bao gồm việc đặt giấy phép Aspose, chỉ định đường dẫn giấy phép và cấu hình giấy
   phép barcode để tạo mã vạch một cách liền mạch.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

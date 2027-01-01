@@ -5,7 +5,6 @@ date: 2026-08-19
 description: Jak generować kod kreskowy z ECI przy użyciu Aspose.Barcode dla Pythona.
   Dowiedz się, jak dodać dane ECI, połączyć zwykły tekst i zapisać obraz w jednym
   przejrzystym przewodniku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

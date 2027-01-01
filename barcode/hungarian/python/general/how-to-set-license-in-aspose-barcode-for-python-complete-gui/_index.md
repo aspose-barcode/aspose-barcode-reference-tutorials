@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Hogyan állítsuk be gyorsan az Aspose.BarCode Python licencet, beleértve
   az Aspose licenc beállítását, a licenc útvonal megadását és a vonalkód licenc konfigurálását
   a zökkenőmentes vonalkódgenerálás érdekében.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

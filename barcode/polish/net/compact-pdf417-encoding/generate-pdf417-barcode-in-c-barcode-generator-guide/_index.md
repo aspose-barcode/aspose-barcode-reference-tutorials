@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Generuj kod kreskowy PDF417 w C# za pomocą generatora kodów kreskowych
   – samouczek PDF417 w C#. Dowiedz się, jak generować kod PDF417, ustawić tryb binarny
   i zapisać jako PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

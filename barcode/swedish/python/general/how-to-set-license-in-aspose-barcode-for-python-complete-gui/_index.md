@@ -4,7 +4,6 @@ category: general
 date: 2026-07-27
 description: Hur man snabbt ställer in licens i Aspose.BarCode Python, inklusive att
   sätta Aspose‑licens, ange licensväg och konfigurera streckkodlicens för sömlös streckkodsgenerering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

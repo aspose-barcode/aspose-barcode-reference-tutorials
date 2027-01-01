@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Buat kode batang PDF417 dalam C# dengan generator kode batang C# tutorial
   PDF417. Pelajari cara menghasilkan kode batang PDF417, mengatur mode biner, dan
   menyimpannya sebagai PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-19
 description: Jak generovat čárový kód s ECI pomocí Aspose.Barcode pro Python. Naučte
   se, jak přidat ECI data, kombinovat prostý text a uložit obrázek v jednom přehledném
   návodu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Como definir a licença no Aspose.BarCode Python rapidamente, abordando
   a definição da licença Aspose, o caminho da licença e a configuração da licença
   de código de barras para geração de códigos de barras sem interrupções.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

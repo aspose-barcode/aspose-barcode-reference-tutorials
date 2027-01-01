@@ -4,7 +4,6 @@ category: general
 date: 2026-07-27
 description: How to set license in Aspose.BarCode Python quickly, covering set aspose
   license, set license path and configure barcode license for seamless barcode generation.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

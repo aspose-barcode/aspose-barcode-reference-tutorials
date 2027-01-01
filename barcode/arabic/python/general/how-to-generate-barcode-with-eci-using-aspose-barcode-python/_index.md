@@ -4,7 +4,6 @@ category: general
 date: 2026-08-19
 description: كيفية إنشاء الباركود باستخدام ECI مع Aspose.Barcode للبايثون. تعلّم كيفية
   إضافة بيانات ECI، دمج النص العادي، وحفظ الصورة في دليل واضح واحد.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-06
 description: PDF417-Barcode in C# mit einem Barcode-Generator erstellen – C# PDF417‑Tutorial.
   Erfahren Sie, wie Sie einen PDF417-Barcode generieren, den Binärmodus einstellen
   und als PNG speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

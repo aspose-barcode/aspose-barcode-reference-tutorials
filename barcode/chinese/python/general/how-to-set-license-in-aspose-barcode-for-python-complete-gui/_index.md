@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-27
 description: 如何在 Aspose.BarCode Python 中快速设置许可证，包括设置 Aspose 许可证、设置许可证路径以及配置条形码许可证，以实现无缝的条形码生成。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

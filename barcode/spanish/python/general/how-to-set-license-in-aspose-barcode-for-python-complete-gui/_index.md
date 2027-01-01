@@ -6,7 +6,6 @@ description: Cómo establecer la licencia en Aspose.BarCode para Python rápidam
   abarcando la configuración de la licencia de Aspose, la ruta de la licencia y la
   configuración de la licencia de códigos de barras para una generación fluida de
   códigos de barras.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

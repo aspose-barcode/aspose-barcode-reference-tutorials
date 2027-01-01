@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Jak rychle nastavit licenci v Aspose.BarCode pro Python, zahrnující nastavení
   licence Aspose, nastavení cesty k licenci a konfiguraci licence pro čárový kód pro
   bezproblémové generování čárových kódů.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

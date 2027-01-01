@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Aspose.BarCode Python'da lisansı hızlı bir şekilde nasıl ayarlarsınız,
   aspose lisansını ayarlama, lisans yolunu belirleme ve sorunsuz barkod üretimi için
   barkod lisansını yapılandırma konularını kapsar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

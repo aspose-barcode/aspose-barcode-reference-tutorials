@@ -5,7 +5,6 @@ date: 2026-08-06
 description: C# ile bir barkod oluşturucu kullanarak PDF417 barkodu oluşturun C# PDF417
   öğreticisi. PDF417 barkodunu nasıl oluşturacağınızı, ikili modu nasıl ayarlayacağınızı
   ve PNG olarak nasıl kaydedeceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

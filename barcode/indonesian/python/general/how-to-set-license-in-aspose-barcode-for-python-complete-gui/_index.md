@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Cara mengatur lisensi di Aspose.BarCode Python dengan cepat, mencakup
   pengaturan lisensi Aspose, penetapan jalur lisensi, dan konfigurasi lisensi barcode
   untuk menghasilkan barcode secara mulus.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

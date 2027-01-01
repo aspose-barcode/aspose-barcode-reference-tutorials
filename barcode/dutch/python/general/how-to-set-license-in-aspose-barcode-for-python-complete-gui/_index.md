@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Hoe de licentie in Aspose.BarCode Python snel instellen, inclusief het
   instellen van de Aspose‑licentie, het opgeven van het licentiepad en het configureren
   van de barcode‑licentie voor naadloze barcodegeneratie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

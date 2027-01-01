@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: Tạo mã vạch PDF417 trong C# với trình tạo mã vạch C# PDF417. Học cách
   tạo mã vạch PDF417, thiết lập chế độ nhị phân và lưu dưới dạng PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Genera codice a barre PDF417 in C# con un generatore di codici a barre
   C# tutorial PDF417. Scopri come generare il codice a barre PDF417, impostare la
   modalità binaria e salvarlo come PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

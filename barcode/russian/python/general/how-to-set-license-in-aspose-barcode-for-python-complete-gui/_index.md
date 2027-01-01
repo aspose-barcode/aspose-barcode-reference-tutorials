@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Как быстро установить лицензию в Aspose.BarCode для Python, включая установку
   лицензии Aspose, указание пути к лицензии и настройку лицензии штрихкода для беспроблемной
   генерации штрихкодов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
