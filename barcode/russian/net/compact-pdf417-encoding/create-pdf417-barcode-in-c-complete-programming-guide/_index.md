@@ -212,5 +212,5 @@ namespace Pdf417Demo
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

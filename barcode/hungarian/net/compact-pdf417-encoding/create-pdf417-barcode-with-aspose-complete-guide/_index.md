@@ -220,5 +220,5 @@ Boldog kódolást, és legyenek a szkenneléseid mindig hibamentesek!
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket próbálhass ki a saját projektjeidben.
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

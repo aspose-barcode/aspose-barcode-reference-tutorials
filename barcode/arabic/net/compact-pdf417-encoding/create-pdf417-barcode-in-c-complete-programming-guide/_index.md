@@ -208,5 +208,5 @@ namespace Pdf417Demo
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية إنشاء رمز شريطي – PDF417 مدمج مع Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية إنشاء الباركود – PDF417 مدمج مع Aspose.BarCode](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية استخدام Aspose.BarCode لإنشاء PDF417 مدمج](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية إنشاء الباركود – PDF417 مدمج مع Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية استخدام Aspose.BarCode لإنشاء PDF417 مدمج](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

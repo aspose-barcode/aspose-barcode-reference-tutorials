@@ -228,5 +228,5 @@ Siéntete libre de modificar los campos de metadatos para que coincidan con tus 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [biblioteca de códigos de barras Java – Añadir código de barras a PDF usando Aspose](/barcode/es/java/barcode-basics/adding-barcode-to-pdf-document/)

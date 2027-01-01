@@ -213,5 +213,5 @@ Deneyin, sütun sayısını değiştirin, renklerle oynayın ve barkodun veri‑
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri içerir:
 
 - [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

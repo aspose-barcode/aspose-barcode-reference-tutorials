@@ -206,5 +206,5 @@ namespace Pdf417Demo
 以下教學涵蓋與本指南緊密相關的主題，並以此技術為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

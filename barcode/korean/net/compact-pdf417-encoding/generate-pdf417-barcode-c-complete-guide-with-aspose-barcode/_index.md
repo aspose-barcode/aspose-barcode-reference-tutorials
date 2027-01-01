@@ -227,5 +227,5 @@ namespace Pdf417MacroDemo
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [바코드 만들기 – Aspose.BarCode로 Compact PDF417 생성](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [바코드 만들기 – Aspose.BarCode로 Compact PDF417 생성 (독일어)](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [바코드 만들기 – Aspose.BarCode로 Compact PDF417 생성 (독일어)](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java barcode library – Aspose를 사용해 PDF에 바코드 추가](/barcode/ko/java/barcode-basics/adding-barcode-to-pdf-document/)

@@ -211,5 +211,5 @@ Spróbuj, zmień liczbę kolumn, eksperymentuj z kolorami i pozwól kodowi kresk
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak używać Aspose.BarCode do tworzenia kompaktowego kodu PDF417](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak używać Aspose.BarCode do tworzenia kompaktowego kodu PDF417](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

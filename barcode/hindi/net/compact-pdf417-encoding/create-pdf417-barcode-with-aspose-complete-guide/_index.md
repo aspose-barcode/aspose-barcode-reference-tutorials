@@ -217,5 +217,5 @@ Aspose `MacroPdf417` को सक्षम करने पर डेटा क
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode का उपयोग करके कॉम्पैक्ट PDF417 बारकोड कैसे बनाएं](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode का उपयोग करके कॉम्पैक्ट PDF417 बारकोड कैसे बनाएं](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

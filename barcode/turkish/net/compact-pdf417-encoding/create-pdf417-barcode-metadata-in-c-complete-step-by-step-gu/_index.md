@@ -272,7 +272,7 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Aspose Barcode ile Pdf417 Barkod Oluşturma Adım Adım Kılavuzu](/barcode/tr/net/compact-pdf417-encoding/create-pdf417-barcode-with-aspose-barcode-step-by-step-guide/)
 - [Aspose Barcode Örneği C'de Macro Pdf417 Oluşturma](/barcode/tr/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 

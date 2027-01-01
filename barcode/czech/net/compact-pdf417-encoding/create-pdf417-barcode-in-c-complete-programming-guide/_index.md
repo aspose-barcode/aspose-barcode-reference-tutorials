@@ -209,5 +209,5 @@ Vyzkoušejte to, upravte počet sloupců, experimentujte s barvami a nechte čá
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak vytvořit čárový kód – kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak vytvořit čárový kód – kompaktní PDF417 s Aspose.BarCode (hindsky)](/barcode/hindi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak použít Aspose.BarCode k vytvoření kompaktního PDF417 čárového kódu](/barcode/hongkong/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak vytvořit čárový kód – kompaktní PDF417 s Aspose.BarCode (hindsky)](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak použít Aspose.BarCode k vytvoření kompaktního PDF417 čárového kódu](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

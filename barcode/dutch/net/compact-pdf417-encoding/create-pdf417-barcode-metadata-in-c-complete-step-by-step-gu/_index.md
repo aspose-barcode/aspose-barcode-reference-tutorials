@@ -272,7 +272,7 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe maak je een barcode – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java barcode bibliotheek – Barcode toevoegen aan PDF met Aspose](/barcode/nl/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Zo maakt u een barcode – Compact PDF417 met Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Zo maakt u een barcode – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---  
 **Laatst bijgewerkt:** 2026-09-28  

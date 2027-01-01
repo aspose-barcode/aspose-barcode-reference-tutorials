@@ -270,7 +270,7 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java streckkodsbibliotek – Lägg till streckkod i PDF med Aspose](/barcode/sv/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Så skapar du en streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Så skapar du en streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 

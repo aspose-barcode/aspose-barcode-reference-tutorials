@@ -266,7 +266,7 @@ A: Aspose.BarCode 在单个 Macro PDF417 流中可处理最高 10 MB 的原始
 
 - [如何创建条形码 – 使用 Aspose.BarCode 的紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java 条形码库 – 使用 Aspose 将条形码添加到 PDF](/barcode/zh/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [如何创建条形码 – 使用 Aspose.BarCode 的紧凑 PDF417（德语）](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何创建条形码 – 使用 Aspose.BarCode 的紧凑 PDF417（德语）](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 **最后更新：** 2026-09-28  

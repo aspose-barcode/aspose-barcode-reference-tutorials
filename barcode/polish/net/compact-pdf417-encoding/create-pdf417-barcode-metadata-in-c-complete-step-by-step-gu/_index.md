@@ -273,7 +273,7 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [biblioteka kodów kreskowych java – Dodaj kod kreskowy do PDF przy użyciu Aspose](/barcode/pl/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Jak stworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak stworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 

@@ -270,7 +270,7 @@ A: Aspose.BarCode는 단일 Macro PDF417 스트림에서 최대 10 MB의 원�
 
 - [바코드 생성 방법 – Compact PDF417 with Aspose.BarCode](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java 바코드 라이브러리 – Aspose를 사용해 PDF에 바코드 추가](/barcode/ko/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [바코드 만들기 – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [바코드 만들기 – Kompaktes PDF417 mit Aspose.BarCode](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 **마지막 업데이트:** 2026-09-28  

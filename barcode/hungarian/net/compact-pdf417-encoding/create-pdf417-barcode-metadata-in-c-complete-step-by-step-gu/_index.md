@@ -272,7 +272,7 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [java vonalkód könyvtár – Vonalkód hozzáadása PDF-hez Aspose használatával](/barcode/hu/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Hogyan készítsünk vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan készítsünk vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 

@@ -272,7 +272,7 @@ class Program
 
 - [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 - [Βιβλιοθήκη barcode Java – Προσθήκη barcode σε PDF χρησιμοποιώντας Aspose](/barcode/el/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Πώς να δημιουργήσετε ένα Barcode – Compact PDF417 με Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε ένα Barcode – Compact PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---  
 **Τελευταία ενημέρωση:** 2026-09-28  
