@@ -161,4 +161,4 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.Barcode를 사용하여 Python에서 라이브러리 버전 출력하기](/barcode/ko/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Aspose.BarCode for Python에서 라이선스 설정 – 완전 가이드](/barcode/ko/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Aspose.BarCode for Python에서 라이선스 설정 – 완전 가이드

@@ -245,4 +245,4 @@ Release date: 2023-11-15
 以下教學與本指南的技巧密切相關，能幫助您進一步掌握 API 功能並在專案中嘗試其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
 - [如何列印 Aspose.Barcode 版本（Python）](/barcode/zh-hant/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [如何在 Aspose.Barcode for Python 中設定授權 – 完整指南](/barcode/zh-hant/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- 如何在 Aspose.Barcode for Python 中設定授權 – 完整指南

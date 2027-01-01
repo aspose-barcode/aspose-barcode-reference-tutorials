@@ -242,5 +242,5 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Barcode Python을 사용해 ECI가 포함된 바코드 생성 방법](/barcode/ko/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Aspose.Barcode Python을 사용해 ECI가 포함된 바코드 생성 방법
 - [Aspose.Barcode을 사용해 Python에서 QR 코드 이미지 생성 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

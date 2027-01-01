@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Générez un code‑barres PDF417 en C# avec un générateur de code‑barres

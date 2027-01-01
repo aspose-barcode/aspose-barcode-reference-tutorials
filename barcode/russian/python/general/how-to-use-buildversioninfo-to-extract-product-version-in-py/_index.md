@@ -197,4 +197,4 @@ if __name__ == "__main__":
 Следующие руководства охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Как вывести версию Aspose.Barcode (Python)](/barcode/ru/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Как установить лицензию в Aspose.BarCode для Python – Полное руководство](/barcode/ru/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Как установить лицензию в Aspose.BarCode для Python – Полное руководство

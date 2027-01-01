@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: إنشاء باركود PDF417 في C# باستخدام مولد باركود C# – دليل PDF417. تعلم

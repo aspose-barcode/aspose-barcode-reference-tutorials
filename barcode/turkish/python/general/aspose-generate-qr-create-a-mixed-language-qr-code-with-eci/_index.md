@@ -195,4 +195,4 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Python’da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [extcodetextbuilder aspose kullanımı: Karışık ECI Metinli QR Kodları Oluşturma](/barcode/tr/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Aspose.Barcode Python ile ECI kullanarak barkod oluşturma](/barcode/tr/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Aspose.Barcode Python ile ECI kullanarak barkod oluşturma

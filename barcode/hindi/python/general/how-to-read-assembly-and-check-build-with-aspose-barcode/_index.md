@@ -248,4 +248,4 @@ Happy coding!
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [Aspose.Barcode (Python) का संस्करण कैसे प्रिंट करें](/barcode/hi/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Python के लिए Aspose.Barcode में लाइसेंस कैसे सेट करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Python के लिए Aspose.Barcode में लाइसेंस कैसे सेट करें – पूर्ण गाइड

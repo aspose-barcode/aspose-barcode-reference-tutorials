@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: สร้างบาร์โค้ด PDF417 ด้วย C# ด้วยเครื่องมือสร้างบาร์โค้ด C# PDF417 tutorial

@@ -197,4 +197,4 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemut
 
 - [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [extcodetextbuilder aspose használata: QR kódok generálása kevert ECI szöveggel](/barcode/hu/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python segítségével](/barcode/hu/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python segítségével

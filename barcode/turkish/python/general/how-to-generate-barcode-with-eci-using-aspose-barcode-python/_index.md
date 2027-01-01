@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Aspose.Barcode for Python kullanarak ECI ile barkod nasıl oluşturulur.

@@ -223,6 +223,6 @@ python show_version.py
 
 以下教學與本指南的技巧密切相關，提供完整的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/zh-hant/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- How to Set License in Aspose.BarCode for Python – Complete Guide
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/zh-hant/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/zh-hant/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

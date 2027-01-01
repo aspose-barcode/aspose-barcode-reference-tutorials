@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Πώς να ορίσετε άδεια στο Aspose.BarCode για Python γρήγορα, καλύπτοντας

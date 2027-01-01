@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Generuj kod kreskowy PDF417 w C# za pomocą generatora kodów kreskowych

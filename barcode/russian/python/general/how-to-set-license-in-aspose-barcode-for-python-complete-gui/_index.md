@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Как быстро установить лицензию в Aspose.BarCode для Python, включая установку

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Tạo mã vạch PDF417 trong C# với trình tạo mã vạch C# PDF417. Học cách

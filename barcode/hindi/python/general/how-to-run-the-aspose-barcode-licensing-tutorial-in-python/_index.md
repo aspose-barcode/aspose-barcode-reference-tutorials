@@ -164,5 +164,5 @@ license_stream.close()
 गहराई से सीखने के लिए, निम्नलिखित संबंधित विषय देखें:
 
 * [Python.NET के लिए Aspose.BarCode में लाइसेंस कैसे लागू करें](/barcode/hi/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-* [Python के लिए Aspose.BarCode में लाइसेंस कैसे सेट करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+* Python के लिए Aspose.BarCode में लाइसेंस कैसे सेट करें – पूर्ण गाइड
 * [Python में Aspose.Barcode का उपयोग करके लाइब्रेरी संस्करण कैसे प्रिंट करें](/barcode/hi/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

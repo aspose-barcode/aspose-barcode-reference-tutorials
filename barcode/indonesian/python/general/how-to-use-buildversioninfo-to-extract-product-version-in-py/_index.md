@@ -198,4 +198,4 @@ Selamat coding, dan pastikan aplikasi Anda selalu sadar versi!
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/id/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/id/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- How to Set License in Aspose.BarCode for Python – Complete Guide

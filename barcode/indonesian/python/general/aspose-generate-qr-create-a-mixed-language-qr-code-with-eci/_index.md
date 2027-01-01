@@ -197,4 +197,4 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara Menghasilkan Gambar Kode QR di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/id/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [gunakan extcodetextbuilder aspose: Hasilkan Kode QR dengan Teks ECI Campuran](/barcode/id/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Cara menghasilkan barcode dengan ECI menggunakan Aspose.Barcode Python](/barcode/id/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Cara menghasilkan barcode dengan ECI menggunakan Aspose.Barcode Python

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Aspose.BarCode Python에서 라이선스를 빠르게 설정하는 방법, aspose 라이선스 설정, 라이선스 경로 지정

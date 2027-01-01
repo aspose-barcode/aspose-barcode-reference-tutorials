@@ -263,6 +263,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/tr/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- How to Set License in Aspose.BarCode for Python – Complete Guide
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/tr/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

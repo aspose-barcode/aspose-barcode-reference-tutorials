@@ -227,6 +227,6 @@ Boldog kódolást, és élvezd azt a biztonságérzetet, amely abból fakad, hog
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be licencet az Aspose.BarCode számára Pythonban – Teljes útmutató](/barcode/hu/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Hogyan állíts be licencet az Aspose.BarCode számára Pythonban – Teljes útmutató
 - [Hogyan generálj QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Code128 vonalkód generálása Aspose.Barcode Pythonnal – Teljes útmutató](/barcode/hu/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

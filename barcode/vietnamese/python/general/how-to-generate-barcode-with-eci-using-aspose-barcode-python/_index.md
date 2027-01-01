@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Cách tạo mã vạch với ECI bằng Aspose.Barcode cho Python. Tìm hiểu cách

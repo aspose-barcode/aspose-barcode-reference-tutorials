@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: 使用 C# 條碼產生器在 C# 中產生 PDF417 條碼 – C# PDF417 教學。學習如何產生 PDF417 條碼、設定二進位模式，並儲存為

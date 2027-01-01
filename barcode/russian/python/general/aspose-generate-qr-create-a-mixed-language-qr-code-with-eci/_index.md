@@ -195,4 +195,4 @@ print(f"QR code saved to {output_file}")
 
 - [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/ru/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [использовать extcodetextbuilder aspose: Генерация QR‑кодов с смешанным текстом ECI](/barcode/ru/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Как сгенерировать штрихкод с ECI с помощью Aspose.Barcode Python](/barcode/ru/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Как сгенерировать штрихкод с ECI с помощью Aspose.Barcode Python

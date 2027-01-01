@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: How to set license in Aspose.BarCode Python quickly, covering set aspose

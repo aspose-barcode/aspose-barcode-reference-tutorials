@@ -242,5 +242,5 @@ Chúc bạn lập trình vui vẻ và tận hưởng việc tạo các mã QR đ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch với ECI bằng Aspose.Barcode Python](/barcode/vi/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Cách tạo mã vạch với ECI bằng Aspose.Barcode Python
 - [Cách tạo ảnh mã QR trong Python với Aspose.Barcode – Hướng dẫn đầy đủ](/barcode/vi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: How to generate barcode with ECI using Aspose.Barcode for Python. Learn

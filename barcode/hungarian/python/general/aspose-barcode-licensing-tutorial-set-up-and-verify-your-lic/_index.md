@@ -186,6 +186,6 @@ Ezután fedezd fel a vonalkód generálási lehetőségeket, mint a QR kódok, D
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be licencet az Aspose.BarCode for Python‑ban – Teljes útmutató](/barcode/hu/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Hogyan állíts be licencet az Aspose.BarCode for Python‑ban – Teljes útmutató
 - [Hogyan jelenítsd meg az Aspose.Barcode (Python) verzióját](/barcode/hu/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Hogyan generálj QR kód képet Pythonban az Aspose.Barcode‑dal – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

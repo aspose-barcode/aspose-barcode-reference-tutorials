@@ -225,6 +225,6 @@ python show_version.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين الترخيص في Aspose.BarCode للبايثون – دليل كامل](/barcode/ar/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- كيفية تعيين الترخيص في Aspose.BarCode للبايثون – دليل كامل
 - [كيفية إنشاء صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل شامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [إنشاء باركود Code128 باستخدام Aspose.Barcode للبايثون – دليل كامل](/barcode/ar/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

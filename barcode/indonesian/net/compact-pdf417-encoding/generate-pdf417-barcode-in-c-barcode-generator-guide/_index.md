@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Buat kode batang PDF417 dalam C# dengan generator kode batang C# tutorial

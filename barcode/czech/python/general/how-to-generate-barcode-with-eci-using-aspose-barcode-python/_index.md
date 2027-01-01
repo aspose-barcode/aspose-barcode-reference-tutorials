@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Jak generovat čárový kód s ECI pomocí Aspose.Barcode pro Python. Naučte

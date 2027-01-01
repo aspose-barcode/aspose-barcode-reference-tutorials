@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Hoe de licentie in Aspose.BarCode Python snel instellen, inclusief het

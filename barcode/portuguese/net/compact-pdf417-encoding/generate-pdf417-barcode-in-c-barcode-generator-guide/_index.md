@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Gere código de barras PDF417 em C# com um gerador de código de barras

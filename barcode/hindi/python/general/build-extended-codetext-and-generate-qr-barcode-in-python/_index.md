@@ -219,5 +219,5 @@ ABC123Привет
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन तरीकों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.Barcode Python का उपयोग करके ECI के साथ बारकोड कैसे जनरेट करें](/barcode/hi/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Aspose.Barcode Python का उपयोग करके ECI के साथ बारकोड कैसे जनरेट करें
 - [Aspose.Barcode के साथ Python में QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

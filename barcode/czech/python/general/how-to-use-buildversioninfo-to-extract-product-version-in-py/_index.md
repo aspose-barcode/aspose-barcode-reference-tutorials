@@ -195,4 +195,4 @@ Dále můžete zkoumat:
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak vytisknout verzi Aspose.Barcode (Python)](/barcode/cs/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Jak nastavit licenci v Aspose.BarCode pro Python – Kompletní průvodce](/barcode/cs/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Jak nastavit licenci v Aspose.BarCode pro Python – Kompletní průvodce

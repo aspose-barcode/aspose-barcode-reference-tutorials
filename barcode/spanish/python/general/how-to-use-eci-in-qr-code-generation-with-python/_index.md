@@ -242,5 +242,5 @@ Ahora sabes **how to use eci** al crear códigos QR, cómo **clear the QR builde
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar código de barras con ECI usando Aspose.Barcode Python](/barcode/es/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Cómo generar código de barras con ECI usando Aspose.Barcode Python
 - [Cómo generar imagen de código QR en Python con Aspose.Barcode – Guía completa](/barcode/es/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

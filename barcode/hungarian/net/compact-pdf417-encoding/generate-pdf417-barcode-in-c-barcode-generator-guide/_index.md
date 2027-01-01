@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: PDF417 vonalkód generálása C#-ban egy vonalkód-generátorral – C# PDF417

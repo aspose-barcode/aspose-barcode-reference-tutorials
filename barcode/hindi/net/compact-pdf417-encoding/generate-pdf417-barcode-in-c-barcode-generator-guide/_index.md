@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: बारकोड जेनरेटर C# PDF417 ट्यूटोरियल के साथ C# में PDF417 बारकोड बनाएं।

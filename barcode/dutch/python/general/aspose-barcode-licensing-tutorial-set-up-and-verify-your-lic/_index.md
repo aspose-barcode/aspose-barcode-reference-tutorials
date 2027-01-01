@@ -186,6 +186,6 @@ Ga vervolgens verder met barcode‑generatie‑opties zoals QR‑codes, DataMatr
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Hoe licentie instellen in Aspose.BarCode voor Python – Complete gids](/barcode/nl/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Hoe licentie instellen in Aspose.BarCode voor Python – Complete gids
 - [Hoe versie van Aspose.Barcode (Python) afdrukken](/barcode/nl/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Hoe QR‑code‑afbeelding genereren in Python met Aspose.Barcode – Volledige gids](/barcode/nl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

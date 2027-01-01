@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Aspose.Barcode for Python을 사용하여 ECI가 포함된 바코드를 생성하는 방법. ECI 데이터를 추가하고

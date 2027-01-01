@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Aspose.Barcode for Python का उपयोग करके ECI के साथ बारकोड कैसे जनरेट

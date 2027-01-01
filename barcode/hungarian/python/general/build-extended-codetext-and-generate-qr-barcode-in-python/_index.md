@@ -220,5 +220,5 @@ Boldog kódolást, és élvezd a kiterjesztett kódszöveg nyújtotta rugalmass�
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/hu/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- How to generate barcode with ECI using Aspose.Barcode Python
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

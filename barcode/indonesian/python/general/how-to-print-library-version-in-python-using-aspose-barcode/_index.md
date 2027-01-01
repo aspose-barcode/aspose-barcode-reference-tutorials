@@ -227,6 +227,6 @@ Selamat coding, dan nikmati keyakinan yang datang dari selalu mengetahui versi p
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur Lisensi di Aspose.BarCode untuk Python – Panduan Lengkap](/barcode/id/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Cara Mengatur Lisensi di Aspose.BarCode untuk Python – Panduan Lengkap
 - [Cara Menghasilkan Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/id/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Menghasilkan Barcode Code128 dengan Aspose.Barcode Python – Panduan Lengkap](/barcode/id/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

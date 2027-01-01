@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: 如何使用 Aspose.Barcode for Python 產生帶有 ECI 的條碼。學習如何加入 ECI 資料、混合純文字，並將圖像儲存，一目了然的完整指南。

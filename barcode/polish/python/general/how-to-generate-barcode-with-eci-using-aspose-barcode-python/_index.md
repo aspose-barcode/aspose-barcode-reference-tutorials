@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Jak generować kod kreskowy z ECI przy użyciu Aspose.Barcode dla Pythona.

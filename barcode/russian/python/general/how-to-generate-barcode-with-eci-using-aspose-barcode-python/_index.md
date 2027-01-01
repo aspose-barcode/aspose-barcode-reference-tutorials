@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Как создать штрих‑код с ECI с помощью Aspose.Barcode для Python. Узнайте,

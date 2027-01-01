@@ -199,4 +199,4 @@ print(f"QR code saved to {output_file}")
 
 - [Πώς να δημιουργήσετε εικόνα QR Code σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/el/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [χρήση extcodetextbuilder aspose: Δημιουργία QR Codes με Μικτό κείμενο ECI](/barcode/el/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Πώς να δημιουργήσετε barcode με ECI χρησιμοποιώντας Aspose.Barcode Python](/barcode/el/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Πώς να δημιουργήσετε barcode με ECI χρησιμοποιώντας Aspose.Barcode Python

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Como gerar código de barras com ECI usando Aspose.Barcode para Python.

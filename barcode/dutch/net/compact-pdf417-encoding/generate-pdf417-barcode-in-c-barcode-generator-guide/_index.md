@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Genereer PDF417‑barcode in C# met een barcode‑generator C# PDF417‑tutorial.

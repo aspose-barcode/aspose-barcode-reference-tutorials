@@ -183,6 +183,6 @@ def apply_aspose_license(path_or_stream):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックをカバーしています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Aspose.BarCode for Python のライセンス設定方法 – 完全ガイド](/barcode/ja/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Aspose.BarCode for Python のライセンス設定方法 – 完全ガイド
 - [Aspose.Barcode のバージョンを表示する方法 (Python)](/barcode/ja/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Aspose.Barcode を使用した Python での QR コード画像生成 – 完全ガイド](/barcode/ja/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Πώς να δημιουργήσετε γραμμωτό κώδικα με ECI χρησιμοποιώντας το Aspose.Barcode

@@ -187,6 +187,6 @@ Tiếp theo, khám phá các tùy chọn tạo barcode như QR code, DataMatrix,
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/vi/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- How to Set License in Aspose.BarCode for Python – Complete Guide
 - [How to Print Version of Aspose.Barcode (Python)](/barcode/vi/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/vi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

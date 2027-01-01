@@ -160,4 +160,4 @@ Python で Aspose.Barcode の情報を取得し、すべてのバージョンお
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能をマスターしたり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
 - [How to print library version in Python using Aspose.Barcode](/barcode/ja/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/ja/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- How to Set License in Aspose.BarCode for Python – Complete Guide

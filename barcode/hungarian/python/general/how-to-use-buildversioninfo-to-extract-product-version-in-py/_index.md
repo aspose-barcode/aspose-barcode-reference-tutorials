@@ -197,4 +197,4 @@ Boldog kódolást, és tartsd verzió‑tudatosan az alkalmazásaidat!
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan nyomtassuk ki az Aspose.Barcode verzióját (Python)](/barcode/hu/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Hogyan állítsuk be a licencet az Aspose.BarCode Pythonhoz – Teljes útmutató](/barcode/hu/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Hogyan állítsuk be a licencet az Aspose.BarCode Pythonhoz – Teljes útmutató

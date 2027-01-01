@@ -241,5 +241,5 @@ Boldog kódolást, és élvezd a többnyelvű QR-kódok létrehozását!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python használatával](/barcode/hu/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python használatával
 - [Hogyan generáljunk QR-kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

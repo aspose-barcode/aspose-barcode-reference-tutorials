@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: C# のバーコードジェネレータを使用して PDF417 バーコードを生成する C# PDF417 チュートリアル。PDF417 バーコードの生成方法、バイナリモードの設定、PNG

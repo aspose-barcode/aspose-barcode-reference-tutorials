@@ -195,4 +195,4 @@ print(f"QR code saved to {output_file}")
 
 - [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/zh/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [使用 extcodetextbuilder aspose：生成带混合 ECI 文本的 QR 码](/barcode/zh/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [如何使用 Aspose.Barcode Python 生成带 ECI 的条码](/barcode/zh/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- 如何使用 Aspose.Barcode Python 生成带 ECI 的条码

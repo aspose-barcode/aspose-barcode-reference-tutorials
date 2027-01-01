@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: 바코드 생성기를 사용하여 C#에서 PDF417 바코드를 생성하세요. C# PDF417 튜토리얼. PDF417 바코드 생성 방법,

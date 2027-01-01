@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: كيفية ضبط الترخيص في Aspose.BarCode للبايثون بسرعة، بما يشمل ضبط ترخيص

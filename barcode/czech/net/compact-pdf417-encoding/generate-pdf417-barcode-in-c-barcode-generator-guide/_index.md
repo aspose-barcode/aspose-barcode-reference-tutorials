@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Vytvořte čárový kód PDF417 v C# pomocí generátoru čárových kódů – tutoriál

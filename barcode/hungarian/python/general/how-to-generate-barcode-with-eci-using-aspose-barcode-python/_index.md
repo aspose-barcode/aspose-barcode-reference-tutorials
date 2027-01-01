@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode for Python használatával.

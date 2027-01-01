@@ -208,4 +208,4 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Barcode Python で ECI を使用してバーコードを生成する方法](/barcode/ja/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Aspose.Barcode Python で ECI を使用してバーコードを生成する方法

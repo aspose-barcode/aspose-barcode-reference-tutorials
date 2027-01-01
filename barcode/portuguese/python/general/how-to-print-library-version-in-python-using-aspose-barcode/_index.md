@@ -223,6 +223,6 @@ Em seguida, você pode explorar:
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como definir licença no Aspose.BarCode para Python – Guia completo](/barcode/pt/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Como definir licença no Aspose.BarCode para Python – Guia completo
 - [Como gerar imagem de QR Code em Python com Aspose.Barcode – Guia completo](/barcode/pt/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Gerar código de barras Code128 com Aspose.Barcode Python – Guia completo](/barcode/pt/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

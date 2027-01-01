@@ -186,6 +186,6 @@ Sonra, QR kodları, DataMatrix ve özel kodlama şemaları gibi barkod üretim s
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.BarCode için Python'da Lisans Ayarlama – Tam Kılavuz](/barcode/tr/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Aspose.BarCode için Python'da Lisans Ayarlama – Tam Kılavuz
 - [Aspose.Barcode (Python) Sürümünü Yazdırma](/barcode/tr/python/general/how-to-print-version-of-aspose-barcode-python/)
 - [Python'da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

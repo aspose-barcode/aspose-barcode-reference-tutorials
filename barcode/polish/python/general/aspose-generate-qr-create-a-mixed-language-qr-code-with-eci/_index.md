@@ -195,4 +195,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak wygenerować obraz kodu QR w Pythonie z Aspose.Barcode – pełny przewodnik](/barcode/pl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [użyj extcodetextbuilder aspose: generuj kody QR z mieszanym tekstem ECI](/barcode/pl/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Jak wygenerować kod kreskowy z ECI przy użyciu Aspose.Barcode Python](/barcode/pl/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Jak wygenerować kod kreskowy z ECI przy użyciu Aspose.Barcode Python

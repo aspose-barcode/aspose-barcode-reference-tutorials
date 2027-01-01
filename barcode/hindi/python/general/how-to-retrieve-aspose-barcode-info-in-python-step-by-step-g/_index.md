@@ -161,4 +161,4 @@ if (version_info.PRODUCT_MAJOR, version_info.PRODUCT_MINOR) < (MIN_MAJOR, MIN_MI
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
 - [Python में Aspose.Barcode का उपयोग करके लाइब्रेरी संस्करण कैसे प्रिंट करें](/barcode/hi/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Python के लिए Aspose.BarCode में लाइसेंस कैसे सेट करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Python के लिए Aspose.BarCode में लाइसेंस कैसे सेट करें – पूर्ण गाइड

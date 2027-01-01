@@ -240,5 +240,5 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать штрих‑код с ECI, используя Aspose.Barcode Python](/barcode/ru/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Как сгенерировать штрих‑код с ECI, используя Aspose.Barcode Python
 - [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/ru/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

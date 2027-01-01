@@ -195,4 +195,4 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vygenerovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [použijte extcodetextbuilder aspose: Generování QR kódů s kombinovaným ECI textem](/barcode/cs/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Jak vygenerovat čárový kód s ECI pomocí Aspose.Barcode Python](/barcode/cs/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Jak vygenerovat čárový kód s ECI pomocí Aspose.Barcode Python

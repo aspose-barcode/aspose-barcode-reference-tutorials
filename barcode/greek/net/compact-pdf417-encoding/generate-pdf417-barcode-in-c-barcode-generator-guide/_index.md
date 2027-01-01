@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Δημιουργήστε γραμμωτό κώδικα PDF417 σε C# με έναν γεννήτρια γραμμωτών

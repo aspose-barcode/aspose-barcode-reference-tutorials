@@ -226,6 +226,6 @@ python show_version.py
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как установить лицензию в Aspose.BarCode для Python – Полное руководство](/barcode/ru/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- Как установить лицензию в Aspose.BarCode для Python – Полное руководство
 - [Как сгенерировать QR‑код в Python с помощью Aspose.Barcode – Полное руководство](/barcode/ru/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
 - [Генерация штрих‑кода Code128 с Aspose.Barcode Python – Полное руководство](/barcode/ru/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

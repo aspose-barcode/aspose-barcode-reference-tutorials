@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Hur man genererar streckkod med ECI med Aspose.Barcode för Python. Lär
