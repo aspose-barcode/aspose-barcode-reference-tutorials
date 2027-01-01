@@ -196,5 +196,5 @@ Barcode image saved to: C:\YourProject\bin\Debug\net6.0\ExtPDF417Meta.png
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Macro PDF417 オプション付き PDF417 バーコード画像を C# で作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [C# と Aspose.BarCode を使用して画像からバーコードを読み取る – ステップバイステップガイド](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Macro PDF417 オプション付き PDF417 バーコード画像を C# で作成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C# と Aspose.BarCode を使用して画像からバーコードを読み取る – ステップバイステップガイド](/barcode/ja/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

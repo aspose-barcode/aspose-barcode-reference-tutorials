@@ -248,6 +248,6 @@ Kísérletezz különböző modulméretekkel és elrendezési beállításokkal,
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [adjust barcode size – C# guide to generate PDF417 barcodes](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [How to Generate PDF417 Barcode with Aspose – Complete Guide](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [adjust barcode size – C# guide to generate PDF417 barcodes](/barcode/hu/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/hu/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

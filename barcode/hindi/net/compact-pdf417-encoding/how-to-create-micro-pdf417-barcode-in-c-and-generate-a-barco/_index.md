@@ -213,6 +213,6 @@ foreach (var product in productList)
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# में माइक्रो PDF417 बारकोड कैसे बनाएं और PNG में कनवर्ट करें](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-- [C# में बारकोड PNG बनाएं – GS1 माइक्रो PDF417 के लिए पूर्ण गाइड](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [C# में माइक्रो PDF417 बारकोड कैसे बनाएं – स्टेप‑बाय‑स्टेप गाइड](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [C# में माइक्रो PDF417 बारकोड कैसे बनाएं और PNG में कनवर्ट करें](/barcode/hi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
+- [C# में बारकोड PNG बनाएं – GS1 माइक्रो PDF417 के लिए पूर्ण गाइड](/barcode/hi/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [C# में माइक्रो PDF417 बारकोड कैसे बनाएं – स्टेप‑बाय‑स्टेप गाइड](/barcode/hi/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)

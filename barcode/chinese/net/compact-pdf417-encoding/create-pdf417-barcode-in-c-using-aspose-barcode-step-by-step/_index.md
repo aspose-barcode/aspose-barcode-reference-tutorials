@@ -223,6 +223,6 @@ namespace Pdf417Demo
 
 以下教程涉及与本指南密切相关的主题，基于本教程演示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中创建 pdf417 条形码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [如何在 C# 中使用紧凑模式创建 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [如何在 C# 中使用 Aspose.BarCode 创建宏 PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [如何在 C# 中创建 pdf417 条形码 – 步骤指南](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何在 C# 中使用紧凑模式创建 PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [如何在 C# 中使用 Aspose.BarCode 创建宏 PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

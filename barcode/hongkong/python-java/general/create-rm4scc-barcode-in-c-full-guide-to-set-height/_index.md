@@ -256,6 +256,6 @@ dotnet run
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
 
-- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼靜區](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [如何使用 Aspose.BarCode for .NET 為 Code 16K 建立條碼靜區](/barcode/zh-hant/net/code-16k-encoding/code-16k-quiet-zone-settings/)

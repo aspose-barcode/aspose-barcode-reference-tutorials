@@ -219,5 +219,5 @@ PNG लॉस‑लेस क्वालिटी के लिए सबसे
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [C# में PDF417 बारकोड बनाना और PNG एक्सपोर्ट करना](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [Aspose.BarCode के साथ C# में PDF417 बारकोड जेनरेट करना](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [C# में PDF417 बारकोड बनाना और PNG एक्सपोर्ट करना](/barcode/hi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Aspose.BarCode के साथ C# में PDF417 बारकोड जेनरेट करना](/barcode/hi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

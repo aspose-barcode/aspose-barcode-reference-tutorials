@@ -148,9 +148,9 @@ generator.Parameters.Barcode.Pdf417.Truncate = true; // Enable compact mode
 Теперь, когда вы можете генерировать и сохранять штрих‑код PDF417, вы можете изучить связанные возможности, такие как генерация QR‑кодов, встраивание штрих‑кодов в PDF‑документы или настройка цветов под бренд. Все они используют один и тот же API `BarcodeGenerator`, поэтому расширить пример можно с минимальными усилиями.
 
 ## Связанные руководства
-- [Как создать штрих‑код – компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как генерировать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Как сгенерировать штрих‑код Aztec с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как создать штрих‑код – компактный PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как генерировать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как сгенерировать штрих‑код Aztec с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Часто задаваемые вопросы
 

@@ -172,6 +172,6 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε εικόνα barcode σε C# με ρυθμιζόμενο ύψος](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Πώς να Αλλάξετε το Ύψος Barcode σε C# – Πλήρης Οδηγός](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Πώς να δημιουργήσετε barcode PDF417 σε C# με έναν barcode generator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Πώς να δημιουργήσετε εικόνα barcode σε C# με ρυθμιζόμενο ύψος](/barcode/el/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Πώς να Αλλάξετε το Ύψος Barcode σε C# – Πλήρης Οδηγός](/barcode/el/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Πώς να δημιουργήσετε barcode PDF417 σε C# με έναν barcode generator](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

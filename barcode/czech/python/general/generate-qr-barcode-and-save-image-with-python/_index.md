@@ -216,5 +216,5 @@ Neváhejte experimentovat s různými datovými náklady, úrovněmi opravy chyb
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/cs/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)

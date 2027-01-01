@@ -194,6 +194,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [How to create databar PNG images with C# and Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [How to create databar PNG images with C# and Aspose.BarCode](/barcode/ko/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [How to generate barcode set custom size and save image in C#](/barcode/ko/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

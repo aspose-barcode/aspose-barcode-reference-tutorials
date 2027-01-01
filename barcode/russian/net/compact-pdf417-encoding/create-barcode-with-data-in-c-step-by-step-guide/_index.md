@@ -212,6 +212,6 @@ namespace BarcodeDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать штрих‑код – компактный PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Создание изображения штрих‑кода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Создание PNG‑штрих‑кода – соотношение сторон DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Как создать штрих‑код – компактный PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Создание изображения штрих‑кода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Создание PNG‑штрих‑кода – соотношение сторон DataMatrix – Aspose.BarCode](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

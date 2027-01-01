@@ -206,5 +206,5 @@ Alkalmazd ezeket a mintákat bármely Aspose termékre, amely támogatja a Pytho
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/hu/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/hu/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

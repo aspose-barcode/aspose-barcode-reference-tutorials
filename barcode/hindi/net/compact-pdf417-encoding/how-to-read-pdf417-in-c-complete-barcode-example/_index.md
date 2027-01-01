@@ -253,6 +253,6 @@ Decoding complete. Press any key to exit.
 
 नीचे दिए गए ट्यूटोरियल्स निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [PDF417 बारकोड कैसे जेनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/english/net/datamatrix-barcode-reading/)
+- [PDF417 बारकोड कैसे जेनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/hi/net/compact-pdf417-encoding/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड कैसे पढ़ें](/barcode/hi/net/datamatrix-barcode-reading/)

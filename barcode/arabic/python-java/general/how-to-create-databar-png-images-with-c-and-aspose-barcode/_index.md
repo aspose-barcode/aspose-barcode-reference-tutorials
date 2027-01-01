@@ -142,6 +142,6 @@ namespace DatabarPngDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وضبط ارتفاع الباركود لباركود DataBar أحادي البعد باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [إنشاء ترميز GS1 لباركود DataBar أحادي البعد باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [إنشاء باركود Aspose.BarCode DataBar باستخدام .NET API – تكوين الصف والعمود](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [كيفية إنشاء وضبط ارتفاع الباركود لباركود DataBar أحادي البعد باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [إنشاء ترميز GS1 لباركود DataBar أحادي البعد باستخدام Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [إنشاء باركود Aspose.BarCode DataBar باستخدام .NET API – تكوين الصف والعمود](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

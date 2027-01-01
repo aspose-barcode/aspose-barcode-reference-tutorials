@@ -208,11 +208,16 @@ class Program
             if (reader.Read())
             {
                 Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
-                Console.WriteLine($"File ID: {reader.Get
+                Console.WriteLine($"File ID: {reader.GetMacroPdf417FileId()}");
+                Console.WriteLine($"Segment ID: {reader.GetMacroPdf417SegmentId()}");
+            }
+        }
+    }
+}
 ```
 
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。每个资源都提供了完整的可运行代码示例和逐步解释。
 
-- [如何在 C# 中创建 PDF417 条形码并保存为 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [如何在 C# 中创建 PDF417 条形码并保存为 PNG](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

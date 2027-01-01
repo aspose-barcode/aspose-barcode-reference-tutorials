@@ -144,6 +144,6 @@ Otevřete vygenerované PNG soubory v libovolném prohlížeči obrázků. Měli
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Vytvořit jednorozměrné GS1 kódování Databar s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Generovat Databar čárový kód pomocí Aspose.BarCode a .NET API – konfigurace řádků a sloupců](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Jak generovat a upravit výšku čárového kódu pro jednorozměrný Databar pomocí Aspose.BarCode pro .NET](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Vytvořit jednorozměrné GS1 kódování Databar s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Generovat Databar čárový kód pomocí Aspose.BarCode a .NET API – konfigurace řádků a sloupců](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

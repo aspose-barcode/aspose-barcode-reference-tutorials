@@ -233,6 +233,6 @@ namespace Pdf417Demo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#’ta Aspose.BarCode kullanarak macro PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [C#’ta Aspose.BarCode kullanarak micro PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
-- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [C#’ta Aspose.BarCode kullanarak macro PDF417 barkodu nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [C#’ta Aspose.BarCode kullanarak micro PDF417 barkodu nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c/)
+- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

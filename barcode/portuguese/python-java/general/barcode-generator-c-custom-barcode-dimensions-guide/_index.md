@@ -245,6 +245,6 @@ Se você achou este guia útil, dê uma estrela no GitHub, compartilhe com coleg
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Altura Personalizada de Código de Barras – Códigos de Barras Unidimensionais](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Ajuste de Altura de Código de Barras Databar Unidimensional](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [tutorial de barcode generator c# – Personalizar Proporções de Código 16K com Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Criar Altura Personalizada de Código de Barras – Códigos de Barras Unidimensionais](/barcode/pt/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Ajuste de Altura de Código de Barras Databar Unidimensional](/barcode/pt/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [tutorial de barcode generator c# – Personalizar Proporções de Código 16K com Aspose.BarCode for .NET](/barcode/pt/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

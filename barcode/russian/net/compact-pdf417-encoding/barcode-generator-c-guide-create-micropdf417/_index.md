@@ -202,5 +202,5 @@ namespace MicroPdf417Demo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-- [How to generate PDF417 barcode in C# with custom dimensions](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [How to Generate Barcode Image in C# – MicroPdf417 Guide](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [How to generate PDF417 barcode in C# with custom dimensions](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

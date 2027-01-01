@@ -251,6 +251,6 @@ print(f"Barcode saved to {output_file}")
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать расширенный codetext для dotcode с Aspose.BarCode для .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Создание штрихкода aspose .net — настройка текста DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Как создать тихую зону штрихкода для ITF-14 с использованием Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Как создать расширенный codetext для dotcode с Aspose.BarCode для .NET](/barcode/ru/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Создание штрихкода aspose .net — настройка текста DataMatrix](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Как создать тихую зону штрихкода для ITF-14 с использованием Aspose.BarCode для .NET](/barcode/ru/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

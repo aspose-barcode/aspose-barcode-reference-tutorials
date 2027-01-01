@@ -218,6 +218,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại tùy chỉnh ví dụ đ�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
-- [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/vi/java/barcode-configuration/)
+- [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/vi/java/text-and-styling/adding-caption-barcode/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)

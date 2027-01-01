@@ -191,6 +191,6 @@ Bon codage, et profitez de la flexibilité de la création programmatique de cod
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [How to create barcode PNG with a custom aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to save barcode images with Barcode Generator C# – step‑by‑step guide](/barcode/fr/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [How to create barcode PNG with a custom aspect ratio in C#](/barcode/fr/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/fr/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

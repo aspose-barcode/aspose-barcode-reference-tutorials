@@ -164,6 +164,6 @@ Gotowy na kolejne wyzwania? Spróbuj zmienić `EncodeTypes`, aby tworzyć kody Q
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to customize barcode dimensions in Java with Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [How to set custom barcode size java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [How to customize barcode dimensions in Java with Aspose](/barcode/pl/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [How to set custom barcode size java with Aspose.BarCode](/barcode/pl/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Set Barcode Margins Java – Adjust Barcode Image Spacing with Aspose](/barcode/pl/java/image-manipulation/setting-margins-barcode-image/)

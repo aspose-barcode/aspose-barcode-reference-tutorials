@@ -200,6 +200,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [C# でバーコード PNG を作成 – GS1 Micro PDF417 完全ガイド](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [C# で micro pdf417 バーコードを生成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [C# で Macro PDF417 オプションを使用して PDF417 バーコード画像を作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C# でバーコード PNG を作成 – GS1 Micro PDF417 完全ガイド](/barcode/ja/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [C# で micro pdf417 バーコードを生成する方法 – ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [C# で Macro PDF417 オプションを使用して PDF417 バーコード画像を作成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

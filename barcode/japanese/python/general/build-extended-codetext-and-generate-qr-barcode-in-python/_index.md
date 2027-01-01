@@ -247,5 +247,5 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Barcode PythonでECIを使用したバーコード生成方法](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [Aspose.Barcodeを使用したPythonでのQRコード画像生成 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- Aspose.Barcode PythonでECIを使用したバーコード生成方法
+- [Aspose.Barcodeを使用したPythonでのQRコード画像生成 – 完全ガイド](/barcode/ja/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

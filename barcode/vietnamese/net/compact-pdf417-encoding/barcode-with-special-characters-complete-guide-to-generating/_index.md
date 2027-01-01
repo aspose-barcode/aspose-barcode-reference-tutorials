@@ -236,6 +236,6 @@ Sẵn sàng cho bước tiếp theo? Hãy thử đổi định dạng ảnh sang
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Nhận Diện Mã Vạch PDF417 với Ký Tự Trung Quốc trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [Nhận Diện Mã Vạch PDF417 với Ký Tự Thổ Nhĩ Kỳ trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Cách Tạo Mã Vạch – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Nhận Diện Mã Vạch PDF417 với Ký Tự Trung Quốc trong Java](/barcode/vi/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Nhận Diện Mã Vạch PDF417 với Ký Tự Thổ Nhĩ Kỳ trong Java](/barcode/vi/java/multilingual-support/recognizing-pdf417-turkish-characters/)

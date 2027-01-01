@@ -195,6 +195,6 @@ Selanjutnya, jelajahi fitur Aspose lainnya seperti warna khusus, penyematan logo
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menghasilkan Gambar Kode QR di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [gunakan extcodetextbuilder aspose: Hasilkan Kode QR dengan Teks ECI Campuran](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Cara menghasilkan barcode dengan ECI menggunakan Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Cara Menghasilkan Gambar Kode QR di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/id/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [gunakan extcodetextbuilder aspose: Hasilkan Kode QR dengan Teks ECI Campuran](/barcode/id/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
+- Cara menghasilkan barcode dengan ECI menggunakan Aspose.Barcode Python

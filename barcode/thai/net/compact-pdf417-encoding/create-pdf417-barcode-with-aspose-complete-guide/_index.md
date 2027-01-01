@@ -216,6 +216,6 @@ Aspose จะทำการแยกข้อมูลเป็นหลาย�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีสร้างบาร์โค้ด – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [วิธีสร้างบาร์โค้ด – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode (สเปน)](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [วิธีใช้ Aspose.BarCode สร้างบาร์โค้ด PDF417 แบบกะทัดรัด](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้างบาร์โค้ด – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้างบาร์โค้ด – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode (สเปน)](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีใช้ Aspose.BarCode สร้างบาร์โค้ด PDF417 แบบกะทัดรัด](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

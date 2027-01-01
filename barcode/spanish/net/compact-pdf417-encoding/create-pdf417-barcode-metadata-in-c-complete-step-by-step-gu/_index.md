@@ -270,9 +270,9 @@ Pruébalo, ajusta los valores y observa cómo reaccionan los escáneres. La flex
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [biblioteca de códigos de barras java – Añadir código de barras a PDF usando Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo crear código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [biblioteca de códigos de barras java – Añadir código de barras a PDF usando Aspose](/barcode/es/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 

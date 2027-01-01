@@ -218,9 +218,9 @@ Aspose.BarCode can decode **30+ barcode types** and processes images up to **200
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan olvassuk be a DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix vonalkód olvasása C# – DataMatrix mód generálása (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Vonalkód olvasása képből – A vonalkód régió kinyerésének elsajátítása Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Hogyan olvassuk be a DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával](/barcode/hu/net/datamatrix-barcode-reading/)
+- [DataMatrix vonalkód olvasása C# – DataMatrix mód generálása (Auto)](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Vonalkód olvasása képből – A vonalkód régió kinyerésének elsajátítása Java‑ban az Aspose.BarCode segítségével](/barcode/hu/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Gyakran ismételt kérdések
 

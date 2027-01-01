@@ -182,6 +182,6 @@ Bildfilens storlek blir ungefär 30‑40 KB, beroende på valt `XDimension` oc
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera PDF417 streckkodbild med Aspose.BarCode i C# – steg‑för‑steg guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Hur man genererar streckkod med anpassad text med Aspose.BarCode för .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [Hur man läser streckkoder från bild med C# och Aspose.BarCode – steg‑för‑steg guide](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Generera PDF417 streckkodbild med Aspose.BarCode i C# – steg‑för‑steg guide](/barcode/sv/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Hur man genererar streckkod med anpassad text med Aspose.BarCode för .NET](/barcode/sv/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [Hur man läser streckkoder från bild med C# och Aspose.BarCode – steg‑för‑steg guide](/barcode/sv/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

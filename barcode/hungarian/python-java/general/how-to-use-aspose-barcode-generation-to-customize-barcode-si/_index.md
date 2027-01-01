@@ -161,6 +161,6 @@ Készen állsz a további felfedezésre? Próbáld megváltoztatni az `EncodeTyp
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan testreszabjuk a vonalkód dimenziókat Java-ban az Aspose segítségével](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Hogyan állítsunk be egyedi vonalkód méretet Java-ban az Aspose.BarCode használatával](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Vonalkód margók beállítása Java-ban – A vonalkód kép távolságának módosítása az Aspose segítségével](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Hogyan testreszabjuk a vonalkód dimenziókat Java-ban az Aspose segítségével](/barcode/hu/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hogyan állítsunk be egyedi vonalkód méretet Java-ban az Aspose.BarCode használatával](/barcode/hu/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Vonalkód margók beállítása Java-ban – A vonalkód kép távolságának módosítása az Aspose segítségével](/barcode/hu/java/image-manipulation/setting-margins-barcode-image/)

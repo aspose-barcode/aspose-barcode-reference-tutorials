@@ -205,6 +205,6 @@ Känn dig fri att experimentera med olika aspect ratios och bildformat för att 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkodsbild i C# med DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [Hur man skapar streckkodsbild och justerar dess aspect ratio i C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Hur man sparar streckkodsbilder i C# med BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [Hur man genererar streckkodsbild i C# med DataBar Stacked Omni‑Directional](/barcode/sv/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [Hur man skapar streckkodsbild och justerar dess aspect ratio i C#](/barcode/sv/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Hur man sparar streckkodsbilder i C# med BarcodeGenerator API](/barcode/sv/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

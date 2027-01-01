@@ -245,6 +245,6 @@ generator.Parameters.Barcode.Pdf417.Rows = 30; // max rows
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中建立 pdf417 條碼 – 步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [如何在 C# 中產生 micro pdf417 條碼 – 步驟指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [如何在 C# 中使用緊湊模式建立 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [如何在 C# 中建立 pdf417 條碼 – 步驟指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何在 C# 中產生 micro pdf417 條碼 – 步驟指南](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何在 C# 中使用緊湊模式建立 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

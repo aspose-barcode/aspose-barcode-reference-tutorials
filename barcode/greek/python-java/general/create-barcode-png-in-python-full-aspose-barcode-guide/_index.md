@@ -222,6 +222,6 @@ for idx, data in enumerate(data_list, start=1):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Barcode PNG – Αναλογία Διαστάσεων DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Δημιουργία Barcode PNG – Αναλογία Διαστάσεων DataMatrix – Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Πώς να δημιουργήσετε εικόνες barcode code128 σε Java με Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

@@ -231,6 +231,6 @@ namespace PostalBarcodeDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्स्प्लानेशन शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [भरे हुए और खाली बार के साथ प्लैनेट बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [C# में प्लैनेट बारकोड की चौड़ाई सेट करें और जेनरेट करें](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C# में पोस्टल बारकोड बनाएं – फुल जेनरेटर उदाहरण](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [भरे हुए और खाली बार के साथ प्लैनेट बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [C# में प्लैनेट बारकोड की चौड़ाई सेट करें और जेनरेट करें](/barcode/hi/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C# में पोस्टल बारकोड बनाएं – फुल जेनरेटर उदाहरण](/barcode/hi/python-java/general/create-postal-barcode-in-c-full-generator-example/)

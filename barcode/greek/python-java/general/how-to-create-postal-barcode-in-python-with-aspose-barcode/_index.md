@@ -190,6 +190,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to create barcode image in Python with Aspose.BarCode](/barcode/el/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [How to generate barcode with Aspose.BarCode in Python](/barcode/el/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/el/python-java/general/how-to-create-planet-barcode-png-with-python/)

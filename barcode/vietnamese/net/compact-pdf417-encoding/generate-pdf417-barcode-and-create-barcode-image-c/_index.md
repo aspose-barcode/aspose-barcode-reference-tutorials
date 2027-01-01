@@ -187,6 +187,6 @@ Bây giờ bạn đã biết cách **generate PDF417 barcode** trong C# và **cr
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu mã vạch và tạo PDF417 với Aspose trong C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Cách tạo PDF417 barcode trong C# với kích thước tùy chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Cách lưu mã vạch và tạo PDF417 với Aspose trong C#](/barcode/vi/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Cách tạo mã vạch PDF417 với Aspose – Hướng dẫn đầy đủ](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Cách tạo PDF417 barcode trong C# với kích thước tùy chỉnh](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

@@ -284,6 +284,6 @@ namespace BarcodeDemo
 
 以下教程与本指南紧密相关，基于本教程展示的技术进一步扩展。每篇资源都包含完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [如何使用 Aspose.BarCode 在 C# 中创建邮政条形码图像](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [如何在 C# 中使用自定义尺寸生成邮政条形码](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [如何在 C# 中使用 Aspose.BarCode 生成条形码图像](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [如何使用 Aspose.BarCode 在 C# 中创建邮政条形码图像](/barcode/zh/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [如何在 C# 中使用自定义尺寸生成邮政条形码](/barcode/zh/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [如何在 C# 中使用 Aspose.BarCode 生成条形码图像](/barcode/zh/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

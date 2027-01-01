@@ -128,6 +128,6 @@ RM4SCC 是較新的 USPS 條碼，編碼方式與 Planet 相同但密度更高�
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 C# 建立 Planet 條碼 PNG – 步驟說明指南](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [在 C# 中產生郵政條碼 – 完整指南（含 Planet 條碼）](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [如何使用 Aspose.BarCode 在 C# 中產生郵政條碼](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [如何使用 C# 建立 Planet 條碼 PNG – 步驟說明指南](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [在 C# 中產生郵政條碼 – 完整指南（含 Planet 條碼）](/barcode/zh-hant/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [如何使用 Aspose.BarCode 在 C# 中產生郵政條碼](/barcode/zh-hant/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

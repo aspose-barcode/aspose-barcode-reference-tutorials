@@ -144,6 +144,6 @@ X‑dimension управляет размером самого маленько�
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как генерировать и настраивать высоту штрихкода для One-Dimensional Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Создание One-Dimensional Databar GS1 кодирования с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Генерация Databar штрихкода Aspose.BarCode с использованием .NET API – конфигурация строк и столбцов](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Как генерировать и настраивать высоту штрихкода для One-Dimensional Databar с помощью Aspose.BarCode для .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Создание One-Dimensional Databar GS1 кодирования с Aspose.BarCode](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Генерация Databar штрихкода Aspose.BarCode с использованием .NET API – конфигурация строк и столбцов](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

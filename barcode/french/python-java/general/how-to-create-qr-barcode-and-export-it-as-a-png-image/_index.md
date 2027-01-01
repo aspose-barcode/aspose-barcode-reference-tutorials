@@ -226,6 +226,6 @@ N'hésitez pas à expérimenter avec des modules plus grands, des formats altern
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer une image de code-barres avec Aspose.Barcode – guide étape par étape](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Créer une image de code-barres et enregistrer au format PNG en C# avec Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Comment créer un code-barres micro PDF417 et générer un PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Comment créer une image de code-barres avec Aspose.Barcode – guide étape par étape](/barcode/fr/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Créer une image de code-barres et enregistrer au format PNG en C# avec Aspose.BarCode](/barcode/fr/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Comment créer un code-barres micro PDF417 et générer un PNG en C#](/barcode/fr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

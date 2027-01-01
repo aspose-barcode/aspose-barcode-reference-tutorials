@@ -253,6 +253,6 @@ Decoding complete. Press any key to exit.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
 
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/ru/net/compact-pdf417-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/ru/net/datamatrix-barcode-reading/)

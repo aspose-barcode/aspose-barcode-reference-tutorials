@@ -192,6 +192,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Python में Aspose.BarCode के साथ पोस्टल बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Aspose का उपयोग करके Python में स्ट्रिंग से बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [Aspose.BarCode के साथ Python में बारकोड इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Python में Aspose.BarCode के साथ पोस्टल बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Aspose का उपयोग करके Python में स्ट्रिंग से बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Aspose.BarCode के साथ Python में बारकोड इमेज कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

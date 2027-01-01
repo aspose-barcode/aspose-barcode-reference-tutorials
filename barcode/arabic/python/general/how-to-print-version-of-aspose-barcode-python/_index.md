@@ -244,6 +244,6 @@ else:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-reading/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

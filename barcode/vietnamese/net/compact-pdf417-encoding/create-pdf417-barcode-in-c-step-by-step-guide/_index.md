@@ -148,9 +148,9 @@ Những biến thể này cho phép bạn tùy chỉnh mã vạch cho các thi�
 Bây giờ bạn đã có thể tạo và lưu mã vạch PDF417, bạn có thể khám phá các khả năng liên quan như tạo mã QR, nhúng mã vạch vào tài liệu PDF, hoặc tùy chỉnh màu sắc để phù hợp với thương hiệu. Tất cả đều sử dụng cùng API `BarcodeGenerator`, vì vậy bạn có thể mở rộng mẫu với ít công sức.
 
 ## Hướng dẫn liên quan
-- [Cách tạo mã vạch – PDF417 gọn với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Cách tạo mã Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo mã vạch – PDF417 gọn với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách tạo mã DataMatrix (ECC 200) với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cách tạo mã Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Câu hỏi thường gặp
 

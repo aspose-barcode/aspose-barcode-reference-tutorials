@@ -260,6 +260,6 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Adjust Barcode Size – Codablock F Aspect Ratio with Aspose.BarCode for .NET](/barcode/ja/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

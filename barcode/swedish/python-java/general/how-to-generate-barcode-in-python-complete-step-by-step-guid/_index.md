@@ -240,6 +240,6 @@ Lycka till med kodandet, och känn dig fri att anpassa exemplet så att det pass
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/sv/java/barcode-rendering-techniques/)
+- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/sv/java/barcode-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

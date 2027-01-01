@@ -226,6 +226,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại chia sẻ các biến th�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu Barcode trong C# – Tạo mã PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Cách tạo barcode PDF417 trong C# với kích thước tùy chỉnh](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [Tạo barcode PDF417 với cài đặt compact trong C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Cách lưu Barcode trong C# – Tạo mã PDF417](/barcode/vi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cách tạo barcode PDF417 trong C# với kích thước tùy chỉnh](/barcode/vi/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Tạo barcode PDF417 với cài đặt compact trong C#](/barcode/vi/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

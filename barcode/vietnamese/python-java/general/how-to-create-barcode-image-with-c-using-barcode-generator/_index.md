@@ -176,6 +176,6 @@ Hãy thoải mái thử nghiệm với các giá trị `XDimension` khác nhau, 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch và điều chỉnh tỷ lệ khung hình trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Cách sử dụng barcode generator C# để tạo mã DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Cách tạo hình ảnh mã vạch và điều chỉnh tỷ lệ khung hình trong C#](/barcode/vi/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cách sử dụng barcode generator C# để tạo mã DataBar](/barcode/vi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

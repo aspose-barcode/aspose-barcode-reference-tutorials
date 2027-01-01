@@ -267,9 +267,9 @@ A: Aspose.BarCode 可在單一 Macro PDF417 串流中處理最高 10 MB 的原
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在實際專案中使用的其他實作方式。
 
-- [如何使用 Aspose.BarCode 建立條碼 – 緊湊 PDF417]( /barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
-- [java 條碼庫 – 使用 Aspose 將條碼加入 PDF]( /barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/ )
-- [如何建立條碼 – 緊湊 PDF417 與 Aspose.BarCode]( /barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
+- [如何使用 Aspose.BarCode 建立條碼 – 緊湊 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
+- [java 條碼庫 – 使用 Aspose 將條碼加入 PDF](/barcode/zh-hant/java/barcode-basics/adding-barcode-to-pdf-document/ )
+- [如何建立條碼 – 緊湊 PDF417 與 Aspose.BarCode](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/ )
 
 ---
 

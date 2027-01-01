@@ -192,6 +192,6 @@ Thử nghiệm các giá trị X‑dimension và định dạng ảnh khác nhau
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch bưu chính trong Python với Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Cách tạo mã vạch từ chuỗi trong Python bằng Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [Cách tạo ảnh mã vạch trong Python với Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Cách tạo mã vạch bưu chính trong Python với Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Cách tạo mã vạch từ chuỗi trong Python bằng Aspose](/barcode/vi/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Cách tạo ảnh mã vạch trong Python với Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

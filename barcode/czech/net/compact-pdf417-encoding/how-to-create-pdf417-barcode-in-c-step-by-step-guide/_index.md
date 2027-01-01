@@ -183,6 +183,6 @@ Dále vyzkoušejte **vytvořit obrázek čárového kódu c#** pro jiné symbolo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit metadata PDF417 čárového kódu v C# – kompletní krok‑za‑krokem průvodce](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Jak číst PDF417 v C# – kompletní příklad čárového kódu](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Vytvořit PDF417 čárový kód v C# – kompletní programovací průvodce](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [Vytvořit metadata PDF417 čárového kódu v C# – kompletní krok‑za‑krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Jak číst PDF417 v C# – kompletní příklad čárového kódu](/barcode/cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Vytvořit PDF417 čárový kód v C# – kompletní programovací průvodce](/barcode/cs/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

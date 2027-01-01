@@ -222,6 +222,6 @@ Az alábbi önálló programot beillesztheti egy új konzolprojektbe (`dotnet ne
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/hu/java/barcode-configuration/generating-australia-post-barcode/)
+- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [How to create barcode quiet zone .NET for Code 16K using Aspose.BarCode](/barcode/hu/net/code-16k-encoding/code-16k-quiet-zone-settings/)

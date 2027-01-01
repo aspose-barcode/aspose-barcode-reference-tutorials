@@ -220,6 +220,6 @@ for idx, data in enumerate(data_list, start=1):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [How to Save PNG using DataMatrix C40 with Aspose.BarCode](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/th/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

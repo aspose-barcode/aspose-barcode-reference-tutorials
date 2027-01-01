@@ -171,6 +171,6 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/english/net/itf-14-barcode-customization/)
-- [Aspose.BarCode for .NET के साथ पैच कोड बारकोड कैसे कॉन्फ़िगर करें](/barcode/english/net/patch-code-configuration/)
-- [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
+- [ITF-14 बारकोड कस्टमाइज़ेशन के लिए बॉर्डर कैसे सेट करें](/barcode/hi/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET के साथ पैच कोड बारकोड कैसे कॉन्फ़िगर करें](/barcode/hi/net/patch-code-configuration/)
+- [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे जनरेट करें – चरण‑दर‑चरण गाइड](/barcode/hi/net/datamatrix-barcode-configuration/)

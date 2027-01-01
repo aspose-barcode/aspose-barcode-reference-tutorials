@@ -192,6 +192,6 @@ Teraz wiesz, **jak ustawić wymiary kodu kreskowego**, liczbę kolumn i format w
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć strefę cichą (Quiet Zone) dla ITF-14 przy użyciu Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Jak utworzyć kod Aztec przy użyciu Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
-- [Jak utworzyć kod kreskowy – Compact PDF417 przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak utworzyć strefę cichą (Quiet Zone) dla ITF-14 przy użyciu Aspose.BarCode for .NET](/barcode/pl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Jak utworzyć kod Aztec przy użyciu Aspose.BarCode for .NET](/barcode/pl/net/aztec-barcode-encoding/)
+- [Jak utworzyć kod kreskowy – Compact PDF417 przy użyciu Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

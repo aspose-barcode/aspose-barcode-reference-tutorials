@@ -226,6 +226,6 @@ Barcode images generated successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
-- [كيفية إنشاء وضبط ارتفاع باركود One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET – دليل خطوة بخطوة](/barcode/ar/net/datamatrix-barcode-configuration/)
+- [كيفية إنشاء وضبط ارتفاع باركود One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [كيفية إنشاء باركود Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

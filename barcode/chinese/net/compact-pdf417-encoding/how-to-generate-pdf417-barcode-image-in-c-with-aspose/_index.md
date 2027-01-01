@@ -181,9 +181,9 @@ A: 可以，你可以编码 UTF‑8 字符串；Aspose 会自动切换到相应�
 
 以下教程进一步扩展了本示例展示的技术，并演示如何集成其他条码符号：
 
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成 DataMatrix 条码 (ECC 200)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

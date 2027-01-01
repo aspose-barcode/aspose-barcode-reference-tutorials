@@ -204,6 +204,6 @@ Ensuite, explorez la génération de QR codes, l'ajout du code-barres aux factur
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Générer une image de code-barres – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Créer une image de code-barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Comment créer une image de code-barres et l'afficher en Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [Générer une image de code-barres – GS1 Coupon UPC‑A Databar](/barcode/fr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Créer une image de code-barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/fr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Comment créer une image de code-barres et l'afficher en Java](/barcode/fr/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

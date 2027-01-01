@@ -187,6 +187,6 @@ Next, explore barcode generation options such as QR codes, DataMatrix, and custo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.BarCode for Python에서 라이선스 설정 방법 – 완전 가이드](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Aspose.Barcode (Python) 버전 출력 방법](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Aspose.Barcode를 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- Aspose.BarCode for Python에서 라이선스 설정 방법 – 완전 가이드
+- [Aspose.Barcode (Python) 버전 출력 방법](/barcode/ko/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Aspose.Barcode를 사용한 Python QR 코드 이미지 생성 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -297,6 +297,6 @@ A: `MacroPdf417Checksum` 필드에는 원시 CRC‑16 값이 들어 있습니다
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 PDF417 읽는 방법 – 완전한 바코드 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Aspose.BarCode를 사용하여 C#에서 매크로 PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [이미지에서 바코드 읽기 C# – 매크로 PDF417 포함 완전 가이드](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [C#에서 PDF417 읽는 방법 – 완전한 바코드 예제](/barcode/ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Aspose.BarCode를 사용하여 C#에서 매크로 PDF417 바코드 생성 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [이미지에서 바코드 읽기 C# – 매크로 PDF417 포함 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

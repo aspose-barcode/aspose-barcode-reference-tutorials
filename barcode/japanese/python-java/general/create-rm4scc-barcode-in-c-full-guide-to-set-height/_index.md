@@ -242,6 +242,6 @@ dotnet run
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーン作成](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーン作成](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーン作成](/barcode/ja/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーン作成](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)

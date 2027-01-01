@@ -204,6 +204,6 @@ Most már tudja, hogyan **hozzon létre macro PDF417 vonalkódot** C#‑ban az A
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
-- [Generate barcode with text – Full PDF417 Macro Guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Generate barcode with text – Full PDF417 Macro Guide](/barcode/hu/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Create PDF417 Barcode Metadata in C# – Complete Step‑by‑Step Guide](/barcode/hu/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

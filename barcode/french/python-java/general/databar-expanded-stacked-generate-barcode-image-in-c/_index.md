@@ -225,6 +225,6 @@ En suivant ce guide, vous avez maîtrisé le flux de travail **databar expanded 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Générer une image de code‑barres – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Comment générer un code‑barres – Types de codes‑barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
+- [Générer une image de code‑barres – GS1 Coupon UPC‑A Databar](/barcode/fr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/fr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Comment générer un code‑barres – Types de codes‑barres unidimensionnels](/barcode/fr/net/one-dimensional-barcode-types/)

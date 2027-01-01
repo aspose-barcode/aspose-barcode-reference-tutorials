@@ -228,6 +228,6 @@ Siéntete libre de adaptar el código para proyectos ASP.NET Core, Windows Forms
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Crear imagen de código de barras c# – Configurar filas y columnas de Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Cómo crear texto de código extendido dotcode con Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/es/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Crear imagen de código de barras c# – Configurar filas y columnas de Codablock F](/barcode/es/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Cómo crear texto de código extendido dotcode con Aspose.BarCode para .NET](/barcode/es/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

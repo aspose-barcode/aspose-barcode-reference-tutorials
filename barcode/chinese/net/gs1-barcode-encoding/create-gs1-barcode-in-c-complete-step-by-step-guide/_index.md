@@ -243,6 +243,6 @@ barcodeGenerator.Parameters.ImageResolution = 300;
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 的其他功能，并在项目中尝试不同的实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 C# 创建条形码图像 – 配置 Codablock F 行与列](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [使用 DotCode 条形码图像 – 行与列（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条形码安静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [使用 C# 创建条形码图像 – 配置 Codablock F 行与列](/barcode/zh/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [使用 DotCode 条形码图像 – 行与列（Aspose.BarCode）](/barcode/zh/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条形码安静区](/barcode/zh/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

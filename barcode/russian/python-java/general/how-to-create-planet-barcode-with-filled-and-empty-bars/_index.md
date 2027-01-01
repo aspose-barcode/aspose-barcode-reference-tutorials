@@ -230,6 +230,6 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать Planet Barcode в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Создать planet barcode в C# – полное программное руководство](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Генератор штрих‑кодов C# – пример создания Planet barcode и RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Создать Planet Barcode в C# – Полное пошаговое руководство](/barcode/ru/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Создать planet barcode в C# – полное программное руководство](/barcode/ru/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Генератор штрих‑кодов C# – пример создания Planet barcode и RM4SCC](/barcode/ru/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

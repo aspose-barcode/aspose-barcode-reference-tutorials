@@ -223,6 +223,6 @@ Silakan bereksperimen dengan sumber gambar yang berbeda, sesuaikan output konsol
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara mendekode PDF417 di C# dengan contoh pembaca barcode](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Cara membaca barcode dari gambar c# menggunakan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Cara mendekode PDF417 di C# dengan contoh pembaca barcode](/barcode/id/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Cara menghasilkan barcode PDF417 di C# dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Cara membaca barcode dari gambar c# menggunakan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

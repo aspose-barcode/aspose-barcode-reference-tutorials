@@ -236,5 +236,5 @@ Lycka till med kodandet, och låt dina applikationer börja leverera skannbara s
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to create barcode image and adjust its aspect ratio in C#](/barcode/sv/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/sv/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

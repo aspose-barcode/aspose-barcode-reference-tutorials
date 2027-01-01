@@ -193,6 +193,6 @@ Sonra, özel renkler, logo ekleme veya CSV verilerinden toplu QR kodu oluşturma
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python’da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [extcodetextbuilder aspose kullanımı: Karışık ECI Metinli QR Kodları Oluşturma](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Aspose.Barcode Python ile ECI kullanarak barkod oluşturma](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Python’da Aspose.Barcode ile QR Kod Görüntüsü Oluşturma – Tam Kılavuz](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [extcodetextbuilder aspose kullanımı: Karışık ECI Metinli QR Kodları Oluşturma](/barcode/tr/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
+- Aspose.Barcode Python ile ECI kullanarak barkod oluşturma

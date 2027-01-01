@@ -308,9 +308,9 @@ namespace Pdf417ReaderDemo
 * **Integrate with ASP.NET Core** – vystavte webový endpoint, který přijme nahraný obrázek a vrátí JSON s dekódovanými poli.  
 
 ### Další užitečné odkazy
-- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-reading/)  
-- [Jak vytvořit čárový kód – Compact PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
-- [Číst DataMatrix čárový kód C# – Generovat DataMatrix režim (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Jak číst DataMatrix čárové kódy s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-reading/)  
+- [Jak vytvořit čárový kód – Compact PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
+- [Číst DataMatrix čárový kód C# – Generovat DataMatrix režim (Auto)](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 
 Feel free to experiment: change the image path, drop a plain PDF417 into the same folder, or tweak the `DecodeType` flags to see how the library behaves. The more you play, the more comfortable you’ll become with **read barcode image c#** scenarios.
 

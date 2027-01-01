@@ -144,6 +144,6 @@ Nyisd meg a generált PNG fájlokat bármely képnézőben. Egy tiszta, nagy kon
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Create One-Dimensional Databar GS1 Encoding with Aspose.BarCode](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

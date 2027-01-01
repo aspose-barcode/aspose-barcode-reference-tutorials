@@ -187,6 +187,6 @@ else:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε εικόνες barcode με Barcode Generator C# – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Πώς να δημιουργήσετε barcode PNG με προσαρμοσμένο aspect ratio σε C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Πώς να δημιουργήσετε σύνολο barcode με προσαρμοσμένο μέγεθος και να αποθηκεύσετε την εικόνα σε C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Πώς να αποθηκεύσετε εικόνες barcode με Barcode Generator C# – οδηγός βήμα‑βήμα](/barcode/el/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Πώς να δημιουργήσετε barcode PNG με προσαρμοσμένο aspect ratio σε C#](/barcode/el/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Πώς να δημιουργήσετε σύνολο barcode με προσαρμοσμένο μέγεθος και να αποθηκεύσετε την εικόνα σε C#](/barcode/el/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

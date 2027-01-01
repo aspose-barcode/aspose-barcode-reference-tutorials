@@ -177,6 +177,6 @@ namespace BarcodeDemo
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [GS1 DataBar Omni‑Directional 바코드의 너비 설정 및 높이 조정 방법](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [바코드 높이 설정 및 DataBar 바코드 C# 생성 방법](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [C#에서 Omnidirectional Databar 바코드 만들기](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [GS1 DataBar Omni‑Directional 바코드의 너비 설정 및 높이 조정 방법](/barcode/ko/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [바코드 높이 설정 및 DataBar 바코드 C# 생성 방법](/barcode/ko/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [C#에서 Omnidirectional Databar 바코드 만들기](/barcode/ko/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

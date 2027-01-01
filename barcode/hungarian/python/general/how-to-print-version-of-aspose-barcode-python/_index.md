@@ -238,6 +238,6 @@ Boldog kódolást, és legyenek a vonalkódolvasásaid mindig tökéletesek!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode használatával](/barcode/english/java/barcode-rendering-techniques/)
-- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-reading/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode használatával](/barcode/hu/java/barcode-rendering-techniques/)
+- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával](/barcode/hu/net/datamatrix-barcode-reading/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

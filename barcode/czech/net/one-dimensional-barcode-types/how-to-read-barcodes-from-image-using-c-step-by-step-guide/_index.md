@@ -259,6 +259,6 @@ Odtud můžete:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok za krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak dekódovat PDF417 čárové kódy v C# a číst obrázek čárového kódu C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Jak číst čárový kód z obrázku c# pomocí Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-- [Číst čárový kód z obrázku C# – kompletní průvodce s Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Jak dekódovat PDF417 čárové kódy v C# a číst obrázek čárového kódu C#](/barcode/cs/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Jak číst čárový kód z obrázku c# pomocí Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Číst čárový kód z obrázku C# – kompletní průvodce s Macro PDF417](/barcode/cs/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

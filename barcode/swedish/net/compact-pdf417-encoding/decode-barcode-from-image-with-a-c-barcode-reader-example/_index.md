@@ -214,6 +214,6 @@ Genom att följa detta **C# barcode reader example** har du nu ett pålitligt s�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man läser PDF417 i C# – Komplett streckkodsläsarexempel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Generera streckkod med text – Fullständig PDF417 Macro‑guide](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Hur man skapar PDF417‑streckkod med Aspose – Komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Hur man läser PDF417 i C# – Komplett streckkodsläsarexempel](/barcode/sv/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Generera streckkod med text – Fullständig PDF417 Macro‑guide](/barcode/sv/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Hur man skapar PDF417‑streckkod med Aspose – Komplett steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

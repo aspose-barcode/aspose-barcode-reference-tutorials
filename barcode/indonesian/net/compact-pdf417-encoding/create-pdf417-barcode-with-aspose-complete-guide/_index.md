@@ -219,6 +219,6 @@ Selamat coding, semoga pemindaian Anda selalu bebas error!
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

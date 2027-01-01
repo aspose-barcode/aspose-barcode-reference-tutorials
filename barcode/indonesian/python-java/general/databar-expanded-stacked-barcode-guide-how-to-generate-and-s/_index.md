@@ -275,6 +275,6 @@ Ya. Gunakan `generator.Parameters.Barcode.BarcodeImageFormat = BarCodeImageForma
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Hasilkan gambar barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Cara Menghasilkan Barcode Java – Panduan Konfigurasi Lengkap](/barcode/english/java/barcode-configuration/)
-- [Buat Barcode dengan Aspose - Atur Dimensi X & Y di Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hasilkan gambar barcode – GS1 Coupon UPC-A Databar](/barcode/id/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Cara Menghasilkan Barcode Java – Panduan Konfigurasi Lengkap](/barcode/id/java/barcode-configuration/)
+- [Buat Barcode dengan Aspose - Atur Dimensi X & Y di Java](/barcode/id/java/barcode-configuration/managing-x-y-dimension-barcode/)

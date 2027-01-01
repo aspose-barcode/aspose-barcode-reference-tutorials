@@ -248,6 +248,6 @@ Happy coding, and may your scans always be error‑free!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/ja/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/ja/net/datamatrix-barcode-configuration/)

@@ -203,6 +203,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.BarCode for .NET 为 Code 16K 创建条码安静区](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条码安静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [如何在 .NET 中创建带错误校正的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [如何使用 Aspose.BarCode for .NET 为 Code 16K 创建条码安静区](/barcode/zh/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条码安静区](/barcode/zh/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [如何在 .NET 中创建带错误校正的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-error-level-example/)

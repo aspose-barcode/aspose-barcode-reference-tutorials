@@ -180,6 +180,6 @@ Scanning complete. Press any key to exit.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 PDF417 읽는 방법 – 완전한 바코드 리더 예제](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Aspose.BarCode를 사용해 C#에서 매크로 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [C#에서 Macro‑PDF417 설정으로 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
+- [C#에서 PDF417 읽는 방법 – 완전한 바코드 리더 예제](/barcode/ko/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Aspose.BarCode를 사용해 C#에서 매크로 PDF417 바코드 생성하기](/barcode/ko/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [C#에서 Macro‑PDF417 설정으로 PDF417 바코드 생성하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)

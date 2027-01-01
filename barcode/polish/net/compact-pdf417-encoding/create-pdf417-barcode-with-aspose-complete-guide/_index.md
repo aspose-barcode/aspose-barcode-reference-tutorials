@@ -220,6 +220,6 @@ Miłego kodowania i niech Twoje skany zawsze będą wolne od błędów!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz krok po kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

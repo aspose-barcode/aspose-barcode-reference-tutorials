@@ -218,6 +218,6 @@ Aspose سيقسم البيانات تلقائيًا عبر عدة قطاعات �
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/spanish/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/chinese/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cómo crear un código de barras – PDF417 compacto con Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

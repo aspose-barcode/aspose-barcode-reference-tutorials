@@ -172,6 +172,6 @@ Dále prozkoumejte související témata, jako je **c# barcode generator perform
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit čárový kód v C# – Generovat PDF417 čárové kódy](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Tutorial generátoru čárových kódů: Jak vygenerovat PDF417 čárový kód v C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Jak nastavit úroveň chyby v PDF417 čárovém kódu – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Jak uložit čárový kód v C# – Generovat PDF417 čárové kódy](/barcode/cs/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Tutorial generátoru čárových kódů: Jak vygenerovat PDF417 čárový kód v C#](/barcode/cs/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Jak nastavit úroveň chyby v PDF417 čárovém kódu – Kompletní průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

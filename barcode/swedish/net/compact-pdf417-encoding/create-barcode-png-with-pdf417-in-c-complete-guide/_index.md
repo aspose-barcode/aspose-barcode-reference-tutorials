@@ -223,5 +223,5 @@ Lycka till med kodandet, och njut av att skapa skarpa streckkod PNG‑filer för
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar PDF417‑streckkod och exporterar PNG i C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [Hur man genererar PDF417‑streckkoder i C# med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Hur man skapar PDF417‑streckkod och exporterar PNG i C#](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Hur man genererar PDF417‑streckkoder i C# med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

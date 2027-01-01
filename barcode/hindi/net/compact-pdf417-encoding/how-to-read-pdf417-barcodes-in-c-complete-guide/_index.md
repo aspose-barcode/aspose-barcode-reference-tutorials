@@ -217,6 +217,6 @@ namespace Pdf417ReaderDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/english/net/compact-pdf417-encoding/)
-- [Java में तुर्की अक्षरों के साथ PDF417 बारकोड कैसे पढ़ें](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Java में PDF417 बारकोड (चीनी) के लिए Aspose का उपयोग कैसे करें](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [PDF417 बारकोड कैसे जनरेट करें – कॉम्पैक्ट PDF417 एन्कोडिंग](/barcode/hi/net/compact-pdf417-encoding/)
+- [Java में तुर्की अक्षरों के साथ PDF417 बारकोड कैसे पढ़ें](/barcode/hi/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Java में PDF417 बारकोड (चीनी) के लिए Aspose का उपयोग कैसे करें](/barcode/hi/java/multilingual-support/recognizing-pdf417-chinese-characters/)

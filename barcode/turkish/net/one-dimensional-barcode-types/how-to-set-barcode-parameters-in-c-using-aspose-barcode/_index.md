@@ -187,6 +187,6 @@ Artık C#'ta **how to set barcode** boyutlarını, sütun sayılarını ve çık
 
 Bu kılavuzda gösterilen tekniklere dayanan, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.BarCode for .NET kullanarak ITF-14 için Barkod Sessiz Bölgesi Oluşturma](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Aspose.BarCode for .NET ile Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/)
-- [Aspose.BarCode ile Barkod Oluşturma – Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET kullanarak ITF-14 için Barkod Sessiz Bölgesi Oluşturma](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode for .NET ile Aztec barkod oluşturma](/barcode/tr/net/aztec-barcode-encoding/)
+- [Aspose.BarCode ile Barkod Oluşturma – Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

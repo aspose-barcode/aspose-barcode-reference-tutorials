@@ -270,6 +270,6 @@ Wenn Sie auf Probleme gestoßen sind oder Ideen für Erweiterungen haben, hinter
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PNG mit DataMatrix C40 und Aspose.BarCode speichert](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Wie man eine Barcode‑Ruhezone für Code 16K mit Aspose.BarCode für .NET erstellt](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Barcode‑Bild generieren – Code 93 mit Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Wie man PNG mit DataMatrix C40 und Aspose.BarCode speichert](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Wie man eine Barcode‑Ruhezone für Code 16K mit Aspose.BarCode für .NET erstellt](/barcode/de/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Barcode‑Bild generieren – Code 93 mit Aspose.BarCode](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

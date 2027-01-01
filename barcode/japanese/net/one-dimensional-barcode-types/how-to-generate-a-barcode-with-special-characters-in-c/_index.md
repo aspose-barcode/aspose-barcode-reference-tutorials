@@ -175,5 +175,5 @@ barcodeGenerator.Save("ExtPDF417Meta.png", BarCodeImageFormat.Png);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [特殊文字を含むバーコード – PDF417 生成の完全ガイド](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Aspose を使用して C# で PDF417 バーコード画像を生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [特殊文字を含むバーコード – PDF417 生成の完全ガイド](/barcode/ja/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [Aspose を使用して C# で PDF417 バーコード画像を生成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

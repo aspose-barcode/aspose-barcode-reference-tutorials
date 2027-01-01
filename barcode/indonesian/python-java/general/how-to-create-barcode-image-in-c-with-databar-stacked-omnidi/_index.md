@@ -193,6 +193,6 @@ Silakan bereksperimen dengan parameter, dan biarkan kode menjadi fondasi andal u
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menggunakan barcode generator C# untuk membuat barcode DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [Cara menggunakan barcode generator C# untuk membuat barcode DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [Cara membuat barcode databar stacked di C# – panduan langkah‑demi‑langkah](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [Cara menggunakan barcode generator C# untuk membuat barcode DataBar](/barcode/id/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Cara menggunakan barcode generator C# untuk membuat barcode DataBar Omni‑directional](/barcode/id/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [Cara membuat barcode databar stacked di C# – panduan langkah‑demi‑langkah](/barcode/id/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

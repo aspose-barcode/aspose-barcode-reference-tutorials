@@ -209,6 +209,6 @@ Selamat coding, semoga barcode Anda selalu dapat dipindai pada percobaan pertama
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat planet barcode PNG dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Tutorial lengkap generator barcode untuk membuat Planet barcode dalam Python](/barcode/english/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
-- [Cara menyimpan PNG dari contoh generator barcode dalam Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Cara membuat planet barcode PNG dengan Python](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Tutorial lengkap generator barcode untuk membuat Planet barcode dalam Python](/barcode/id/python-java/general/complete-barcode-generator-tutorial-for-creating-a-planet-ba/)
+- [Cara menyimpan PNG dari contoh generator barcode dalam Python](/barcode/id/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)

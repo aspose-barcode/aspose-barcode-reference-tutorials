@@ -161,6 +161,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Javaでバーコードを生成する方法：正確なバーコード画像を作成](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Databar Expanded Stacked バーコードガイド – C#での生成とサイズ設定](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C#で全方向性 Databar バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Javaでバーコードを生成する方法：正確なバーコード画像を作成](/barcode/ja/java/barcode-basics/creating-image-exact-barcode/)
+- [Databar Expanded Stacked バーコードガイド – C#での生成とサイズ設定](/barcode/ja/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C#で全方向性 Databar バーコードを作成する方法](/barcode/ja/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

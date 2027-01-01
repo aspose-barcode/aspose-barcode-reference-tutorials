@@ -211,6 +211,6 @@ Next, you might explore:
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea Barcode PNG – Rapporto d'aspetto DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [tutorial generatore barcode c# – Personalizza i rapporti d'aspetto del Barcode Code 16K con Aspose.BarCode per .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-- [Come generare barcode Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Crea Barcode PNG – Rapporto d'aspetto DataMatrix – Aspose.BarCode](/barcode/it/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [tutorial generatore barcode c# – Personalizza i rapporti d'aspetto del Barcode Code 16K con Aspose.BarCode per .NET](/barcode/it/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Come generare barcode Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

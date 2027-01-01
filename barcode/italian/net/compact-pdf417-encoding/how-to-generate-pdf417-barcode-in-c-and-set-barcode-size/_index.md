@@ -189,6 +189,6 @@ Ora sai come **generare PDF417 barcode** in C#, impostare con precisione le **di
 
 I seguenti tutorial trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare PDF417 Barcode – Codifica PDF417 compatta](/barcode/english/net/compact-pdf417-encoding/)
-- [Come creare Barcode – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come generare codici a barre DataMatrix usando Aspose.BarCode per .NET – Guida passo‑passo](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Come generare PDF417 Barcode – Codifica PDF417 compatta](/barcode/it/net/compact-pdf417-encoding/)
+- [Come creare Barcode – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come generare codici a barre DataMatrix usando Aspose.BarCode per .NET – Guida passo‑passo](/barcode/it/net/datamatrix-barcode-configuration/)

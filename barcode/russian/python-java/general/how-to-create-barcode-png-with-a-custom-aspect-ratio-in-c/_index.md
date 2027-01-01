@@ -171,6 +171,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как создать PNG‑изображения DataBar с C# и Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Как создать стековый DataBar штрихкод в C# с Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Настройка соотношения сторон стекового омнидирекционного DataBar в .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Как создать PNG‑изображения DataBar с C# и Aspose.Barcode](/barcode/ru/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Как создать стековый DataBar штрихкод в C# с Aspose.Barcode](/barcode/ru/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Настройка соотношения сторон стекового омнидирекционного DataBar в .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

@@ -208,6 +208,6 @@ Console.WriteLine($"Combined Text: {combinedText}");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية قراءة باركود Macro PDF417 في C# باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [كيفية فك تشفير باركودات PDF417 في C# وقراءة صورة الباركود C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [إنشاء صورة باركود PDF417 باستخدام Aspose.BarCode في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [كيفية قراءة باركود Macro PDF417 في C# باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [كيفية فك تشفير باركودات PDF417 في C# وقراءة صورة الباركود C#](/barcode/ar/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [إنشاء صورة باركود PDF417 باستخدام Aspose.BarCode في C# – دليل خطوة بخطوة](/barcode/ar/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

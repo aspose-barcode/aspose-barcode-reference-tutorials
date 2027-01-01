@@ -226,6 +226,6 @@ namespace PostalBarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود بريدي في C# باستخدام Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [كيفية إنشاء باركود بريدي في C# – مثال Planet](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [كيفية إنشاء باركود بريدي في C# بحجم مخصص وإخراج PNG](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [كيفية إنشاء باركود بريدي في C# باستخدام Aspose](/barcode/ar/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [كيفية إنشاء باركود بريدي في C# – مثال Planet](/barcode/ar/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [كيفية إنشاء باركود بريدي في C# بحجم مخصص وإخراج PNG](/barcode/ar/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

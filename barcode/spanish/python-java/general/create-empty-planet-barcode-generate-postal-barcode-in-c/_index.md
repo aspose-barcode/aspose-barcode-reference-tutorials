@@ -133,6 +133,6 @@ Los escáneres postales a menudo especifican un ancho mínimo de módulo (p. e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear código de barras Planet PNG con C# – guía paso a paso](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Generar código de barras postal en C# – guía completa con código de barras Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Cómo generar código de barras postal en C# con Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Cómo crear código de barras Planet PNG con C# – guía paso a paso](/barcode/es/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Generar código de barras postal en C# – guía completa con código de barras Planet](/barcode/es/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Cómo generar código de barras postal en C# con Aspose.BarCode](/barcode/es/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

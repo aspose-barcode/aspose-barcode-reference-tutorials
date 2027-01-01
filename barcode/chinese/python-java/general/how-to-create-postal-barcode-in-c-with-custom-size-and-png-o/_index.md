@@ -198,6 +198,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何在 C# 中使用 Aspose.BarCode 创建邮政条形码图像](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [如何生成自定义尺寸条形码并在 C# 中保存图像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [如何在 C# 中使用 Aspose.BarCode 创建邮政条形码图像](/barcode/zh/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [在 C# 中创建邮政条形码 – 完整生成器示例](/barcode/zh/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [如何生成自定义尺寸条形码并在 C# 中保存图像](/barcode/zh/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

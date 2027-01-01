@@ -181,6 +181,6 @@ Ensuite, explorez des sujets connexes tels que **la personnalisation des couleur
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Exemple de générateur de code‑barres en C# – Définir les colonnes, les lignes et exporter l'image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Guide du code‑barres DataBar Expanded Stacked – comment le générer et le dimensionner en C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Exemple de générateur de code‑barres en C# – définir la largeur et la hauteur](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Exemple de générateur de code‑barres en C# – Définir les colonnes, les lignes et exporter l'image](/barcode/fr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Guide du code‑barres DataBar Expanded Stacked – comment le générer et le dimensionner en C#](/barcode/fr/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Exemple de générateur de code‑barres en C# – définir la largeur et la hauteur](/barcode/fr/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

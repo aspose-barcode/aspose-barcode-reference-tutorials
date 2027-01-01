@@ -294,6 +294,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在此基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步说明，助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何生成 PDF417 条形码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [如何在 C# 中生成 PDF417 条形码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [如何使用 Aspose 在 C# 中生成 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [如何生成 PDF417 条形码 – 完整编程指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [如何在 C# 中生成 PDF417 条形码 – 步骤指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何使用 Aspose 在 C# 中生成 PDF417 条形码图像](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

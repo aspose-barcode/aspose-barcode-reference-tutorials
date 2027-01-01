@@ -181,6 +181,6 @@ Chúc bạn lập trình vui vẻ!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong tài liệu này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Học Cách Tạo và Định Vị Văn Bản Mã Vạch trong Java với Aspose.BarCode – Tùy Chỉnh Văn Bản và Kiểu Dáng](/barcode/english/java/text-and-styling/)
-- [Cách tạo ảnh mã vạch code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Cách Tạo Ảnh Mã Vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Học Cách Tạo và Định Vị Văn Bản Mã Vạch trong Java với Aspose.BarCode – Tùy Chỉnh Văn Bản và Kiểu Dáng](/barcode/vi/java/text-and-styling/)
+- [Cách tạo ảnh mã vạch code128 trong Java với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Cách Tạo Ảnh Mã Vạch trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)

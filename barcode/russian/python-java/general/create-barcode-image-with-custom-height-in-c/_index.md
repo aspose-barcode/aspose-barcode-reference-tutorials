@@ -216,6 +216,6 @@ namespace BarcodeHeightDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как изменить высоту штрих‑кода в C# – Полное руководство](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Пример генератора штрих‑кодов — создание штрих‑кодов Planet и RM4SCC с пользовательской высотой](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [Как создать штрих‑код rm4scc и контролировать его высоту в C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [Как изменить высоту штрих‑кода в C# – Полное руководство](/barcode/ru/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Пример генератора штрих‑кодов — создание штрих‑кодов Planet и RM4SCC с пользовательской высотой](/barcode/ru/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [Как создать штрих‑код rm4scc и контролировать его высоту в C#](/barcode/ru/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

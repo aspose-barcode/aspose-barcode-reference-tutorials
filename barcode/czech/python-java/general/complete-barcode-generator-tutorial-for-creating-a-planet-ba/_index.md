@@ -190,6 +190,6 @@ Podle tohoto **tutoriálu generátoru čárových kódů** nyní víte, jak **vy
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak vytvořit Planet čárový kód PNG v Pythonu](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Jak generovat čárový kód v Pythonu – kompletní krok‑za‑krokem průvodce](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Jak vytvořit Planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Jak vytvořit Planet čárový kód PNG v Pythonu](/barcode/cs/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak generovat čárový kód v Pythonu – kompletní krok‑za‑krokem průvodce](/barcode/cs/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Jak vytvořit Planet čárový kód s vyplněnými a prázdnými pruhy](/barcode/cs/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

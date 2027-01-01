@@ -217,5 +217,5 @@ Press any key to exit...
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 C# 中從影像讀取條碼 – BarCodeReader 教學](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
-- [如何使用 Aspose 在 C# 中產生 PDF417 條碼影像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [在 C# 中從影像讀取條碼 – BarCodeReader 教學](/barcode/zh-hant/net/one-dimensional-barcode-types/read-barcode-from-image-in-c-barcodereader-tutorial/)
+- [如何使用 Aspose 在 C# 中產生 PDF417 條碼影像](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

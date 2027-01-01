@@ -240,6 +240,6 @@ Pdf417Helper.CreatePdf417(
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية توليد باركود PDF417 في C# – دليل خطوة بخطوة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [كيفية توليد باركود وتخصيص باركود PDF417 في C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [كيفية إنشاء باركود PDF417 وتصدير PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [كيفية توليد باركود PDF417 في C# – دليل خطوة بخطوة](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [كيفية توليد باركود وتخصيص باركود PDF417 في C#](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [كيفية إنشاء باركود PDF417 وتصدير PNG في C#](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

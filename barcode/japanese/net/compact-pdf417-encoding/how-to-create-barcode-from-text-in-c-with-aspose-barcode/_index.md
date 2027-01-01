@@ -184,6 +184,6 @@ generator.Parameters.Barcode.Pdf417.ErrorLevel = 5; // Levels 0–5, higher = mo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で PDF417 バーコードを生成する – コンパクト例](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
-- [C# でコンパクトモードで PDF417 バーコードを作成する](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
-- [C# で PDF417 バーコードを生成する – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [C# で PDF417 バーコードを生成する – コンパクト例](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-compact-example/)
+- [C# でコンパクトモードで PDF417 バーコードを作成する](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [C# で PDF417 バーコードを生成する – ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)

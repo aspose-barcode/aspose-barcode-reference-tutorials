@@ -203,6 +203,6 @@ Boldog kódolást, és legyenek a barcode-jaid mindig első próbálásra beolva
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk és állítsunk be barcode magasságot egy dimenziós Databar használatával az Aspose.BarCode for .NET-hez](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hogyan generáljunk barcode - Egy dimenziós barcode típusok](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hogyan generáljunk Aztec barcode-ot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generáljunk és állítsunk be barcode magasságot egy dimenziós Databar használatával az Aspose.BarCode for .NET-hez](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hogyan generáljunk barcode - Egy dimenziós barcode típusok](/barcode/hu/net/one-dimensional-barcode-types/)
+- [Hogyan generáljunk Aztec barcode-ot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

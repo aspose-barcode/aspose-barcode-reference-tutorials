@@ -232,6 +232,6 @@ Buon lavoro!
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/it/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/it/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

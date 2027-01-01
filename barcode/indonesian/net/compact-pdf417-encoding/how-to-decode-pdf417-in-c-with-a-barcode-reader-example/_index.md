@@ -222,6 +222,6 @@ Selanjutnya, jelajahi topik terkait seperti **membaca QR code**, **pemrosesan ba
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membaca PDF417 di C# – Contoh Pembaca Barcode Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Cara Menghasilkan Gambar Barcode PDF417 di C# dengan Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Membaca barcode dari gambar – contoh pembaca barcode C#](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
+- [Cara Membaca PDF417 di C# – Contoh Pembaca Barcode Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Cara Menghasilkan Gambar Barcode PDF417 di C# dengan Aspose](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Membaca barcode dari gambar – contoh pembaca barcode C#](/barcode/id/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)

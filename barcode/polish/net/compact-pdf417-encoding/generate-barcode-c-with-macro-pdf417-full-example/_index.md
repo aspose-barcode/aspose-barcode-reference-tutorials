@@ -235,6 +235,6 @@ Teraz wiesz, jak **generate barcode C#** dla Macro PDF417, **how to generate pdf
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Generowanie obrazu kodu kreskowego – Code 93 z Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Jak generować i dostosowywać wysokość kodu kreskowego One-Dimensional Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Generowanie obrazu kodu kreskowego – Code 93 z Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Jak generować i dostosowywać wysokość kodu kreskowego One-Dimensional Databar przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

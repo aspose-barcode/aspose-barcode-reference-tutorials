@@ -200,6 +200,6 @@ Happy coding, and enjoy creating multilingual QR codes!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [display product name using Python barcode library – step‑by‑step guide](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [display product name using Python barcode library – step‑by‑step guide](/barcode/python/general/display-product-name-using-python-barcode-library-step-by-st/)

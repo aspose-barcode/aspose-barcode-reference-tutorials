@@ -297,6 +297,6 @@ namespace DatabarExpandedStackedDemo
 
 以下教程涵盖了与本指南紧密相关的主题，构建在本教程展示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何为 Databar Expanded Stacked 条形码设置列 – 完整 C# 指南](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [如何在 C# 中使用 DataBar Expanded Stacked 构建条形码生成器示例](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
-- [databar expanded stacked 条形码指南 – 如何在 C# 中生成和调整大小](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [如何为 Databar Expanded Stacked 条形码设置列 – 完整 C# 指南](/barcode/zh/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [如何在 C# 中使用 DataBar Expanded Stacked 构建条形码生成器示例](/barcode/zh/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
+- [databar expanded stacked 条形码指南 – 如何在 C# 中生成和调整大小](/barcode/zh/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)

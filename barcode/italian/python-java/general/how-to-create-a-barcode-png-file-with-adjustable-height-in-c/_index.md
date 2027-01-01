@@ -205,6 +205,6 @@ Buon coding, e che i tuoi codici a barre vengano sempre letti al primo tentativo
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare e regolare l'altezza del codice a barre per Databar unidimensionale usando Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Come generare codici a barre - Tipi di codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
-- [Come generare un codice Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Come generare e regolare l'altezza del codice a barre per Databar unidimensionale usando Aspose.BarCode for .NET](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Come generare codici a barre - Tipi di codici a barre unidimensionali](/barcode/it/net/one-dimensional-barcode-types/)
+- [Come generare un codice Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode for .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

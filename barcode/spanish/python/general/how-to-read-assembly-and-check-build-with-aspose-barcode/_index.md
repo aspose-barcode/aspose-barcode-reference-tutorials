@@ -247,5 +247,5 @@ A continuación, podrías explorar temas relacionados como **cómo leer ensambla
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Print Version of Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [How to Set License in Aspose.Barcode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [How to Print Version of Aspose.Barcode (Python)](/barcode/es/python/general/how-to-print-version-of-aspose-barcode-python/)
+- How to Set License in Aspose.Barcode for Python – Complete Guide

@@ -287,6 +287,6 @@ namespace BarcodeDemo
 
 निम्न ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
 
-- [C# में Aspose.BarCode का उपयोग करके पोस्टल बारकोड इमेज कैसे बनाएं](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [C# में कस्टम डाइमेंशन के साथ पोस्टल बारकोड कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [C# में Aspose.BarCode के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [C# में Aspose.BarCode का उपयोग करके पोस्टल बारकोड इमेज कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [C# में कस्टम डाइमेंशन के साथ पोस्टल बारकोड कैसे जनरेट करें](/barcode/hi/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [C# में Aspose.BarCode के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/hi/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

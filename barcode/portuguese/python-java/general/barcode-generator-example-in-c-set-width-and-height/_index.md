@@ -212,6 +212,6 @@ Sinta‑se à vontade para adaptar o exemplo, compartilhar seus resultados ou fa
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/pt/net/one-dimensional-barcode-types/)
+- [How to Set Border for ITF-14 Barcode Customization](/barcode/pt/net/itf-14-barcode-customization/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

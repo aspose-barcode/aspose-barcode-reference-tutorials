@@ -192,6 +192,6 @@ By reusing the same `BarcodeGenerator` instance, you avoid the overhead of re‑
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Cách tạo và điều chỉnh chiều cao mã vạch cho Databar một chiều bằng Aspose.BarCode cho .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Cách tạo hình ảnh PNG Databar với C# và Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cách tạo và điều chỉnh chiều cao mã vạch cho Databar một chiều bằng Aspose.BarCode cho .NET](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Cách tạo hình ảnh PNG Databar với C# và Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Cách tạo mã vạch với kích thước tùy chỉnh và lưu hình ảnh trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

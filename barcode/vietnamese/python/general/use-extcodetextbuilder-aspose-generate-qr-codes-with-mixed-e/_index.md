@@ -224,6 +224,6 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Create barcode aspose .net - Configuring DataMatrix Code Text](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/vi/java/text-and-styling/setting-code-text/)
+- [Create barcode aspose .net - Configuring DataMatrix Code Text](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aztec Code Text Encoding with Aspose.BarCode for .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-code-text-encoding/)

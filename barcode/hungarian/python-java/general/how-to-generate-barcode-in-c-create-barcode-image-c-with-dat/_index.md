@@ -228,6 +228,6 @@ Most már tudja, hogyan generáljon vonalkódot C#‑ban és hogyan hozza létre
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Hogyan generáljunk és állítsuk be a vonalkód magasságát egy‑dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generáljunk DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – Lépésről‑lépésre útmutató](/barcode/hu/net/datamatrix-barcode-configuration/)
+- [Hogyan generáljunk és állítsuk be a vonalkód magasságát egy‑dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

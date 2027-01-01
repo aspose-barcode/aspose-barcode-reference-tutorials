@@ -218,6 +218,6 @@ Farklı hata‑düzeltme seviyeleri, görüntü formatları ve veri yükleriyle 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [C# ile Aspose.BarCode BarcodeGenerator kullanarak PDF417 barkod nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [PDF417 barkod oluşturma ve PNG olarak render etme](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [C# ile PDF417 barkod oluşturma ve barkod boyutunu ayarlama](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [C# ile Aspose.BarCode BarcodeGenerator kullanarak PDF417 barkod nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [PDF417 barkod oluşturma ve PNG olarak render etme](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [C# ile PDF417 barkod oluşturma ve barkod boyutunu ayarlama](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

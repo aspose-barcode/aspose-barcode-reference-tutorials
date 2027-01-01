@@ -174,6 +174,6 @@ generator.save("output/PlanetYellowBackground.png", BarCodeImageFormat.PNG)
 
 以下教程涵盖了与本指南密切相关的主题，帮助您进一步掌握 API 功能并探索项目中的其他实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/zh/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Create barcode PNG in Python – step‑by‑step guide](/barcode/zh/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [How to create planet barcode with filled and empty bars](/barcode/zh/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

@@ -229,6 +229,6 @@ foreach (var val in values)
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何在 C# 中设置宽度并生成 Planet 条码](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C# 条码生成器示例 – 设置宽度和高度](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [如何使用 Barcode Generator C# 保存条码图像 – 步骤指南](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [如何在 C# 中设置宽度并生成 Planet 条码](/barcode/zh/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C# 条码生成器示例 – 设置宽度和高度](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [如何使用 Barcode Generator C# 保存条码图像 – 步骤指南](/barcode/zh/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

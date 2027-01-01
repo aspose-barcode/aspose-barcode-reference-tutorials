@@ -236,6 +236,6 @@ int fileId = barcodeResult.Extended?.Pdf417?.MacroPdf417FileID ?? -1;
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C# で PDF417 を読み取る方法 – 完全なバーコードリーダーガイド](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
-- [C# で PDF417 をデコードする方法 – バーコードリーダー例付き](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [C# で Macro PDF417 オプションを使用して PDF417 バーコード画像を作成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C# で PDF417 を読み取る方法 – 完全なバーコードリーダーガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
+- [C# で PDF417 をデコードする方法 – バーコードリーダー例付き](/barcode/ja/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [C# で Macro PDF417 オプションを使用して PDF417 バーコード画像を作成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

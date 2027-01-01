@@ -220,6 +220,6 @@ Australia Post は 3 つのエンコーディングテーブルを定義して�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java でバーコードを生成する方法 – Aspose を使用した Australia Post バーコード](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Aspose.BarCode を使用した 1 次元 Databar GS1 エンコーディングの作成](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Aspose.BarCode を使用した .NET の Code 16K 用バーコードクワイエットゾーンの作成](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Java でバーコードを生成する方法 – Aspose を使用した Australia Post バーコード](/barcode/ja/java/barcode-configuration/generating-australia-post-barcode/)
+- [Aspose.BarCode を使用した 1 次元 Databar GS1 エンコーディングの作成](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Aspose.BarCode を使用した .NET の Code 16K 用バーコードクワイエットゾーンの作成](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)

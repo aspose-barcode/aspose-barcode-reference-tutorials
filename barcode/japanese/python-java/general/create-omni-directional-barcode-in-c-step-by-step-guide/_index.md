@@ -214,6 +214,6 @@ namespace OmniDirectionalDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [バーコード生成方法 – Code 39 設定（Aspose.BarCode）](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーン作成方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーン作成方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [バーコード生成方法 – Code 39 設定（Aspose.BarCode）](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET を使用した ITF-14 のバーコードクワイエットゾーン作成方法](/barcode/ja/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode for .NET を使用した Code 16K のバーコードクワイエットゾーン作成方法](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)

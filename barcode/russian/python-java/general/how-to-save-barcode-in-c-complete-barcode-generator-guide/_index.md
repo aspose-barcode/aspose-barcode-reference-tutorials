@@ -250,6 +250,6 @@ Empty‑bars saved: C:\MyProject\Barcodes\PostalPlanetEmptyBars.png
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить PNG, используя DataMatrix C40 с Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Как генерировать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Как генерировать штрих‑код – конфигурация Code 39 с Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Как сохранить PNG, используя DataMatrix C40 с Aspose.BarCode](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Как генерировать штрих‑коды DataMatrix (ECC 200) с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Как генерировать штрих‑код – конфигурация Code 39 с Aspose.BarCode](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

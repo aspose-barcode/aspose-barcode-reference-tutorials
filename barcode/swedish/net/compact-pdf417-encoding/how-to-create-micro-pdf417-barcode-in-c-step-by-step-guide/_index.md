@@ -201,6 +201,6 @@ Känn dig fri att experimentera med olika datasträngar, kolumnantal och X‑dim
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Generate PDF417 Barcode – Compact PDF417 Encoding](/barcode/sv/net/compact-pdf417-encoding/)
+- [How to create Aztec barcode with Aspose.BarCode for .NET](/barcode/sv/net/aztec-barcode-encoding/)

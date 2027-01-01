@@ -227,6 +227,6 @@ class FullExample
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [إنشاء صورة باركود c# – تكوين صفوف وأعمدة Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [كيفية إنشاء نص رمزي موسع لـ dotcode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/ar/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [إنشاء صورة باركود c# – تكوين صفوف وأعمدة Codablock F](/barcode/ar/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [كيفية إنشاء نص رمزي موسع لـ dotcode باستخدام Aspose.BarCode for .NET](/barcode/ar/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

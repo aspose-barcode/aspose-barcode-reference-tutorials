@@ -234,6 +234,6 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε στήλες για ένα Databar Expanded Stacked barcode – πλήρης οδηγός C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Οδηγός Databar Expanded Stacked barcode – πώς να το δημιουργήσετε και να το διαμορφώσετε σε C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Παράδειγμα Barcode Generator σε C# – Ορισμός Στηλών, Σειρών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Πώς να ορίσετε στήλες για ένα Databar Expanded Stacked barcode – πλήρης οδηγός C#](/barcode/el/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Οδηγός Databar Expanded Stacked barcode – πώς να το δημιουργήσετε και να το διαμορφώσετε σε C#](/barcode/el/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Παράδειγμα Barcode Generator σε C# – Ορισμός Στηλών, Σειρών & Εξαγωγή Εικόνας](/barcode/el/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

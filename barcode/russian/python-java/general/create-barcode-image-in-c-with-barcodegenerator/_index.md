@@ -220,6 +220,6 @@ foreach (var file in files)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/ru/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/ru/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

@@ -292,6 +292,6 @@ Dalam tutorial ini Anda mempelajari **cara membaca barcode dari gambar** menggun
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Baca barcode dari gambar C# – panduan lengkap dengan Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Cara membuat barcode macro PDF417 di C# menggunakan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Cara membaca barcode PDF417 c# – panduan lengkap langkah‑demi‑langkah](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Baca barcode dari gambar C# – panduan lengkap dengan Macro PDF417](/barcode/id/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Cara membuat barcode macro PDF417 di C# menggunakan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Cara membaca barcode PDF417 c# – panduan lengkap langkah‑demi‑langkah](/barcode/id/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

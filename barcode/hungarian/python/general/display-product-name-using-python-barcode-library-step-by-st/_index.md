@@ -220,6 +220,6 @@ Boldog kódolást, és nyugodtan módosítsd a példát, hogy illeszkedjen a saj
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk Barcode Java – Teljes konfigurációs útmutató](/barcode/english/java/barcode-configuration/)
-- [Hogyan adjunk feliratot a Barcode-hoz Java-ban az Aspose.BarCode használatával](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Hogyan generáljunk Barcode képet Java-ban az Aspose.BarCode segítségével](/barcode/english/java/barcode-rendering-techniques/)
+- [Hogyan generáljunk Barcode Java – Teljes konfigurációs útmutató](/barcode/hu/java/barcode-configuration/)
+- [Hogyan adjunk feliratot a Barcode-hoz Java-ban az Aspose.BarCode használatával](/barcode/hu/java/text-and-styling/adding-caption-barcode/)
+- [Hogyan generáljunk Barcode képet Java-ban az Aspose.BarCode segítségével](/barcode/hu/java/barcode-rendering-techniques/)

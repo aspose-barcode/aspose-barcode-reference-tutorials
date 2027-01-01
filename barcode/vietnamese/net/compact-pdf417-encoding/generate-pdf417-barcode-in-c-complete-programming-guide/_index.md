@@ -254,6 +254,6 @@ Hãy thử nghiệm với các tham số bổ sung, và đừng ngại chia sẻ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Generate PDF417 Barcodes – Compact PDF417 Encoding](/barcode/vi/net/compact-pdf417-encoding/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)

@@ -266,6 +266,6 @@ Miłego kodowania i ciesz się prostotą programowego generowania wyraźnych kod
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod PDF417 i zapisać go jako PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Jak utworzyć kod PDF417 i ustawić jego rozmiar w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [Jak utworzyć kod PDF417 w C# w trybie kompaktowym](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Jak utworzyć kod PDF417 i zapisać go jako PNG w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Jak utworzyć kod PDF417 i ustawić jego rozmiar w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [Jak utworzyć kod PDF417 w C# w trybie kompaktowym](/barcode/pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

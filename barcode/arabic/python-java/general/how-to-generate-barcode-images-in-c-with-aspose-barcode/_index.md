@@ -284,6 +284,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [كيفية إنشاء باركود بريدي في C# بأبعاد مخصصة](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [كيفية إنشاء صورة باركود باستخدام Aspose.BarCode في C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [كيفية إنشاء صورة باركود بريدي في C# باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [كيفية إنشاء باركود بريدي في C# بأبعاد مخصصة](/barcode/ar/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [كيفية إنشاء صورة باركود باستخدام Aspose.BarCode في C#](/barcode/ar/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

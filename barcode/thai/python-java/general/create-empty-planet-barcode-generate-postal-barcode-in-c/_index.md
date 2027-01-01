@@ -129,6 +129,6 @@ RM4SCC เป็น barcode ของ USPS รุ่นใหม่ที่เ�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/th/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/th/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/th/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

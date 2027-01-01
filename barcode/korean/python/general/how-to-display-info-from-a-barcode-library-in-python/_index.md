@@ -261,6 +261,6 @@ print("Python:", sys.version.split()[0])
 
 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다루는 튜토리얼을 아래에서 확인할 수 있습니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
-- [Python 바코드 라이브러리를 사용한 제품 이름 표시 – 단계별 가이드](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Aspose.Barcode으로 Python에서 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [C#에서 바코드 생성 방법 – 완전한 Aspose.Barcode 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Python 바코드 라이브러리를 사용한 제품 이름 표시 – 단계별 가이드](/barcode/ko/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Aspose.Barcode으로 Python에서 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [C#에서 바코드 생성 방법 – 완전한 Aspose.Barcode 가이드](/barcode/ko/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

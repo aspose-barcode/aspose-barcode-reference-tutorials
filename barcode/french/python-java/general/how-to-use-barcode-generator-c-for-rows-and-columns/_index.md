@@ -239,6 +239,6 @@ N’hésitez pas à expérimenter avec différentes combinaisons de lignes/colon
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/fr/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/fr/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/fr/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

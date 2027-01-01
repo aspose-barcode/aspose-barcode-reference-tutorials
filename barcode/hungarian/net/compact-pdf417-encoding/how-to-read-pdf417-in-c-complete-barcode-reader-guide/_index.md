@@ -196,6 +196,6 @@ A modell feltöltése:
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [How to Read DataMatrix Barcodes with Aspose.BarCode for .NET](/barcode/hu/net/datamatrix-barcode-reading/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Read DataMatrix barcode C# – Generate DataMatrix Mode (Auto)](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)

@@ -206,6 +206,6 @@ Hãy thoải mái thử nghiệm các tỷ lệ khung hình và định dạng �
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo ảnh mã vạch trong C# với DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [Cách tạo ảnh mã vạch và điều chỉnh tỷ lệ khung hình trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Cách lưu ảnh mã vạch trong C# bằng API BarcodeGenerator](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [Cách tạo ảnh mã vạch trong C# với DataBar Stacked Omni‑Directional](/barcode/vi/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [Cách tạo ảnh mã vạch và điều chỉnh tỷ lệ khung hình trong C#](/barcode/vi/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Cách lưu ảnh mã vạch trong C# bằng API BarcodeGenerator](/barcode/vi/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

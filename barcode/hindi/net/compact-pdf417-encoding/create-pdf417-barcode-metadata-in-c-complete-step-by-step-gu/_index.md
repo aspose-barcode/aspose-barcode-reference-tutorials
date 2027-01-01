@@ -270,9 +270,9 @@ A: Aspose.BarCode एक ही Macro PDF417 स्ट्रीम में अ
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित निकट‑संबंधित विषयों को कवर करते हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java barcode library – Add barcode to PDF using Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java barcode library – Add barcode to PDF using Aspose](/barcode/hi/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [So erstellen Sie einen Barcode – Kompaktes PDF417 mit Aspose.BarCode](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---  
 **अंतिम अपडेट:** 2026-09-28  

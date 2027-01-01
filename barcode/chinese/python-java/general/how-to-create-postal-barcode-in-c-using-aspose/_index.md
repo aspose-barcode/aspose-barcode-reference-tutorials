@@ -149,6 +149,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [如何在 .NET 中创建 ITF-14 条码 – 完整的 Aspose.BarCode 教程](/barcode/english/net/)
-- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条码静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [如何在 .NET 中为 Code 16K 创建条码静区](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [如何在 .NET 中创建 ITF-14 条码 – 完整的 Aspose.BarCode 教程](/barcode/zh/net/)
+- [如何使用 Aspose.BarCode for .NET 为 ITF-14 创建条码静区](/barcode/zh/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [如何在 .NET 中为 Code 16K 创建条码静区](/barcode/zh/net/code-16k-encoding/code-16k-quiet-zone-settings/)

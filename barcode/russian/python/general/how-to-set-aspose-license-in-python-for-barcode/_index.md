@@ -222,6 +222,6 @@ Barcode generated successfully – license is active.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [How to set Aspose license in Python – load license with io example](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [How to generate barcode images in Python using Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/ru/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [How to set Aspose license in Python – load license with io example](/barcode/ru/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [How to generate barcode images in Python using Aspose.BarCode](/barcode/ru/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

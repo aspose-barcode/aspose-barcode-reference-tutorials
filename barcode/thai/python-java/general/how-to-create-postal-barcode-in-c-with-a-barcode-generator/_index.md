@@ -197,6 +197,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [How to create postal barcode images in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [How to create postal barcode images in C# using Aspose.BarCode](/barcode/th/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [How to create postal barcode in C# with custom size and PNG output](/barcode/th/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/th/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

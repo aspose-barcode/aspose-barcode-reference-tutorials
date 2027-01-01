@@ -184,6 +184,6 @@ Most már megvannak a **vonalkód szkennelés C#‑ban** alapjai a macro‑támo
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan olvassuk be a PDF417-et C#‑ban – Teljes vonalkód olvasó példa](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban Macro‑PDF417 beállításokkal](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)
+- [Hogyan olvassuk be a PDF417-et C#‑ban – Teljes vonalkód olvasó példa](/barcode/hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban Macro‑PDF417 beállításokkal](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-macro-pdf417-settin/)

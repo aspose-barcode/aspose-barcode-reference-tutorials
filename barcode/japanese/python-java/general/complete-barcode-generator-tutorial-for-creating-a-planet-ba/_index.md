@@ -186,6 +186,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to create planet barcode PNG with Python](/barcode/ja/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/ja/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [How to create planet barcode with filled and empty bars](/barcode/ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

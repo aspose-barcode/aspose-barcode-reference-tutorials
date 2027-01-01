@@ -211,6 +211,6 @@ BarcodeHelper.CreateMicroPdf417Image(
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как генерировать штрих‑коды PDF417 – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Создание изображения штрих‑кода C# – пример GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как генерировать штрих‑коды PDF417 – Compact PDF417 Encoding](/barcode/ru/net/compact-pdf417-encoding/)
+- [Создание изображения штрих‑кода C# – пример GS1 DataMatrix](/barcode/ru/net/gs1-barcode-encoding/gs1-datamatrix-example/)

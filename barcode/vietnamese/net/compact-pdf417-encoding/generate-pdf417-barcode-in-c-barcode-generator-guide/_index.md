@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Tạo mã vạch PDF417 trong C# với trình tạo mã vạch C# PDF417. Học cách
   tạo mã vạch PDF417, thiết lập chế độ nhị phân và lưu dưới dạng PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -92,6 +92,6 @@ Chế độ Binary cho phép bạn lưu trữ bất kỳ chuỗi byte nào—h�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách tạo mã vạch PDF417 – Mã hoá PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo mã vạch – PDF417 Compact với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách tạo mã vạch PDF417 – Mã hoá PDF417 Compact](/barcode/vi/net/compact-pdf417-encoding/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -270,6 +270,6 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [How to create PDF417 barcode and save it as PNG in C#](/barcode/th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [How to create PDF417 barcode and set its size in C#](/barcode/th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [How to create PDF417 barcode in C# with compact mode](/barcode/th/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

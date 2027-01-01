@@ -275,6 +275,6 @@ generator.Save("barcode_output.svg", BarCodeImageFormat.Svg)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดทำงานครบถ้วนพร้อมอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/th/java/barcode-basics/creating-image-exact-barcode/)
+- [How to create code128 barcode Java and set bar height](/barcode/th/java/barcode-configuration/setting-bars-height/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/th/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -194,6 +194,6 @@ Voel je vrij om te experimenteren met verschillende afmetingen, coderingen en ui
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Postbarcode afbeelding maken in C# – Volledige stap‑voor‑stap‑gids](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Postbarcode maken in C# – Volledig generator‑voorbeeld](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Barcode‑generator voorbeeld in C# – breedte en hoogte instellen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Postbarcode afbeelding maken in C# – Volledige stap‑voor‑stap‑gids](/barcode/nl/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Postbarcode maken in C# – Volledig generator‑voorbeeld](/barcode/nl/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Barcode‑generator voorbeeld in C# – breedte en hoogte instellen](/barcode/nl/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

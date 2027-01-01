@@ -180,6 +180,6 @@ namespace Pdf417Demo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [adjust barcode size – C# guide to generate PDF417 barcodes](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Generate PDF417 Barcode in C# – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [How to Save Barcode in C# – Generate PDF417 Barcodes](/barcode/el/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [adjust barcode size – C# guide to generate PDF417 barcodes](/barcode/el/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Generate PDF417 Barcode in C# – Complete Programming Guide](/barcode/el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

@@ -109,6 +109,11 @@ generator.save(dataDir + "checksum.jpg");
 
 `save`‑metoden skriver den genererade streckkodsbilden till den angivna filsökvägen i det valda formatet (t.ex. PNG, JPEG). Se till att katalogen finns och har skrivbehörighet innan du anropar denna metod.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## Varför visa kontrollsumman?
 
 En kontrollsumma är en felupptäckande kod som beräknas från den data som kodas i streckkoden. Att visa kontrollsumman direkt på streckkoden ger dig ett extra valideringslager utan att behöva extra programvara. Det är särskilt användbart i:

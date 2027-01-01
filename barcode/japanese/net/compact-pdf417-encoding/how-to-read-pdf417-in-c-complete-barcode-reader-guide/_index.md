@@ -193,6 +193,6 @@ public class Pdf417Metadata
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの読み取り方法](/barcode/english/net/datamatrix-barcode-reading/)
-- [Aspose.BarCode でコンパクト PDF417 バーコードを作成する方法](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DataMatrix バーコードを C# で読み取る – DataMatrix モード（自動）を生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの読み取り方法](/barcode/ja/net/datamatrix-barcode-reading/)
+- [Aspose.BarCode でコンパクト PDF417 バーコードを作成する方法](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DataMatrix バーコードを C# で読み取る – DataMatrix モード（自動）を生成](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)

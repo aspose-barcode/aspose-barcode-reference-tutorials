@@ -166,6 +166,6 @@ rm4sccFilled.Save(rm4sccPath, BarCodeImageFormat.Png);
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [How to create postal barcode image with custom heights in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [How to create postal barcode image with custom heights in C#](/barcode/ko/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/ko/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Create postal barcode image in C# – step‑by‑step guide](/barcode/ko/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

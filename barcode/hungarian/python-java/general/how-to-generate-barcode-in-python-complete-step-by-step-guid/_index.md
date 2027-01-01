@@ -241,6 +241,6 @@ Boldog kódolást, és nyugodtan igazítsd a példát a saját projekted igénye
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/hu/java/barcode-rendering-techniques/)
+- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/hu/java/barcode-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/hu/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

@@ -217,6 +217,6 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/ja/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

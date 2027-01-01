@@ -39,7 +39,7 @@ url: /ar/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 في هذا الدرس سنستعرض كيفية **إنشاء رمز شريطي من نص**، وضبط حجم الرمز، وتحديد أبعاد مخصصة للرمز — كل ذلك باستخدام مكتبة Aspose.BarCode الشهيرة. في النهاية ستحصل على مثال جاهز للتنفيذ يمكنك إدراجه في أي مشروع .NET.
 
-[مثال على إنشاء رمز شريطي PDF417](https://example.com/og-image.png "مثال على إنشاء رمز شريطي PDF417")
+[مثال على إنشاء رمز شريطي PDF417](og-image.png "مثال على إنشاء رمز شريطي PDF417")
 
 ## إجابات سريعة
 - **ما المكتبة التي تنشئ رموز PDF417 في .NET؟** Aspose.BarCode for .NET.
@@ -208,9 +208,9 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/ar/net/one-dimensional-barcode-types/)
+- [Generate DataMatrix Barcode – Pro Guide with Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/)
 
 ---
 

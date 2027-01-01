@@ -228,6 +228,6 @@ Most már pontosan tudod, **hogyan generálj vonalkódot szövegből** az Aspose
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Vonalkód kép generálása – Code 93 az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Vonalkód kép generálása – Code 93 az Aspose.BarCode-dal](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

@@ -194,6 +194,6 @@ Silakan bereksperimen dengan berbagai dimensi, enkoding, dan format output untuk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Gambar Barcode Pos dalam C# – Panduan Langkah‑per‑Langkah Lengkap](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Buat Barcode Pos dalam C# – Contoh Generator Lengkap](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Contoh generator barcode dalam C# – atur lebar dan tinggi](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Buat Gambar Barcode Pos dalam C# – Panduan Langkah‑per‑Langkah Lengkap](/barcode/id/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Buat Barcode Pos dalam C# – Contoh Generator Lengkap](/barcode/id/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Contoh generator barcode dalam C# – atur lebar dan tinggi](/barcode/id/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

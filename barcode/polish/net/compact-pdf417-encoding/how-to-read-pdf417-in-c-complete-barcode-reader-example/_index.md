@@ -269,6 +269,6 @@ Szczęśliwego kodowania i niech Twoje skany zawsze będą czyste!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odczytać kody DataMatrix przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Jak utworzyć kod kreskowy – Compact PDF417 przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak stworzyć strefę ciszy dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak odczytać kody DataMatrix przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/datamatrix-barcode-reading/)
+- [Jak utworzyć kod kreskowy – Compact PDF417 przy użyciu Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak stworzyć strefę ciszy dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)

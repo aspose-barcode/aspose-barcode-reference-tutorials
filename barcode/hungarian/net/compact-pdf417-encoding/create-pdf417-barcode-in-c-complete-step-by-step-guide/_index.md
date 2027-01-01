@@ -202,6 +202,6 @@ Próbáld ki, finomítsd a beállításokat, és máris egy robusztus vonalkód 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan hozzunk létre nyugodt zónát az ITF-14 vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET‑ben](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode segítségével](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan hozzunk létre nyugodt zónát az ITF-14 vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/hu/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET‑ben](/barcode/hu/net/aztec-barcode-encoding/aztec-error-level-example/)

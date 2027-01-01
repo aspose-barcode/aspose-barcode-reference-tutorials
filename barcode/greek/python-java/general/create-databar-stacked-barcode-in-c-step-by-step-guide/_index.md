@@ -179,5 +179,5 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ρύθμιση ύψους One-Dimensional Databar Barcode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Ρύθμιση ύψους One-Dimensional Databar Barcode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Δημιουργία εικόνας barcode – GS1 Coupon UPC-A Databar](/barcode/el/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

@@ -189,6 +189,6 @@ Vous savez maintenant comment **générer un code‑barres PDF417** en C# en uti
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code‑barres PDF417 – Encodage PDF417 compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [bibliothèque de code‑barres java – Ajouter un code‑barres à un PDF avec Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Comment générer un code‑barres PDF417 – Encodage PDF417 compact](/barcode/fr/net/compact-pdf417-encoding/)
+- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [bibliothèque de code‑barres java – Ajouter un code‑barres à un PDF avec Aspose](/barcode/fr/java/barcode-basics/adding-barcode-to-pdf-document/)

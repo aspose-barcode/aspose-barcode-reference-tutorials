@@ -203,4 +203,4 @@ print("✅ Two PNG files created – AR15 and AR30")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/ar/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

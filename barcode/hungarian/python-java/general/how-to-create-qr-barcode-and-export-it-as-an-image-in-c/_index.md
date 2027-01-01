@@ -200,6 +200,6 @@ A **create QR barcode**, **generate QR code image**, **how to enable ECI** és *
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to generate QR code java using Aspose.BarCode library](/barcode/english/java/barcode-rendering-techniques/)
-- [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate QR code java using Aspose.BarCode library](/barcode/hu/java/barcode-rendering-techniques/)
+- [How to create PDF417 barcode image in C# – complete guide](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

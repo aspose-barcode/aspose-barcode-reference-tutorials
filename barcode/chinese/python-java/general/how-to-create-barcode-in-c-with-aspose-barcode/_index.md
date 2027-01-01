@@ -258,6 +258,6 @@ catch (ArgumentException ex)
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。  
 
-- [如何使用 Aspose.BarCode for .NET 为一维 Databar 生成并调整条码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
-- [如何在 C# 中创建可调高度的条码 PNG 文件](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
-- [如何在 C# 中生成条码 – 完整 Aspose.BarCode 指南](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  
+- [如何使用 Aspose.BarCode for .NET 为一维 Databar 生成并调整条码高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
+- [如何在 C# 中创建可调高度的条码 PNG 文件](/barcode/zh/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
+- [如何在 C# 中生成条码 – 完整 Aspose.BarCode 指南](/barcode/zh/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  

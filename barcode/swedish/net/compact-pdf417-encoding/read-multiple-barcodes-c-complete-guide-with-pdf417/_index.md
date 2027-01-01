@@ -252,9 +252,9 @@ A: Biblioteket kan bearbeta bilder upp till **200 MP** (cirka 20 000 × 
 A: En licensfil kan användas på flera servrar så länge det totala antalet samtidiga instanser inte överskrider det köpta antalet platser.
 
 ## Relaterade artiklar
-- [Hur man genererar PDF417‑streckkoder – Kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
-- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Hur man genererar PDF417‑streckkoder – Kompakt PDF417‑kodning](/barcode/sv/net/compact-pdf417-encoding/)
+- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man läser DataMatrix‑streckkoder med Aspose.BarCode för .NET](/barcode/sv/net/datamatrix-barcode-reading/)
 
 ---
 

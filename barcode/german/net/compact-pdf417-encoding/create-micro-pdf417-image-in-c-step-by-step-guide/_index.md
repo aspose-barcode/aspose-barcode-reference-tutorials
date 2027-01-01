@@ -210,6 +210,6 @@ Als Nächstes erkunden Sie verwandte Themen wie **generating standard PDF417 bar
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man PDF417‑Barcodes generiert – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Barcode‑Bild erstellen C# – GS1 DataMatrix Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man PDF417‑Barcodes generiert – Compact PDF417 Encoding](/barcode/de/net/compact-pdf417-encoding/)
+- [Barcode‑Bild erstellen C# – GS1 DataMatrix Beispiel](/barcode/de/net/gs1-barcode-encoding/gs1-datamatrix-example/)

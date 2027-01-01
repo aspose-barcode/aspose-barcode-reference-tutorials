@@ -228,6 +228,6 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [สร้าง planet barcode ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [Barcode generator C# – ตัวอย่างการสร้าง Planet barcode และ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [สร้าง Planet Barcode ใน C# – คู่มือเต็มขั้นตอน](/barcode/th/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [สร้าง planet barcode ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](/barcode/th/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [Barcode generator C# – ตัวอย่างการสร้าง Planet barcode และ RM4SCC](/barcode/th/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

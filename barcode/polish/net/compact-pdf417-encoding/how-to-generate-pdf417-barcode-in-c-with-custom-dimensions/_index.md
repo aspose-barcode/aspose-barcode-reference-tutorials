@@ -224,6 +224,6 @@ Teraz wiesz, jak **wygenerować kod kreskowy PDF417** w C# oraz precyzyjnie **us
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić poziom błędu w kodzie PDF417 – Kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [Jak zapisać kod kreskowy w C# – Generowanie kodów PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Generowanie kodu PDF417 w C# – Kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Jak ustawić poziom błędu w kodzie PDF417 – Kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Jak zapisać kod kreskowy w C# – Generowanie kodów PDF417](/barcode/pl/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Generowanie kodu PDF417 w C# – Kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

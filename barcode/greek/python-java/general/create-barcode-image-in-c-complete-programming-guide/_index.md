@@ -291,6 +291,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία προσαρμοσμένου ύψους Barcode – Μονοδιάστατα Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Δημιουργία εικόνας DotCode barcode – σειρές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Δημιουργία προσαρμοσμένου ύψους Barcode – Μονοδιάστατα Barcodes](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/el/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Δημιουργία εικόνας DotCode barcode – σειρές & στήλες (Aspose.BarCode)](/barcode/el/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

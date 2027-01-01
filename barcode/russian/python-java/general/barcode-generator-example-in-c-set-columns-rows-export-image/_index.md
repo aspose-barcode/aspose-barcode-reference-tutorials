@@ -272,6 +272,6 @@ static void Main(string[] args)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/ru/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/ru/net/gs1-barcode-encoding/gs1-datamatrix-example/)

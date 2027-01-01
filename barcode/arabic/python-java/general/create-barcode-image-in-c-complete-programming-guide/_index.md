@@ -289,6 +289,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء ارتفاع مخصص للباركود – باركودات أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [إنشاء ارتفاع مخصص للباركود – باركودات أحادية الأبعاد](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/ar/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/ar/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

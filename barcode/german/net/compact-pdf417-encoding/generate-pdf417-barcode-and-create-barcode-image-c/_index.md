@@ -187,6 +187,6 @@ Sie wissen jetzt, wie man **PDF417-Barcode** in C# **generiert** und **Barcode�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode speichert und PDF417 mit Aspose in C# generiert](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [Wie man PDF417-Barcode mit Aspose generiert – Komplett‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Wie man PDF417-Barcode in C# mit benutzerdefinierten Abmessungen generiert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Wie man Barcode speichert und PDF417 mit Aspose in C# generiert](/barcode/de/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Wie man PDF417-Barcode mit Aspose generiert – Komplett‑Leitfaden](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Wie man PDF417-Barcode in C# mit benutzerdefinierten Abmessungen generiert](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

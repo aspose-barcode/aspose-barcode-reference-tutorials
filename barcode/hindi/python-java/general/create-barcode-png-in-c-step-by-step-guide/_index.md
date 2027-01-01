@@ -200,6 +200,6 @@ generator.Parameters.Barcode.CodeTextParameters.ShowCodeText = true;
 
 निम्नलिखित ट्यूटोरियल उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का पता लगा सकें।
 
-- [बारकोड PNG बनाएं – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET का उपयोग करके कस्टम aspect ratio के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [बारकोड को कस्टमाइज़ करें - Codablock F Aspect Ratio के साथ Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [बारकोड PNG बनाएं – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET का उपयोग करके कस्टम aspect ratio के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [बारकोड को कस्टमाइज़ करें - Codablock F Aspect Ratio के साथ Aspose.BarCode for .NET](/barcode/hi/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

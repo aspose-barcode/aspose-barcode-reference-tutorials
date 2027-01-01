@@ -215,4 +215,4 @@ A continuación, explora temas relacionados como **imagen de código de barras a
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [How to create PDF417 barcode image in C# – complete guide](/barcode/es/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

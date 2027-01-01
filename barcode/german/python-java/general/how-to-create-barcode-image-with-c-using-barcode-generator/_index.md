@@ -179,6 +179,6 @@ Experimentieren Sie gern mit verschiedenen `XDimension`‑Werten, Seitenverhält
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to create barcode image and adjust its aspect ratio in C#](/barcode/de/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/de/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/de/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

@@ -190,6 +190,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [How to create postal barcode in Python with Aspose.BarCode](/barcode/ja/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [How to create barcode from string in Python using Aspose](/barcode/ja/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [How to create barcode image in Python with Aspose.BarCode](/barcode/ja/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

@@ -196,6 +196,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [วิธีสร้างภาพรหัสบาร์พร้อมการปรับแต่งพื้นที่เสริมโดยใช้ Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [วิธีสร้างรหัสบาร์ – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [วิธีสร้างรหัสบาร์ DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [วิธีสร้างภาพรหัสบาร์พร้อมการปรับแต่งพื้นที่เสริมโดยใช้ Aspose.BarCode](/barcode/th/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [วิธีสร้างรหัสบาร์ – การกำหนดค่า Code 39 ด้วย Aspose.BarCode](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [วิธีสร้างรหัสบาร์ DataMatrix (ECC 200) ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

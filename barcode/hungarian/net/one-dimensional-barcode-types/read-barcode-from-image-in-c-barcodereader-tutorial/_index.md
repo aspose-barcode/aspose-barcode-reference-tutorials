@@ -242,6 +242,6 @@ Most már tudod, hogyan **olvass be vonalkódot képről** C#‑ban a `BarCodeRe
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix vonalkód beolvasása C# – DataMatrix mód generálása (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Vonalkód beolvasása képről – A vonalkód régió kinyerésének elsajátítása Java‑ban az Aspose.BarCode segítségével](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-reading/)
+- [DataMatrix vonalkód beolvasása C# – DataMatrix mód generálása (Auto)](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Vonalkód beolvasása képről – A vonalkód régió kinyerésének elsajátítása Java‑ban az Aspose.BarCode segítségével](/barcode/hu/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

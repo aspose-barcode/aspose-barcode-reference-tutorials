@@ -212,6 +212,6 @@ Ezek a témák mind a jelen cikkben lefedett alapelveken alapulnak, és ugyanaz 
 
 ## Mit érdemes még tanulni?
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode-dal](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

@@ -211,6 +211,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [How to create postal barcode in Python with Aspose.BarCode](/barcode/th/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [How to create planet barcode PNG with Python](/barcode/th/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to create barcode image in Python with Aspose.BarCode](/barcode/th/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

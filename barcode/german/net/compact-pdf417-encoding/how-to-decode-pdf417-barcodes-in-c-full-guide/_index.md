@@ -197,6 +197,6 @@ Viel Spaß beim Programmieren und beim Umwandeln roher Barcodes in verwertbare D
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, die Ihnen helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417 in C# liest – Komplettes Barcode‑Beispiel](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Wie man PDF417‑Barcode mit Aspose generiert – Vollständige Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Wie man den Fehlerschwellenwert in PDF417‑Barcode festlegt – Vollständige Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Wie man PDF417 in C# liest – Komplettes Barcode‑Beispiel](/barcode/de/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Wie man PDF417‑Barcode mit Aspose generiert – Vollständige Anleitung](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Wie man den Fehlerschwellenwert in PDF417‑Barcode festlegt – Vollständige Anleitung](/barcode/de/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

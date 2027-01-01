@@ -238,5 +238,5 @@ Miłego kodowania i niech Twoje aplikacje od razu zaczynają dostarczać skanowa
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć obraz kodu kreskowego i dostosować jego współczynnik proporcji w C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Jak utworzyć obraz kodu kreskowego i dostosować jego współczynnik proporcji w C#](/barcode/pl/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Jak używać generatora kodów kreskowych C# do tworzenia kodów DataBar](/barcode/pl/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

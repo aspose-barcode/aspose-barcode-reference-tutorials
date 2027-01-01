@@ -291,6 +291,6 @@ generator.parameters.qr.logo_image = logo
 
 現在你已掌握 **如何產生 QR code**，以下教學提供進一步的技巧與替代實作方式，幫助你在專案中發揮更多 API 功能。
 
-- [如何在 Java 中使用 Aspose.BarCode 產生條碼圖片](/barcode/english/java/barcode-rendering-techniques/)
-- [如何在 .NET 中使用 Aspose.BarCode 產生自訂長寬比例的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [如何在 .NET 中使用 Aspose.BarCode 建立 dotcode 延伸編碼文字](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [如何在 Java 中使用 Aspose.BarCode 產生條碼圖片](/barcode/zh-hant/java/barcode-rendering-techniques/)
+- [如何在 .NET 中使用 Aspose.BarCode 產生自訂長寬比例的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何在 .NET 中使用 Aspose.BarCode 建立 dotcode 延伸編碼文字](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

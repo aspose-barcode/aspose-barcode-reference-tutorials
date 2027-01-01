@@ -264,6 +264,6 @@ Hai domande su un formato di codice a barre specifico o su un requisito di immag
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare un codice a barre - Tipi di codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
-- [Come generare un codice a barre – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Come generare codici a barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Come generare un codice a barre - Tipi di codici a barre unidimensionali](/barcode/it/net/one-dimensional-barcode-types/)
+- [Come generare un codice a barre – Configurazione Code 39 con Aspose.BarCode](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Come generare codici a barre DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/it/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

@@ -208,4 +208,4 @@ Dále prozkoumejte jiné symbologie (`EncodeTypes.Code128`, `EncodeTypes.QR`) ne
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód s ECI pomocí Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- Jak generovat čárový kód s ECI pomocí Aspose.Barcode Python

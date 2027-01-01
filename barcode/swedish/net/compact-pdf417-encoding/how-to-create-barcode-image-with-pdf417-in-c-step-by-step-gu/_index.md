@@ -228,6 +228,6 @@ Känn dig fri att experimentera med kolumn/rad‑förhållanden, felkorrigerings
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar PDF417‑streckkodbild i C# – komplett guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Hur man skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Hur man skapar micro PDF417‑streckkod och genererar PNG i C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Hur man skapar PDF417‑streckkodbild i C# – komplett guide](/barcode/sv/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Hur man skapar PDF417‑streckkodbild i C# med Macro PDF417‑alternativ](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Hur man skapar micro PDF417‑streckkod och genererar PNG i C#](/barcode/sv/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

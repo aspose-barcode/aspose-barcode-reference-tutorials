@@ -257,6 +257,6 @@ using (BarCodeReader reader = new BarCodeReader(fs, DecodeType.MacroPdf417))
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как декодировать штрихкоды PDF417 в C# и считывать изображение штрихкода C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Как считывать штрихкод с изображения c# с использованием Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-- [Считывание штрихкода с изображения C# – полное руководство с Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Как декодировать штрихкоды PDF417 в C# и считывать изображение штрихкода C#](/barcode/ru/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Как считывать штрихкод с изображения c# с использованием Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Считывание штрихкода с изображения C# – полное руководство с Macro PDF417](/barcode/ru/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

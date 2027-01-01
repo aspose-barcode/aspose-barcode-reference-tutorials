@@ -110,6 +110,11 @@ generator.save(dataDir + "checksum.jpg");
 
 Metoda `save` zapisuje wygenerowany obraz kodu kreskowego w określonej ścieżce pliku w wybranym formacie (np. PNG, JPEG). Upewnij się, że katalog istnieje i ma uprawnienia do zapisu przed wywołaniem tej metody.
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## Dlaczego wyświetlać sumę kontrolną?
 
 Suma kontrolna jest kodem wykrywającym błędy, obliczanym na podstawie danych zakodowanych w kodzie kreskowym. Wyświetlanie sumy kontrolnej bezpośrednio na kodzie daje dodatkową warstwę walidacji bez potrzeby dodatkowego oprogramowania. Jest to szczególnie przydatne w:

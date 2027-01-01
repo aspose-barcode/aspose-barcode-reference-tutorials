@@ -228,6 +228,6 @@ Känn dig fri att anpassa koden för ASP.NET Core, Windows Forms eller Xamarin�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/sv/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/sv/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/sv/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

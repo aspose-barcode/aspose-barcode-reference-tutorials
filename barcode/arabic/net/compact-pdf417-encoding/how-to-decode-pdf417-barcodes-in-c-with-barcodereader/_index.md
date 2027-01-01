@@ -215,6 +215,6 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية قراءة PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [كيفية إنشاء باركود PDF417 – دليل برمجة كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [كيفية قراءة PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [كيفية إنشاء باركود PDF417 – دليل برمجة كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

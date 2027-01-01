@@ -178,6 +178,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/ko/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Barcode generator example in C# – set width and height](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

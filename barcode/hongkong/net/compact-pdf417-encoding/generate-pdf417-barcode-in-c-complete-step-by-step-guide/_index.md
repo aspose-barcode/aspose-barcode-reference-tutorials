@@ -38,7 +38,7 @@ url: /zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-
 
 在本教學中，我們將一步步說明如何 **從文字產生條碼**、調整條碼大小，並設定自訂條碼尺寸——全部使用廣受歡迎的 Aspose.BarCode 函式庫。完成後，你將擁有一個可直接放入任何 .NET 專案的即用範例。
 
-[產生 PDF417 條碼範例](https://example.com/og-image.png "產生 PDF417 條碼範例")
+[產生 PDF417 條碼範例](og-image.png "產生 PDF417 條碼範例")
 
 ## 快速解答
 - **什麼函式庫可在 .NET 中建立 PDF417 條碼？** Aspose.BarCode for .NET.
@@ -205,9 +205,9 @@ A: `BarcodeGenerator` 實作 `IDisposable`。請將其放入 `using` 區塊，�
 
 以下教學與本指南的技術緊密相關，能進一步深化你對 API 的掌握，並探索在專案中實作其他條碼類型的方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何使用 Aspose.BarCode for .NET 產生具有自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [產生條碼 - 一維條碼類型](/barcode/english/net/one-dimensional-barcode-types/)
-- [產生 DataMatrix 條碼 – Aspose.BarCode 專業指南](/barcode/english/net/datamatrix-barcode-configuration/)
+- [如何使用 Aspose.BarCode for .NET 產生具有自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [產生條碼 - 一維條碼類型](/barcode/zh-hant/net/one-dimensional-barcode-types/)
+- [產生 DataMatrix 條碼 – Aspose.BarCode 專業指南](/barcode/zh-hant/net/datamatrix-barcode-configuration/)
 
 ---
 

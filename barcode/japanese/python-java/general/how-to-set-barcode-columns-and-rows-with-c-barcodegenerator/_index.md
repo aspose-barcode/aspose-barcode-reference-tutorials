@@ -176,6 +176,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの説明と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [C# の Barcode Generator 例 – 列・行の設定と画像のエクスポート](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [databar expanded stacked バーコードガイド – C# での生成とサイズ設定](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C# の Barcode Generator 例 – 幅と高さの設定](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# の Barcode Generator 例 – 列・行の設定と画像のエクスポート](/barcode/ja/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [databar expanded stacked バーコードガイド – C# での生成とサイズ設定](/barcode/ja/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C# の Barcode Generator 例 – 幅と高さの設定](/barcode/ja/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

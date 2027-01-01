@@ -181,6 +181,6 @@ Barcode generation complete.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود micro pdf417 في C# وحفظه كـ PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [إنشاء PNG للباركود في C# – دليل كامل لـ GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [إنشاء باركود Micro PDF417 في C# – دليل شامل](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [كيفية إنشاء باركود micro pdf417 في C# وحفظه كـ PNG](/barcode/ar/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [إنشاء PNG للباركود في C# – دليل كامل لـ GS1 Micro PDF417](/barcode/ar/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [إنشاء باركود Micro PDF417 في C# – دليل شامل](/barcode/ar/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

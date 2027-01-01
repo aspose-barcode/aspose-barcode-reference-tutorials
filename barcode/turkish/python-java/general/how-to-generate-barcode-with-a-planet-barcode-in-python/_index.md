@@ -231,6 +231,6 @@ Kodlamaktan keyif alın ve taramalarınız her zaman kusursuz olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python ile planet barkodu PNG oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Python'da Planet formatını kullanarak metinli barkod oluşturma](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Dolu ve boş çubuklu planet barkodu oluşturma](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Python ile planet barkodu PNG oluşturma](/barcode/tr/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Python'da Planet formatını kullanarak metinli barkod oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Dolu ve boş çubuklu planet barkodu oluşturma](/barcode/tr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

@@ -151,5 +151,5 @@ Miłego kodowania i ciesz się elastycznością, jaką Aspose.BarCode wnosi do T
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować obraz kodu PDF417 w C# przy użyciu Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Jak wygenerować kod PDF417 przy użyciu Aspose – Kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Jak wygenerować obraz kodu PDF417 w C# przy użyciu Aspose](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Jak wygenerować kod PDF417 przy użyciu Aspose – Kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

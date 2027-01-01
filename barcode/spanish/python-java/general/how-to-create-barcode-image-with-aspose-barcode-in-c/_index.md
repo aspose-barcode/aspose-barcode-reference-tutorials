@@ -260,6 +260,6 @@ A continuación, explore temas relacionados como **incrustar imágenes de códig
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo generar una imagen de código de barras con personalización de espacio suplementario usando Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cómo generar una imagen de código de barras con personalización de espacio suplementario usando Aspose.BarCode](/barcode/es/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Crear imagen de código de barras DotCode – filas y columnas (Aspose.BarCode)](/barcode/es/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode para .NET](/barcode/es/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

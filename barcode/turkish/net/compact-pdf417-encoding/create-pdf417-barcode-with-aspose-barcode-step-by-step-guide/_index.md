@@ -212,6 +212,6 @@ Sütun sayıları, X‑dimension değerleri ve çıktı formatlarıyla denemeler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](https://example.com/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 Barkod Oluşturma – Compact PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
-- [Java'da Aspose.BarCode kullanarak PDF'den barkod okuma](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 Barkod Oluşturma – Compact PDF417 Kodlaması](/barcode/tr/net/compact-pdf417-encoding/)
+- [Java'da Aspose.BarCode kullanarak PDF'den barkod okuma](/barcode/tr/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

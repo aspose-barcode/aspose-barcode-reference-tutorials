@@ -182,6 +182,6 @@ using (var generator = new BarcodeGenerator(...))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تعيين الأعمدة لباركود Databar Expanded Stacked – دليل كامل C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [كيفية تغيير حجم الباركود في C# باستخدام DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: إنشاء صورة باركود في C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [كيفية تعيين الأعمدة لباركود Databar Expanded Stacked – دليل كامل C#](/barcode/ar/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [كيفية تغيير حجم الباركود في C# باستخدام DataBar Stacked](/barcode/ar/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: إنشاء صورة باركود في C#](/barcode/ar/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

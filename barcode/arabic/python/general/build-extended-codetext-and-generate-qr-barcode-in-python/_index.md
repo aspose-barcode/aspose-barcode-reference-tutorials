@@ -218,5 +218,5 @@ ABC123Привет
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لتساعدك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية توليد باركود مع ECI باستخدام Aspose.Barcode بايثون](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [كيفية توليد صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- كيفية توليد باركود مع ECI باستخدام Aspose.Barcode بايثون
+- [كيفية توليد صورة QR Code في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

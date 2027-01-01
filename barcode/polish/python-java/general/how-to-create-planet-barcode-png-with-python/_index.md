@@ -178,6 +178,6 @@ Feel free to experiment with different data values, image sizes, and output form
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Utwórz kod kreskowy PNG w Pythonie – Pełny przewodnik Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Utwórz kod kreskowy PNG w Pythonie – przewodnik krok po kroku](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Jak utworzyć kod kreskowy Planet z wypełnionymi i pustymi kreskami](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Utwórz kod kreskowy PNG w Pythonie – Pełny przewodnik Aspose.Barcode](/barcode/pl/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Utwórz kod kreskowy PNG w Pythonie – przewodnik krok po kroku](/barcode/pl/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Jak utworzyć kod kreskowy Planet z wypełnionymi i pustymi kreskami](/barcode/pl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

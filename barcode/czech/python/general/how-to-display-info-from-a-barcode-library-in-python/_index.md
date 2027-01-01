@@ -263,6 +263,6 @@ Neváhejte experimentovat s kódem, integrovat jej do vlastních nástrojů a sd
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [zobrazit název produktu pomocí Python barcode library – krok za krokem](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Jak generovat QR kód v Pythonu s Aspose.Barcode – kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Jak generovat čárový kód v C# – kompletní Aspose.Barcode průvodce](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [zobrazit název produktu pomocí Python barcode library – krok za krokem](/barcode/cs/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Jak generovat QR kód v Pythonu s Aspose.Barcode – kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak generovat čárový kód v C# – kompletní Aspose.Barcode průvodce](/barcode/cs/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

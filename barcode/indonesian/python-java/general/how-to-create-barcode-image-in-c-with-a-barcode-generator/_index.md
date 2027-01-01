@@ -212,6 +212,6 @@ Silakan bereksperimen dengan parameter, dan integrasikan pola ini ke dalam inven
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat gambar barcode di C# dengan tinggi yang dapat disesuaikan](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Cara menghasilkan set barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Buat gambar barcode C# dengan contoh generator barcode](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Cara membuat gambar barcode di C# dengan tinggi yang dapat disesuaikan](/barcode/id/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Cara menghasilkan set barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/id/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Buat gambar barcode C# dengan contoh generator barcode](/barcode/id/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

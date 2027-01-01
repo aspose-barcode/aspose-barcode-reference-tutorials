@@ -172,6 +172,6 @@ Từ đây bạn có thể khám phá các ký hiệu khác, tích hợp hình �
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch trong C# với chiều cao có thể điều chỉnh](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Cách thay đổi chiều cao mã vạch trong C# – Hướng dẫn đầy đủ](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Cách tạo mã vạch PDF417 trong C# với barcode generator](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Cách tạo hình ảnh mã vạch trong C# với chiều cao có thể điều chỉnh](/barcode/vi/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Cách thay đổi chiều cao mã vạch trong C# – Hướng dẫn đầy đủ](/barcode/vi/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Cách tạo mã vạch PDF417 trong C# với barcode generator](/barcode/vi/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

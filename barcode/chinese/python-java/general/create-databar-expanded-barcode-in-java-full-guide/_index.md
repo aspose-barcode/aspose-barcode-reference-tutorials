@@ -161,6 +161,6 @@ Databar Expanded 允许您控制堆叠布局中的列数。当需要在保持所
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何在 Java 中生成条形码：创建精确的条形码图像](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Databar Expanded Stacked 条形码指南 – 如何在 C# 中生成和调整大小](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [如何在 C# 中创建全向 Databar 条形码](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [如何在 Java 中生成条形码：创建精确的条形码图像](/barcode/zh/java/barcode-basics/creating-image-exact-barcode/)
+- [Databar Expanded Stacked 条形码指南 – 如何在 C# 中生成和调整大小](/barcode/zh/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [如何在 C# 中创建全向 Databar 条形码](/barcode/zh/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

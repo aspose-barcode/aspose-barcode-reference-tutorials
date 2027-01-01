@@ -244,6 +244,6 @@ Następnie możesz zbadać:
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować kod kreskowy pocztowy w C# z niestandardowymi wymiarami](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [Jak utworzyć kod kreskowy Planet PNG w C# – przewodnik krok po kroku](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Jak ustawić szerokość i wygenerować kod kreskowy Planet w C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Jak wygenerować kod kreskowy pocztowy w C# z niestandardowymi wymiarami](/barcode/pl/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Jak utworzyć kod kreskowy Planet PNG w C# – przewodnik krok po kroku](/barcode/pl/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Jak ustawić szerokość i wygenerować kod kreskowy Planet w C#](/barcode/pl/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

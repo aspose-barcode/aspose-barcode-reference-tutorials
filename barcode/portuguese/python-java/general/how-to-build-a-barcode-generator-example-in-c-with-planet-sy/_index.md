@@ -207,6 +207,6 @@ Em seguida, você pode explorar outras simbologias como QR, Code128 ou DataMatri
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [create planet barcode image – Step‑by‑Step Guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Create barcode image C# with barcode generator example](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [create planet barcode image – Step‑by‑Step Guide](/barcode/pt/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Barcode generator C# – create Planet barcode and RM4SCC example](/barcode/pt/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Create barcode image C# with barcode generator example](/barcode/pt/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

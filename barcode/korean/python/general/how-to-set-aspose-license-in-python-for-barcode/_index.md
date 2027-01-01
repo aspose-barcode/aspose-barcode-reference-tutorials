@@ -218,6 +218,6 @@ Barcode generated successfully – license is active.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 동작 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose 바코드 라이선스 튜토리얼 – Python에서 라이선스 설정 및 검증](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Python에서 Aspose 라이선스 설정 방법 – io 예제로 라이선스 로드](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [Aspose.BarCode를 사용해 Python에서 바코드 이미지 생성 방법](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Aspose 바코드 라이선스 튜토리얼 – Python에서 라이선스 설정 및 검증](/barcode/ko/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Python에서 Aspose 라이선스 설정 방법 – io 예제로 라이선스 로드](/barcode/ko/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [Aspose.BarCode를 사용해 Python에서 바코드 이미지 생성 방법](/barcode/ko/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

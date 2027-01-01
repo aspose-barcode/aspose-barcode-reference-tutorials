@@ -237,6 +237,6 @@ Veriniz üzerinde döngü kurun, her yinelemede `MacroPdf417SegmentID` değerini
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Barkod Oluşturma – Compact PDF417 Aspose.BarCode ile](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode ile .NET için DataMatrix barkodu nasıl oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Aspose.BarCode ile .NET için DataMatrix Barkodları (ECC 200) nasıl oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Barkod Oluşturma – Compact PDF417 Aspose.BarCode ile](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode ile .NET için DataMatrix barkodu nasıl oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Aspose.BarCode ile .NET için DataMatrix Barkodları (ECC 200) nasıl oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

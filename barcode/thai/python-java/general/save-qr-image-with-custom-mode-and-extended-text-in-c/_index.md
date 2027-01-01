@@ -230,6 +230,6 @@ Feel free to experiment with different ECIs, module sizes, and colors to match y
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีบันทึกบาร์โค้ดเป็นภาพ – คู่มือ C# ฉบับสมบูรณ์](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [สร้างภาพบาร์โค้ดและบันทึกเป็น PNG ใน C# ด้วย Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [วิธีบันทึกบาร์โค้ดเป็นภาพ – คู่มือ C# ฉบับสมบูรณ์](/barcode/th/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [สร้างภาพบาร์โค้ดและบันทึกเป็น PNG ใน C# ด้วย Aspose.BarCode](/barcode/th/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -209,6 +209,6 @@ generator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية توليد باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [مكتبة باركود Java – إضافة باركود إلى PDF باستخدام Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية توليد باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [مكتبة باركود Java – إضافة باركود إلى PDF باستخدام Aspose](/barcode/ar/java/barcode-basics/adding-barcode-to-pdf-document/)

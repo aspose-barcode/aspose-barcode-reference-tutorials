@@ -217,6 +217,6 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом материале. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [How to Read PDF417 in C# – Complete Step‑by‑Step Guide](/barcode/ru/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [How to Read PDF417 in C# – Complete Barcode Reader Example](/barcode/ru/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [How to Generate PDF417 Barcode – Complete Programming Guide](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

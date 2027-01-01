@@ -240,6 +240,6 @@ foreach (int h in heights)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα-βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Barcode Προσαρμοσμένου Ύψους – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [One-Dimensional Databar Ρύθμιση Ύψους Barcode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Προσαρμογή Αναλογιών Code 16K Barcode με Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Δημιουργία Barcode Προσαρμοσμένου Ύψους – One-Dimensional Barcodes](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [One-Dimensional Databar Ρύθμιση Ύψους Barcode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Προσαρμογή Αναλογιών Code 16K Barcode με Aspose.BarCode for .NET](/barcode/el/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

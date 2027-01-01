@@ -207,6 +207,6 @@ Expérimentez avec les paramètres, testez le résultat sur de vrais scanners et
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un PNG de code‑barres en C# – guide complet du GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [Comment générer un code‑barres micro pdf417 en C# – guide étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Comment créer une image de code‑barres PDF417 en C# avec les options Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Créer un PNG de code‑barres en C# – guide complet du GS1 Micro PDF417](/barcode/fr/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [Comment générer un code‑barres micro pdf417 en C# – guide étape par étape](/barcode/fr/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Comment créer une image de code‑barres PDF417 en C# avec les options Macro PDF417](/barcode/fr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

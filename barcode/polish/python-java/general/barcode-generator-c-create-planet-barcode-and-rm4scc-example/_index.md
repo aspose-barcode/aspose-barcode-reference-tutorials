@@ -196,6 +196,6 @@ Masz teraz rozwiązanie **generatora kodów kreskowych C#**, które może **twor
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz kod kreskowy PNG – Współczynnik proporcji DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [samouczek generatora kodów kreskowych c# – Dostosuj współczynniki proporcji kodu 16K z Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Utwórz kod kreskowy PNG – Współczynnik proporcji DataMatrix – Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Jak zapisać PNG przy użyciu DataMatrix C40 z Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [samouczek generatora kodów kreskowych c# – Dostosuj współczynniki proporcji kodu 16K z Aspose.BarCode dla .NET](/barcode/pl/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

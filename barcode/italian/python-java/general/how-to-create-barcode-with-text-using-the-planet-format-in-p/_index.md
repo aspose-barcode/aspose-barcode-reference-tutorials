@@ -230,6 +230,6 @@ Sentiti libero di adattare lo script alle esigenze del tuo progetto e condivider
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare un codice a barre in Python – guida completa passo‑passo](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Creare un codice a barre PNG in Python – guida passo‑passo](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Come creare un codice a barre planet PNG con Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Come generare un codice a barre in Python – guida completa passo‑passo](/barcode/it/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Creare un codice a barre PNG in Python – guida passo‑passo](/barcode/it/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Come creare un codice a barre planet PNG con Python](/barcode/it/python-java/general/how-to-create-planet-barcode-png-with-python/)

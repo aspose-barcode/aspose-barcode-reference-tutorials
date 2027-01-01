@@ -219,5 +219,5 @@ PNG 仍是無失真品質的最佳選擇，特別是條碼需要列印時。
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中建立 PDF417 條碼並匯出 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [如何在 C# 使用 Aspose.BarCode 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [如何在 C# 中建立 PDF417 條碼並匯出 PNG](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [如何在 C# 使用 Aspose.BarCode 產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

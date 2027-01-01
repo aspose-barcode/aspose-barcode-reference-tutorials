@@ -214,6 +214,6 @@ qr_generator.save(os.path.join(output_dir, "qr_example.png"), BarCodeImageFormat
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/hi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/hi/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/hi/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

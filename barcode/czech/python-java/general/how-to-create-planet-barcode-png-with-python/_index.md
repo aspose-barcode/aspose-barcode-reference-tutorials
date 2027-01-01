@@ -176,6 +176,6 @@ Neváhejte experimentovat s různými hodnotami dat, velikostmi obrázků a výs
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit barcode png v Pythonu – Kompletní průvodce Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Vytvořit barcode PNG v Pythonu – krok‑za‑krokem průvodce](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Jak vytvořit planet barcode s vyplněnými a prázdnými pruhy](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Vytvořit barcode png v Pythonu – Kompletní průvodce Aspose.Barcode](/barcode/cs/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Vytvořit barcode PNG v Pythonu – krok‑za‑krokem průvodce](/barcode/cs/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Jak vytvořit planet barcode s vyplněnými a prázdnými pruhy](/barcode/cs/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

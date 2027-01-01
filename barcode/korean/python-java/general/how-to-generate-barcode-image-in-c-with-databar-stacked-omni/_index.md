@@ -197,6 +197,6 @@ Saved barcode with aspect ratio 30 to: C:\YourPath\Barcodes\DatabarAspectRatio30
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색할 수 있습니다.
 
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/ko/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [How to generate barcode image with Aspose.BarCode in C#](/barcode/ko/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

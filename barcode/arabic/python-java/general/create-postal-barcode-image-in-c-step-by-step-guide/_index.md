@@ -191,6 +191,6 @@ Barcodes/
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية توليد الباركود - أنواع الباركود أحادية البعد](/barcode/english/net/one-dimensional-barcode-types/)
-- [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [كيفية توليد باركود Java – باركود أستراليا بوست باستخدام Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [كيفية توليد الباركود - أنواع الباركود أحادية البعد](/barcode/ar/net/one-dimensional-barcode-types/)
+- [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية توليد باركود Java – باركود أستراليا بوست باستخدام Aspose](/barcode/ar/java/barcode-configuration/generating-australia-post-barcode/)

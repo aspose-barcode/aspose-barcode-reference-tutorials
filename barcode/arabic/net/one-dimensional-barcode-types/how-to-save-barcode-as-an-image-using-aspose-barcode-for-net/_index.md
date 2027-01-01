@@ -207,11 +207,16 @@ class Program
             if (reader.Read())
             {
                 Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
-                Console.WriteLine($"File ID: {reader.Get
+                Console.WriteLine($"File ID: {reader.GetMacroPdf417FileId()}");
+                Console.WriteLine($"Segment ID: {reader.GetMacroPdf417SegmentId()}");
+            }
+        }
+    }
+}
 ```
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود PDF417 وحفظه كـ PNG في C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [كيفية إنشاء باركود PDF417 وحفظه كـ PNG في C#](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

@@ -229,6 +229,6 @@ Happy coding, and let your applications speak the language of machines with cris
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo Barcode – Compact PDF417 với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Cách tạo Barcode – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cách tạo Barcode – Compact PDF417 với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Cách tạo Barcode – Cấu hình Code 39 với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

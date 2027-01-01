@@ -242,6 +242,6 @@ Boldog kódolást, és legyenek a vonalkódjai mindig első próbálkozásra beo
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hogyan generáljunk vonalkódot és testreszabjuk a PDF417 vonalkódot C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [Hogyan hozzunk létre PDF417 vonalkódot és exportáljunk PNG‑t C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hogyan generáljunk vonalkódot és testreszabjuk a PDF417 vonalkódot C#‑ban](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [Hogyan hozzunk létre PDF417 vonalkódot és exportáljunk PNG‑t C#‑ban](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

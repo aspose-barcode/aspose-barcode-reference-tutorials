@@ -216,5 +216,5 @@ Farklı veri yükleri, hata‑düzeltme seviyeleri ve görüntü formatlarıyla 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/tr/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)

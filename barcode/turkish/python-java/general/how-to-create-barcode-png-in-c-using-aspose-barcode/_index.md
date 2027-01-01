@@ -223,6 +223,6 @@ Buradan diğer sembolojileri keşfedebilir, insan tarafından okunabilir metin e
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile barcode PNG oluşturma – adım adım kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [C# ile özel en‑boy oranına sahip barcode PNG oluşturma](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [C# barcode generator kullanarak Planet barkodu oluşturma](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [C# ile barcode PNG oluşturma – adım adım kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [C# ile özel en‑boy oranına sahip barcode PNG oluşturma](/barcode/tr/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [C# barcode generator kullanarak Planet barkodu oluşturma](/barcode/tr/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

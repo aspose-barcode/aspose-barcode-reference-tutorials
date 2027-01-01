@@ -237,6 +237,6 @@ Mô hình này mở rộng tốt cho việc xử lý hàng loạt danh mục s�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ví dụ tạo mã vạch trong C# – đặt chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Cách thay đổi kích thước mã vạch trong C# với Aspose.BarCode – hướng dẫn chi tiết](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [Cách lưu ảnh mã vạch với Barcode Generator C# – hướng dẫn chi tiết](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Ví dụ tạo mã vạch trong C# – đặt chiều rộng và chiều cao](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Cách thay đổi kích thước mã vạch trong C# với Aspose.BarCode – hướng dẫn chi tiết](/barcode/vi/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [Cách lưu ảnh mã vạch với Barcode Generator C# – hướng dẫn chi tiết](/barcode/vi/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

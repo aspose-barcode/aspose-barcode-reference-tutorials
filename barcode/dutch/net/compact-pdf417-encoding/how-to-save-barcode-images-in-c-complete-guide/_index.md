@@ -220,6 +220,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **barcode‑integrat
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417‑barcodes te genereren – Compacte PDF417‑codering](/barcode/english/net/compact-pdf417-encoding/)
-- [Hoe PNG op te slaan met DataMatrix C40 via Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Hoe een barcode te genereren – Eén‑dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
+- [Hoe PDF417‑barcodes te genereren – Compacte PDF417‑codering](/barcode/nl/net/compact-pdf417-encoding/)
+- [Hoe PNG op te slaan met DataMatrix C40 via Aspose.BarCode](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Hoe een barcode te genereren – Eén‑dimensionale barcode‑typen](/barcode/nl/net/one-dimensional-barcode-types/)

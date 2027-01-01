@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Aspose.BarCode Python에서 라이선스를 빠르게 설정하는 방법, aspose 라이선스 설정, 라이선스 경로 지정
   및 바코드 라이선스 구성을 포함하여 원활한 바코드 생성을 위한 내용.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,6 +220,6 @@ else:
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Java에서 Aspose.BarCode로 바코드 이미지 생성 방법](/barcode/english/java/barcode-rendering-techniques/)
-- [Java에서 바코드 생성 - Aspose.BarCode로 코드 텍스트 설정](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Java에서 Aspose로 바코드 생성 - X 및 Y 차원 설정](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Java에서 Aspose.BarCode로 바코드 이미지 생성 방법](/barcode/ko/java/barcode-rendering-techniques/)
+- [Java에서 바코드 생성 - Aspose.BarCode로 코드 텍스트 설정](/barcode/ko/java/text-and-styling/setting-code-text/)
+- [Java에서 Aspose로 바코드 생성 - X 및 Y 차원 설정](/barcode/ko/java/barcode-configuration/managing-x-y-dimension-barcode/)

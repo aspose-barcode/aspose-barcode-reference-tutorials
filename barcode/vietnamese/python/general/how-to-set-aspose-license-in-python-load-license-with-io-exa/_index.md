@@ -206,5 +206,5 @@ Bây giờ bạn đã biết **cách thiết lập giấy phép Aspose** trong P
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Aspose barcode licensing tutorial – set up and verify your license in Python](/barcode/vi/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/vi/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

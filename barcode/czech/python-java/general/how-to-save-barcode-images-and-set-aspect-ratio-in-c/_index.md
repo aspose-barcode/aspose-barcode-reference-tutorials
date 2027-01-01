@@ -204,6 +204,6 @@ Neváhejte experimentovat s různými poměry stran a formáty obrázků, aby vy
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat obrázek čárového kódu v C# s DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Jak uložit obrázky čárových kódů v C# pomocí BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [Jak generovat obrázek čárového kódu v C# s DataBar Stacked Omni‑Directional](/barcode/cs/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [Jak vytvořit obrázek čárového kódu a upravit jeho poměr stran v C#](/barcode/cs/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Jak uložit obrázky čárových kódů v C# pomocí BarcodeGenerator API](/barcode/cs/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

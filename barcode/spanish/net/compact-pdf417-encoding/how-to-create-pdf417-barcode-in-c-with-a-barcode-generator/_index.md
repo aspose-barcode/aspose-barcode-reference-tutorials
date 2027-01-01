@@ -267,6 +267,6 @@ Con esta base puedes generar cualquier código de barras PDF417 o GS1 directamen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar un código de barras PDF417 en C# – guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
-- [Cómo crear un código de barras micro PDF417 y generar PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
-- [Cómo crear un código de barras macro PDF417 en C# usando Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Cómo generar un código de barras PDF417 en C# – guía completa](/barcode/es/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-complete-guide/)
+- [Cómo crear un código de barras micro PDF417 y generar PNG en C#](/barcode/es/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Cómo crear un código de barras macro PDF417 en C# usando Aspose.BarCode](/barcode/es/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)

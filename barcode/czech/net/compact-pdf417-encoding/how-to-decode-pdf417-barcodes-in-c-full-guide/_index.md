@@ -197,6 +197,6 @@ Nyní víte **jak dekódovat pdf417** čárové kódy v C# pomocí Aspose.BarCod
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak číst PDF417 v C# – Kompletní příklad čárového kódu](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Jak generovat PDF417 čárový kód s Aspose – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Jak nastavit úroveň chyb v PDF417 čárovém kódu – Kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Jak číst PDF417 v C# – Kompletní příklad čárového kódu](/barcode/cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Jak generovat PDF417 čárový kód s Aspose – Kompletní průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Jak nastavit úroveň chyb v PDF417 čárovém kódu – Kompletní průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

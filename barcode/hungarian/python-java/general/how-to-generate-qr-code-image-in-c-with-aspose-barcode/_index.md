@@ -176,6 +176,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate barcode image with Aspose.BarCode in C#](/barcode/hu/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [How to generate barcode set custom size and save image in C#](/barcode/hu/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

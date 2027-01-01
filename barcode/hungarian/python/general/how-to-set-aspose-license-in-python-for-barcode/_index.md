@@ -220,6 +220,6 @@ Ha más Aspose termékek érdekelnek, ugyanaz a licencelési minta (`License().s
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Aspose vonalkód licencelési bemutató – licenc beállítása és ellenőrzése Pythonban](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Hogyan állítsuk be az Aspose licencet Pythonban – licenc betöltése io példával](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [Hogyan generáljunk vonalkód képeket Pythonban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Aspose vonalkód licencelési bemutató – licenc beállítása és ellenőrzése Pythonban](/barcode/hu/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Hogyan állítsuk be az Aspose licencet Pythonban – licenc betöltése io példával](/barcode/hu/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [Hogyan generáljunk vonalkód képeket Pythonban az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

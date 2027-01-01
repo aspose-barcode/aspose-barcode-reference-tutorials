@@ -218,6 +218,6 @@ namespace BarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα Barcode Reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Δημιουργία barcode με κείμενο – Πλήρης οδηγός PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Πώς να δημιουργήσετε Barcode PDF417 με Aspose – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Πώς να διαβάσετε PDF417 σε C# – Πλήρες παράδειγμα Barcode Reader](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Δημιουργία barcode με κείμενο – Πλήρης οδηγός PDF417 Macro](/barcode/el/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Πώς να δημιουργήσετε Barcode PDF417 με Aspose – Πλήρης οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

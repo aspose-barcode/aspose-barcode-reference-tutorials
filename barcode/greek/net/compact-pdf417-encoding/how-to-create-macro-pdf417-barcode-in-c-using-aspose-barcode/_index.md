@@ -203,6 +203,6 @@ namespace MacroPdf417Demo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία barcode με κείμενο – Πλήρης οδηγός PDF417 Macro](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Δημιουργία μεταδεδομένων PDF417 Barcode σε C# – Πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Δημιουργία barcode με κείμενο – Πλήρης οδηγός PDF417 Macro](/barcode/el/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Δημιουργία μεταδεδομένων PDF417 Barcode σε C# – Πλήρης οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με το Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

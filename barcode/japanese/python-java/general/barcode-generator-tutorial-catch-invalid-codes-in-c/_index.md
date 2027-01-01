@@ -236,6 +236,6 @@ namespace BarcodeDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深掘りできる内容です。各リソースには、ステップバイステップの解説と完全なコード例が含まれています。
 
-- [Aspose.BarCode を使用したサプリメンタルスペースカスタマイズ付きバーコード画像の生成](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode を使用したサプリメンタルスペースカスタマイズ付きバーコード画像の生成](/barcode/ja/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成 – ステップバイステップガイド](/barcode/ja/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

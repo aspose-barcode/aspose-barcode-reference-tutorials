@@ -292,6 +292,6 @@ W tym samouczku nauczyłeś się **jak odczytać kod kreskowy z obrazu** przy u�
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Odczytaj kod kreskowy z obrazu C# – kompletny przewodnik z Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Jak utworzyć kod kreskowy macro PDF417 w C# przy użyciu Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Odczytaj kod kreskowy z obrazu C# – kompletny przewodnik z Macro PDF417](/barcode/pl/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Jak utworzyć kod kreskowy macro PDF417 w C# przy użyciu Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [Jak odczytać kod kreskowy PDF417 w C# – kompletny przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

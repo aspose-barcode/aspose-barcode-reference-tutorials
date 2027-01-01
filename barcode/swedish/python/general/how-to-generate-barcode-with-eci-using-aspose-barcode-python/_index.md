@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Hur man genererar streckkod med ECI med Aspose.Barcode för Python. Lär
   dig hur du lägger till eci‑data, blandar vanlig text och sparar bilden i en tydlig
   guide.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -243,6 +243,6 @@ output_path = os.path.join(output_dir, "extended
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkodsbild med anpassning av tilläggsutrymme med Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Hur man genererar DataMatrix‑streckkod med Aspose.BarCode för .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Hur man genererar streckkodsbild med anpassning av tilläggsutrymme med Aspose.BarCode](/barcode/sv/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/sv/java/barcode-rendering-techniques/)
+- [Hur man genererar DataMatrix‑streckkod med Aspose.BarCode för .NET](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

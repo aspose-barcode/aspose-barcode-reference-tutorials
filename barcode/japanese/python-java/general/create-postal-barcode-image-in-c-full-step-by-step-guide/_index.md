@@ -229,6 +229,6 @@ namespace PostalBarcodeDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [バーコード生成方法 - 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-- [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [バーコード生成方法 - 1 次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)
+- [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコード (ECC 200) の生成](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

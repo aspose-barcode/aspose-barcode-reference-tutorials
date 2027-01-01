@@ -184,6 +184,6 @@ Ahora sabes **cómo crear un código de barras Databar Expanded Stacked** y **c�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer columnas para un código de barras Databar Expanded Stacked – guía completa en C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Cómo cambiar el tamaño del código de barras en C# con DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: generar imagen de código de barras en C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [Cómo establecer columnas para un código de barras Databar Expanded Stacked – guía completa en C#](/barcode/es/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Cómo cambiar el tamaño del código de barras en C# con DataBar Stacked](/barcode/es/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: generar imagen de código de barras en C#](/barcode/es/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

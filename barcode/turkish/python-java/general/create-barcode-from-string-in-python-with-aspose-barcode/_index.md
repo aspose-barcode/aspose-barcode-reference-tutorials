@@ -213,4 +213,4 @@ Artık Python’da Aspose.BarCode kullanarak **dizeden barkod oluşturmayı**, *
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/tr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

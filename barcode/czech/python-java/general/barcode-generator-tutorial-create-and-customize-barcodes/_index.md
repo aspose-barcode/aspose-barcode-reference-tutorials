@@ -180,6 +180,6 @@ Dále prozkoumejte související témata, jako je **create barcode aspose** pro 
 
 Následující návody pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Naučte se generovat a umisťovat text čárového kódu v Javě s Aspose.BarCode – Přizpůsobení textu a stylu](/barcode/english/java/text-and-styling/)
-- [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Naučte se generovat a umisťovat text čárového kódu v Javě s Aspose.BarCode – Přizpůsobení textu a stylu](/barcode/cs/java/text-and-styling/)
+- [Jak vytvořit obrázky čárových kódů code128 v Javě s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)

@@ -148,9 +148,9 @@ generator.Parameters.Barcode.Pdf417.Truncate = true; // Enable compact mode
 الآن بعد أن أصبحت قادرًا على إنشاء وحفظ رمز شريطي PDF417، قد ترغب في استكشاف القدرات المرتبطة مثل إنشاء رموز QR، دمج الرموز الشريطية في مستندات PDF، أو تخصيص الألوان لتوافق العلامة التجارية. جميع هذه تستخدم نفس واجهة برمجة التطبيقات `BarcodeGenerator`، لذا يمكنك توسيع العينة بجهد قليل.
 
 ## أدلة ذات صلة
-- [كيفية إنشاء رمز شريطي – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية إنشاء رموز DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [كيفية إنشاء رمز شريطي Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية إنشاء رمز شريطي – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية إنشاء رموز DataMatrix (ECC 200) باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [كيفية إنشاء رمز شريطي Aztec بنسبة عرض إلى ارتفاع مخصصة باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## الأسئلة المتكررة
 

@@ -240,6 +240,6 @@ foreach (int h in heights)
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースは完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [バーコード カスタム高さの作成 – 1 次元バーコード](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [1 次元 Databar バーコード高さ調整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Aspose.BarCode for .NET を使用した Code 16K バーコードのアスペクト比カスタマイズ](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [バーコード カスタム高さの作成 – 1 次元バーコード](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [1 次元 Databar バーコード高さ調整](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Aspose.BarCode for .NET を使用した Code 16K バーコードのアスペクト比カスタマイズ](/barcode/ja/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

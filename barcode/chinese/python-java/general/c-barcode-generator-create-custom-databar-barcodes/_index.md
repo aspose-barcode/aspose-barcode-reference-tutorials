@@ -233,6 +233,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您在项目中进一步使用 API 功能并探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步说明。
 
-- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [How to Generate and Adjust Barcode Height for One-Dimensional Databar using Aspose.BarCode for .NET](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generate One-Dimensional Databar 2D Barcodes Using Aspose.BarCode .NET API](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

@@ -212,6 +212,6 @@ namespace MacroPdf417Demo
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как считывать штрих‑коды из PDF на Java с помощью Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [Создание штрих‑кода Codabar с Aspose.Barcode – API генератора и считывателя](/barcode/english/)
+- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как считывать штрих‑коды из PDF на Java с помощью Aspose.BarCode](/barcode/ru/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Создание штрих‑кода Codabar с Aspose.Barcode – API генератора и считывателя](/barcode/ru/)

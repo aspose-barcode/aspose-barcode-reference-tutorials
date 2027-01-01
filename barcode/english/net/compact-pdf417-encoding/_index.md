@@ -203,7 +203,7 @@ Learn how to create a PDF417 barcode in C# using Aspose.BarCode with clear step�
 Learn how to decode PDF417 barcodes in C# using Aspose.BarCode, with complete code examples and troubleshooting tips.
 ### [How to generate PDF417 barcode in C# – step‑by‑step guide](/barcode/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
 Step‑by‑step guide to generate PDF417 barcodes in C# using Aspose.BarCode, covering setup, encoding, and image export.
-### [Generate PDF417 barcode in C# – barcode generator guide](/barcode/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-barcode-generator-guide/)
+### Generate PDF417 barcode in C# – barcode generator guide
 Step‑by‑step guide to generate PDF417 barcodes in C# using Aspose.BarCode's BarcodeGenerator.
 ### [How to decode PDF417 barcodes in C# and read barcode image C#](/barcode/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
 

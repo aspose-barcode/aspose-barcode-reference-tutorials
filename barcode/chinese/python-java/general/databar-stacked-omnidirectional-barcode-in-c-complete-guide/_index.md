@@ -223,6 +223,6 @@ barcodeGenerator.Save(@"YOUR_DIRECTORY\DatabarDynamic.png", BarCodeImageFormat.P
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中尝试替代实现方式。
 
-- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/zh/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

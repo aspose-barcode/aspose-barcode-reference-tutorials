@@ -217,6 +217,6 @@ Dále můžete zkoumat **how to get version** ostatních balíčků třetích st
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/english/java/barcode-configuration/)
-- [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [How to Generate Barcode Java – Complete Configuration Guide](/barcode/cs/java/barcode-configuration/)
+- [How to Add Caption to Barcode in Java Using Aspose.BarCode](/barcode/cs/java/text-and-styling/adding-caption-barcode/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)

@@ -180,6 +180,6 @@ Barcode saved to: C:\Users\YourName\Desktop\PlanetEmptyBars.png
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Barcode generator C# – δημιουργία εικόνας barcode](/barcode/english/python-java/general/barcode-generator-c-generate-barcode-image/)
-- [Create Planet Barcode Image in C# – Πώς να δημιουργήσετε ταχυδρομικό Barcode](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Barcode Generator Example in C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Barcode generator C# – δημιουργία εικόνας barcode](/barcode/el/python-java/general/barcode-generator-c-generate-barcode-image/)
+- [Create Planet Barcode Image in C# – Πώς να δημιουργήσετε ταχυδρομικό Barcode](/barcode/el/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Barcode Generator Example in C# – Ορισμός Στηλών, Γραμμών & Εξαγωγή Εικόνας](/barcode/el/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -241,6 +241,6 @@ namespace PostalBarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να δημιουργήσετε barcode java – Australia Post Barcode με Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Πώς να δημιουργήσετε Barcode – Code 39 Configuration με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Πώς να δημιουργήσετε barcode java – Australia Post Barcode με Aspose](/barcode/el/java/barcode-configuration/generating-australia-post-barcode/)
+- [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Πώς να δημιουργήσετε Barcode – Code 39 Configuration με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

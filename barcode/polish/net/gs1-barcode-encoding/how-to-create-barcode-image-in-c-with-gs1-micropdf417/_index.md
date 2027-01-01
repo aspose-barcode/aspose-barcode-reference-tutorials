@@ -215,4 +215,4 @@ Miłego kodowania i niech Twoje aplikacje zaczynają **tworzyć obrazy kodów kr
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [How to create PDF417 barcode image in C# – complete guide](/barcode/pl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

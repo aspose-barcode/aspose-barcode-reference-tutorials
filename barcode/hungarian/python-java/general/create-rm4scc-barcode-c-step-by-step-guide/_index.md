@@ -208,6 +208,6 @@ Ezután érdemes megvizsgálni más postai szimbólumokat, mint a **POSTNET** va
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Barcode generator C# – Planet vonalkód és RM4SCC példa létrehozása](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [RM4SCC vonalkód létrehozása C#-ban és a vonalkód magasság beállítása](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [Planet vonalkód létrehozása C#-ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Barcode generator C# – Planet vonalkód és RM4SCC példa létrehozása](/barcode/hu/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [RM4SCC vonalkód létrehozása C#-ban és a vonalkód magasság beállítása](/barcode/hu/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [Planet vonalkód létrehozása C#-ban – Teljes lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

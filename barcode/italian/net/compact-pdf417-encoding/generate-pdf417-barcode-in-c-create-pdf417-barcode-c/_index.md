@@ -209,6 +209,6 @@ Dopo il salvataggio, puoi aprire il PNG con qualsiasi visualizzatore di immagini
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Libreria barcode Java – Aggiungere un codice a barre a PDF usando Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Come creare un codice a barre – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Libreria barcode Java – Aggiungere un codice a barre a PDF usando Aspose](/barcode/it/java/barcode-basics/adding-barcode-to-pdf-document/)

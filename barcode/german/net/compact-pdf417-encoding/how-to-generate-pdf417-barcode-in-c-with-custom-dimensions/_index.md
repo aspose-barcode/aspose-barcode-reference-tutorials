@@ -225,6 +225,6 @@ Experimentieren Sie gern mit anderen PDF417‑Einstellungen wie Fehlerkorrektur,
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man den Fehlergrad im PDF417‑Barcode festlegt – Komplett‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [Wie man Barcode in C# speichert – PDF417‑Barcodes erzeugen](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [PDF417‑Barcode in C# erzeugen – Komplett‑Leitfaden](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Wie man den Fehlergrad im PDF417‑Barcode festlegt – Komplett‑Leitfaden](/barcode/de/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Wie man Barcode in C# speichert – PDF417‑Barcodes erzeugen](/barcode/de/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417‑Barcode in C# erzeugen – Komplett‑Leitfaden](/barcode/de/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

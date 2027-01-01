@@ -187,9 +187,9 @@ A: Ναι, μπορείτε να κωδικοποιήσετε συμβολοσε
 
 Τα παρακάτω tutorials επεκτείνουν τις τεχνικές που παρουσιάζονται εδώ και δείχνουν πώς να ενσωματώσετε άλλες συμβολές barcode:
 
-- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε Barcode – Compact PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

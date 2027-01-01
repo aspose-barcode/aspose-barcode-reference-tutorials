@@ -220,6 +220,6 @@ barcodeGenerator.Save("Pdf417Layout.png", BarCodeImageFormat.Png, 300);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีตั้งค่าระดับข้อผิดพลาดในบาร์โค้ด PDF417 – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [วิธีบันทึกบาร์โค้ดใน C# – สร้างบาร์โค้ด PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [สร้างบาร์โค้ด PDF417 ใน C# – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [วิธีตั้งค่าระดับข้อผิดพลาดในบาร์โค้ด PDF417 – คู่มือเต็ม](/barcode/th/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [วิธีบันทึกบาร์โค้ดใน C# – สร้างบาร์โค้ด PDF417](/barcode/th/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [สร้างบาร์โค้ด PDF417 ใน C# – คู่มือเต็ม](/barcode/th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

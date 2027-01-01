@@ -219,6 +219,6 @@ Máte otázky ohledně okrajových případů nebo alternativ knihoven? Zanechte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak změnit okraj – Generování typu okraje ITF-14 čárového kódu](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
-- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak změnit okraj – Generování typu okraje ITF-14 čárového kódu](/barcode/cs/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Jak generovat čárový kód – Jednorozměrné typy čárových kódů](/barcode/cs/net/one-dimensional-barcode-types/)
+- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode for .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

@@ -291,6 +291,6 @@ dotnet run
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณเอง
 
-- [อ่านบาร์โค้ดจากรูปภาพ C# – คู่มือฉบับสมบูรณ์กับ Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [วิธีสร้างบาร์โค้ด macro PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [วิธีอ่านบาร์โค้ด PDF417 c# – คู่มือขั้นตอนเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [อ่านบาร์โค้ดจากรูปภาพ C# – คู่มือฉบับสมบูรณ์กับ Macro PDF417](/barcode/th/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [วิธีสร้างบาร์โค้ด macro PDF417 ใน C# ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [วิธีอ่านบาร์โค้ด PDF417 c# – คู่มือขั้นตอนเต็ม](/barcode/th/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

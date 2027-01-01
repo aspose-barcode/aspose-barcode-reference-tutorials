@@ -175,6 +175,6 @@ Hãy tự do thử nghiệm với các giá trị dữ liệu, kích thước �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo mã vạch png trong Python – Hướng dẫn đầy đủ Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Tạo mã vạch PNG trong Python – hướng dẫn từng bước](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Tạo mã vạch png trong Python – Hướng dẫn đầy đủ Aspose.Barcode](/barcode/vi/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Tạo mã vạch PNG trong Python – hướng dẫn từng bước](/barcode/vi/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/vi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

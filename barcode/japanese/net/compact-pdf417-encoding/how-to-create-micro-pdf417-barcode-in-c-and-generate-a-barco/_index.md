@@ -211,6 +211,6 @@ foreach (var product in productList)
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、関連するトピックを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [C#でマイクロ PDF417 バーコードを作成し PNG に変換する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
-- [C#でバーコード PNG を作成 – GS1 マイクロ PDF417 完全ガイド](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [C#でマイクロ PDF417 バーコードを作成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [C#でマイクロ PDF417 バーコードを作成し PNG に変換する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-convert-it-to-png-in/)
+- [C#でバーコード PNG を作成 – GS1 マイクロ PDF417 完全ガイド](/barcode/ja/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [C#でマイクロ PDF417 バーコードを作成する方法 – ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-step-by-step-guide/)

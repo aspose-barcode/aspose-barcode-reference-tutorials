@@ -249,6 +249,6 @@ catch (ArgumentException ex)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εικόνας ταχυδρομικού barcode σε C# – Πλήρης Οδηγός Βήμα‑βήμα](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Δημιουργία ταχυδρομικού barcode σε C# – Πλήρης Οδηγός με Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Δημιουργία εικόνας ταχυδρομικού barcode σε C# – Πλήρης Οδηγός Βήμα‑βήμα](/barcode/el/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Δημιουργία ταχυδρομικού barcode σε C# – Πλήρης Οδηγός με Planet Barcode](/barcode/el/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Πώς να δημιουργήσετε ταχυδρομικό barcode σε C# με Aspose.BarCode](/barcode/el/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: كيفية إنشاء الباركود باستخدام ECI مع Aspose.Barcode للبايثون. تعلّم كيفية
   إضافة بيانات ECI، دمج النص العادي، وحفظ الصورة في دليل واضح واحد.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ output_path = os.path.join(output_dir, "extended
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إنشاء صورة باركود مع تخصيص مساحة إضافية باستخدام Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [كيفية إنشاء صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [كيفية إنشاء صورة باركود مع تخصيص مساحة إضافية باستخدام Aspose.BarCode](/barcode/ar/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [كيفية إنشاء صورة باركود في Java باستخدام Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)
+- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

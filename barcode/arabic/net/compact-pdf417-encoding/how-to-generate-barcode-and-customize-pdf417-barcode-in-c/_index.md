@@ -217,6 +217,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة عمل كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [كيفية إنشاء باركود PDF417 مع Aspose – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [كيفية حفظ باركود في C# – إنشاء باركودات PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [كيفية إنشاء باركود PDF417 مع Aspose – دليل خطوة بخطوة كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [كيفية حفظ باركود في C# – إنشاء باركودات PDF417](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

@@ -190,6 +190,6 @@ Happy coding, and may your barcodes always scan on the first try!
 
 以下のチュートリアルは、本ガイドで示した手法に基づき、関連トピックを深掘りするためのものです。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/ja/net/one-dimensional-barcode-types/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/ja/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

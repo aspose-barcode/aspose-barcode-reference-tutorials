@@ -278,6 +278,6 @@ Chạy chương trình bằng `dotnet run`. Sau khi thực thi, bạn sẽ thấ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Cách tạo mã vạch trong Java: Tạo và đặt kích thước cho toàn bộ hình ảnh](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [Cách tạo mã vạch code128 trong Java và đặt chiều cao thanh](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Cách tạo mã vạch java: Tạo hình ảnh mã vạch chính xác](/barcode/vi/java/barcode-basics/creating-image-exact-barcode/)
+- [Cách tạo mã vạch trong Java: Tạo và đặt kích thước cho toàn bộ hình ảnh](/barcode/vi/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [Cách tạo mã vạch code128 trong Java và đặt chiều cao thanh](/barcode/vi/java/barcode-configuration/setting-bars-height/)

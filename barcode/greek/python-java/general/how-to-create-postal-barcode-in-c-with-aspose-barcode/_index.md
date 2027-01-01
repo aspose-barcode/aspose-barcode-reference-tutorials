@@ -228,6 +228,6 @@ namespace PostalBarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to create postal barcode in C# using Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [How to generate postal barcode in C# – planet example](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [How to create postal barcode in C# using Aspose](/barcode/el/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [How to generate postal barcode in C# – planet example](/barcode/el/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [How to create postal barcode in C# with custom size and PNG output](/barcode/el/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

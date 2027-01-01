@@ -212,6 +212,6 @@ Veel plezier met coderen, en moge je scans altijd foutloos zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Barcode PNG maken – DataMatrix beeldverhouding – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Hoe barcode maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [DotCode barcode‑afbeelding maken – rijen & kolommen (Aspose.BarCode)](/barcode/nl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Barcode PNG maken – DataMatrix beeldverhouding – Aspose.BarCode](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

@@ -208,6 +208,6 @@ Selamat coding, dan biarkan gambar barcode bekerja untuk Anda!
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat gambar barcode dengan Aspose.Barcode di C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Buat gambar barcode pos di C# – panduan langkah demi langkah](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Cara membuat gambar barcode dengan Aspose.Barcode di C#](/barcode/id/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/id/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Buat gambar barcode pos di C# – panduan langkah demi langkah](/barcode/id/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

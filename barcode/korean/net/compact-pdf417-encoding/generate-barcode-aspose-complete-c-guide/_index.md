@@ -258,9 +258,9 @@ A: 생성된 PNG 또는 SVG 이미지를 PDF 페이지에 삽입하려면 Aspose
 ## 다음에 배울 내용은?
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [바코드 생성 방법 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [.NET용 Aspose.BarCode로 DataMatrix 바코드 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Java에서 바코드 생성 – Aspose.BarCode를 사용한 코드 텍스트 설정](/barcode/english/java/text-and-styling/setting-code-text/)
+- [바코드 생성 방법 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [.NET용 Aspose.BarCode로 DataMatrix 바코드 생성 방법](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Java에서 바코드 생성 – Aspose.BarCode를 사용한 코드 텍스트 설정](/barcode/ko/java/text-and-styling/setting-code-text/)
 
 ---
 

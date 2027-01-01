@@ -236,6 +236,6 @@ namespace QrBytesExample
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من التعليمات البرمجية مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية ترميز بايتات Aztec باستخدام Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [كيفية استخدام توليد باركود Aspose لتخصيص حجم الباركود في C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [دورة مولد الباركود: إنشاء وتخصيص الباركود](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [كيفية ترميز بايتات Aztec باستخدام Barcode Generator .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [كيفية استخدام توليد باركود Aspose لتخصيص حجم الباركود في C#](/barcode/ar/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [دورة مولد الباركود: إنشاء وتخصيص الباركود](/barcode/ar/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

@@ -228,6 +228,6 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как создать штрих‑код Code 128 с GS1 с помощью Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Как создать Quiet Zone для штрих‑кода ITF-14 с использованием Aspose.BarCode для .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Как создать штрих‑код ITF-14 .NET – комплексные руководства Aspose.BarCode](/barcode/english/net/)
+- [Как создать штрих‑код Code 128 с GS1 с помощью Aspose.BarCode](/barcode/ru/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Как создать Quiet Zone для штрих‑кода ITF-14 с использованием Aspose.BarCode для .NET](/barcode/ru/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Как создать штрих‑код ITF-14 .NET – комплексные руководства Aspose.BarCode](/barcode/ru/net/)

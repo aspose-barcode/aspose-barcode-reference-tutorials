@@ -173,6 +173,6 @@ Buradan itibaren farklı boyut değerleriyle deneyler yapabilir, kodu daha büy�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [ITF-14 Barkod Özelleştirmesi İçin Kenarlık Nasıl Ayarlanır](/barcode/english/net/itf-14-barcode-customization/)
-- [Aspose.BarCode for .NET ile Patch Code Barkodları Nasıl Yapılandırılır](/barcode/english/net/patch-code-configuration/)
-- [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
+- [ITF-14 Barkod Özelleştirmesi İçin Kenarlık Nasıl Ayarlanır](/barcode/tr/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET ile Patch Code Barkodları Nasıl Yapılandırılır](/barcode/tr/net/patch-code-configuration/)
+- [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/tr/net/datamatrix-barcode-configuration/)

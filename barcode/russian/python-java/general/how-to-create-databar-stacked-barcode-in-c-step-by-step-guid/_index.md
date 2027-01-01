@@ -203,6 +203,6 @@ namespace BarcodeDemo
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать изображения databar PNG с C# и Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Как задать столбцы для Databar Expanded Stacked barcode – полное руководство на C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar stacked omnidirectional barcode в C# – Полное руководство](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Как создать изображения databar PNG с C# и Aspose.BarCode](/barcode/ru/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Как задать столбцы для Databar Expanded Stacked barcode – полное руководство на C#](/barcode/ru/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar stacked omnidirectional barcode в C# – Полное руководство](/barcode/ru/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

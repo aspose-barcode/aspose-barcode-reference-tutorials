@@ -210,6 +210,6 @@ Bir sonraki adıma hazır mısınız? Aynı barkodu SVG olarak dışa aktararak 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Create barcode image C# – GS1 DataMatrix Example](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Create barcode image C# – GS1 DataMatrix Example](/barcode/tr/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)

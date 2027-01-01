@@ -197,6 +197,6 @@ Happy coding, and keep your barcodes crisp and perfectly sized!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Create omni directional databar and barcode image in Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
-- [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
+- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Create omni directional databar and barcode image in Python](/barcode/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
+- [.net barcode generator – change barcode height](/barcode/python-java/general/net-barcode-generator-change-barcode-height/)

@@ -208,6 +208,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [바코드 사용자 정의 높이 만들기 – 일차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Code 16K용 바코드 여백(quiet zone) 만들기 – Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [ITF-14 바코드 여백(quiet zone) 만들기 – Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [바코드 사용자 정의 높이 만들기 – 일차원 바코드](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Code 16K용 바코드 여백(quiet zone) 만들기 – Aspose.BarCode for .NET](/barcode/ko/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [ITF-14 바코드 여백(quiet zone) 만들기 – Aspose.BarCode for .NET](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

@@ -196,6 +196,6 @@ Ayarlarla deney yaparak yazıcınızın DPI'sine ve posta hizmetinin spesifikasy
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile Aspose.BarCode kullanarak postal barkod görüntüleri nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
-- [C# ile özel boyut ve PNG çıktısı için postal barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
-- [Postal Barkod Görüntüleri Oluştur – Barkod Yüksekliğini Kolayca Değiştir](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [C# ile Aspose.BarCode kullanarak postal barkod görüntüleri nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-postal-barcode-images-in-c-using-aspose-barcod/)
+- [C# ile özel boyut ve PNG çıktısı için postal barkod nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Postal Barkod Görüntüleri Oluştur – Barkod Yüksekliğini Kolayca Değiştir](/barcode/tr/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)

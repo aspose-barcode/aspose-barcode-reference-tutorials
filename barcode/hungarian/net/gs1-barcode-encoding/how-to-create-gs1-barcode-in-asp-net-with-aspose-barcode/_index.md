@@ -231,6 +231,6 @@ Boldog kódolást, és hagyja, hogy alkalmazásai a vonalkódok univerzális nye
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthassa a további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan készítsünk Code 128 vonalkódot GS1 használatával az Aspose.BarCode segítségével](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hogyan készítsünk ITF-14 vonalkódot .NET-ben – Átfogó Aspose.BarCode tutorialok](/barcode/english/net/)
+- [Hogyan készítsünk Code 128 vonalkódot GS1 használatával az Aspose.BarCode segítségével](/barcode/hu/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Hogyan hozzunk létre vonalkód csendes zónát ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/hu/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hogyan készítsünk ITF-14 vonalkódot .NET-ben – Átfogó Aspose.BarCode tutorialok](/barcode/hu/net/)

@@ -292,6 +292,6 @@ Bu öğreticide Aspose.BarCode kullanarak C# için **resimden barkod okuma** yö
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Resimden barkod okuma C# – Macro PDF417 ile tam kılavuz](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [C# içinde Aspose.BarCode kullanarak macro PDF417 barkodu oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [PDF417 barkodu c# okuma – tam adım‑adım kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Resimden barkod okuma C# – Macro PDF417 ile tam kılavuz](/barcode/tr/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [C# içinde Aspose.BarCode kullanarak macro PDF417 barkodu oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [PDF417 barkodu c# okuma – tam adım‑adım kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)

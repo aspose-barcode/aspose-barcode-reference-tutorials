@@ -172,6 +172,6 @@ Odtud můžete zkoumat další symbologie, integrovat obrázky do reportů nebo 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Jak změnit výšku čárového kódu v C# – kompletní průvodce](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Jak vytvořit PDF417 čárový kód v C# s generátorem čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Jak vytvořit obrázek čárového kódu v C# s nastavitelnou výškou](/barcode/cs/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Jak změnit výšku čárového kódu v C# – kompletní průvodce](/barcode/cs/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Jak vytvořit PDF417 čárový kód v C# s generátorem čárových kódů](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

@@ -195,6 +195,6 @@ dotnet run
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [كيفية إنشاء نص شفرة موسعة لdotcode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [كيفية توليد باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [كيفية توليد باركود Aztec بنسبة عرض مخصصة باستخدام Aspose.BarCode for .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية إنشاء نص شفرة موسعة لdotcode باستخدام Aspose.BarCode for .NET](/barcode/ar/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [كيفية توليد باركود DataMatrix (ECC 200) باستخدام Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

@@ -238,6 +238,6 @@ generator.Save("MacroPdf417.png", BarCodeImageFormat.Png);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία γραμμωτού κώδικα με κείμενο – Πλήρης οδηγός Macro PDF417](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [προσαρμογή μεγέθους γραμμωτού κώδικα – Οδηγός C# για δημιουργία PDF417 γραμμωτών κωδίκων](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Πώς να δημιουργήσετε PDF417 γραμμωτό κώδικα – Πλήρης προγραμματιστικός οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Δημιουργία γραμμωτού κώδικα με κείμενο – Πλήρης οδηγός Macro PDF417](/barcode/el/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [προσαρμογή μεγέθους γραμμωτού κώδικα – Οδηγός C# για δημιουργία PDF417 γραμμωτών κωδίκων](/barcode/el/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Πώς να δημιουργήσετε PDF417 γραμμωτό κώδικα – Πλήρης προγραμματιστικός οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

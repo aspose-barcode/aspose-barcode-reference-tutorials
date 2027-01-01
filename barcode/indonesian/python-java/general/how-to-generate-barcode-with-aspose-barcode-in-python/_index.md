@@ -242,6 +242,6 @@ Jangan ragu untuk meninggalkan komentar jika Anda mengalami kendala, atau bagika
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghasilkan Barcode - Jenis Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/)
-- [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Cara Mewarnai Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [Cara Menghasilkan Barcode - Jenis Barcode Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/)
+- [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/id/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Cara Mewarnai Gambar Barcode di Java dengan Aspose.BarCode](/barcode/id/java/image-manipulation/colorizing-barcode-image/)

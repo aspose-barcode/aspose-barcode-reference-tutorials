@@ -204,6 +204,6 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित निकट-संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [बारकोड इमेज जनरेट करें – GS1 कूपन UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और कॉलम (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [बारकोड इमेज कैसे बनाएं और Java में रेंडर करें](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [बारकोड इमेज जनरेट करें – GS1 कूपन UPC-A Databar](/barcode/hi/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode बारकोड इमेज बनाएं – पंक्तियाँ और कॉलम (Aspose.BarCode)](/barcode/hi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [बारकोड इमेज कैसे बनाएं और Java में रेंडर करें](/barcode/hi/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

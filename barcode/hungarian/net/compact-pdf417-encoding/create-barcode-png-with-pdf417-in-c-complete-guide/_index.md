@@ -223,5 +223,5 @@ Boldog kódolást, és élvezd a tiszta barcode PNG‑k létrehozását minden a
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre PDF417 barcode‑t és exportáljunk PNG‑t C#‑ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [Hogyan generáljunk PDF417 barcode‑kat C#‑ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Hogyan hozzunk létre PDF417 barcode‑t és exportáljunk PNG‑t C#‑ban](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Hogyan generáljunk PDF417 barcode‑kat C#‑ban az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

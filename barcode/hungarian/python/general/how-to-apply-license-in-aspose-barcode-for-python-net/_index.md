@@ -241,6 +241,6 @@ Ha bármilyen akadályba ütközöl, ellenőrizd újra az útvonalat, győződj 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy megismerd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-reading/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET-ben](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Hogyan olvassunk DataMatrix vonalkódokat az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-reading/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET segítségével](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan hozzunk létre Aztec vonalkódot hibajavítással .NET-ben](/barcode/hu/net/aztec-barcode-encoding/aztec-error-level-example/)

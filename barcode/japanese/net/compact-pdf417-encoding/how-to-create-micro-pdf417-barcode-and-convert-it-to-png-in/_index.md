@@ -181,6 +181,6 @@ Barcode generation complete.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# でマイクロ PDF417 バーコードを作成し PNG として保存する方法](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [C# でバーコード PNG を作成 – GS1 マイクロ PDF417 完全ガイド](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [C# でマイクロ PDF417 バーコードを生成 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [C# でマイクロ PDF417 バーコードを作成し PNG として保存する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [C# でバーコード PNG を作成 – GS1 マイクロ PDF417 完全ガイド](/barcode/ja/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [C# でマイクロ PDF417 バーコードを生成 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

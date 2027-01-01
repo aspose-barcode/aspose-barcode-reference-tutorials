@@ -274,6 +274,6 @@ Uruchom program poleceniem `dotnet run`. Po wykonaniu znajdziesz trzy pliki PNG 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/pl/java/barcode-basics/creating-image-exact-barcode/)
+- [How to Generate Barcode in Java Create and Set Size for Whole Picture](/barcode/pl/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [How to create code128 barcode Java and set bar height](/barcode/pl/java/barcode-configuration/setting-bars-height/)

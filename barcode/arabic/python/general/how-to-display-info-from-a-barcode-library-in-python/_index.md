@@ -243,6 +243,6 @@ print("Python:", sys.version.split()[0])
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [عرض اسم المنتج باستخدام مكتبة الباركود في بايثون – دليل خطوة بخطوة](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [كيفية إنشاء باركود في C# – دليل Aspose.Barcode الكامل](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [عرض اسم المنتج باستخدام مكتبة الباركود في بايثون – دليل خطوة بخطوة](/barcode/ar/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [كيفية إنشاء باركود في C# – دليل Aspose.Barcode الكامل](/barcode/ar/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

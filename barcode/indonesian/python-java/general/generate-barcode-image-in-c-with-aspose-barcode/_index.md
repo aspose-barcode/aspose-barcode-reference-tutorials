@@ -211,6 +211,6 @@ Selamat coding, semoga barcode Anda selalu ter-scan dengan sempurna!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/id/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/id/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

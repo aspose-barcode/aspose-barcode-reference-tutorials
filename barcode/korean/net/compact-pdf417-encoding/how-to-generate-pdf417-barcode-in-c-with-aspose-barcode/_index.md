@@ -218,6 +218,6 @@ PDF417 리더 앱(예: 바코드 스캔을 지원하는 스마트폰 카메라 �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#와 Aspose.BarCode BarcodeGenerator를 사용하여 PDF417 바코드 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [PDF417 바코드 생성 및 PNG로 렌더링하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [C#에서 PDF417 바코드 생성 및 바코드 크기 설정하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [C#와 Aspose.BarCode BarcodeGenerator를 사용하여 PDF417 바코드 생성하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [PDF417 바코드 생성 및 PNG로 렌더링하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [C#에서 PDF417 바코드 생성 및 바코드 크기 설정하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

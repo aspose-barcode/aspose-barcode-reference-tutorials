@@ -251,6 +251,6 @@ Experimenteer met verschillende gegevenspayloads en visuele instellingen om te p
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je dotcode uitgebreide codetext met Aspose.BarCode voor .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Barcode maken aspose .net - Configureren van DataMatrix Code Text](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Hoe maak je Barcode Quiet Zone voor ITF-14 met Aspose.BarCode voor .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hoe maak je dotcode uitgebreide codetext met Aspose.BarCode voor .NET](/barcode/nl/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Barcode maken aspose .net - Configureren van DataMatrix Code Text](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Hoe maak je Barcode Quiet Zone voor ITF-14 met Aspose.BarCode voor .NET](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

@@ -169,6 +169,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to create databar PNG images with C# and Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [How to create databar PNG images with C# and Aspose.Barcode](/barcode/th/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [How to create databar stacked barcode in C# with Aspose.Barcode](/barcode/th/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Customize databar stacked omnidirectional Aspect Ratio in .NET](/barcode/th/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

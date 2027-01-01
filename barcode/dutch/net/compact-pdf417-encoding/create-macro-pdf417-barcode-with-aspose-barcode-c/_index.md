@@ -202,6 +202,6 @@ Hieronder staat het volledige programma dat je kunt kopiëren, plakken en uitvoe
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aspose barcode voorbeeld: macro PDF417 genereren in C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [PDF417 barcode‑metadata maken in C# – Complete stap‑voor‑stap‑gids](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Hoe PDF417 barcode‑afbeelding te genereren in C# met Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Aspose barcode voorbeeld: macro PDF417 genereren in C#](/barcode/nl/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [PDF417 barcode‑metadata maken in C# – Complete stap‑voor‑stap‑gids](/barcode/nl/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Hoe PDF417 barcode‑afbeelding te genereren in C# met Aspose](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

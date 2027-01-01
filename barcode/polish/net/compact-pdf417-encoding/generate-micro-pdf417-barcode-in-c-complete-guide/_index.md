@@ -249,6 +249,6 @@ Miłego kodowania i niech Twoje skany zawsze będą wolne od błędów!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Generowanie kodu DataMatrix – przewodnik profesjonalny z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Jak utworzyć kod kreskowy – kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/pl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Generowanie kodu DataMatrix – przewodnik profesjonalny z Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/)

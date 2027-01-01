@@ -186,6 +186,6 @@ Chúc lập trình vui vẻ, và tận hưởng sự linh hoạt mà C# mang l�
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động được kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ví dụ Trình tạo Mã vạch trong C# – Đặt Cột, Hàng & Xuất Ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Ví dụ Trình tạo Mã vạch – Xây dựng Hình ảnh DataBar trong C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Ví dụ Trình tạo Mã vạch trong C# – Đặt Cột, Hàng & Xuất Ảnh](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Tạo hình ảnh mã vạch C# – Ví dụ GS1 DataMatrix](/barcode/vi/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Ví dụ Trình tạo Mã vạch – Xây dựng Hình ảnh DataBar trong C#](/barcode/vi/python-java/general/barcode-generator-example-build-databar-image-in-c/)

@@ -260,6 +260,6 @@ Hai domande o vuoi condividere le tue modifiche? Lascia un commento qui sotto, e
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come generare un codice a barre Aztec con rapporto d’aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Come creare una zona silenziosa per il codice a barre ITF-14 usando Aspose.BarCode per .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Come creare una zona silenziosa per il codice a barre Code 16K usando Aspose.BarCode per .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Come generare un codice a barre Aztec con rapporto d’aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Come creare una zona silenziosa per il codice a barre ITF-14 usando Aspose.BarCode per .NET](/barcode/it/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Come creare una zona silenziosa per il codice a barre Code 16K usando Aspose.BarCode per .NET](/barcode/it/net/code-16k-encoding/code-16k-quiet-zone-settings/)

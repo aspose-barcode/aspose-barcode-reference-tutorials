@@ -185,6 +185,6 @@ Sinta-se à vontade para experimentar diferentes configurações de coluna/linha
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Como gerar código de barras PDF417 – Codificação PDF417 compacto](/barcode/english/net/compact-pdf417-encoding/)
-- [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como gerar código de barras PDF417 – Codificação PDF417 compacto](/barcode/pt/net/compact-pdf417-encoding/)
+- [Como criar zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/pt/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

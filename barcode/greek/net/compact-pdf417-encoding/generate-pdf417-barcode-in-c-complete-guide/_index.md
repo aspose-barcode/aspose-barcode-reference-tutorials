@@ -191,9 +191,9 @@ generator.Parameters.Barcode.CodeLocation = CodeLocation.Below;
 ## Τι πρέπει να μάθετε μετά;
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε Barcode – Συμπαγές PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Πώς να δημιουργήσετε εικόνα Barcode σε Java με Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Δημιουργία Barcode Java – Ορισμός ανάλυσης εικόνας με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Πώς να δημιουργήσετε Barcode – Συμπαγές PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε εικόνα Barcode σε Java με Aspose.BarCode](/barcode/el/java/barcode-rendering-techniques/)
+- [Δημιουργία Barcode Java – Ορισμός ανάλυσης εικόνας με Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Συχνές ερωτήσεις
 

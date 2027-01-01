@@ -273,6 +273,6 @@ Voer het programma uit met `dotnet run`. Na uitvoering vind je drie PNG‑bestan
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode genereren java: Maak een exacte barcode‑afbeelding](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Hoe barcode genereren in Java: Maak en stel de grootte in voor de volledige afbeelding](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [Hoe een code128‑barcode maken in Java en de balkhoogte instellen](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Hoe barcode genereren java: Maak een exacte barcode‑afbeelding](/barcode/nl/java/barcode-basics/creating-image-exact-barcode/)
+- [Hoe barcode genereren in Java: Maak en stel de grootte in voor de volledige afbeelding](/barcode/nl/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [Hoe een code128‑barcode maken in Java en de balkhoogte instellen](/barcode/nl/java/barcode-configuration/setting-bars-height/)

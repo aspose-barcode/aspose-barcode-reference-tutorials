@@ -175,6 +175,6 @@ Successivamente, esplora argomenti correlati come **ottimizzazione delle prestaz
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Tutorial del Generatore di Codici a Barre: Come generare un codice a barre PDF417 in C#](/barcode/english/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
-- [Come impostare il livello di errore nel codice a barre PDF417 – Guida completa](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Come salvare il codice a barre in C# – Generare codici a barre PDF417](/barcode/it/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Tutorial del Generatore di Codici a Barre: Come generare un codice a barre PDF417 in C#](/barcode/it/net/compact-pdf417-encoding/barcode-generator-tutorial-how-to-generate-pdf417-barcode-in/)
+- [Come impostare il livello di errore nel codice a barre PDF417 – Guida completa](/barcode/it/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

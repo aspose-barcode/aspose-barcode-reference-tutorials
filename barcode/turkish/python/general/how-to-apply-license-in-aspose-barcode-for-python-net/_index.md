@@ -242,6 +242,6 @@ Herhangi bir sorunla karşılaşırsanız, yolu iki kez kontrol edin, doğru **A
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/english/net/datamatrix-barcode-reading/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [.NET'te hata düzeltmeli Aztec Barkod Oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodlarını Okuma](/barcode/tr/net/datamatrix-barcode-reading/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [.NET'te hata düzeltmeli Aztec Barkod Oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-error-level-example/)

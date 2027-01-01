@@ -190,6 +190,6 @@ public class PlanetBarcodeDemo {
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрихкод Planet с заполненными и пустыми полосами](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Создание изображения штрихкода Planet – пошаговое руководство](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Как генерировать штрихкод на Java: создать точное изображение штрихкода](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [Как создать штрихкод Planet с заполненными и пустыми полосами](/barcode/ru/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Создание изображения штрихкода Planet – пошаговое руководство](/barcode/ru/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Как генерировать штрихкод на Java: создать точное изображение штрихкода](/barcode/ru/java/barcode-basics/creating-image-exact-barcode/)

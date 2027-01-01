@@ -198,6 +198,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบทางเลือกในโครงการของคุณ
 
-- [วิธีสร้างภาพบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [สร้างบาร์โค้ดไปรษณีย์ใน C# – ตัวอย่างตัวสร้างเต็มรูปแบบ](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [วิธีสร้างบาร์โค้ดกำหนดขนาดกำหนดเองและบันทึกภาพใน C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [วิธีสร้างภาพบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/th/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [สร้างบาร์โค้ดไปรษณีย์ใน C# – ตัวอย่างตัวสร้างเต็มรูปแบบ](/barcode/th/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [วิธีสร้างบาร์โค้ดกำหนดขนาดกำหนดเองและบันทึกภาพใน C#](/barcode/th/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

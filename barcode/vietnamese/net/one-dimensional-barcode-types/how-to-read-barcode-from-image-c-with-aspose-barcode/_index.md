@@ -209,6 +209,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **giải mã barcode C#
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đọc macro PDF417 barcode trong C# với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [Cách giải mã PDF417 barcode trong C# và đọc barcode image C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Tạo ảnh barcode PDF417 với Aspose.BarCode trong C# – hướng dẫn từng bước](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Cách đọc macro PDF417 barcode trong C# với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [Cách giải mã PDF417 barcode trong C# và đọc barcode image C#](/barcode/vi/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Tạo ảnh barcode PDF417 với Aspose.BarCode trong C# – hướng dẫn từng bước](/barcode/vi/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

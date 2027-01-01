@@ -203,4 +203,4 @@ Masz pytania dotyczące konkretnego przypadku użycia lub napotkałeś błąd? z
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generuj obraz kodu kreskowego – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Generuj obraz kodu kreskowego – GS1 Coupon UPC-A Databar](/barcode/pl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

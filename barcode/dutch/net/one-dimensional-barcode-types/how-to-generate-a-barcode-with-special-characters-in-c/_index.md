@@ -180,5 +180,5 @@ Kopieer het volledige programma hieronder naar een nieuw console‑project en vo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode met speciale tekens – Complete gids voor het genereren van PDF417](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Hoe een PDF417‑barcode‑afbeelding te genereren in C# met Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Barcode met speciale tekens – Complete gids voor het genereren van PDF417](/barcode/nl/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [Hoe een PDF417‑barcode‑afbeelding te genereren in C# met Aspose](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

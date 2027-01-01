@@ -229,6 +229,6 @@ Feel free to experiment with column/row ratios, error‑correction levels, and i
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak utworzyć obraz kodu kreskowego PDF417 w C# – kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Jak utworzyć obraz kodu kreskowego PDF417 w C# z opcjami Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Jak utworzyć mikro kod PDF417 i wygenerować PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Jak utworzyć obraz kodu kreskowego PDF417 w C# – kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Jak utworzyć obraz kodu kreskowego PDF417 w C# z opcjami Macro PDF417](/barcode/pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Jak utworzyć mikro kod PDF417 i wygenerować PNG w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

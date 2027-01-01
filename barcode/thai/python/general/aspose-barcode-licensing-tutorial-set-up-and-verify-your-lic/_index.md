@@ -186,6 +186,6 @@ def apply_aspose_license(path_or_stream):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีตั้งค่าใบอนุญาตใน Aspose.BarCode สำหรับ Python – คู่มือเต็ม](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [วิธีแสดงเวอร์ชันของ Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- วิธีตั้งค่าใบอนุญาตใน Aspose.BarCode สำหรับ Python – คู่มือเต็ม
+- [วิธีแสดงเวอร์ชันของ Aspose.Barcode (Python)](/barcode/th/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [วิธีสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

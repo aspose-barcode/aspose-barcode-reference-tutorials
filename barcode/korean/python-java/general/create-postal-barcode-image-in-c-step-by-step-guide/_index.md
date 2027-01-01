@@ -191,6 +191,6 @@ Barcodes/
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-- [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [barcode java 생성 방법 – Aspose와 함께하는 Australia Post 바코드](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/ko/net/one-dimensional-barcode-types/)
+- [Aspose.BarCode for .NET을 사용하여 사용자 지정 종횡비로 Aztec 바코드 생성](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [barcode java 생성 방법 – Aspose와 함께하는 Australia Post 바코드](/barcode/ko/java/barcode-configuration/generating-australia-post-barcode/)

@@ -158,6 +158,6 @@ Lycka till med kodningen, och känn dig fri att experimentera med andra symboler
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera Code128 streckkod med Aspose.Barcode Python – Fullständig guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [Hur man genererar streckkod i Python – komplett steg‑för‑steg‑guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Hur man genererar QR‑kod bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Generera Code128 streckkod med Aspose.Barcode Python – Fullständig guide](/barcode/sv/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Hur man genererar streckkod i Python – komplett steg‑för‑steg‑guide](/barcode/sv/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Hur man genererar QR‑kod bild i Python med Aspose.Barcode – Fullständig guide](/barcode/sv/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

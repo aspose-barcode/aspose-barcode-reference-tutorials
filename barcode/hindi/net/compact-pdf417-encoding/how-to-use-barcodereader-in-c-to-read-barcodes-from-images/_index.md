@@ -239,6 +239,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [c# बारकोड रीडर ट्यूटोरियल – GroupDocs.Barcode का उपयोग करके Macro PDF417 बारकोड चरण‑दर‑चरण पढ़ें](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Macro PDF417 के लिए C# में बारकोड जेनरेटर का उपयोग कैसे करें](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [C# में इमेज से बारकोड पढ़ना – Macro PDF417 के साथ पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# बारकोड रीडर ट्यूटोरियल – GroupDocs.Barcode का उपयोग करके Macro PDF417 बारकोड चरण‑दर‑चरण पढ़ें](/barcode/hi/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Macro PDF417 के लिए C# में बारकोड जेनरेटर का उपयोग कैसे करें](/barcode/hi/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [C# में इमेज से बारकोड पढ़ना – Macro PDF417 के साथ पूर्ण गाइड](/barcode/hi/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

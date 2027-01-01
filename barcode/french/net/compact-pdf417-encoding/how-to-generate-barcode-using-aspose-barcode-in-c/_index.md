@@ -243,5 +243,5 @@ Prêt à explorer davantage ? Essayez de générer des QR codes pour raccourci
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code‑barres PDF417 avec Aspose – Guide complet](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Comment générer des codes‑barres DataMatrix avec Aspose.BarCode pour .NET – Guide pas à pas](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Comment générer un code‑barres PDF417 avec Aspose – Guide complet](/barcode/fr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Comment générer des codes‑barres DataMatrix avec Aspose.BarCode pour .NET – Guide pas à pas](/barcode/fr/net/datamatrix-barcode-configuration/)

@@ -248,6 +248,6 @@ I den här handledningen lärde du dig hur du **skapar poststreckkodsbild**‑fi
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa poststreckkodsbild i C# – Full steg‑för‑steg‑guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Generera poststreckkod i C# – Komplett guide med Planet‑streckkod](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Hur man genererar poststreckkod i C# med Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Skapa poststreckkodsbild i C# – Full steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Generera poststreckkod i C# – Komplett guide med Planet‑streckkod](/barcode/sv/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Hur man genererar poststreckkod i C# med Aspose.BarCode](/barcode/sv/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

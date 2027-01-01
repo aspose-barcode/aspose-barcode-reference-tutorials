@@ -204,6 +204,6 @@ class Program
 
 หัวข้อการสอนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [สร้างภาพบาร์โค้ดไปรษณีย์ – ปรับความสูงบาร์โค้ดได้ง่าย](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วยมิติที่กำหนดเอง](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือขั้นตอนโดยละเอียด](/barcode/th/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [สร้างภาพบาร์โค้ดไปรษณีย์ – ปรับความสูงบาร์โค้ดได้ง่าย](/barcode/th/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วยมิติที่กำหนดเอง](/barcode/th/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

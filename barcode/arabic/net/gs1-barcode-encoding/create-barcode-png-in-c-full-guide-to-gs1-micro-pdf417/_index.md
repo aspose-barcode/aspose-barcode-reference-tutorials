@@ -228,6 +228,6 @@ using (var ms = new MemoryStream())
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [كيفية توليد باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [كيفية إنشاء باركود – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [كيفية توليد باركود – تكوين Code 39 مع Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

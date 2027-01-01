@@ -199,6 +199,6 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg saját változataidat. 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K-hoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hogyan hozzunk létre vonalkód csendes zónát az ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan hozzunk létre vonalkód csendes zónát a Code 16K-hoz az Aspose.BarCode for .NET használatával](/barcode/hu/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hogyan hozzunk létre vonalkód csendes zónát az ITF-14-hez az Aspose.BarCode for .NET használatával](/barcode/hu/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció az Aspose.BarCode segítségével](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

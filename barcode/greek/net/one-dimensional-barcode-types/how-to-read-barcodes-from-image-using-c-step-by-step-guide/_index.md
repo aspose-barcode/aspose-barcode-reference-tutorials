@@ -260,6 +260,6 @@ using (BarCodeReader reader = new BarCodeReader(fs, DecodeType.MacroPdf417))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποκωδικοποιήσετε γραμμωτούς κώδικες PDF417 σε C# και να διαβάσετε εικόνα γραμμωτού κώδικα C#](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [Πώς να διαβάσετε γραμμωτό κώδικα από εικόνα c# χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
-- [Διαβάστε γραμμωτό κώδικα από εικόνα C# – πλήρης οδηγός με Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Πώς να αποκωδικοποιήσετε γραμμωτούς κώδικες PDF417 σε C# και να διαβάσετε εικόνα γραμμωτού κώδικα C#](/barcode/el/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [Πώς να διαβάσετε γραμμωτό κώδικα από εικόνα c# χρησιμοποιώντας Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Διαβάστε γραμμωτό κώδικα από εικόνα C# – πλήρης οδηγός με Macro PDF417](/barcode/el/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

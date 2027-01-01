@@ -230,6 +230,6 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
 
-- [GS1 के साथ कोड 128 बारकोड कैसे बनाएं Aspose.BarCode का उपयोग करके](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [ITF-14 बारकोड .NET – व्यापक Aspose.BarCode ट्यूटोरियल](/barcode/english/net/)
+- [GS1 के साथ कोड 128 बारकोड कैसे बनाएं Aspose.BarCode का उपयोग करके](/barcode/hi/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/hi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [ITF-14 बारकोड .NET – व्यापक Aspose.BarCode ट्यूटोरियल](/barcode/hi/net/)

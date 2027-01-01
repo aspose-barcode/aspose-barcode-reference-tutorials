@@ -246,6 +246,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีอ่าน PDF417 ใน C# – ตัวอย่างบาร์โค้ดเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [วิธีอ่าน PDF417 ใน C# – ตัวอย่างเครื่องอ่านบาร์โค้ดเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [วิธีอ่าน PDF417 ใน C# – ตัวอย่างบาร์โค้ดเต็ม](/barcode/th/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [วิธีอ่าน PDF417 ใน C# – ตัวอย่างเครื่องอ่านบาร์โค้ดเต็ม](/barcode/th/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [วิธีสร้างภาพบาร์โค้ด PDF417 ใน C# ด้วย Aspose](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

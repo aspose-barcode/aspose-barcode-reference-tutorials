@@ -221,6 +221,6 @@ namespace BarcodeHeightDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [테두리 변경 방법 – ITF-14 바코드 테두리 유형 생성](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-- [Aspose.BarCode for .NET을 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [테두리 변경 방법 – ITF-14 바코드 테두리 유형 생성](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/ko/net/one-dimensional-barcode-types/)
+- [Aspose.BarCode for .NET을 사용하여 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

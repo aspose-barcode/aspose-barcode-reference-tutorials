@@ -263,6 +263,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [كيفية إنشاء نص موسع لرمز dotcode باستخدام Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [كيفية إنشاء باركود Aztec مع تصحيح الأخطاء في .NET](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [إنشاء صورة باركود C# – مثال GS1 DataMatrix](/barcode/ar/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [كيفية إنشاء نص موسع لرمز dotcode باستخدام Aspose.BarCode for .NET](/barcode/ar/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [كيفية إنشاء باركود Aztec مع تصحيح الأخطاء في .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-error-level-example/)

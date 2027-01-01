@@ -192,6 +192,6 @@ namespace StackedDataBarDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [สร้างบาร์โค้ด databar stacked ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [บาร์โค้ด databar stacked omnidirectional ใน C# – คู่มือฉบับสมบูรณ์](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [วิธีสร้างภาพ PNG ของ databar ด้วย C# และ Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [สร้างบาร์โค้ด databar stacked ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/barcode/th/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [บาร์โค้ด databar stacked omnidirectional ใน C# – คู่มือฉบับสมบูรณ์](/barcode/th/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [วิธีสร้างภาพ PNG ของ databar ด้วย C# และ Aspose.BarCode](/barcode/th/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

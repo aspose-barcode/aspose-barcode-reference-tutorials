@@ -192,6 +192,6 @@ Kodlamaktan keyif alın, ve belirli senaryonuzda **barkod nasıl oluşturulur** 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [PDF417 Compact PDF417 Oluşturma – Aspose.BarCode ile Nasıl Yapılır](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET ile özelleştirilmiş en‑boy oranına sahip Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [PDF417 Compact PDF417 Oluşturma – Aspose.BarCode ile Nasıl Yapılır](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET ile özelleştirilmiş en‑boy oranına sahip Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

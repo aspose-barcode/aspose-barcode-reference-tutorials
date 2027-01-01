@@ -296,6 +296,6 @@ Happy coding, and may your barcode projects be ever error‑free!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
-- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/th/)
+- [Generate Barcode Java - Set Code Text using Aspose.BarCode](/barcode/th/java/text-and-styling/setting-code-text/)
+- [Generate Barcode Java – Set Image Resolution with Aspose.BarCode](/barcode/th/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

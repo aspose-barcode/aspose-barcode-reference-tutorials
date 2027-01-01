@@ -206,6 +206,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose ile PDF417 Barkodu Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec Barkodu Oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/tr/net/datamatrix-barcode-configuration/)
+- [Aspose ile PDF417 Barkodu Oluşturma – Tam Kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec Barkodu Oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

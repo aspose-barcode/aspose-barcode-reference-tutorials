@@ -240,6 +240,6 @@ Känn dig fri att experimentera med olika streckkodstyper och bildkällor. Lycka
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [c# streckkodsläsarhandledning – läs Macro PDF417‑streckkoder steg för steg med GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Hur man använder en streckkodsgenerator C# för Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [Läs streckkod från bild C# – komplett guide med Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# streckkodsläsarhandledning – läs Macro PDF417‑streckkoder steg för steg med GroupDocs.Barcode](/barcode/sv/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Hur man använder en streckkodsgenerator C# för Macro PDF417](/barcode/sv/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [Läs streckkod från bild C# – komplett guide med Macro PDF417](/barcode/sv/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

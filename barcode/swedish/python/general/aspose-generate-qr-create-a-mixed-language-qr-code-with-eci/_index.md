@@ -195,6 +195,6 @@ Nästa steg är att utforska andra Aspose‑funktioner såsom anpassade färger,
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [use extcodetextbuilder aspose: Generate QR Codes with Mixed ECI Text](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/sv/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [use extcodetextbuilder aspose: Generate QR Codes with Mixed ECI Text](/barcode/sv/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
+- How to generate barcode with ECI using Aspose.Barcode Python

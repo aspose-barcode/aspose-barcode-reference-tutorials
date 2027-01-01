@@ -225,6 +225,6 @@ Neváhejte experimentovat s různými zdroji obrázků, upravit výstup v konzol
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak dekódovat PDF417 v C# s příkladem čtečky čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Jak generovat PDF417 čárové kódy v C# s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Jak číst čárový kód z obrázku c# pomocí Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Jak dekódovat PDF417 v C# s příkladem čtečky čárových kódů](/barcode/cs/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Jak generovat PDF417 čárové kódy v C# s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Jak číst čárový kód z obrázku c# pomocí Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

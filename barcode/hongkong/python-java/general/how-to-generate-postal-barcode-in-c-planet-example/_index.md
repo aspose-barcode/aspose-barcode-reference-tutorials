@@ -228,6 +228,6 @@ namespace PostalBarcodeDemo
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [How to create planet barcode with filled and empty bars](/barcode/zh-hant/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to set width and generate a Planet barcode in C#](/barcode/zh-hant/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/zh-hant/python-java/general/create-postal-barcode-in-c-full-generator-example/)

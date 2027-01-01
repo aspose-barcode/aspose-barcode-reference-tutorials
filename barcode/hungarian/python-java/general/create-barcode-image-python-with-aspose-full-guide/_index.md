@@ -180,5 +180,5 @@ Boldog kódolást, és élvezd az Aspose.Barcode által nyújtott rugalmasságot
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generálj QR kód képet Pythonban az Aspose.Barcode segítségével – teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Hogyan hozz létre vonalkódot karakterláncból Pythonban az Aspose használatával](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Hogyan generálj QR kód képet Pythonban az Aspose.Barcode segítségével – teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hogyan hozz létre vonalkódot karakterláncból Pythonban az Aspose használatával](/barcode/hu/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)

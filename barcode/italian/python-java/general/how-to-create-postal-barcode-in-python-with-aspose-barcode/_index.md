@@ -188,6 +188,6 @@ Ora sai come **creare un codice a barre postale** in Python usando Aspose.BarCod
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un'immagine di codice a barre in Python con Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [Come generare un codice a barre con Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [Come creare un codice a barre Planet PNG con Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Come creare un'immagine di codice a barre in Python con Aspose.BarCode](/barcode/it/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Come generare un codice a barre con Aspose.BarCode in Python](/barcode/it/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Come creare un codice a barre Planet PNG con Python](/barcode/it/python-java/general/how-to-create-planet-barcode-png-with-python/)

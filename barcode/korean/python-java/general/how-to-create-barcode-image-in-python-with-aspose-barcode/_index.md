@@ -214,6 +214,6 @@ qr_generator.save(os.path.join(output_dir, "qr_example.png"), BarCodeImageFormat
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Python에서 Aspose.Barcode로 QR Code 이미지 생성 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Python에서 Aspose.BarCode로 DataMatrix 바코드 생성](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Python에서 Aspose.Barcode로 QR Code 이미지 생성 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Python에서 Aspose.BarCode로 DataMatrix 바코드 생성](/barcode/ko/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/ko/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

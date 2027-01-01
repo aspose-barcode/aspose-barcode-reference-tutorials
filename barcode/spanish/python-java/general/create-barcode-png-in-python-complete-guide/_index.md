@@ -188,6 +188,6 @@ Recorrimos todo el proceso para **create barcode PNG** archivos en Python, demos
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create code128 barcode Java and set bar height](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [How to create code128 barcode Java and set bar height](/barcode/es/java/barcode-configuration/setting-bars-height/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/es/java/barcode-basics/creating-image-exact-barcode/)
+- [Create Barcode PNG – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

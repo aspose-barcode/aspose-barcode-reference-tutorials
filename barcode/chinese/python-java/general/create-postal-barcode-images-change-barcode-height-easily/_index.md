@@ -207,6 +207,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [创建条码自定义高度 – 一维条码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [使用 Aspose.BarCode for .NET 为 Code 16K 创建条码静区](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [使用 Aspose.BarCode for .NET 为 ITF-14 创建条码静区](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [创建条码自定义高度 – 一维条码](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [使用 Aspose.BarCode for .NET 为 Code 16K 创建条码静区](/barcode/zh/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [使用 Aspose.BarCode for .NET 为 ITF-14 创建条码静区](/barcode/zh/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

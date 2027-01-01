@@ -243,6 +243,6 @@ foreach (int h in heights)
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूरा कार्यशील कोड और स्टेप‑बाय‑स्टेप एक्सप्लेनेशन है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [One-Dimensional Databar Barcode Height Adjustment](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [One-Dimensional Databar Barcode Height Adjustment](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Customize Code 16K Barcode Aspect Ratios with Aspose.BarCode for .NET](/barcode/hi/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

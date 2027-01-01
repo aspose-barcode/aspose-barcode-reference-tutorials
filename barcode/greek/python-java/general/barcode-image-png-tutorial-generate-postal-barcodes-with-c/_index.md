@@ -255,6 +255,6 @@ catch (Exception ex)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία Barcode PNG – Αναλογία Διάστασης DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Δημιουργία barcode image C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Δημιουργία Barcode PNG – Αναλογία Διάστασης DataMatrix – Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Πώς να Δημιουργήσετε DataMatrix Barcodes (ECC 200) με Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Δημιουργία barcode image C# – Παράδειγμα GS1 DataMatrix](/barcode/el/net/gs1-barcode-encoding/gs1-datamatrix-example/)

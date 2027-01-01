@@ -230,6 +230,6 @@ Kísérletezzen különböző ECI‑kkel, modulméretekkel és színekkel, hogy 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse el a vonalkódot képként – teljes C# útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Vonalkód kép létrehozása és PNG formátumban mentése C#-ban az Aspose.BarCode használatával](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Hogyan generáljon QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hogyan mentse el a vonalkódot képként – teljes C# útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Vonalkód kép létrehozása és PNG formátumban mentése C#-ban az Aspose.BarCode használatával](/barcode/hu/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Hogyan generáljon QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

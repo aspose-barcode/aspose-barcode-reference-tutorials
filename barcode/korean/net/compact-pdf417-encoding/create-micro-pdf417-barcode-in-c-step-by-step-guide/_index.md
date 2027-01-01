@@ -230,6 +230,6 @@ namespace MicroPdf417Demo
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 확장하는 데 도움이 되는 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있습니다.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [How to Create Barcode Quiet Zone for ITF-14 Using Aspose.BarCode for .NET](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

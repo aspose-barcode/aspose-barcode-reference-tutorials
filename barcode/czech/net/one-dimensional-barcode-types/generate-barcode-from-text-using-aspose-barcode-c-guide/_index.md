@@ -227,6 +227,6 @@ Nyní přesně víte **jak generovat čárový kód z textu** pomocí Aspose.Bar
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak generovat čárový kód – konfigurace Code 39 s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Generování obrázku čárového kódu – Code 93 s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

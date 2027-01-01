@@ -246,6 +246,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [바코드 생성 방법 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET으로 dotcode 확장 코덱스트 생성](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [C# 바코드 이미지 생성 – Codablock F 행 및 열 구성](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [바코드 생성 방법 – Aspose.BarCode를 사용한 Compact PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET으로 dotcode 확장 코덱스트 생성](/barcode/ko/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [C# 바코드 이미지 생성 – Codablock F 행 및 열 구성](/barcode/ko/net/codablock-f-encoding/codablock-f-row-column-configuration/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: วิธีสร้างบาร์โค้ดด้วย ECI โดยใช้ Aspose.Barcode สำหรับ Python เรียนรู้วิธีเพิ่มข้อมูล
   ECI ผสมข้อความธรรมดา และบันทึกภาพในคู่มือที่ชัดเจนหนึ่งเดียว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ output_path = os.path.join(output_dir, "extended
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการดำเนินการแบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [How to Generate Barcode Image with Supplemental Space Customization using Aspose.BarCode](/barcode/th/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [How to Generate Barcode Image in Java with Aspose.BarCode](/barcode/th/java/barcode-rendering-techniques/)
+- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/th/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

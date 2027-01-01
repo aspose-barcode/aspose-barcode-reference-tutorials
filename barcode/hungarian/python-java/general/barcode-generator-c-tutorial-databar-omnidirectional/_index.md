@@ -179,6 +179,6 @@ Nyugodtan módosítsd a példát, próbálj ki további vonalmagasságokat, vagy
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [How to set barcode height, generate DataBar barcode in C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [How to set width and adjust height for a GS1 DataBar Omni‑Directional barcode](/barcode/hu/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [How to set barcode height, generate DataBar barcode in C#](/barcode/hu/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [How to create omnidirectional Databar barcode in C#](/barcode/hu/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

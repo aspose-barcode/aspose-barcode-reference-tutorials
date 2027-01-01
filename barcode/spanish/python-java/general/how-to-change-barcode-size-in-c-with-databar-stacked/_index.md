@@ -197,6 +197,6 @@ Ahora sabes **cómo cambiar el tamaño del código de barras** en C# usando el g
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo ajustar el tamaño del código de barras – Relación de aspecto Codablock F con Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Cómo ajustar el tamaño del código de barras – Relación de aspecto Codablock F con Aspose.BarCode for .NET](/barcode/es/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Cómo generar código de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode for .NET](/barcode/es/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode for .NET](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

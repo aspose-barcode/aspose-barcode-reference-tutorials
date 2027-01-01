@@ -222,6 +222,6 @@ Hemos cubierto todo lo que necesitas para **crear código de barras png** con As
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear código de barras PNG – Relación de aspecto DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Cómo guardar PNG usando DataMatrix C40 con Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Cómo crear imágenes de código de barras code128 en Java con Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Crear código de barras PNG – Relación de aspecto DataMatrix – Aspose.BarCode](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Cómo guardar PNG usando DataMatrix C40 con Aspose.BarCode](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Cómo crear imágenes de código de barras code128 en Java con Aspose.BarCode](/barcode/es/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

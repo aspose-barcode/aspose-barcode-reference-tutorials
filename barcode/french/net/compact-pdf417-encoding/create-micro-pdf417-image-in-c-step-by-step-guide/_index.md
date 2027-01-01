@@ -208,6 +208,6 @@ Ensuite, explorez des sujets connexes tels que **generating standard PDF417 barc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Comment générer des codes‑barres PDF417 – Encodage PDF417 compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Créer une image de code‑barres C# – Exemple GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Comment générer des codes‑barres PDF417 – Encodage PDF417 compact](/barcode/fr/net/compact-pdf417-encoding/)
+- [Créer une image de code‑barres C# – Exemple GS1 DataMatrix](/barcode/fr/net/gs1-barcode-encoding/gs1-datamatrix-example/)

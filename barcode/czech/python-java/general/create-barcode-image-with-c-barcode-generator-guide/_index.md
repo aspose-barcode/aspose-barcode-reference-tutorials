@@ -210,6 +210,6 @@ Dále můžete zkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Barcode PNG – DataMatrix Poměr Stran – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [barcode generator tutorial c# – Přizpůsobení poměrů stran Code 16K Barcode s Aspose.BarCode pro .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Vytvořit Barcode PNG – DataMatrix Poměr Stran – Aspose.BarCode](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [barcode generator tutorial c# – Přizpůsobení poměrů stran Code 16K Barcode s Aspose.BarCode pro .NET](/barcode/cs/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

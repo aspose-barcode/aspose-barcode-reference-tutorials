@@ -187,6 +187,6 @@ namespace Pdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ الباركود وإنشاء PDF417 باستخدام Aspose في C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [كيفية إنشاء باركود PDF417 في C# بأبعاد مخصصة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [كيفية حفظ الباركود وإنشاء PDF417 باستخدام Aspose في C#](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [كيفية إنشاء باركود PDF417 باستخدام Aspose – دليل كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [كيفية إنشاء باركود PDF417 في C# بأبعاد مخصصة](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

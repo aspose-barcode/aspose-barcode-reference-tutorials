@@ -184,6 +184,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 Java 中创建 code128 条形码并设置条高](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [如何在 Java 中生成条形码：创建精确条形码图像](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [创建条形码 PNG – DataMatrix 长宽比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [如何在 Java 中创建 code128 条形码并设置条高](/barcode/zh/java/barcode-configuration/setting-bars-height/)
+- [如何在 Java 中生成条形码：创建精确条形码图像](/barcode/zh/java/barcode-basics/creating-image-exact-barcode/)
+- [创建条形码 PNG – DataMatrix 长宽比 – Aspose.BarCode](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

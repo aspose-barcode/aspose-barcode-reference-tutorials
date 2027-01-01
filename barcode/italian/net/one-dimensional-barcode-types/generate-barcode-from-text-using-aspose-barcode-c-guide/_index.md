@@ -227,6 +227,6 @@ Ora sai esattamente **come generare barcode da testo** con Aspose.BarCode, come 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Generare Codice a Barre – Configurazione Code 39 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Genera immagine di codice a barre – Code 93 con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Come Generare Codici DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Come Generare Codice a Barre – Configurazione Code 39 con Aspose.BarCode](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Genera immagine di codice a barre – Code 93 con Aspose.BarCode](/barcode/it/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Come Generare Codici DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/it/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

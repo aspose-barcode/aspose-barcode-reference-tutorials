@@ -169,6 +169,6 @@ Készen állsz a további felfedezésre? Próbálj ki más postai szimbólumokat
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Vonalkód generátor C# – Planet vonalkód és RM4SCC példa](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Planet vonalkód kép létrehozása C#‑ban – Hogyan generáljunk postai vonalkódot](/barcode/hu/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Vonalkód generátor C# – Planet vonalkód és RM4SCC példa](/barcode/hu/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Planet vonalkód létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

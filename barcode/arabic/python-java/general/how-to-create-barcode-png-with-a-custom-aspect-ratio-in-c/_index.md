@@ -169,6 +169,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صور PNG للباركود databar باستخدام C# و Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [كيفية إنشاء باركود databar مكدس في C# باستخدام Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [تخصيص نسبة العرض إلى الارتفاع لباركود databar مكدس متعدد الاتجاهات في .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [كيفية إنشاء صور PNG للباركود databar باستخدام C# و Aspose.Barcode](/barcode/ar/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [كيفية إنشاء باركود databar مكدس في C# باستخدام Aspose.Barcode](/barcode/ar/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [تخصيص نسبة العرض إلى الارتفاع لباركود databar مكدس متعدد الاتجاهات في .NET](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

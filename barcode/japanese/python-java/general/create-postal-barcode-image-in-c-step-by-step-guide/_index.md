@@ -189,6 +189,6 @@ Barcodes/
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [バーコード生成方法 - 一次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Java でバーコード生成 – Aspose を使用したオーストラリアポストバーコード](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [バーコード生成方法 - 一次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Java でバーコード生成 – Aspose を使用したオーストラリアポストバーコード](/barcode/ja/java/barcode-configuration/generating-australia-post-barcode/)

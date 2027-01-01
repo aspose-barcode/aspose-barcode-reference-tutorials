@@ -268,6 +268,6 @@ Feliz codificação, e aproveite a simplicidade de gerar programaticamente barco
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar barcode PDF417 e salvá‑lo como PNG em C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [Como criar barcode PDF417 e definir seu tamanho em C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [Como criar barcode PDF417 em C# com modo compacto](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Como criar barcode PDF417 e salvá‑lo como PNG em C#](/barcode/pt/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [Como criar barcode PDF417 e definir seu tamanho em C#](/barcode/pt/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [Como criar barcode PDF417 em C# com modo compacto](/barcode/pt/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

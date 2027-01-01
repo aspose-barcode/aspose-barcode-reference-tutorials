@@ -208,6 +208,6 @@ dotnet run
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργός γραμμωτού κώδικα C# – δημιουργία γραμμωτού κώδικα Planet και παράδειγμα RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Δημιουργία γραμμωτού κώδικα RM4SCC C# και ορισμός ύψους γραμμωτού κώδικα](/barcode/english/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
-- [Δημιουργία γραμμωτού κώδικα Planet σε C# – πλήρης οδηγός βήμα‑βήμα](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Δημιουργός γραμμωτού κώδικα C# – δημιουργία γραμμωτού κώδικα Planet και παράδειγμα RM4SCC](/barcode/el/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Δημιουργία γραμμωτού κώδικα RM4SCC C# και ορισμός ύψους γραμμωτού κώδικα](/barcode/el/python-java/general/create-rm4scc-barcode-c-and-set-barcode-height/)
+- [Δημιουργία γραμμωτού κώδικα Planet σε C# – πλήρης οδηγός βήμα‑βήμα](/barcode/el/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

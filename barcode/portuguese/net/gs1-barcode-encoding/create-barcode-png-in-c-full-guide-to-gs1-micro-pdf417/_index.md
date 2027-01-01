@@ -228,6 +228,6 @@ Feliz codificação, e que suas aplicações falem a linguagem das máquinas com
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar barcode – Compact PDF417 com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Como salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Como gerar barcode – Configuração Code 39 com Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Como criar barcode – Compact PDF417 com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como salvar PNG usando DataMatrix C40 com Aspose.BarCode](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Como gerar barcode – Configuração Code 39 com Aspose.BarCode](/barcode/pt/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

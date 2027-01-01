@@ -241,6 +241,6 @@ A következő lépésként fedezd fel a többi postai szimbólumot, például a 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Üres planet vonalkód létrehozása, postai vonalkód generálása C#-ban](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Szélesség beállítása és Planet vonalkód generálása C#-ban](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Postai vonalkód generálása C# – Teljes útmutató Planet vonalkóddal](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Üres planet vonalkód létrehozása, postai vonalkód generálása C#-ban](/barcode/hu/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Szélesség beállítása és Planet vonalkód generálása C#-ban](/barcode/hu/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Postai vonalkód generálása C# – Teljes útmutató Planet vonalkóddal](/barcode/hu/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

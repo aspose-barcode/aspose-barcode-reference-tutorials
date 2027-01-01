@@ -308,6 +308,6 @@ V: Nem megbízhatóan. ECI nélkül a vonalkód az alapértelmezett ISO‑8859�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/hu/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/hu/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

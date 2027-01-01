@@ -205,6 +205,6 @@ using (MemoryStream ms = new MemoryStream())
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Πώς να δημιουργήσετε QR Code Image σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Πώς να δημιουργήσετε QR code java χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# – πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Πώς να δημιουργήσετε QR Code Image σε Python με Aspose.Barcode – Πλήρης Οδηγός](/barcode/el/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Πώς να δημιουργήσετε QR code java χρησιμοποιώντας τη βιβλιοθήκη Aspose.BarCode](/barcode/el/java/barcode-rendering-techniques/)
+- [Πώς να δημιουργήσετε εικόνα barcode PDF417 σε C# – πλήρης οδηγός](/barcode/el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

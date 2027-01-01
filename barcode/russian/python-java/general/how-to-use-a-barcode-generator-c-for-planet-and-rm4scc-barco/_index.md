@@ -235,6 +235,6 @@ foreach (var val in values)
 
 Следующие учебники охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как задать ширину и сгенерировать штрих‑код Planet в C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Пример генератора штрих‑кодов в C# — задать ширину и высоту](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Как сохранять изображения штрих‑кодов с Barcode Generator C# — пошаговое руководство](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Как задать ширину и сгенерировать штрих‑код Planet в C#](/barcode/ru/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Пример генератора штрих‑кодов в C# — задать ширину и высоту](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Как сохранять изображения штрих‑кодов с Barcode Generator C# — пошаговое руководство](/barcode/ru/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

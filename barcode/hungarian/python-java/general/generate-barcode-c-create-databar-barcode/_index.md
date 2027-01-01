@@ -213,6 +213,6 @@ Ezek a témák mind ugyanazon a `BarcodeGenerator` objektumon alapulnak, így ne
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Vonalkód kép generálása – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode segítségével](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Vonalkód kép generálása – GS1 Coupon UPC-A Databar](/barcode/hu/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [DataMatrix vonalkód generálása – Pro útmutató az Aspose.BarCode segítségével](/barcode/hu/net/datamatrix-barcode-configuration/)

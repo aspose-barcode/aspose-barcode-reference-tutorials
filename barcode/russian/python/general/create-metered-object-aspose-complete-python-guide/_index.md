@@ -280,6 +280,6 @@ python aspose_metered_demo.py
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать штрих‑код Codabar с Aspose.Barcode – API генератора и считывателя](/barcode/english/)
-- [Генерация штрих‑кода Java - Установка текста кода с помощью Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Генерация штрих‑кода Java – Установка разрешения изображения с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Создать штрих‑код Codabar с Aspose.Barcode – API генератора и считывателя](/barcode/ru/)
+- [Генерация штрих‑кода Java - Установка текста кода с помощью Aspose.BarCode](/barcode/ru/java/text-and-styling/setting-code-text/)
+- [Генерация штрих‑кода Java – Установка разрешения изображения с Aspose.BarCode](/barcode/ru/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

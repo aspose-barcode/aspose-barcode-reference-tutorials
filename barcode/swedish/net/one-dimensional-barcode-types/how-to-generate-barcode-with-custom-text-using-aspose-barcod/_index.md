@@ -233,6 +233,6 @@ Experimentera med olika parametrar, utforska ytterligare metadatafält och integ
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur du skapar PDF417‑streckkod med Aspose – Komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [Generera streckkod från text med Aspose.BarCode – C#‑guide](/barcode/english/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
-- [Hur du använder Aspose.BarCode för att skapa DataMatrix‑kodtext i .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Hur du skapar PDF417‑streckkod med Aspose – Komplett steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Generera streckkod från text med Aspose.BarCode – C#‑guide](/barcode/sv/net/one-dimensional-barcode-types/generate-barcode-from-text-using-aspose-barcode-c-guide/)
+- [Hur du använder Aspose.BarCode för att skapa DataMatrix‑kodtext i .NET](/barcode/sv/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)

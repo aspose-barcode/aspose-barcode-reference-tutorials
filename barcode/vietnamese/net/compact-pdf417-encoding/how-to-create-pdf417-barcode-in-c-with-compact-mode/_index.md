@@ -180,6 +180,6 @@ Bạn bây giờ đã biết cách **tạo PDF417 barcode** trong C# đồng th�
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF417 Barcode trong C# – Hướng dẫn chi tiết từng bước](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Cách đặt mức lỗi trong PDF417 Barcode – Hướng dẫn đầy đủ](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
-- [Cách lưu Barcode trong C# – Tạo PDF417 Barcodes](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Tạo PDF417 Barcode trong C# – Hướng dẫn chi tiết từng bước](/barcode/vi/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Cách đặt mức lỗi trong PDF417 Barcode – Hướng dẫn đầy đủ](/barcode/vi/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Cách lưu Barcode trong C# – Tạo PDF417 Barcodes](/barcode/vi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

@@ -200,5 +200,5 @@ Másold a kódot egy új konzolprojektbe, állítsd vissza a NuGet csomagokat, �
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan generáljunk vonalkód képet C#‑ban – MicroPdf417 útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Hogyan generáljunk vonalkód képet C#‑ban – MicroPdf417 útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

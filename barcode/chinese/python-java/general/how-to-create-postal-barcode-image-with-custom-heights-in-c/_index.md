@@ -204,6 +204,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步扩展 API 功能并尝试不同实现方式。
 
-- [Create postal barcode image in C# – step‑by‑step guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Create postal barcode image in C# – step‑by‑step guide](/barcode/zh/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Create Postal Barcode Images – Change Barcode Height Easily](/barcode/zh/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [How to generate postal barcode in C# with custom dimensions](/barcode/zh/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

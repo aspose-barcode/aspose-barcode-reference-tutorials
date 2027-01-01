@@ -193,6 +193,6 @@ Sonraki adımda **barkod renklerini özelleştirme**, **insan tarafından okunab
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Tipleri](/barcode/english/net/one-dimensional-barcode-types/)
-- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Java'da barkod nasıl oluşturulur – Aspose ile Avustralya Posta Barkodu](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [Barkod Nasıl Oluşturulur - Tek Boyutlu Barkod Tipleri](/barcode/tr/net/one-dimensional-barcode-types/)
+- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Java'da barkod nasıl oluşturulur – Aspose ile Avustralya Posta Barkodu](/barcode/tr/java/barcode-configuration/generating-australia-post-barcode/)

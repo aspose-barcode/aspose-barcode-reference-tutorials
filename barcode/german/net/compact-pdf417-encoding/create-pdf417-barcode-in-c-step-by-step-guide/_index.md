@@ -149,9 +149,9 @@ Diese Variationen ermöglichen es Ihnen, den Barcode an spezifische Geräte oder
 Da Sie nun einen PDF417‑Barcode erzeugen und speichern können, könnten Sie verwandte Funktionen erkunden, wie das Erzeugen von QR‑Codes, das Einbetten von Barcodes in PDF‑Dokumente oder das Anpassen von Farben für die Marken‑Ausrichtung. All diese nutzen die gleiche `BarcodeGenerator`‑API, sodass Sie das Beispiel mit minimalem Aufwand erweitern können.
 
 ## Verwandte Anleitungen
-- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man Barcode erstellt – Kompakter PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man DataMatrix‑Barcodes (ECC 200) mit Aspose.BarCode für .NET erzeugt](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET erzeugt](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Häufig gestellte Fragen
 

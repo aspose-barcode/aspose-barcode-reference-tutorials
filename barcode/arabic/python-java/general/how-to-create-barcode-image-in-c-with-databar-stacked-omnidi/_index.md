@@ -194,6 +194,6 @@ namespace BarcodeDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
-- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [How to create databar stacked barcode in C# – step‑by‑step guide](/barcode/ar/python-java/general/how-to-create-databar-stacked-barcode-in-c-step-by-step-guid/)

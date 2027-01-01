@@ -226,6 +226,6 @@ Give it a try, tweak the parameters, and let the barcode work for your business 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [バーコードの生成方法 – 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
+- [PDF417 バーコードの生成方法 – コンパクト PDF417 エンコーディング](/barcode/ja/net/compact-pdf417-encoding/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [バーコードの生成方法 – 1 次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)

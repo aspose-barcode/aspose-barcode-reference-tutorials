@@ -212,6 +212,6 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách **tạo mã 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều có mã mẫu đầy đủ, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo mã vạch RM4SCC trong C# – Hướng dẫn đầy đủ để đặt chiều cao](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [Trình tạo mã vạch C# – tạo mã vạch Planet và ví dụ RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Tạo mã vạch bưu chính trong C# – Hướng dẫn hoàn chỉnh với mã vạch Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Tạo mã vạch RM4SCC trong C# – Hướng dẫn đầy đủ để đặt chiều cao](/barcode/vi/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [Trình tạo mã vạch C# – tạo mã vạch Planet và ví dụ RM4SCC](/barcode/vi/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Tạo mã vạch bưu chính trong C# – Hướng dẫn hoàn chỉnh với mã vạch Planet](/barcode/vi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

@@ -250,6 +250,6 @@ print(f"Barcode saved to {output_file}")
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [Aspose.BarCode के साथ .NET के लिए डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Aspose .NET में बारकोड बनाएं - DataMatrix कोड टेक्स्ट कॉन्फ़िगर करना](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode के साथ .NET के लिए डॉटकोड विस्तारित कोडटेक्स्ट कैसे बनाएं](/barcode/hi/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Aspose .NET में बारकोड बनाएं - DataMatrix कोड टेक्स्ट कॉन्फ़िगर करना](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aspose.BarCode for .NET का उपयोग करके ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/hi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

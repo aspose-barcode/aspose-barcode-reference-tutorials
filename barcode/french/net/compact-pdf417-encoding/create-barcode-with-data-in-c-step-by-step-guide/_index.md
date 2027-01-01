@@ -213,6 +213,6 @@ Bon codage, et que vos scans soient toujours sans erreur !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Créer un code‑barres PNG – Ratio d’aspect DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Comment créer un code‑barres – PDF417 compact avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Créer une image de code‑barres DotCode – lignes & colonnes (Aspose.BarCode)](/barcode/fr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Créer un code‑barres PNG – Ratio d’aspect DataMatrix – Aspose.BarCode](/barcode/fr/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

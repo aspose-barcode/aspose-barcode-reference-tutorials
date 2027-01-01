@@ -236,6 +236,6 @@ Selanjutnya, jelajahi topik terkait seperti **cara menghasilkan barcode** PDF, m
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk One-Dimensional Databar menggunakan Aspose.BarCode untuk .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Hasilkan Barcode 2D One-Dimensional Databar Menggunakan Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [Hasilkan barcode Databar Aspose.BarCode menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Cara Menghasilkan dan Menyesuaikan Tinggi Barcode untuk One-Dimensional Databar menggunakan Aspose.BarCode untuk .NET](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Hasilkan Barcode 2D One-Dimensional Databar Menggunakan Aspose.BarCode .NET API](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [Hasilkan barcode Databar Aspose.BarCode menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

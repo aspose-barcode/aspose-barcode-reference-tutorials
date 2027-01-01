@@ -205,6 +205,6 @@ if (!System.IO.Directory.Exists(outputFolder))
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [สร้างบาร์โค้ด planet ว่าง, สร้างบาร์โค้ดไปรษณีย์ใน C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [วิธีสร้างบาร์โค้ด planet ด้วยบาร์เต็มและบาร์ว่าง](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [สร้างบาร์โค้ด planet ว่าง, สร้างบาร์โค้ดไปรษณีย์ใน C#](/barcode/th/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [วิธีสร้างบาร์โค้ด planet ด้วยบาร์เต็มและบาร์ว่าง](/barcode/th/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/th/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

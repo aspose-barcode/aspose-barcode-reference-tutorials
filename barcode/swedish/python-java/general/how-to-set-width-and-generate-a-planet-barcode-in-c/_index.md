@@ -175,6 +175,6 @@ Nästa, utforska relaterade ämnen såsom **how to add QR codes to the same labe
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Planet-streckkodsbild i C# – Hur man genererar poststreckkod](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Hur man skapar Code128-streckkod med tomma staplar i Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Skapa Planet-streckkodsbild i C# – Hur man genererar poststreckkod](/barcode/sv/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Hur man skapar Code128-streckkod med tomma staplar i Java](/barcode/sv/java/image-manipulation/generating-barcode-empty-bars/)
+- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/sv/java/barcode-rendering-techniques/)

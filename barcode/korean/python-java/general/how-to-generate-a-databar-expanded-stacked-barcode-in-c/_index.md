@@ -297,6 +297,6 @@ namespace DatabarExpandedStackedDemo
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [How to build a barcode generator example in C# with DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/ko/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [How to build a barcode generator example in C# with DataBar Expanded Stacked](/barcode/ko/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/ko/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)

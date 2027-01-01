@@ -237,6 +237,6 @@ Planet 条形码仅接受数字输入。提供字母或符号会触发 `BarcodeE
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/zh/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to set width and generate a Planet barcode in C#](/barcode/zh/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/zh/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

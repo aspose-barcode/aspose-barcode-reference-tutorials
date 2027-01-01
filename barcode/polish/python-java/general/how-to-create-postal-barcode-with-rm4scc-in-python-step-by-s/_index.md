@@ -190,6 +190,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **generowanie kod�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy pocztowy w Pythonie z Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Utwórz kod kreskowy PNG w Pythonie – kompletny przewodnik](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [Jak utworzyć kod kreskowy planet PNG w Pythonie](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Jak utworzyć kod kreskowy pocztowy w Pythonie z Aspose.BarCode](/barcode/pl/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Utwórz kod kreskowy PNG w Pythonie – kompletny przewodnik](/barcode/pl/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [Jak utworzyć kod kreskowy planet PNG w Pythonie](/barcode/pl/python-java/general/how-to-create-planet-barcode-png-with-python/)

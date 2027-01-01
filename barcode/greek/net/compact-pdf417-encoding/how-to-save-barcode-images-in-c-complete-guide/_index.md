@@ -223,6 +223,6 @@ license.SetLicense("Aspose.BarCode.lic");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Barcode PDF417 – Συμπαγής Κωδικοποίηση PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/english/net/one-dimensional-barcode-types/)
+- [Πώς να Δημιουργήσετε Barcode PDF417 – Συμπαγής Κωδικοποίηση PDF417](/barcode/el/net/compact-pdf417-encoding/)
+- [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Πώς να Δημιουργήσετε Barcode - Μονοδιάστατοι Τύποι Barcode](/barcode/el/net/one-dimensional-barcode-types/)

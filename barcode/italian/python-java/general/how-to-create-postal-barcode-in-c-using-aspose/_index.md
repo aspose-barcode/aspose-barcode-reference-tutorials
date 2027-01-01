@@ -153,6 +153,6 @@ Pronto a esplorare di più? Prova ad aggiungere codici QR allo stesso documento,
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare il codice a barre ITF-14 .NET – Tutorial completi Aspose.BarCode](/barcode/english/net/)
-- [Come creare la zona silenziosa del codice a barre per ITF-14 usando Aspose.BarCode per .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Come creare la zona silenziosa del codice a barre .NET per Code 16K usando Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Come creare il codice a barre ITF-14 .NET – Tutorial completi Aspose.BarCode](/barcode/it/net/)
+- [Come creare la zona silenziosa del codice a barre per ITF-14 usando Aspose.BarCode per .NET](/barcode/it/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Come creare la zona silenziosa del codice a barre .NET per Code 16K usando Aspose.BarCode](/barcode/it/net/code-16k-encoding/code-16k-quiet-zone-settings/)

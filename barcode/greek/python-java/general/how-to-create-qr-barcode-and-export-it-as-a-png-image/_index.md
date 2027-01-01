@@ -228,6 +228,6 @@ QR barcode saved to QRVersionM4.png
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε εικόνα barcode με Aspose.Barcode – οδηγός βήμα‑βήμα](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Δημιουργία εικόνας barcode και αποθήκευση σε μορφή PNG σε C# με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Πώς να δημιουργήσετε micro pdf417 barcode και να δημιουργήσετε PNG σε C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Πώς να δημιουργήσετε εικόνα barcode με Aspose.Barcode – οδηγός βήμα‑βήμα](/barcode/el/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Δημιουργία εικόνας barcode και αποθήκευση σε μορφή PNG σε C# με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Πώς να δημιουργήσετε micro pdf417 barcode και να δημιουργήσετε PNG σε C#](/barcode/el/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

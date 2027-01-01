@@ -212,6 +212,6 @@ Känn dig fri att experimentera med kolumnantal, X‑dimension‑värden och utd
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man genererar PDF417‑streckkod – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Hur man läser streckkod från PDF i Java med Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man genererar PDF417‑streckkod – Compact PDF417 Encoding](/barcode/sv/net/compact-pdf417-encoding/)
+- [Hur man läser streckkod från PDF i Java med Aspose.BarCode](/barcode/sv/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

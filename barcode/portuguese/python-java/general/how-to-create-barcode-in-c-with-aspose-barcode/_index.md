@@ -261,6 +261,6 @@ Feliz codificação, e aproveite a flexibilidade que o Aspose.BarCode traz para 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como gerar e ajustar a altura do barcode para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Como criar um arquivo PNG de barcode com altura ajustável em C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [Como gerar barcode em C# – Guia completo do Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Como gerar e ajustar a altura do barcode para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/pt/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Como criar um arquivo PNG de barcode com altura ajustável em C#](/barcode/pt/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [Como gerar barcode em C# – Guia completo do Aspose.BarCode](/barcode/pt/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

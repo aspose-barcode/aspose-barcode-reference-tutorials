@@ -199,6 +199,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 작업 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성 방법](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET을 이용한 ITF-14 바코드 Quiet Zone 설정 방법](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [.NET에서 오류 보정이 포함된 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성 방법](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET을 이용한 ITF-14 바코드 Quiet Zone 설정 방법](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [.NET에서 오류 보정이 포함된 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-error-level-example/)

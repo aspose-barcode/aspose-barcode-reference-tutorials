@@ -162,5 +162,5 @@ A continuación, explora temas relacionados como **generar códigos de barras co
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo imprimir la versión de la biblioteca en Python usando Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Cómo establecer la licencia en Aspose.BarCode para Python – Guía completa](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Cómo imprimir la versión de la biblioteca en Python usando Aspose.Barcode](/barcode/es/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- Cómo establecer la licencia en Aspose.BarCode para Python – Guía completa

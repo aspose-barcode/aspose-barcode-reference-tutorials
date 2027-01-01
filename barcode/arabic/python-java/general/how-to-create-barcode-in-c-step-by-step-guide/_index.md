@@ -171,6 +171,6 @@ GenerateDatabar("(01)12345678901231", 60, "Bar60.png");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود في C# بارتفاع قابل للتعديل](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [كيفية إنشاء باركود PDF417 في C# باستخدام مولّد الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [كيفية إنشاء صورة باركود في C# بارتفاع قابل للتعديل](/barcode/ar/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [كيفية تغيير ارتفاع الباركود في C# – دليل كامل](/barcode/ar/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [كيفية إنشاء باركود PDF417 في C# باستخدام مولّد الباركود](/barcode/ar/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

@@ -257,6 +257,6 @@ print("Python:", sys.version.split()[0])
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Python バーコードライブラリを使用した製品名の表示 – ステップバイステップガイド](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Aspose.Barcode を使用した Python での QR コード画像生成方法 – 完全ガイド](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [C# でバーコードを生成する方法 – 完全 Aspose.Barcode ガイド](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Python バーコードライブラリを使用した製品名の表示 – ステップバイステップガイド](/barcode/ja/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Aspose.Barcode を使用した Python での QR コード画像生成方法 – 完全ガイド](/barcode/ja/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [C# でバーコードを生成する方法 – 完全 Aspose.Barcode ガイド](/barcode/ja/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

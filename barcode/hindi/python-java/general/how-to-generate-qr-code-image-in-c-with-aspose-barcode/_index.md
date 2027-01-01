@@ -176,6 +176,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Python में Aspose.Barcode के साथ QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [C# में Aspose.BarCode के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [C# में बारकोड को कस्टम साइज सेट करके इमेज कैसे सेव करें](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Python में Aspose.Barcode के साथ QR कोड इमेज कैसे जनरेट करें – पूर्ण गाइड](/barcode/hi/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [C# में Aspose.BarCode के साथ बारकोड इमेज कैसे जनरेट करें](/barcode/hi/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [C# में बारकोड को कस्टम साइज सेट करके इमेज कैसे सेव करें](/barcode/hi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

@@ -257,6 +257,6 @@ Viel Spaß beim Programmieren und genießen Sie die Flexibilität, die der Aspos
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Barcode‑Bild mit Anpassung des Zusatzabstands generiert mit Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Wie man einen Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis generiert mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man ein Barcode‑Bild mit Anpassung des Zusatzabstands generiert mit Aspose.BarCode](/barcode/de/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/de/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Wie man einen Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis generiert mit Aspose.BarCode für .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

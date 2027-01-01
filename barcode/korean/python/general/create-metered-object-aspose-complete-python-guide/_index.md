@@ -337,6 +337,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Barcode로 Codabar 바코드 생성 – 생성기 및 리더 API](/barcode/english/)
-- [Java에서 바코드 생성 – Aspose.BarCode를 사용해 코드 텍스트 설정](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Java에서 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Aspose.Barcode로 Codabar 바코드 생성 – 생성기 및 리더 API](/barcode/ko/)
+- [Java에서 바코드 생성 – Aspose.BarCode를 사용해 코드 텍스트 설정](/barcode/ko/java/text-and-styling/setting-code-text/)
+- [Java에서 바코드 생성 – Aspose.BarCode로 이미지 해상도 설정](/barcode/ko/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

@@ -218,6 +218,6 @@ Heb je vragen over randgevallen of alternatieve bibliotheken? Laat een reactie a
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe de rand te wijzigen – ITF-14 barcode randtype generatie](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Hoe een barcode te genereren – één-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
-- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe de rand te wijzigen – ITF-14 barcode randtype generatie](/barcode/nl/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Hoe een barcode te genereren – één-dimensionale barcode‑typen](/barcode/nl/net/one-dimensional-barcode-types/)
+- [Hoe een Aztec‑barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

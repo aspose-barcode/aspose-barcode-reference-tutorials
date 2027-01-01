@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Comment générer un code‑barres avec ECI en utilisant Aspose.Barcode pour
   Python. Découvrez comment ajouter des données ECI, mélanger du texte brut et enregistrer
   l’image dans un guide clair.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -243,6 +243,6 @@ output_path = os.path.join(output_dir, "extended
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment générer une image de code‑barres avec personnalisation de l'espace supplémentaire en utilisant Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Comment générer une image de code‑barres en Java avec Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Comment générer un code‑barres DataMatrix avec Aspose.BarCode pour .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Comment générer une image de code‑barres avec personnalisation de l'espace supplémentaire en utilisant Aspose.BarCode](/barcode/fr/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Comment générer une image de code‑barres en Java avec Aspose.BarCode](/barcode/fr/java/barcode-rendering-techniques/)
+- [Comment générer un code‑barres DataMatrix avec Aspose.BarCode pour .NET](/barcode/fr/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

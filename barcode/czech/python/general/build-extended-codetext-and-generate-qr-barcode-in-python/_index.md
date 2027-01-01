@@ -218,5 +218,5 @@ Dále můžete:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- How to generate barcode with ECI using Aspose.Barcode Python
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

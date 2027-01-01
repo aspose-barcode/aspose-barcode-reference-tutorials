@@ -246,6 +246,6 @@ Decoded text: Layout test
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 με Aspose – Πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [προσαρμογή μεγέθους γραμμωτού κώδικα – οδηγός C# για δημιουργία γραμμωτών κώδικα PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Πώς να αποθηκεύσετε γραμμωτό κώδικα σε C# – Δημιουργία γραμμωτών κώδικα PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 με Aspose – Πλήρης οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [προσαρμογή μεγέθους γραμμωτού κώδικα – οδηγός C# για δημιουργία γραμμωτών κώδικα PDF417](/barcode/el/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Πώς να αποθηκεύσετε γραμμωτό κώδικα σε C# – Δημιουργία γραμμωτών κώδικα PDF417](/barcode/el/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

@@ -234,6 +234,6 @@ Aspose.BarCode を使用して **C# で PDF417 バーコードを生成** し、
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全なコード例が含まれています。
 
-- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode を使用した補足スペース カスタマイズ付きバーコード画像の生成方法](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [.NET 用 Aspose.BarCode でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode を使用した補足スペース カスタマイズ付きバーコード画像の生成方法](/barcode/ja/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [.NET 用 Aspose.BarCode でカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

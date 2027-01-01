@@ -242,6 +242,6 @@ Van kérdésed, vagy szeretnél egy konkrét vonalkód stílust látni? Hagyj eg
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hogyan testre szabjuk a vonalkódot – Codablock F képarány az Aspose.BarCode for .NET használatával](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan testre szabjuk a vonalkódot – Codablock F képarány az Aspose.BarCode for .NET használatával](/barcode/hu/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode for .NET használatával](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

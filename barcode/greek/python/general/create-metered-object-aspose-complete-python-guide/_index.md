@@ -277,6 +277,6 @@ python aspose_metered_demo.py
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Codabar Barcode με Aspose.Barcode – Generator & Reader API](/barcode/english/)
-- [Δημιουργία Barcode Java - Ορισμός Κειμένου Κώδικα με χρήση Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Δημιουργία Barcode Java – Ορισμός Ανάλυσης Εικόνας με Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Δημιουργία Codabar Barcode με Aspose.Barcode – Generator & Reader API](/barcode/el/)
+- [Δημιουργία Barcode Java - Ορισμός Κειμένου Κώδικα με χρήση Aspose.BarCode](/barcode/el/java/text-and-styling/setting-code-text/)
+- [Δημιουργία Barcode Java – Ορισμός Ανάλυσης Εικόνας με Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

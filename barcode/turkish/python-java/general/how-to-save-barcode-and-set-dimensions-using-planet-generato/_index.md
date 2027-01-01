@@ -225,6 +225,6 @@ Artık **barkodu kaydetme**, **boyutları ayarlama** ve Aspose.BarCode Python k�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to save PNG from a barcode generator example in Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [How to create barcode with text using the Planet format in Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [How to save PNG from a barcode generator example in Python](/barcode/tr/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/tr/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to create barcode with text using the Planet format in Python](/barcode/tr/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)

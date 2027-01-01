@@ -241,6 +241,6 @@ generator.Save("MacroPdf417.png", BarCodeImageFormat.Png);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的其他实现方式。每个资源均提供完整可运行的代码示例和逐步说明。
 
-- [生成带文本的条码 – 完整 PDF417 宏指南](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [调整条码大小 – C# 生成 PDF417 条码指南](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [如何生成 PDF417 条码 – 完整编程指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [生成带文本的条码 – 完整 PDF417 宏指南](/barcode/zh/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [调整条码大小 – C# 生成 PDF417 条码指南](/barcode/zh/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [如何生成 PDF417 条码 – 完整编程指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

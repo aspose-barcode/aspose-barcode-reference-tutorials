@@ -242,5 +242,5 @@ Happy coding, and enjoy creating multilingual QR codes!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- How to generate barcode with ECI using Aspose.Barcode Python
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

@@ -162,6 +162,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/java/barcode-basics/creating-image-exact-barcode/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [How to create omnidirectional Databar barcode in C#](/barcode/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

@@ -223,6 +223,6 @@ Des questions sur des cas limites ou des alternatives de bibliothèque ? Laiss
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment changer la bordure – Génération du type de bordure du code-barres ITF-14](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
-- [Comment générer un code-barres - Types de codes-barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
-- [Comment générer un code-barres Aztec avec un rapport d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Comment changer la bordure – Génération du type de bordure du code-barres ITF-14](/barcode/fr/net/itf-14-barcode-customization/itf-14-barcode-border-type-generation/)
+- [Comment générer un code-barres - Types de codes-barres unidimensionnels](/barcode/fr/net/one-dimensional-barcode-types/)
+- [Comment générer un code-barres Aztec avec un rapport d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

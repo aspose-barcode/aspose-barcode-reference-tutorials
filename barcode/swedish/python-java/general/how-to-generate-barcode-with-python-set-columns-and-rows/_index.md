@@ -197,6 +197,6 @@ Lycka till med kodningen, och må dina skanningar alltid vara felfria!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkodsbilder i Python med Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [Hur man sparar PNG från ett streckkodsgenerator‑exempel i Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Hur man genererar QR‑kod‑bild i Python med Aspose.Barcode – Fullständig guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hur man genererar streckkodsbilder i Python med Aspose.BarCode](/barcode/sv/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Hur man sparar PNG från ett streckkodsgenerator‑exempel i Python](/barcode/sv/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Hur man genererar QR‑kod‑bild i Python med Aspose.Barcode – Fullständig guide](/barcode/sv/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

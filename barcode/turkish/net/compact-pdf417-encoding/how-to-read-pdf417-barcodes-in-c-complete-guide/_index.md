@@ -219,6 +219,6 @@ namespace Pdf417ReaderDemo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [PDF417 Barkodu Nasıl Oluşturulur – Kompakt PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
-- [Java'da Türkçe Karakterli PDF417 Barkodlarını Nasıl Okursunuz](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Java'da PDF417 Barkodu (Çince) için Aspose Nasıl Kullanılır](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [PDF417 Barkodu Nasıl Oluşturulur – Kompakt PDF417 Kodlaması](/barcode/tr/net/compact-pdf417-encoding/)
+- [Java'da Türkçe Karakterli PDF417 Barkodlarını Nasıl Okursunuz](/barcode/tr/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Java'da PDF417 Barkodu (Çince) için Aspose Nasıl Kullanılır](/barcode/tr/java/multilingual-support/recognizing-pdf417-chinese-characters/)

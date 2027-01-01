@@ -213,6 +213,6 @@ Teraz wiesz, jak **tworzyć obrazy kodów kreskowych** w C# przy użyciu **barco
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć obraz kodu kreskowego w C# z regulowaną wysokością](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Jak wygenerować zestaw kodów kreskowych o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Utwórz obraz kodu kreskowego w C# z przykładem generatora kodów kreskowych](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Jak utworzyć obraz kodu kreskowego w C# z regulowaną wysokością](/barcode/pl/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Jak wygenerować zestaw kodów kreskowych o niestandardowym rozmiarze i zapisać obraz w C#](/barcode/pl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Utwórz obraz kodu kreskowego w C# z przykładem generatora kodów kreskowych](/barcode/pl/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

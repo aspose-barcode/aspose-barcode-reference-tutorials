@@ -192,6 +192,6 @@ Experimentieren Sie mit verschiedenen X‑Dimension‑Werten und Bildformaten, u
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen postal barcode in Python mit Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [Wie man einen barcode aus string in Python mit Aspose erstellt](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [Wie man ein barcode‑Bild in Python mit Aspose.BarCode erstellt](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Wie man einen postal barcode in Python mit Aspose.BarCode erstellt](/barcode/de/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [Wie man einen barcode aus string in Python mit Aspose erstellt](/barcode/de/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [Wie man ein barcode‑Bild in Python mit Aspose.BarCode erstellt](/barcode/de/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

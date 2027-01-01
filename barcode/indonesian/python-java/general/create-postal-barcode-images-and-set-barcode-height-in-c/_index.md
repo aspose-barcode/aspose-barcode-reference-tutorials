@@ -258,6 +258,6 @@ Setiap
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Barcode Pos dalam C# – Contoh Generator Lengkap](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Generator barcode .net – ubah tinggi barcode](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Buat Tinggi Kustom Barcode – Barcode Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Buat Barcode Pos dalam C# – Contoh Generator Lengkap](/barcode/id/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Generator barcode .net – ubah tinggi barcode](/barcode/id/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Buat Tinggi Kustom Barcode – Barcode Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

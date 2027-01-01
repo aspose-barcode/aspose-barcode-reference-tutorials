@@ -193,6 +193,6 @@ print(f"QR code saved to {output_file}")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [использовать extcodetextbuilder aspose: Генерация QR‑кодов с смешанным текстом ECI](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Как сгенерировать штрихкод с ECI с помощью Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Как сгенерировать изображение QR‑кода в Python с Aspose.Barcode – Полное руководство](/barcode/ru/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [использовать extcodetextbuilder aspose: Генерация QR‑кодов с смешанным текстом ECI](/barcode/ru/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
+- Как сгенерировать штрихкод с ECI с помощью Aspose.Barcode Python

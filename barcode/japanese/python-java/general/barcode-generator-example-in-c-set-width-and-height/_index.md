@@ -207,6 +207,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [バーコードの生成方法 - 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-- [ITF-14 バーコードのカスタマイズで枠線を設定する方法](/barcode/english/net/itf-14-barcode-customization/)
-- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [バーコードの生成方法 - 1 次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)
+- [ITF-14 バーコードのカスタマイズで枠線を設定する方法](/barcode/ja/net/itf-14-barcode-customization/)
+- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

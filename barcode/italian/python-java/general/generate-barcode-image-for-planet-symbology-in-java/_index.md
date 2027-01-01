@@ -190,6 +190,6 @@ Buon coding!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare barcode Planet con barre piene e vuote](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [crea immagine barcode Planet – Guida passo‑a‑passo](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Come generare barcode java: Crea un'immagine barcode esatta](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [Come creare barcode Planet con barre piene e vuote](/barcode/it/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [crea immagine barcode Planet – Guida passo‑a‑passo](/barcode/it/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Come generare barcode java: Crea un'immagine barcode esatta](/barcode/it/java/barcode-basics/creating-image-exact-barcode/)

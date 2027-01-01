@@ -199,6 +199,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並以示範的技術為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.BarCode 建立條碼 – 緊湊 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [如何在 .NET 中建立具錯誤更正的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [如何使用 Aspose.BarCode 建立條碼 – 緊湊 PDF417](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何使用 Aspose.BarCode for .NET 為 ITF-14 建立條碼靜區](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [如何在 .NET 中建立具錯誤更正的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-error-level-example/)

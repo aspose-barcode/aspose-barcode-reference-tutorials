@@ -207,6 +207,6 @@ Console.WriteLine($"Combined Text: {combinedText}");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [C# と Aspose.BarCode で Macro PDF417 バーコードを読み取る方法](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [C# で PDF417 バーコードをデコードし、バーコード画像を読み取る方法](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [C# で Aspose.BarCode を使用して PDF417 バーコード画像を生成する – ステップバイステップ ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [C# と Aspose.BarCode で Macro PDF417 バーコードを読み取る方法](/barcode/ja/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [C# で PDF417 バーコードをデコードし、バーコード画像を読み取る方法](/barcode/ja/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [C# で Aspose.BarCode を使用して PDF417 バーコード画像を生成する – ステップバイステップ ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

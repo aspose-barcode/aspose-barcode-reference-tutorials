@@ -173,6 +173,6 @@ Vanaf hier kun je experimenteren met verschillende dimensiewaarden, de code inte
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe rand instellen voor ITF-14 barcode‑aanpassing](/barcode/english/net/itf-14-barcode-customization/)
-- [Hoe Patch Code barcodes configureren met Aspose.BarCode voor .NET](/barcode/english/net/patch-code-configuration/)
-- [Hoe DataMatrix barcodes genereren met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hoe rand instellen voor ITF-14 barcode‑aanpassing](/barcode/nl/net/itf-14-barcode-customization/)
+- [Hoe Patch Code barcodes configureren met Aspose.BarCode voor .NET](/barcode/nl/net/patch-code-configuration/)
+- [Hoe DataMatrix barcodes genereren met Aspose.BarCode voor .NET – Stapsgewijze gids](/barcode/nl/net/datamatrix-barcode-configuration/)

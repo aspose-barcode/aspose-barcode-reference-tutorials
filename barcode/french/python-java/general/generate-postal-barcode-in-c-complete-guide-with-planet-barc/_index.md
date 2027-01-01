@@ -241,6 +241,6 @@ Testez, ajustez la largeur des barres, jouez avec les couleurs, et vous maîtris
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/fr/java/barcode-configuration/generating-australia-post-barcode/)
+- [Generate barcode image – Code 93 with Aspose.BarCode](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

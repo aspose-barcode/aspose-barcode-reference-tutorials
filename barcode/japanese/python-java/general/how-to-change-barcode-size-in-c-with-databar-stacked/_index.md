@@ -193,6 +193,6 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [バーコードサイズの調整方法 – Codablock F アスペクト比（Aspose.BarCode for .NET）](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET を使用した一次元 Databar のバーコード高さの生成と調整方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [バーコードサイズの調整方法 – Codablock F アスペクト比（Aspose.BarCode for .NET）](/barcode/ja/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET を使用したカスタムアスペクト比の Aztec バーコード生成方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET を使用した一次元 Databar のバーコード高さの生成と調整方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

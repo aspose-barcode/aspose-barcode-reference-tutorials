@@ -186,6 +186,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود في بايثون باستخدام Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [كيفية توليد باركود باستخدام Aspose.BarCode في بايثون](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [كيفية إنشاء باركود Planet بصيغة PNG باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [كيفية إنشاء صورة باركود في بايثون باستخدام Aspose.BarCode](/barcode/ar/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [كيفية توليد باركود باستخدام Aspose.BarCode في بايثون](/barcode/ar/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [كيفية إنشاء باركود Planet بصيغة PNG باستخدام بايثون](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-python/)

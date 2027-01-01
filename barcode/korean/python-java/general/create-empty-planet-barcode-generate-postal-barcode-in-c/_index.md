@@ -130,6 +130,6 @@ RM4SCC는 같은 데이터를 더 높은 밀도로 인코딩하는 최신 USPS �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#로 플래닛 바코드 PNG 만들기 – 단계별 가이드](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [C#에서 우편 바코드 생성 – 플래닛 바코드 포함 완전 가이드](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Aspose.BarCode를 사용한 C# 우편 바코드 생성 방법](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [C#로 플래닛 바코드 PNG 만들기 – 단계별 가이드](/barcode/ko/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [C#에서 우편 바코드 생성 – 플래닛 바코드 포함 완전 가이드](/barcode/ko/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Aspose.BarCode를 사용한 C# 우편 바코드 생성 방법](/barcode/ko/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

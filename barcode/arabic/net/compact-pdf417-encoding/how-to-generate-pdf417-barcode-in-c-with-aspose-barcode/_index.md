@@ -216,6 +216,6 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [كيفية إنشاء باركود PDF417 وعرضه كملف PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [كيفية إنشاء باركود PDF417 في C# وتحديد حجم الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [كيفية إنشاء باركود PDF417 في C# باستخدام Aspose.BarCode BarcodeGenerator](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [كيفية إنشاء باركود PDF417 وعرضه كملف PNG](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [كيفية إنشاء باركود PDF417 في C# وتحديد حجم الباركود](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

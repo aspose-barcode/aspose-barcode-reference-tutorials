@@ -197,6 +197,6 @@ Miłego kodowania i ciesz się przekształcaniem surowych kodów kreskowych w u�
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak odczytać PDF417 w C# – kompletny przykład kodu kreskowego](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [Jak wygenerować kod kreskowy PDF417 przy użyciu Aspose – kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Jak ustawić poziom błędu w kodzie PDF417 – kompletny przewodnik](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Jak odczytać PDF417 w C# – kompletny przykład kodu kreskowego](/barcode/pl/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [Jak wygenerować kod kreskowy PDF417 przy użyciu Aspose – kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Jak ustawić poziom błędu w kodzie PDF417 – kompletny przewodnik](/barcode/pl/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

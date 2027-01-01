@@ -230,6 +230,6 @@ Aspose
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ الباركود كصورة – دليل C# كامل](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [إنشاء صورة باركود وحفظها بصيغة PNG في C# باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [كيفية إنشاء صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [كيفية حفظ الباركود كصورة – دليل C# كامل](/barcode/ar/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [إنشاء صورة باركود وحفظها بصيغة PNG في C# باستخدام Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [كيفية إنشاء صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

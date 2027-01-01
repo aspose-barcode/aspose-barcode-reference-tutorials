@@ -220,6 +220,6 @@ planetFilled.Parameters.Barcode.BackColor = Color.LightYellow;
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [在 C# 中建立 Planet 條碼影像 – 如何產生郵務條碼](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [在 C# 中建立 Planet 條碼 – 完整步驟說明指南](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [使用 Aspose.BarCode for .NET 產生 PNG 條碼：一維實心條設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [在 C# 中建立 Planet 條碼影像 – 如何產生郵務條碼](/barcode/zh-hant/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [在 C# 中建立 Planet 條碼 – 完整步驟說明指南](/barcode/zh-hant/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [使用 Aspose.BarCode for .NET 產生 PNG 條碼：一維實心條設定](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

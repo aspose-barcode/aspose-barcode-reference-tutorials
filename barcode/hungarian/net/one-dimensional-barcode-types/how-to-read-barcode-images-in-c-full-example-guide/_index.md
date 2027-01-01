@@ -254,6 +254,6 @@ Ha a kép több, mint egy Macro‑PDF417 szimbólumot tartalmaz, a program minde
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Vonalkód olvasása képről C# – teljes útmutató Macro PDF417‑vel](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
-- [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/english/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
-- [PDF417 olvasása C#‑ban – teljes vonalkód olvasó példa](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Vonalkód olvasása képről C# – teljes útmutató Macro PDF417‑vel](/barcode/hu/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [Hogyan hozzunk létre macro PDF417 vonalkódot C#‑ban az Aspose.BarCode használatával](/barcode/hu/net/compact-pdf417-encoding/how-to-create-macro-pdf417-barcode-in-c-using-aspose-barcode/)
+- [PDF417 olvasása C#‑ban – teljes vonalkód olvasó példa](/barcode/hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)

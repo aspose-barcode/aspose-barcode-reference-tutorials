@@ -226,6 +226,6 @@ QR barcode saved to QRVersionM4.png
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [How to create micro pdf417 barcode and generate PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [How to create barcode image with Aspose.Barcode – step‑by‑step guide](/barcode/zh/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Create barcode image and save PNG format in C# with Aspose.BarCode](/barcode/zh/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [How to create micro pdf417 barcode and generate PNG in C#](/barcode/zh/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

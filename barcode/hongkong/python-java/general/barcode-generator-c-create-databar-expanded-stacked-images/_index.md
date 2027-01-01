@@ -235,6 +235,6 @@ Saved row barcode → C:\MyProject\DatabarRows3.png
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Create DotCode barcode image – rows & columns (Aspose.BarCode)](/barcode/zh-hant/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Create barcode image c# – Configure Codablock F Rows & Columns](/barcode/zh-hant/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Generate barcode image – GS1 Coupon UPC-A Databar](/barcode/zh-hant/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

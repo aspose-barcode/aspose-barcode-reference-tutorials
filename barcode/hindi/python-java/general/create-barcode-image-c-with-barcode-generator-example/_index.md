@@ -188,6 +188,6 @@ Pro tip: चयनित सिम्बोलॉजी के लिए हम�
 
 निम्नलिखित ट्यूटोरियल निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [C# में बारकोड जेनरेटर उदाहरण – कॉलम, रो सेट करें और इमेज एक्सपोर्ट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [C# में बारकोड इमेज बनाएं – GS1 DataMatrix उदाहरण](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [बारकोड जेनरेटर उदाहरण – C# में DataBar इमेज बनाएं](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [C# में बारकोड जेनरेटर उदाहरण – कॉलम, रो सेट करें और इमेज एक्सपोर्ट करें](/barcode/hi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [C# में बारकोड इमेज बनाएं – GS1 DataMatrix उदाहरण](/barcode/hi/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [बारकोड जेनरेटर उदाहरण – C# में DataBar इमेज बनाएं](/barcode/hi/python-java/general/barcode-generator-example-build-databar-image-in-c/)

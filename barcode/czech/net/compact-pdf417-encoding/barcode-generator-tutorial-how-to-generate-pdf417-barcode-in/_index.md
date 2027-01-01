@@ -195,6 +195,6 @@ Každé z těchto témat přirozeně rozšiřuje znalosti, které jste získali 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aztec Bytes kódování pomocí generátoru čárových kódů .net](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Jak generovat čárový kód – Konfigurace Code 39 s Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aztec Bytes kódování pomocí generátoru čárových kódů .net](/barcode/cs/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Jak generovat čárový kód – Konfigurace Code 39 s Aspose.BarCode](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

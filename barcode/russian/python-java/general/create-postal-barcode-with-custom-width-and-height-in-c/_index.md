@@ -194,6 +194,6 @@ Both postal barcodes have been saved.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Create Postal Barcode Image in C# – Full Step‑by‑Step Guide](/barcode/ru/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/ru/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Barcode generator example in C# – set width and height](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

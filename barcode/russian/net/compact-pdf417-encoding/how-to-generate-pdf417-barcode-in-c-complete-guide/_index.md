@@ -161,6 +161,6 @@ dotnet run
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать штрих‑код PDF417 на C# – полное руководство с компактным макетом](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Пример Aspose barcode: создание Macro PDF417 в C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [Как сохранить штрих‑код в C# – генерировать штрих‑коды PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Создать штрих‑код PDF417 на C# – полное руководство с компактным макетом](/barcode/ru/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Пример Aspose barcode: создание Macro PDF417 в C#](/barcode/ru/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Как сохранить штрих‑код в C# – генерировать штрих‑коды PDF417](/barcode/ru/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

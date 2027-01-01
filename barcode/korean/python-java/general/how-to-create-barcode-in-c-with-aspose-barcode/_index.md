@@ -260,6 +260,6 @@ catch (ArgumentException ex)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 생성 및 조정 방법](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [C#에서 조정 가능한 높이의 바코드 PNG 파일 생성 방법](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
-- [C#에서 바코드 생성 – 완전한 Aspose.BarCode 가이드](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [Aspose.BarCode for .NET을 사용한 1차원 Databar 바코드 높이 생성 및 조정 방법](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [C#에서 조정 가능한 높이의 바코드 PNG 파일 생성 방법](/barcode/ko/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)
+- [C#에서 바코드 생성 – 완전한 Aspose.BarCode 가이드](/barcode/ko/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

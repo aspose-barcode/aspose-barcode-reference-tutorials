@@ -180,6 +180,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Apprenez à générer et positionner le texte du code-barres en Java avec Aspose.BarCode – Personnaliser le texte et le style](/barcode/english/java/text-and-styling/)
-- [Comment créer des images de code128 en Java avec Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Comment générer une image de code-barres en Java avec Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Apprenez à générer et positionner le texte du code-barres en Java avec Aspose.BarCode – Personnaliser le texte et le style](/barcode/fr/java/text-and-styling/)
+- [Comment créer des images de code128 en Java avec Aspose.BarCode](/barcode/fr/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Comment générer une image de code-barres en Java avec Aspose.BarCode](/barcode/fr/java/barcode-rendering-techniques/)

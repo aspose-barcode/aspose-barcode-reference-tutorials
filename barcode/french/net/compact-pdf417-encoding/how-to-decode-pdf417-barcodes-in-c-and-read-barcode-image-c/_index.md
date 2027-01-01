@@ -226,6 +226,6 @@ N'hésitez pas à expérimenter avec différentes sources d'images, à ajuster l
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment décoder PDF417 en C# avec un exemple de lecteur de code-barres](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
-- [Comment générer des codes-barres PDF417 en C# avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
-- [Comment lire un code-barres depuis une image c# en utilisant Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)
+- [Comment décoder PDF417 en C# avec un exemple de lecteur de code-barres](/barcode/fr/net/compact-pdf417-encoding/how-to-decode-pdf417-in-c-with-a-barcode-reader-example/)
+- [Comment générer des codes-barres PDF417 en C# avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [Comment lire un code-barres depuis une image c# en utilisant Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/how-to-read-barcode-from-image-c-using-aspose-barcode/)

@@ -161,6 +161,6 @@ Jó kódolást, és bátran kísérletezz más szimbólumrendszerekkel és képf
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/hu/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/hu/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

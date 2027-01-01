@@ -200,6 +200,6 @@ Dengan menguasai **create QR barcode**, **generate QR code image**, **how to ena
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghasilkan Gambar Kode QR dalam Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Cara menghasilkan kode QR java menggunakan pustaka Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Cara membuat gambar barcode PDF417 di C# – panduan lengkap](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Cara Menghasilkan Gambar Kode QR dalam Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/id/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Cara menghasilkan kode QR java menggunakan pustaka Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)
+- [Cara membuat gambar barcode PDF417 di C# – panduan lengkap](/barcode/id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

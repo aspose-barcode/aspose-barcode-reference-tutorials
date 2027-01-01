@@ -239,6 +239,6 @@ Innen tovább felfedezheted:
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk vonalkódot Java‑ban – Australia Post vonalkód Aspose‑szal](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Vonalkód kép generálása – Code 93 Aspose.BarCode‑dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció Aspose.BarCode‑dal](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hogyan generáljunk vonalkódot Java‑ban – Australia Post vonalkód Aspose‑szal](/barcode/hu/java/barcode-configuration/generating-australia-post-barcode/)
+- [Vonalkód kép generálása – Code 93 Aspose.BarCode‑dal](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Hogyan generáljunk vonalkódot – Code 39 konfiguráció Aspose.BarCode‑dal](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

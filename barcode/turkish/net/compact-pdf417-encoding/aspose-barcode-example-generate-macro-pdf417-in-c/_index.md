@@ -233,9 +233,9 @@ Bu **Aspose.BarCode** örneği, tam Macro meta veri desteğiyle **C#’ta PDF417
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları kapsayan örnekler sunar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım kod örnekleri içerir.
 
-- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET kullanarak Code 16K için barkod sessiz bölgesi oluşturma](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode for .NET kullanarak ITF-14 için barkod sessiz bölgesi oluşturma](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Barkod Oluşturma – Aspose.BarCode ile Compact PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET kullanarak Code 16K için barkod sessiz bölgesi oluşturma](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET kullanarak ITF-14 için barkod sessiz bölgesi oluşturma](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
 ---  
 

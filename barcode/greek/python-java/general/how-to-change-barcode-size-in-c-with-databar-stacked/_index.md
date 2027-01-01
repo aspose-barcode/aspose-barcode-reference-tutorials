@@ -199,6 +199,6 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να προσαρμόσετε το μέγεθος του barcode – Αναλογία διαστάσεων Codablock F με Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε barcode Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Πώς να προσαρμόσετε το μέγεθος του barcode – Αναλογία διαστάσεων Codablock F με Aspose.BarCode for .NET](/barcode/el/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε barcode Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε και να προσαρμόσετε το ύψος του barcode για One-Dimensional Databar χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

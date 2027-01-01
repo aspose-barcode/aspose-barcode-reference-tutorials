@@ -203,6 +203,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat gambar PNG databar dengan C# dan Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan lengkap C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar stacked omnidirectional barcode di C# – Panduan Lengkap](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Cara membuat gambar PNG databar dengan C# dan Aspose.BarCode](/barcode/id/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Cara mengatur kolom untuk barcode Databar Expanded Stacked – panduan lengkap C#](/barcode/id/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar stacked omnidirectional barcode di C# – Panduan Lengkap](/barcode/id/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

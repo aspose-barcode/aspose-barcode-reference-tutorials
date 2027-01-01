@@ -144,6 +144,6 @@ Otwórz wygenerowane pliki PNG w dowolnym przeglądarce obrazów. Powinieneś zo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Utwórz jednowymiarowe kodowanie GS1 Databar przy użyciu Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Generuj kod Databar Aspose.BarCode przy użyciu .NET API – konfiguracja wierszy i kolumn](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego Databar przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Utwórz jednowymiarowe kodowanie GS1 Databar przy użyciu Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Generuj kod Databar Aspose.BarCode przy użyciu .NET API – konfiguracja wierszy i kolumn](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

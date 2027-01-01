@@ -167,6 +167,6 @@ Másolja az alábbi kódot egy új C# konzolprojektbe. .NET 6.0-val fordíthat
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre postai vonalkód képet egyedi magasságokkal C#-ban](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [Hogyan hozzunk létre RM4SCC vonalkódot és generáljunk planet vonalkódot C#-ban](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Postai vonalkód kép létrehozása C#-ban – lépésről‑lépésre útmutató](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Hogyan hozzunk létre postai vonalkód képet egyedi magasságokkal C#-ban](/barcode/hu/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [Hogyan hozzunk létre RM4SCC vonalkódot és generáljunk planet vonalkódot C#-ban](/barcode/hu/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Postai vonalkód kép létrehozása C#-ban – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

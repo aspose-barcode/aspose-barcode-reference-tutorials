@@ -195,6 +195,6 @@ Ezután fedezze fel az Aspose egyéb funkcióit, például az egyedi színeket, 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [extcodetextbuilder aspose használata: QR kódok generálása kevert ECI szöveggel](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python segítségével](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [Hogyan generáljunk QR kód képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [extcodetextbuilder aspose használata: QR kódok generálása kevert ECI szöveggel](/barcode/hu/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
+- Hogyan generáljunk vonalkódot ECI-vel az Aspose.Barcode Python segítségével

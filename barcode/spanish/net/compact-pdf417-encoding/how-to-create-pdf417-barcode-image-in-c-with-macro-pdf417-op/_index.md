@@ -247,6 +247,6 @@ namespace Pdf417BarcodeDemo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear código de barras PDF417 en C# – Guía completa paso a paso](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Crear metadatos de código de barras PDF417 en C# – Guía completa paso a paso](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [Generar código de barras con texto – Guía completa de Macro PDF417](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Crear código de barras PDF417 en C# – Guía completa paso a paso](/barcode/es/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Crear metadatos de código de barras PDF417 en C# – Guía completa paso a paso](/barcode/es/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [Generar código de barras con texto – Guía completa de Macro PDF417](/barcode/es/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)

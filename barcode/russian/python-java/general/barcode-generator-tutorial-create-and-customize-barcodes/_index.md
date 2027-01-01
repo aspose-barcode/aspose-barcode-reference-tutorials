@@ -180,6 +180,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Узнайте, как генерировать и позиционировать текст штрих‑кода в Java с Aspose.BarCode – настройка текста и стилей](/barcode/english/java/text-and-styling/)
-- [Как создавать изображения штрих‑кода code128 в Java с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Как генерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Узнайте, как генерировать и позиционировать текст штрих‑кода в Java с Aspose.BarCode – настройка текста и стилей](/barcode/ru/java/text-and-styling/)
+- [Как создавать изображения штрих‑кода code128 в Java с Aspose.BarCode](/barcode/ru/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Как генерировать изображение штрих‑кода в Java с Aspose.BarCode](/barcode/ru/java/barcode-rendering-techniques/)

@@ -309,6 +309,6 @@ A: Inte på ett pålitligt sätt. Utan ECI antar streckkoden standard‑ISO‑88
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar Code128-streckkodsbilder i Java med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Skapa CODE_128-streckkod med storleksenhet](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Hur man genererar streckkod – Code 39-konfiguration med Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Hur man skapar Code128-streckkodsbilder i Java med Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Skapa CODE_128-streckkod med storleksenhet](/barcode/sv/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Hur man genererar streckkod – Code 39-konfiguration med Aspose.BarCode](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

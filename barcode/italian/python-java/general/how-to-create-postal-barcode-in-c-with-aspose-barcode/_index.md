@@ -228,6 +228,6 @@ Sperimentando queste varianti, padroneggerai le **soluzioni per generare codici 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to create postal barcode in C# using Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [How to generate postal barcode in C# – planet example](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [How to create postal barcode in C# with custom size and PNG output](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [How to create postal barcode in C# using Aspose](/barcode/it/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [How to generate postal barcode in C# – planet example](/barcode/it/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [How to create postal barcode in C# with custom size and PNG output](/barcode/it/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

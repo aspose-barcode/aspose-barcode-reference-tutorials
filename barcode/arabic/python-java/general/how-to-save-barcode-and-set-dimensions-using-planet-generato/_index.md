@@ -225,6 +225,6 @@ except Exception as e:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ PNG من مثال مولد باركود في بايثون](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [كيفية إنشاء PNG لباركود Planet باستخدام بايثون](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [كيفية إنشاء باركود مع نص باستخدام تنسيق Planet في بايثون](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [كيفية حفظ PNG من مثال مولد باركود في بايثون](/barcode/ar/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [كيفية إنشاء PNG لباركود Planet باستخدام بايثون](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [كيفية إنشاء باركود مع نص باستخدام تنسيق Planet في بايثون](/barcode/ar/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)

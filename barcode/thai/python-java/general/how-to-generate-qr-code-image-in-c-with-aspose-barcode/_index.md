@@ -175,6 +175,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีการสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [วิธีการสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
-- [วิธีการสร้างบาร์โค้ดกำหนดขนาดแบบกำหนดเองและบันทึกภาพใน C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [วิธีการสร้างภาพ QR Code ใน Python ด้วย Aspose.Barcode – คู่มือเต็ม](/barcode/th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [วิธีการสร้างภาพบาร์โค้ดด้วย Aspose.BarCode ใน C#](/barcode/th/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [วิธีการสร้างบาร์โค้ดกำหนดขนาดแบบกำหนดเองและบันทึกภาพใน C#](/barcode/th/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

@@ -230,6 +230,6 @@ Desde aquí puedes explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar código de barras como imagen – guía completa en C#](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Crear imagen de código de barras y guardar en formato PNG en C# con Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Cómo generar imagen de código QR en Python con Aspose.Barcode – Guía completa](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Cómo guardar código de barras como imagen – guía completa en C#](/barcode/es/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Crear imagen de código de barras y guardar en formato PNG en C# con Aspose.BarCode](/barcode/es/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Cómo generar imagen de código QR en Python con Aspose.Barcode – Guía completa](/barcode/es/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

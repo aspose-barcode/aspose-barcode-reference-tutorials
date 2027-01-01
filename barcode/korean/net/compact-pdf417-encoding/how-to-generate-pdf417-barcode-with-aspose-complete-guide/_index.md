@@ -237,6 +237,6 @@ X 차원(`generator.Parameters.Barcode.XDimension.Pixels`)을 늘리거나 컬�
 
 아래 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to generate DataMatrix barcode with Aspose.BarCode for .NET](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

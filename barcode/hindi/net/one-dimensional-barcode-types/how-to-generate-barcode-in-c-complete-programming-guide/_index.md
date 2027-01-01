@@ -266,6 +266,6 @@ Run it after creating a simple `products.csv`:
 
 निम्नलिखित ट्यूटोरियल्स संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [बारकोड कैसे जेनरेट करें - एक-आयामी बारकोड प्रकार](/barcode/english/net/one-dimensional-barcode-types/)
-- [बारकोड कैसे जेनरेट करें – Aspose.BarCode के साथ कोड 39 कॉन्फ़िगरेशन](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [बारकोड कैसे जेनरेट करें - एक-आयामी बारकोड प्रकार](/barcode/hi/net/one-dimensional-barcode-types/)
+- [बारकोड कैसे जेनरेट करें – Aspose.BarCode के साथ कोड 39 कॉन्फ़िगरेशन](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET के साथ DataMatrix बारकोड (ECC 200) कैसे जेनरेट करें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

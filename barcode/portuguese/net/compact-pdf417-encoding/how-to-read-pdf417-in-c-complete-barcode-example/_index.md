@@ -253,6 +253,6 @@ Se a imagem contiver mais de um código de barras,
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Gerar Códigos de Barras PDF417 – Codificação Compacta PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Como Criar Código de Barras – PDF417 Compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Como Ler Códigos DataMatrix com Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Como Gerar Códigos de Barras PDF417 – Codificação Compacta PDF417](/barcode/pt/net/compact-pdf417-encoding/)
+- [Como Criar Código de Barras – PDF417 Compacto com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como Ler Códigos DataMatrix com Aspose.BarCode for .NET](/barcode/pt/net/datamatrix-barcode-reading/)

@@ -217,6 +217,6 @@ Selamat coding, dan silakan bereksperimen dengan simbol barcode lain serta penga
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara mengatur kolom dan baris barcode dengan C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Cara membuat gambar barcode dengan Aspose.Barcode di C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Cara mengatur kolom dan baris barcode dengan C# BarcodeGenerator](/barcode/id/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/id/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cara membuat gambar barcode dengan Aspose.Barcode di C#](/barcode/id/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

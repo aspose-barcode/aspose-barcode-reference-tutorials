@@ -229,6 +229,6 @@ Känn dig fri att anpassa skriptet efter ditt projekts behov och dela dina resul
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkod i Python – komplett steg‑för‑steg guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Skapa streckkod PNG i Python – steg‑för‑steg guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Hur man skapar planet‑streckkod PNG med Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hur man genererar streckkod i Python – komplett steg‑för‑steg guide](/barcode/sv/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Skapa streckkod PNG i Python – steg‑för‑steg guide](/barcode/sv/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Hur man skapar planet‑streckkod PNG med Python](/barcode/sv/python-java/general/how-to-create-planet-barcode-png-with-python/)

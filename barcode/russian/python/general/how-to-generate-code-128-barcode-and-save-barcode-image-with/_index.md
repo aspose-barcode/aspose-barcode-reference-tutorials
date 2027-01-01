@@ -162,6 +162,6 @@ Barcode image saved to YOUR_DIRECTORY/extended_codetext.png
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/ru/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/ru/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/ru/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

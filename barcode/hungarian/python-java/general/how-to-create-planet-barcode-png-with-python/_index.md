@@ -178,6 +178,6 @@ Kísérletezzen különböző adatértékekkel, képméretekkel és kimeneti for
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Create barcode png in Python – Full Aspose.Barcode Guide](/barcode/hu/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Create barcode PNG in Python – step‑by‑step guide](/barcode/hu/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [How to create planet barcode with filled and empty bars](/barcode/hu/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

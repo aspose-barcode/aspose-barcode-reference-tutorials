@@ -219,6 +219,6 @@ Barcode image creation complete.
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/el/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [How to generate barcode set custom size and save image in C#](/barcode/el/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/el/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

@@ -235,6 +235,6 @@ Passen Sie den Code gerne an Ihren eigenen Workflow an, und lassen Sie die Barco
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET generiert](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Barcode‑Bild erzeugen – Code 93 mit Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Wie man die Barcode‑Höhe für eindimensionalen Databar mit Aspose.BarCode für .NET erzeugt und anpasst](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis mit Aspose.BarCode für .NET generiert](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Barcode‑Bild erzeugen – Code 93 mit Aspose.BarCode](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Wie man die Barcode‑Höhe für eindimensionalen Databar mit Aspose.BarCode für .NET erzeugt und anpasst](/barcode/de/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

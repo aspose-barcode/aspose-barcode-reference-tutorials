@@ -238,6 +238,6 @@ Voel je vrij om te experimenteren met verschillende output‑formaten of het scr
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [productnaam weergeven met Python barcode‑bibliotheek – stap‑voor‑stap gids](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Hoe de versie van Aspose.Barcode af te drukken (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Hoe een barcode te genereren met Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [productnaam weergeven met Python barcode‑bibliotheek – stap‑voor‑stap gids](/barcode/nl/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Hoe de versie van Aspose.Barcode af te drukken (Python)](/barcode/nl/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Hoe een barcode te genereren met Aspose.BarCode in Python](/barcode/nl/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

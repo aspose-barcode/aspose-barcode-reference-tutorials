@@ -270,9 +270,9 @@ Probeer het, pas de waarden aan, en kijk hoe scanners reageren. De flexibiliteit
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een barcode – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java barcode bibliotheek – Barcode toevoegen aan PDF met Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Zo maakt u een barcode – Compact PDF417 met Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe maak je een barcode – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java barcode bibliotheek – Barcode toevoegen aan PDF met Aspose](/barcode/nl/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Zo maakt u een barcode – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---  
 **Laatst bijgewerkt:** 2026-09-28  

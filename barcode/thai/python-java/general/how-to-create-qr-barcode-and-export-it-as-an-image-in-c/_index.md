@@ -202,6 +202,6 @@ using (MemoryStream ms = new MemoryStream())
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to generate QR code java using Aspose.BarCode library](/barcode/english/java/barcode-rendering-techniques/)
-- [How to create PDF417 barcode image in C# – complete guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/th/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate QR code java using Aspose.BarCode library](/barcode/th/java/barcode-rendering-techniques/)
+- [How to create PDF417 barcode image in C# – complete guide](/barcode/th/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

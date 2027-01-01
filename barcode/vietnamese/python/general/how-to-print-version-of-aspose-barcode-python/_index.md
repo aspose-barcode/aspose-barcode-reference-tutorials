@@ -245,6 +245,6 @@ Chúc lập trình vui vẻ, và hy vọng các mã vạch của bạn luôn đ�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo ảnh Barcode trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Cách đọc mã DataMatrix với Aspose.BarCode cho .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Cách tạo mã Aztec với tỷ lệ tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo ảnh Barcode trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)
+- [Cách đọc mã DataMatrix với Aspose.BarCode cho .NET](/barcode/vi/net/datamatrix-barcode-reading/)
+- [Cách tạo mã Aztec với tỷ lệ tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

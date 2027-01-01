@@ -179,6 +179,6 @@ Chúc bạn lập trình vui vẻ và tận hưởng sức mạnh của Aspose.B
 
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/vi/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- How to Set License in Aspose.BarCode for Python – Complete Guide
+- [How to print library version in Python using Aspose.Barcode](/barcode/vi/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

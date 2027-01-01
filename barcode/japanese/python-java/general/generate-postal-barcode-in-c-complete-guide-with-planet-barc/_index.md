@@ -236,6 +236,6 @@ namespace PostalBarcodeDemo
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Javaでバーコードを生成する方法 – Asposeによるオーストラリアポストバーコード](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [バーコード画像を生成 – Aspose.BarCodeでCode 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [バーコードを生成する方法 – Aspose.BarCodeでCode 39の設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Javaでバーコードを生成する方法 – Asposeによるオーストラリアポストバーコード](/barcode/ja/java/barcode-configuration/generating-australia-post-barcode/)
+- [バーコード画像を生成 – Aspose.BarCodeでCode 93](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [バーコードを生成する方法 – Aspose.BarCodeでCode 39の設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

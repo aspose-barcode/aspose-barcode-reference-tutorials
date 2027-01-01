@@ -211,6 +211,6 @@ Barcode saved to C:\Barcodes\CompactPdf417.png
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [PDF417 바코드 생성 – 컴팩트 PDF417 인코딩](/barcode/english/net/compact-pdf417-encoding/)
-- [바코드 만들기 – Aspose.BarCode를 이용한 컴팩트 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET을 사용해 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [PDF417 바코드 생성 – 컴팩트 PDF417 인코딩](/barcode/ko/net/compact-pdf417-encoding/)
+- [바코드 만들기 – Aspose.BarCode를 이용한 컴팩트 PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET을 사용해 사용자 정의 종횡비로 Aztec 바코드 생성](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

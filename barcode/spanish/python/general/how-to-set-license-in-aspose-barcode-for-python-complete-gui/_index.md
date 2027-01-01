@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Cómo establecer la licencia en Aspose.BarCode para Python rápidamente,
   abarcando la configuración de la licencia de Aspose, la ruta de la licencia y la
   configuración de la licencia de códigos de barras para una generación fluida de
   códigos de barras.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,6 +226,6 @@ Uniendo todo, aquí tienes un script único que puedes ejecutar de inmediato. In
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Crear código de barras con Aspose - Establecer dimensiones X & Y en Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/es/java/barcode-rendering-techniques/)
+- [Generar código de barras Java - Establecer texto del código usando Aspose.BarCode](/barcode/es/java/text-and-styling/setting-code-text/)
+- [Crear código de barras con Aspose - Establecer dimensiones X & Y en Java](/barcode/es/java/barcode-configuration/managing-x-y-dimension-barcode/)

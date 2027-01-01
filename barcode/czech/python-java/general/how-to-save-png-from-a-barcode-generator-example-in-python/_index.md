@@ -186,6 +186,6 @@ Nyní víte **how to save PNG** z příkladu generátoru čárových kódů, jak
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Jak vytvořit PNG čárového kódu s vlastním poměrem stran v C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Jak vygenerovat sadu čárových kódů s vlastním rozměrem a uložit obrázek v C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/cs/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Jak vytvořit PNG čárového kódu s vlastním poměrem stran v C#](/barcode/cs/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Jak vygenerovat sadu čárových kódů s vlastním rozměrem a uložit obrázek v C#](/barcode/cs/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

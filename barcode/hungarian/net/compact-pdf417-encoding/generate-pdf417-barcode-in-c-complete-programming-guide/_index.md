@@ -255,6 +255,6 @@ Kísérletezz bátran a további paraméterekkel, és ne habozz megosztani az er
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk PDF417 vonalkódokat – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode-dal](/barcode/english/java/barcode-rendering-techniques/)
+- [Hogyan készítsünk vonalkódot – Kompakt PDF417 az Aspose.BarCode-dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk PDF417 vonalkódokat – Kompakt PDF417 kódolás](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan generáljunk vonalkód képet Java-ban az Aspose.BarCode-dal](/barcode/hu/java/barcode-rendering-techniques/)

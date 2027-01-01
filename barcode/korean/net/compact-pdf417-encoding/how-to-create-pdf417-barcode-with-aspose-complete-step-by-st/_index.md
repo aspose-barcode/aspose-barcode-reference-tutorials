@@ -249,6 +249,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [바코드 생성 방법 – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET를 사용한 Code 16K 바코드 조용 영역 생성 방법](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [바코드 PNG 생성 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [바코드 생성 방법 – Compact PDF417 with Aspose.BarCode](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET를 사용한 Code 16K 바코드 조용 영역 생성 방법](/barcode/ko/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [바코드 PNG 생성 – DataMatrix 종횡비 – Aspose.BarCode](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

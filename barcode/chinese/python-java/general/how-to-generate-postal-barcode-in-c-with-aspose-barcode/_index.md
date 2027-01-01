@@ -195,6 +195,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均包含完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.BarCode 自定义补充空间生成条码图像](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [使用 Aspose.BarCode 配置 Code 39 条码](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [使用 Aspose.BarCode for .NET 配置 DataMatrix 条码 (ECC 200)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [使用 Aspose.BarCode 自定义补充空间生成条码图像](/barcode/zh/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [使用 Aspose.BarCode 配置 Code 39 条码](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [使用 Aspose.BarCode for .NET 配置 DataMatrix 条码 (ECC 200)](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

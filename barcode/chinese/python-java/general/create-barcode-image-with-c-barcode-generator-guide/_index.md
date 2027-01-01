@@ -208,6 +208,6 @@ foreach (int ratio in ratios)
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [创建条码 PNG – DataMatrix 宽高比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [barcode generator tutorial c# – 使用 Aspose.BarCode for .NET 自定义 Code 16K 条码宽高比](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [创建条码 PNG – DataMatrix 宽高比 – Aspose.BarCode](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [barcode generator tutorial c# – 使用 Aspose.BarCode for .NET 自定义 Code 16K 条码宽高比](/barcode/zh/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

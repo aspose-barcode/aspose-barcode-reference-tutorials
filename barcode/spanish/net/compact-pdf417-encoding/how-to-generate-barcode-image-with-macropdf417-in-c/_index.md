@@ -183,6 +183,6 @@ El tamaño del archivo de imagen será aproximadamente 30‑40 KB, dependiendo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Generar imagen de código de barras PDF417 con Aspose.BarCode en C# – guía paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [Cómo generar un código de barras con texto personalizado usando Aspose.BarCode para .NET](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [Cómo leer códigos de barras de una imagen usando C# con Aspose.BarCode – guía paso a paso](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Generar imagen de código de barras PDF417 con Aspose.BarCode en C# – guía paso a paso](/barcode/es/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [Cómo generar un código de barras con texto personalizado usando Aspose.BarCode para .NET](/barcode/es/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [Cómo leer códigos de barras de una imagen usando C# con Aspose.BarCode – guía paso a paso](/barcode/es/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

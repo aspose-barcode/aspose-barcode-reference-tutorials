@@ -240,6 +240,6 @@ foreach (int h in heights)
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [바코드 맞춤 높이 만들기 – 1차원 바코드](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [1차원 Databar 바코드 높이 조정](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Aspose.BarCode for .NET를 사용한 Code 16K 바코드 종횡비 맞춤](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [바코드 맞춤 높이 만들기 – 1차원 바코드](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [1차원 Databar 바코드 높이 조정](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Aspose.BarCode for .NET를 사용한 Code 16K 바코드 종횡비 맞춤](/barcode/ko/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

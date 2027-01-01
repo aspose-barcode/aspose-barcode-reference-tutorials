@@ -271,9 +271,9 @@ Spróbuj, zmodyfikuj wartości i zobacz, jak reagują skanery. Elastyczność Ma
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [biblioteka kodów kreskowych java – Dodaj kod kreskowy do PDF przy użyciu Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [Jak stworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak utworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [biblioteka kodów kreskowych java – Dodaj kod kreskowy do PDF przy użyciu Aspose](/barcode/pl/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Jak stworzyć kod kreskowy – Kompaktowy PDF417 z Aspose.BarCode](/barcode/pl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 

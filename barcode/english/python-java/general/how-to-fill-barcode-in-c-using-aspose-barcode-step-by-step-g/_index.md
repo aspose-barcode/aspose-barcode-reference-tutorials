@@ -206,6 +206,6 @@ From here you can explore additional features such as adding human‑readable te
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to create planet barcode with filled and empty bars](/barcode/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

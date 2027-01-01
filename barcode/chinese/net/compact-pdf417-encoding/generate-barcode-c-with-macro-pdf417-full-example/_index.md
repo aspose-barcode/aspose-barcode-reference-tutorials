@@ -235,6 +235,6 @@ Barcode saved to C:\Barcodes\ExtPDF417Meta.png
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [生成条形码图像 – 使用 Aspose.BarCode 的 Code 93](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条形码的高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [生成条形码图像 – 使用 Aspose.BarCode 的 Code 93](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成并调整一维 Databar 条形码的高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

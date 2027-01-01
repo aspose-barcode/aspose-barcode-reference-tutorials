@@ -298,6 +298,6 @@ Now that you know **how to generate QR code
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как сгенерировать изображение штрих‑кода в Java с помощью Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Как создать расширенный codetext для dotcode с помощью Aspose.BarCode для .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Как сгенерировать изображение штрих‑кода в Java с помощью Aspose.BarCode](/barcode/ru/java/barcode-rendering-techniques/)
+- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как создать расширенный codetext для dotcode с помощью Aspose.BarCode для .NET](/barcode/ru/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

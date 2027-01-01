@@ -219,6 +219,6 @@ Kodlamaktan keyif alın ve örneği kendi projenizin ihtiyaçlarına göre özg�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile Barkod Oluşturma – Tam Konfigürasyon Rehberi](/barcode/english/java/barcode-configuration/)
-- [Aspose.BarCode Kullanarak Java'da Barkoda Alt Yazı Ekleme](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Aspose.BarCode ile Java'da Barkod Görüntüsü Oluşturma](/barcode/english/java/barcode-rendering-techniques/)
+- [Java ile Barkod Oluşturma – Tam Konfigürasyon Rehberi](/barcode/tr/java/barcode-configuration/)
+- [Aspose.BarCode Kullanarak Java'da Barkoda Alt Yazı Ekleme](/barcode/tr/java/text-and-styling/adding-caption-barcode/)
+- [Aspose.BarCode ile Java'da Barkod Görüntüsü Oluşturma](/barcode/tr/java/barcode-rendering-techniques/)

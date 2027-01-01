@@ -148,6 +148,6 @@ Viel Spaß beim Coden und experimentieren Sie gern mit verschiedenen Makro‑Wer
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [How to Set Border for ITF-14 Barcode Customization](/barcode/english/net/itf-14-barcode-customization/)
+- [How to create barcode quiet zone for Code 16K using Aspose.BarCode for .NET](/barcode/de/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [How to create dotcode extended codetext with Aspose.BarCode for .NET](/barcode/de/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [How to Set Border for ITF-14 Barcode Customization](/barcode/de/net/itf-14-barcode-customization/)

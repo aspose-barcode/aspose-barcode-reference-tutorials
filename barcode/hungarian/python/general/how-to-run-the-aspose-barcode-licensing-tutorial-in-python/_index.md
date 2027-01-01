@@ -182,6 +182,6 @@ Jó kódolást, és élvezd az Aspose.Barcode erejét Python projektjeidben!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat saját projektjeidben.
 
-- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [How to Set License in Aspose.BarCode for Python – Complete Guide](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [How to print library version in Python using Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [How to Apply License in Aspose.BarCode for Python.NET](/barcode/hu/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- How to Set License in Aspose.BarCode for Python – Complete Guide
+- [How to print library version in Python using Aspose.Barcode](/barcode/hu/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

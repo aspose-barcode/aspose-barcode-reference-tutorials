@@ -250,9 +250,9 @@ When you integrate this into a larger service, replace `Console.WriteLine` with 
 **J:** Satu file lisensi dapat digunakan pada beberapa server selama total jumlah instance bersamaan tidak melebihi jumlah seat yang dibeli.
 
 ## Artikel Terkait
-- [Cara Membuat Barcode PDF417 – Enkoding PDF417 Kompak](/barcode/english/net/compact-pdf417-encoding/)
-- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [Cara Membuat Barcode PDF417 – Enkoding PDF417 Kompak](/barcode/id/net/compact-pdf417-encoding/)
+- [Cara Membuat Barcode – PDF417 Kompak dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Membaca Barcode DataMatrix dengan Aspose.BarCode untuk .NET](/barcode/id/net/datamatrix-barcode-reading/)
 
 ---
 

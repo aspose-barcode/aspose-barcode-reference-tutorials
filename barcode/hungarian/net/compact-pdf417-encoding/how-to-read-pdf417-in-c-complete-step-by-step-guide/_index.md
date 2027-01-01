@@ -308,9 +308,9 @@ namespace Pdf417ReaderDemo
 * **Integrálás ASP.NET Core‑val** – tegye elérhetővé egy webes végpontot, amely fogad egy feltöltött képet és JSON‑ban adja vissza a dekódolt mezőket.  
 
 ### További hasznos linkek
-- [Hogyan olvassuk a DataMatrix vonalkódokat az Aspose.BarCode for .NET‑tel](/barcode/english/net/datamatrix-barcode-reading/)  
-- [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
-- [Olvassa a DataMatrix vonalkódot C#‑ban – DataMatrix mód generálása (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Hogyan olvassuk a DataMatrix vonalkódokat az Aspose.BarCode for .NET‑tel](/barcode/hu/net/datamatrix-barcode-reading/)  
+- [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
+- [Olvassa a DataMatrix vonalkódot C#‑ban – DataMatrix mód generálása (Auto)](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 
 Kísérletezz nyugodtan: módosítsd a kép útvonalát, helyezz egy sima PDF417‑et ugyanabba a mappába, vagy állítsd be a `DecodeType` zászlókat, hogy lásd, hogyan viselkedik a könyvtár. Minél többet játszol vele, annál magabiztosabb leszel a **read barcode image c#** szcenáriókban.
 

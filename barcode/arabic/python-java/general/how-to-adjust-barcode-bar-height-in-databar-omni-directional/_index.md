@@ -196,6 +196,6 @@ python adjust_barcode_height.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية ضبط العرض وتعديل الارتفاع لباركود GS1 DataBar Omni‑Directional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [إنشاء صورة باركود DataBar Omni‑Directional في Python](/barcode/english/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
-- [.net مولد باركود – تغيير ارتفاع الباركود](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
+- [كيفية ضبط العرض وتعديل الارتفاع لباركود GS1 DataBar Omni‑Directional](/barcode/ar/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [إنشاء صورة باركود DataBar Omni‑Directional في Python](/barcode/ar/python-java/general/create-omni-directional-databar-and-barcode-image-in-python/)
+- [.net مولد باركود – تغيير ارتفاع الباركود](/barcode/ar/python-java/general/net-barcode-generator-change-barcode-height/)

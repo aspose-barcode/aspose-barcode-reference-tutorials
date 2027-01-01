@@ -200,6 +200,6 @@ Silakan bereksperimen dengan parameter-parameter tersebut, dan bagikan hasil And
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Hasilkan barcode C# dengan Macro PDF417 – contoh lengkap](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
-- [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [Cara menghasilkan PDF417 barcode di C# dengan dimensi khusus](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Hasilkan barcode C# dengan Macro PDF417 – contoh lengkap](/barcode/id/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
+- [Cara Menghasilkan PDF417 Barcode – Panduan Pemrograman Lengkap](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Cara menghasilkan PDF417 barcode di C# dengan dimensi khusus](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

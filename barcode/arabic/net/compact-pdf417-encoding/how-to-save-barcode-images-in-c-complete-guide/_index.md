@@ -219,6 +219,6 @@ license.SetLicense("Aspose.BarCode.lic");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود PDF417 – ترميز PDF417 المدمج](/barcode/english/net/compact-pdf417-encoding/)
-- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
+- [كيفية إنشاء باركود PDF417 – ترميز PDF417 المدمج](/barcode/ar/net/compact-pdf417-encoding/)
+- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/ar/net/one-dimensional-barcode-types/)

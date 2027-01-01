@@ -239,6 +239,6 @@ Iterálj az adataidon, minden lépésben növeld a `MacroPdf417SegmentID`‑t, t
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódot Aspose.BarCode‑dal .NET‑hez](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) Aspose.BarCode‑dal .NET‑hez](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódot Aspose.BarCode‑dal .NET‑hez](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) Aspose.BarCode‑dal .NET‑hez](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

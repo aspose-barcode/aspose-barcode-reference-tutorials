@@ -260,6 +260,6 @@ Silakan bereksperimen dengan kode, mengintegrasikannya ke dalam alat Anda sendir
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [menampilkan nama produk menggunakan pustaka Python barcode – panduan langkah demi langkah](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Cara Membuat Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Cara Membuat Barcode di C# – Panduan Lengkap Aspose.Barcode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)
+- [menampilkan nama produk menggunakan pustaka Python barcode – panduan langkah demi langkah](/barcode/id/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Cara Membuat Gambar QR Code di Python dengan Aspose.Barcode – Panduan Lengkap](/barcode/id/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Cara Membuat Barcode di C# – Panduan Lengkap Aspose.Barcode](/barcode/id/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)

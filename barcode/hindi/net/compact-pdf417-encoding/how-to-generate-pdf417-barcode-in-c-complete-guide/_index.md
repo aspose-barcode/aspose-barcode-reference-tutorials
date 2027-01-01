@@ -161,6 +161,6 @@ dotnet run
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच खोजने में मदद करती हैं।
 
-- [C# में PDF417 बारकोड जेनरेट करें – कॉम्पैक्ट लेआउट के साथ पूर्ण गाइड](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Aspose बारकोड उदाहरण: C# में मैक्रो PDF417 जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [C# में बारकोड सहेजना – PDF417 बारकोड जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [C# में PDF417 बारकोड जेनरेट करें – कॉम्पैक्ट लेआउट के साथ पूर्ण गाइड](/barcode/hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Aspose बारकोड उदाहरण: C# में मैक्रो PDF417 जेनरेट करें](/barcode/hi/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [C# में बारकोड सहेजना – PDF417 बारकोड जेनरेट करें](/barcode/hi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

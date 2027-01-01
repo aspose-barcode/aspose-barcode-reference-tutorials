@@ -242,6 +242,6 @@ C# と Aspose.BarCode を使って **郵便バーコード** 画像を作成す�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [How to create planet barcode with filled and empty bars](/barcode/ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to create RM4SCC barcode and generate planet barcode in C#](/barcode/ja/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/ja/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

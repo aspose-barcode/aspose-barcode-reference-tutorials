@@ -230,6 +230,6 @@ namespace BarcodeDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Aspose.BarCode for .NET के साथ कस्टम aspect ratio के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [बारकोड कैसे जेनरेट करें - वन‑डायमेंशनल बारकोड टाइप्स](/barcode/english/net/one-dimensional-barcode-types/)
+- [Aspose.BarCode के साथ DataMatrix C40 का उपयोग करके PNG कैसे सहेजें](/barcode/hi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Aspose.BarCode for .NET के साथ कस्टम aspect ratio के साथ Aztec बारकोड कैसे जेनरेट करें](/barcode/hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [बारकोड कैसे जेनरेट करें - वन‑डायमेंशनल बारकोड टाइप्स](/barcode/hi/net/one-dimensional-barcode-types/)

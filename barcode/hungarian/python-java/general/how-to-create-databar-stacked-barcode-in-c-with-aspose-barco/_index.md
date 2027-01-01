@@ -236,6 +236,6 @@ Boldog kódolást, és legyenek a beolvasásaid mindig sikeresek!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Barcode Generator C# – DataBar Expanded Stacked képek létrehozása](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Aspose.BarCode Databar vonalkód generálása .NET API-val – sor és oszlop konfiguráció](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode Generator C# – DataBar Expanded Stacked képek létrehozása](/barcode/hu/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [databar expanded stacked vonalkód útmutató – hogyan generáljuk és méretezzük C#-ban](/barcode/hu/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Aspose.BarCode Databar vonalkód generálása .NET API-val – sor és oszlop konfiguráció](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

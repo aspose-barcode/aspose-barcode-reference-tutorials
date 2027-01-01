@@ -251,6 +251,6 @@ Aspose.BarCode 在评估模式下可用，但生成的条码会带有小水印�
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.BarCode 创建条码 – 紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何生成 PDF417 条码 – 紧凑 PDF417 编码](/barcode/english/net/compact-pdf417-encoding/)
-- [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/english/java/barcode-rendering-techniques/)
+- [如何使用 Aspose.BarCode 创建条码 – 紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何生成 PDF417 条码 – 紧凑 PDF417 编码](/barcode/zh/net/compact-pdf417-encoding/)
+- [如何在 Java 中使用 Aspose.BarCode 生成条码图像](/barcode/zh/java/barcode-rendering-techniques/)

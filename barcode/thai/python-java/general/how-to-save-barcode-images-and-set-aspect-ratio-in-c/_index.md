@@ -196,6 +196,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีสร้างรูปภาพบาร์โค้ดใน C# ด้วย DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [วิธีสร้างรูปภาพบาร์โค้ดและปรับอัตราส่วนภาพใน C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [วิธีบันทึกรูปภาพบาร์โค้ดใน C# ด้วย BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [วิธีสร้างรูปภาพบาร์โค้ดใน C# ด้วย DataBar Stacked Omni‑Directional](/barcode/th/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [วิธีสร้างรูปภาพบาร์โค้ดและปรับอัตราส่วนภาพใน C#](/barcode/th/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [วิธีบันทึกรูปภาพบาร์โค้ดใน C# ด้วย BarcodeGenerator API](/barcode/th/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

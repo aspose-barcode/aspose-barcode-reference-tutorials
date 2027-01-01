@@ -228,6 +228,6 @@ Silakan bereksperimen dengan modul yang lebih besar, format alternatif, atau sum
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat gambar barcode dengan Aspose.Barcode – panduan langkah demi langkah](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Buat gambar barcode dan simpan dalam format PNG di C# dengan Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Cara membuat barcode micro pdf417 dan menghasilkan PNG di C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Cara membuat gambar barcode dengan Aspose.Barcode – panduan langkah demi langkah](/barcode/id/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Buat gambar barcode dan simpan dalam format PNG di C# dengan Aspose.BarCode](/barcode/id/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Cara membuat barcode micro pdf417 dan menghasilkan PNG di C#](/barcode/id/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

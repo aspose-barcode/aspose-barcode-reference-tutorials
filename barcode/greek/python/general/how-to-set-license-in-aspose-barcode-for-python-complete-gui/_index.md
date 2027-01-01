@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Πώς να ορίσετε άδεια στο Aspose.BarCode για Python γρήγορα, καλύπτοντας
   τη ρύθμιση της άδειας Aspose, τον καθορισμό της διαδρομής της άδειας και τη διαμόρφωση
   της άδειας barcode για απρόσκοπτη δημιουργία barcode.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ else:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα-βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Εικόνα Barcode σε Java με Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Δημιουργία Barcode Java - Ορισμός Κειμένου Κώδικα με Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Δημιουργία Barcode με Aspose - Ορισμός Διαστάσεων X & Y σε Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Πώς να Δημιουργήσετε Εικόνα Barcode σε Java με Aspose.BarCode](/barcode/el/java/barcode-rendering-techniques/)
+- [Δημιουργία Barcode Java - Ορισμός Κειμένου Κώδικα με Aspose.BarCode](/barcode/el/java/text-and-styling/setting-code-text/)
+- [Δημιουργία Barcode με Aspose - Ορισμός Διαστάσεων X & Y σε Java](/barcode/el/java/barcode-configuration/managing-x-y-dimension-barcode/)

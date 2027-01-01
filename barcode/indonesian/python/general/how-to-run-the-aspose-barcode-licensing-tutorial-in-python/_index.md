@@ -181,6 +181,6 @@ Selamat coding, dan nikmati kekuatan Aspose.Barcode dalam proyek Python Anda!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menerapkan Lisensi di Aspose.BarCode untuk Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [Cara Mengatur Lisensi di Aspose.BarCode untuk Python – Panduan Lengkap](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Cara mencetak versi perpustakaan di Python menggunakan Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [Cara Menerapkan Lisensi di Aspose.BarCode untuk Python.NET](/barcode/id/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- Cara Mengatur Lisensi di Aspose.BarCode untuk Python – Panduan Lengkap
+- [Cara mencetak versi perpustakaan di Python menggunakan Aspose.Barcode](/barcode/id/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

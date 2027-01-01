@@ -271,6 +271,6 @@ Passen Sie den Code gern an Ihr eigenes Projekt an und teilen Sie Ihre Ergebniss
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [PDF417‑Barcode als PNG in C# generieren – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
-- [Wie man PDF417‑Barcode in C# generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Wie man PDF417‑Barcode in C# mit benutzerdefinierten Abmessungen generiert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [PDF417‑Barcode als PNG in C# generieren – Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/compact-pdf417-encoding/generate-pdf417-barcode-as-png-in-c-step-by-step-guide/)
+- [Wie man PDF417‑Barcode in C# generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Wie man PDF417‑Barcode in C# mit benutzerdefinierten Abmessungen generiert](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

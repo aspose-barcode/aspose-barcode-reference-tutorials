@@ -193,9 +193,9 @@ Chúc lập trình vui vẻ, và hy vọng mã vạch của bạn luôn được
 ## Bạn nên học gì tiếp theo?
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch – PDF417 gọn gàng với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Cách tạo mã vạch – PDF417 gọn gàng với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách tạo hình ảnh mã vạch trong Java với Aspose.BarCode](/barcode/vi/java/barcode-rendering-techniques/)
+- [Tạo mã vạch Java – Đặt độ phân giải hình ảnh với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Câu hỏi thường gặp
 

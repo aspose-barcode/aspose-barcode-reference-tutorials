@@ -259,6 +259,6 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [如何調整條碼尺寸 – 使用 Aspose.BarCode for .NET 調整 Codablock F 長寬比](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [如何使用 Aspose.BarCode for .NET 產生與調整一維 Databar 條碼高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何使用 Aspose.BarCode for .NET 產生自訂長寬比的 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何調整條碼尺寸 – 使用 Aspose.BarCode for .NET 調整 Codablock F 長寬比](/barcode/zh-hant/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode for .NET 產生與調整一維 Databar 條碼高度](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

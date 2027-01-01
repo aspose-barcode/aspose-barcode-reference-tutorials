@@ -168,6 +168,6 @@ Boldog kódolást, és hagyd, hogy a vonalkódjaid végezzék a nehéz munkát!
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban – teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Hogyan generáljunk micro PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hogyan állítsuk be a hibaszintet PDF417 vonalkódban – teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban – teljes lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Hogyan generáljunk micro PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hogyan állítsuk be a hibaszintet PDF417 vonalkódban – teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

@@ -240,5 +240,5 @@ Desde aquí puedes experimentar con otras simbologías (`EncodeTypes.QR`, `Encod
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear una imagen de código de barras y ajustar su relación de aspecto en C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Cómo usar un generador de códigos de barras C# para crear códigos DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Cómo crear una imagen de código de barras y ajustar su relación de aspecto en C#](/barcode/es/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Cómo usar un generador de códigos de barras C# para crear códigos DataBar](/barcode/es/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

@@ -226,6 +226,6 @@ Nyugodtan kísérletezz nagyobb modulokkal, alternatív formátumokkal vagy dina
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode segítségével – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Vonalkód kép létrehozása és PNG formátumban mentése C#-ban az Aspose.BarCode segítségével](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Hogyan hozzunk létre micro pdf417 vonalkódot és generáljunk PNG-t C#-ban](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Hogyan hozzunk létre vonalkód képet az Aspose.Barcode segítségével – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Vonalkód kép létrehozása és PNG formátumban mentése C#-ban az Aspose.BarCode segítségével](/barcode/hu/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Hogyan hozzunk létre micro pdf417 vonalkódot és generáljunk PNG-t C#-ban](/barcode/hu/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

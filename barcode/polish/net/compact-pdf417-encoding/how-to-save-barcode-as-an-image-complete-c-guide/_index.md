@@ -212,9 +212,9 @@ O: Sprawdź ustawienia wymiaru X i kolumn, zapewnij odpowiedni kontrast i przete
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać PNG używając DataMatrix C40 z Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Jak ustawić obramowanie dla dostosowania kodu ITF-14](/barcode/english/net/itf-14-barcode-customization/)
-- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji używając Aspose.BarCode dla .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak zapisać PNG używając DataMatrix C40 z Aspose.BarCode](/barcode/pl/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Jak ustawić obramowanie dla dostosowania kodu ITF-14](/barcode/pl/net/itf-14-barcode-customization/)
+- [Jak wygenerować kod Aztec z niestandardowym współczynnikiem proporcji używając Aspose.BarCode dla .NET](/barcode/pl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

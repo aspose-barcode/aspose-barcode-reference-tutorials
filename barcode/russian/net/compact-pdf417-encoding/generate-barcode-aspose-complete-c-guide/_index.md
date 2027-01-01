@@ -261,9 +261,9 @@ A: Используйте Aspose.PDF для вставки сгенериров�
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Как сгенерировать DataMatrix штрих‑код с Aspose.BarCode для .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Генерация штрих‑кода Java – установить текст кода с помощью Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Как создать штрих‑код – Compact PDF417 с Aspose.BarCode](/barcode/ru/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Как сгенерировать DataMatrix штрих‑код с Aspose.BarCode для .NET](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Генерация штрих‑кода Java – установить текст кода с помощью Aspose.BarCode](/barcode/ru/java/text-and-styling/setting-code-text/)
 
 ---
 

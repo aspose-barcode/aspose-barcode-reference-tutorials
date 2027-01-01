@@ -220,6 +220,6 @@ Voici un programme autonome que vous pouvez copier dans un nouveau projet consol
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code-barres Java – code-barres Australia Post avec Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Créer un encodage Databar unidimensionnel GS1 avec Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Comment créer une zone silencieuse de code-barres .NET pour Code 16K avec Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Comment générer un code-barres Java – code-barres Australia Post avec Aspose](/barcode/fr/java/barcode-configuration/generating-australia-post-barcode/)
+- [Créer un encodage Databar unidimensionnel GS1 avec Aspose.BarCode](/barcode/fr/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Comment créer une zone silencieuse de code-barres .NET pour Code 16K avec Aspose.BarCode](/barcode/fr/net/code-16k-encoding/code-16k-quiet-zone-settings/)

@@ -228,6 +228,6 @@ namespace PostalBarcodeDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [채워진 바와 비어있는 바로 플래닛 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [C#에서 플래닛 바코드의 너비 설정 및 생성 방법](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C#에서 우편 바코드 생성 – 전체 생성기 예제](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [채워진 바와 비어있는 바로 플래닛 바코드 생성 방법](/barcode/ko/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [C#에서 플래닛 바코드의 너비 설정 및 생성 방법](/barcode/ko/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C#에서 우편 바코드 생성 – 전체 생성기 예제](/barcode/ko/python-java/general/create-postal-barcode-in-c-full-generator-example/)

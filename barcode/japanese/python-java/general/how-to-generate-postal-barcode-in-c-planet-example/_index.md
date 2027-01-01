@@ -228,6 +228,6 @@ namespace PostalBarcodeDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [塗りつぶしバーと空白バーの Planet バーコードの作成方法](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [C# で幅を設定し Planet バーコードを生成する方法](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [C# で郵便バーコードを作成 – 完全ジェネレータ例](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [塗りつぶしバーと空白バーの Planet バーコードの作成方法](/barcode/ja/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [C# で幅を設定し Planet バーコードを生成する方法](/barcode/ja/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [C# で郵便バーコードを作成 – 完全ジェネレータ例](/barcode/ja/python-java/general/create-postal-barcode-in-c-full-generator-example/)

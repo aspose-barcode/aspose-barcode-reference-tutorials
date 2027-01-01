@@ -225,6 +225,6 @@ class FullExample
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать изображение штрих‑кода DotCode – строки и колонки (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Создать изображение штрих‑кода c# – Настройка строк и колонок Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Как создать расширенный код текста dotcode с Aspose.BarCode для .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Создать изображение штрих‑кода DotCode – строки и колонки (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Создать изображение штрих‑кода c# – Настройка строк и колонок Codablock F](/barcode/ru/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Как создать расширенный код текста dotcode с Aspose.BarCode для .NET](/barcode/ru/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

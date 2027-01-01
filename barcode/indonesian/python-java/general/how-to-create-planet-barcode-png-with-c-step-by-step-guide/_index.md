@@ -222,6 +222,6 @@ Silakan bereksperimen dengan ketebalan batang, warna, dan resolusi gambar untuk 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Gambar Planet Barcode di C# – Cara Menghasilkan Barcode Pos](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Buat Planet Barcode di C# – Panduan Lengkap Langkah demi Langkah](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Hasilkan Barcode PNG dengan Aspose.BarCode untuk .NET: Baris Terisi Satu Dimensi](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)
+- [Buat Gambar Planet Barcode di C# – Cara Menghasilkan Barcode Pos](/barcode/id/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Buat Planet Barcode di C# – Panduan Lengkap Langkah demi Langkah](/barcode/id/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Hasilkan Barcode PNG dengan Aspose.BarCode untuk .NET: Baris Terisi Satu Dimensi](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-filled-bars-configuration/)

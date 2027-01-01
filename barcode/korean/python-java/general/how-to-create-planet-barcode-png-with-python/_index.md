@@ -176,6 +176,6 @@ These extensions leverage the same core logic demonstrated here while adding aut
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Python에서 바코드 PNG 만들기 – 전체 Aspose.Barcode 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Python에서 바코드 PNG 만들기 – 단계별 가이드](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [채워진 바와 빈 바를 사용한 Planet 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Python에서 바코드 PNG 만들기 – 전체 Aspose.Barcode 가이드](/barcode/ko/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Python에서 바코드 PNG 만들기 – 단계별 가이드](/barcode/ko/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [채워진 바와 빈 바를 사용한 Planet 바코드 생성 방법](/barcode/ko/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

@@ -222,6 +222,6 @@ dotnet run
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하도록 돕습니다.
 
-- [C#에서 barcode PNG 만들기 – 단계별 가이드](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [C#에서 사용자 지정 종횡비로 barcode PNG 만들기](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [C# 바코드 생성기를 사용해 Planet 바코드 만들기](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [C#에서 barcode PNG 만들기 – 단계별 가이드](/barcode/ko/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [C#에서 사용자 지정 종횡비로 barcode PNG 만들기](/barcode/ko/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [C# 바코드 생성기를 사용해 Planet 바코드 만들기](/barcode/ko/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

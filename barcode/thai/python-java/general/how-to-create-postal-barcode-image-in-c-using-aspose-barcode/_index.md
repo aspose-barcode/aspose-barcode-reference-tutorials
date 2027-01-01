@@ -241,6 +241,6 @@ catch (ArgumentException ex)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือเต็มขั้นตอน](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [สร้างบาร์โค้ดไปรษณีย์ใน C# – คู่มือครบถ้วนกับบาร์โค้ด Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [สร้างภาพบาร์โค้ดไปรษณีย์ใน C# – คู่มือเต็มขั้นตอน](/barcode/th/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [สร้างบาร์โค้ดไปรษณีย์ใน C# – คู่มือครบถ้วนกับบาร์โค้ด Planet](/barcode/th/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [วิธีสร้างบาร์โค้ดไปรษณีย์ใน C# ด้วย Aspose.BarCode](/barcode/th/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

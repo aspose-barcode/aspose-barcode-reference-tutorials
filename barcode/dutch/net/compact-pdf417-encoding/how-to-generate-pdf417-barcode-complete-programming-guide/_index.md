@@ -190,6 +190,6 @@ Veel programmeerplezier, en moge je scans altijd perfect zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF417‑barcodes te genereren – Compact PDF417‑codering](/barcode/english/net/compact-pdf417-encoding/)
-- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hoe DataMatrix‑barcodes (ECC 200) te genereren met Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Hoe PDF417‑barcodes te genereren – Compact PDF417‑codering](/barcode/nl/net/compact-pdf417-encoding/)
+- [Hoe een barcode te maken – Compact PDF417 met Aspose.BarCode](/barcode/nl/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hoe DataMatrix‑barcodes (ECC 200) te genereren met Aspose.BarCode for .NET](/barcode/nl/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

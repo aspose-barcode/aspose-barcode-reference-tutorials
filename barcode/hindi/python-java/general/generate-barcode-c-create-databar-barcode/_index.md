@@ -214,6 +214,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकते हैं।
 
-- [बारकोड छवि उत्पन्न करें – GS1 कूपन UPC‑A डेटाबार](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Aspose.BarCode for .NET के साथ कस्टम एस्पेक्ट रेशियो वाला Aztec बारकोड कैसे जनरेट करें](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [DataMatrix बारकोड जनरेट करें – Aspose.BarCode के साथ प्रो गाइड](/barcode/english/net/datamatrix-barcode-configuration/)
+- [बारकोड छवि उत्पन्न करें – GS1 कूपन UPC‑A डेटाबार](/barcode/hi/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Aspose.BarCode for .NET के साथ कस्टम एस्पेक्ट रेशियो वाला Aztec बारकोड कैसे जनरेट करें](/barcode/hi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [DataMatrix बारकोड जनरेट करें – Aspose.BarCode के साथ प्रो गाइड](/barcode/hi/net/datamatrix-barcode-configuration/)

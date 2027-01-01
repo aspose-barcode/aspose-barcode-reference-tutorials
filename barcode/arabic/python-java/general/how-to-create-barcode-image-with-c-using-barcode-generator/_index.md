@@ -177,6 +177,6 @@ barcode.Save(Path.Combine(outputDir, "DatabarAspectRatio15.png"), BarCodeImageFo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود وضبط نسبة العرض إلى الارتفاع في C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [كيفية استخدام مولد باركود C# لإنشاء باركود DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [كيفية إنشاء صورة باركود وضبط نسبة العرض إلى الارتفاع في C#](/barcode/ar/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/ar/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [كيفية استخدام مولد باركود C# لإنشاء باركود DataBar](/barcode/ar/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

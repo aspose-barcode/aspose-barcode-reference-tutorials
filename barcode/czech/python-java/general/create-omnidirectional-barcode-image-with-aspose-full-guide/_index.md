@@ -281,6 +281,6 @@ Máte otázky nebo chcete sdílet své úpravy? Zanechte komentář níže — �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Jak vytvořit čárový kód Aspose Java – úprava kvality obrázku](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak vytvořit čárový kód Aspose Java – úprava kvality obrázku](/barcode/cs/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)

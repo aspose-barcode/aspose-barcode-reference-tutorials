@@ -195,6 +195,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как генерировать и регулировать высоту штрихкода для односторонних Databar с помощью Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Как создать PNG‑изображения Databar с C# и Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Как генерировать штрихкод, задавать пользовательский размер и сохранять изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Как генерировать и регулировать высоту штрихкода для односторонних Databar с помощью Aspose.BarCode for .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Как создать PNG‑изображения Databar с C# и Aspose.BarCode](/barcode/ru/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Как генерировать штрихкод, задавать пользовательский размер и сохранять изображение в C#](/barcode/ru/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

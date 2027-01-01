@@ -239,6 +239,6 @@ filled_barcode.parameters.barcode.back_color = System.Drawing.Color.from_argb(25
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/english/net/one-dimensional-barcode-types/)
-- [Java에서 Aspose.BarCode로 code128 바코드 이미지 만들기](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Java에서 Aspose.BarCode로 바코드 이미지 색상 입히기](/barcode/english/java/image-manipulation/colorizing-barcode-image/)
+- [바코드 생성 방법 - 일차원 바코드 유형](/barcode/ko/net/one-dimensional-barcode-types/)
+- [Java에서 Aspose.BarCode로 code128 바코드 이미지 만들기](/barcode/ko/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Java에서 Aspose.BarCode로 바코드 이미지 색상 입히기](/barcode/ko/java/image-manipulation/colorizing-barcode-image/)

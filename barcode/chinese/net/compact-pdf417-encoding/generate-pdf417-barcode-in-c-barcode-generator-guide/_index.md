@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: 使用条形码生成器在 C# 中生成 PDF417 条码的教程。了解如何生成 PDF417 条码、设置二进制模式并保存为 PNG。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -93,6 +93,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 以下教程涵盖了与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.BarCode 创建条形码 – 紧凑型 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何生成 PDF417 条形码 – 紧凑型 PDF417 编码](/barcode/english/net/compact-pdf417-encoding/)
-- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode 创建条形码 – 紧凑型 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何生成 PDF417 条形码 – 紧凑型 PDF417 编码](/barcode/zh/net/compact-pdf417-encoding/)
+- [如何使用 Aspose.BarCode for .NET 生成具有自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

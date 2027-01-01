@@ -187,6 +187,6 @@ GenerateDatabar("1234567890123", rows: 3, outputPath: "DatabarRows3.png");
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [Generate barcode C# – Create DataBar barcode](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
-- [Barcode Generator Example – Build DataBar Image in C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generate barcode C# – Create DataBar barcode](/barcode/zh/python-java/general/generate-barcode-c-create-databar-barcode/)
+- [Barcode Generator Example – Build DataBar Image in C#](/barcode/zh/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -200,6 +200,6 @@ Hãy tự do tùy chỉnh mẫu, chia sẻ kết quả của bạn, hoặc đặ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ hoạt động cùng các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các phương pháp triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch databar stacked trong C# với Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Cách tạo hình ảnh mã vạch với Aspose.Barcode trong C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Cách Điều Chỉnh Kích Thước Mã Vạch – Tỷ Lệ Khung Hình Codablock F với Aspose.BarCode cho .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Cách tạo mã vạch databar stacked trong C# với Aspose.Barcode](/barcode/vi/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Cách tạo hình ảnh mã vạch với Aspose.Barcode trong C#](/barcode/vi/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Cách Điều Chỉnh Kích Thước Mã Vạch – Tỷ Lệ Khung Hình Codablock F với Aspose.BarCode cho .NET](/barcode/vi/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

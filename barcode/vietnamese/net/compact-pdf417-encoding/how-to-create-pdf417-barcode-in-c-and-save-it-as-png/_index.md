@@ -185,6 +185,6 @@ Hãy thoải mái thử nghiệm với các thiết lập cột/hàng, màu sắ
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch – PDF417 nén với Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cách tạo mã vạch PDF417 – Mã hoá PDF417 nén](/barcode/english/net/compact-pdf417-encoding/)
-- [Cách tạo vùng yên tĩnh cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cách tạo mã vạch – PDF417 nén với Aspose.BarCode](/barcode/vi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cách tạo mã vạch PDF417 – Mã hoá PDF417 nén](/barcode/vi/net/compact-pdf417-encoding/)
+- [Cách tạo vùng yên tĩnh cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/vi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

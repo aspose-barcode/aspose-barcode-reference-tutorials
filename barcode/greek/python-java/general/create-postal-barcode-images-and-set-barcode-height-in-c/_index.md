@@ -259,6 +259,6 @@ class PostalBarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barcode generator – change barcode height](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/el/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barcode generator – change barcode height](/barcode/el/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Create Barcode Custom Height – One-Dimensional Barcodes](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

@@ -164,6 +164,6 @@ Databar Expanded σας επιτρέπει να ελέγχετε τον αριθ
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με εξηγήσεις βήμα‑βήμα για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε κωδικό γραμμής java: Δημιουργία ακριβούς εικόνας κωδικού γραμμής](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Οδηγός databar expanded stacked barcode – πώς να το δημιουργήσετε και να το διαμορφώσετε σε C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Πώς να δημιουργήσετε πολυκατευθυντικό κωδικό Databar σε C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Πώς να δημιουργήσετε κωδικό γραμμής java: Δημιουργία ακριβούς εικόνας κωδικού γραμμής](/barcode/el/java/barcode-basics/creating-image-exact-barcode/)
+- [Οδηγός databar expanded stacked barcode – πώς να το δημιουργήσετε και να το διαμορφώσετε σε C#](/barcode/el/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Πώς να δημιουργήσετε πολυκατευθυντικό κωδικό Databar σε C#](/barcode/el/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

@@ -184,6 +184,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket alkalmazhass a saját projektjeidben.
 
-- [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – komplett C# útmutató](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Hogyan változtassuk meg a vonalkód méretét C#‑ban DataBar Stacked használatával](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: vonalkód kép generálása C#‑ban](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [Hogyan állítsuk be az oszlopokat egy Databar Expanded Stacked vonalkódhoz – komplett C# útmutató](/barcode/hu/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Hogyan változtassuk meg a vonalkód méretét C#‑ban DataBar Stacked használatával](/barcode/hu/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: vonalkód kép generálása C#‑ban](/barcode/hu/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

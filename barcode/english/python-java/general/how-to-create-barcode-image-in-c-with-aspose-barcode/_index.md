@@ -218,6 +218,6 @@ Happy coding, and feel free to experiment with other barcode symbologies and ima
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [How to generate barcode set custom size and save image in C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [How to create barcode image with Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [How to set barcode columns and rows with C# BarcodeGenerator](/barcode/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [How to generate barcode set custom size and save image in C#](/barcode/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [How to create barcode image with Aspose.Barcode in C#](/barcode/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

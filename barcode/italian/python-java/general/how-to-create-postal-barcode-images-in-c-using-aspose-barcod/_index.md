@@ -244,6 +244,6 @@ Padroneggiando queste tecniche potrai **generare immagini di codici a barre plan
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un codice a barre planet con barre piene e vuote](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Come creare un codice a barre RM4SCC e generare un codice a barre planet in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Generare codice a barre postale in C# – Guida completa con Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Come creare un codice a barre planet con barre piene e vuote](/barcode/it/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Come creare un codice a barre RM4SCC e generare un codice a barre planet in C#](/barcode/it/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Generare codice a barre postale in C# – Guida completa con Planet Barcode](/barcode/it/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

@@ -251,6 +251,6 @@ print(f"Barcode saved to {output_file}")
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.BarCode for .NET에서 dotcode 확장 코드텍스트 만들기](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Aspose.BarCode for .NET에서 DataMatrix 코드 텍스트 구성](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aspose.BarCode for .NET에서 ITF-14 바코드 Quiet Zone 설정](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode for .NET에서 dotcode 확장 코드텍스트 만들기](/barcode/ko/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Aspose.BarCode for .NET에서 DataMatrix 코드 텍스트 구성](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aspose.BarCode for .NET에서 ITF-14 바코드 Quiet Zone 설정](/barcode/ko/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

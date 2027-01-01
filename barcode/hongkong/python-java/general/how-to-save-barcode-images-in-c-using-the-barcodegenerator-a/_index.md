@@ -236,5 +236,5 @@ Aspose.BarCode 為跨平台套件。只要安裝 .NET 執行環境，相同程�
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆包含完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [How to create barcode image and adjust its aspect ratio in C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [How to use a barcode generator C# to create DataBar barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [How to create barcode image and adjust its aspect ratio in C#](/barcode/zh-hant/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [How to use a barcode generator C# to create DataBar barcodes](/barcode/zh-hant/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

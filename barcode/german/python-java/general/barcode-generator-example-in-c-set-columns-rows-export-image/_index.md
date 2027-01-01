@@ -272,6 +272,6 @@ Haben Sie Fragen zu Barcode‑Bild‑C#‑Programmen oder benötigen Hilfe bei e
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Barcode‑Bild c# erstellen – Codablock F Zeilen & Spalten konfigurieren](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Barcode‑Bild C# erstellen – GS1 DataMatrix Beispiel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/de/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Barcode‑Bild c# erstellen – Codablock F Zeilen & Spalten konfigurieren](/barcode/de/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Barcode‑Bild C# erstellen – GS1 DataMatrix Beispiel](/barcode/de/net/gs1-barcode-encoding/gs1-datamatrix-example/)

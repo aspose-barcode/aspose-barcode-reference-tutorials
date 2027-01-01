@@ -203,6 +203,6 @@ foreach (var gtin in gtins)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε databar stacked barcode σε C# με το Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Πώς να δημιουργήσετε εικόνα barcode με το Aspose.Barcode σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Πώς να προσαρμόσετε το μέγεθος του Barcode – Codablock F Aspect Ratio με το Aspose.BarCode για .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε databar stacked barcode σε C# με το Aspose.Barcode](/barcode/el/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Πώς να δημιουργήσετε εικόνα barcode με το Aspose.Barcode σε C#](/barcode/el/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Πώς να προσαρμόσετε το μέγεθος του Barcode – Codablock F Aspect Ratio με το Aspose.BarCode για .NET](/barcode/el/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

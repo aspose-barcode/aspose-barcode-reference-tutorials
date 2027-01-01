@@ -276,6 +276,6 @@ Nyugodtan kísérletezzen különböző képforrásokkal, hibakezelési stratég
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan olvassuk be a PDF417-et C#‑ban – teljes vonalkód olvasó útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
-- [Hogyan generáljunk PDF417 vonalkódot Aspose‑szal – teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Hogyan hozzunk létre PDF417 vonalkódot Aspose‑szal – teljes lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [Hogyan olvassuk be a PDF417-et C#‑ban – teljes vonalkód olvasó útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-guide/)
+- [Hogyan generáljunk PDF417 vonalkódot Aspose‑szal – teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Hogyan hozzunk létre PDF417 vonalkódot Aspose‑szal – teljes lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)

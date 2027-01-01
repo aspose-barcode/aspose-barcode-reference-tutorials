@@ -169,6 +169,6 @@ Siap menjelajahi lebih lanjut? Cobalah menghasilkan simbol pos lainnya (misalnya
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Gambar Barcode Planet di C# – Cara Menghasilkan Barcode Postal](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Generator Barcode C# – contoh pembuatan barcode Planet dan RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Buat Barcode Planet di C# – Panduan Lengkap Langkah‑demi‑Langkah](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Buat Gambar Barcode Planet di C# – Cara Menghasilkan Barcode Postal](/barcode/id/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Generator Barcode C# – contoh pembuatan barcode Planet dan RM4SCC](/barcode/id/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Buat Barcode Planet di C# – Panduan Lengkap Langkah‑demi‑Langkah](/barcode/id/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

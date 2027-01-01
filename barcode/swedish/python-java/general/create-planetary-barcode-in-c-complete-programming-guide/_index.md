@@ -228,6 +228,6 @@ Har du frågor eller vill dela dina egna streckkodstrick? Lägg en kommentar ned
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa streckkod med anpassad höjd – Endimensionella streckkoder](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Skapa streckkod med anpassad höjd – Endimensionella streckkoder](/barcode/sv/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Hur man genererar Aztec‑streckkod med anpassat bildförhållande med Aspose.BarCode för .NET](/barcode/sv/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/sv/net/gs1-barcode-encoding/gs1-datamatrix-example/)

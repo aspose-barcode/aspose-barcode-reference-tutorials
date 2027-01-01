@@ -213,6 +213,6 @@ Saved ExpandedStackedRows3.png (3‑row layout)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
-- [Barcode generator example in C# – set width and height](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator Example in C# – Set Columns, Rows & Export Image](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generate Aspose.BarCode Databar barcode using .NET API – Row & Column Configuration](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode generator example in C# – set width and height](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

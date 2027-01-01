@@ -249,6 +249,6 @@ Každé z těchto témat staví na základech zde popsaných a pomáhá vám vyt
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak nastavit sloupce a řádky čárového kódu pomocí C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Příklad generátoru čárových kódů v C# – Nastavit sloupce, řádky a exportovat obrázek](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Jak použít generátor čárových kódů C# k vytvoření DataBar čárových kódů](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Jak nastavit sloupce a řádky čárového kódu pomocí C# BarcodeGenerator](/barcode/cs/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Příklad generátoru čárových kódů v C# – Nastavit sloupce, řádky a exportovat obrázek](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Jak použít generátor čárových kódů C# k vytvoření DataBar čárových kódů](/barcode/cs/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

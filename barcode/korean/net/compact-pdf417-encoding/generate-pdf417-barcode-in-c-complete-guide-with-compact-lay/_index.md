@@ -235,6 +235,6 @@ generator = new BarcodeGenerator(EncodeTypes.Pdf417, base64);
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode를 사용한 보조 공간 맞춤 설정으로 바코드 이미지 생성](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [.NET용 Aspose.BarCode를 사용한 맞춤 종횡비 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [바코드 만들기 – Aspose.BarCode를 사용한 컴팩트 PDF417](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode를 사용한 보조 공간 맞춤 설정으로 바코드 이미지 생성](/barcode/ko/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [.NET용 Aspose.BarCode를 사용한 맞춤 종횡비 Aztec 바코드 생성](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

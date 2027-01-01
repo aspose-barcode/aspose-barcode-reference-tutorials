@@ -212,6 +212,6 @@ Buona programmazione, e goditi la flessibilità che la generazione programmatica
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [How to Generate QR Code Image in Python with Aspose.Barcode – Full Guide](/barcode/it/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [How to generate DataMatrix barcode in Python with Aspose.BarCode](/barcode/it/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [Generate Code128 Barcode with Aspose.Barcode Python – Full Guide](/barcode/it/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

@@ -176,6 +176,6 @@ Siéntete libre de experimentar con diferentes valores de datos, tamaños de ima
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear código de barras PNG en Python – Guía completa de Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Crear código de barras PNG en Python – guía paso a paso](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Cómo crear código de barras Planet con barras rellenas y vacías](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Crear código de barras PNG en Python – Guía completa de Aspose.Barcode](/barcode/es/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Crear código de barras PNG en Python – guía paso a paso](/barcode/es/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Cómo crear código de barras Planet con barras rellenas y vacías](/barcode/es/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

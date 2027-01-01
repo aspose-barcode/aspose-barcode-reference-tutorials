@@ -223,6 +223,6 @@ Decoding complete.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [قراءة باركود من صورة – مثال قارئ باركود C#](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
+- [كيفية قراءة PDF417 في C# – مثال كامل لقارئ الباركود](/barcode/ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [كيفية إنشاء صورة باركود PDF417 في C# باستخدام Aspose](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [قراءة باركود من صورة – مثال قارئ باركود C#](/barcode/ar/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)

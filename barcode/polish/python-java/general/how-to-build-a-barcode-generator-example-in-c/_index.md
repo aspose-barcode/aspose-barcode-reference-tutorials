@@ -259,6 +259,6 @@ Miłego kodowania i niech Twoje kody kreskowe zawsze będą skanowalne!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przykład generatora kodów kreskowych – Tworzenie obrazu DataBar w C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego DataBar przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Przykład generatora kodów kreskowych – Tworzenie obrazu DataBar w C#](/barcode/pl/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Jak generować i dostosowywać wysokość kodu kreskowego dla jednowymiarowego DataBar przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

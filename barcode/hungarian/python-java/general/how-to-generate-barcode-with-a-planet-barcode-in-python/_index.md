@@ -233,6 +233,6 @@ Boldog kódolást, és legyenek a leolvasások mindig pontosak!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre Planet vonalkód PNG‑t Pythonban](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Hogyan hozzunk létre szöveges vonalkódot a Planet formátummal Pythonban](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Hogyan hozzunk létre Planet vonalkódot kitöltött és üres vonalakkal](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hogyan hozzunk létre Planet vonalkód PNG‑t Pythonban](/barcode/hu/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hogyan hozzunk létre szöveges vonalkódot a Planet formátummal Pythonban](/barcode/hu/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Hogyan hozzunk létre Planet vonalkódot kitöltött és üres vonalakkal](/barcode/hu/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

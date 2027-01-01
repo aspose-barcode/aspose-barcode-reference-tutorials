@@ -235,6 +235,6 @@ Selamat coding, semoga pemindaian Anda selalu berhasil!
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Barcode Generator C# – Membuat Gambar DataBar Expanded Stacked](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [Panduan barcode databar expanded stacked – cara menghasilkan dan mengatur ukurannya di C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Menghasilkan barcode Aspose.BarCode Databar menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode Generator C# – Membuat Gambar DataBar Expanded Stacked](/barcode/id/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [Panduan barcode databar expanded stacked – cara menghasilkan dan mengatur ukurannya di C#](/barcode/id/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Menghasilkan barcode Aspose.BarCode Databar menggunakan .NET API – Konfigurasi Baris & Kolom](/barcode/id/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

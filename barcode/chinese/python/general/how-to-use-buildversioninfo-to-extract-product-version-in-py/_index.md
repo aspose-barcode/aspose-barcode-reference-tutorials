@@ -192,5 +192,5 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在此处演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何打印 Aspose.Barcode 的版本（Python）](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [如何在 Aspose.BarCode for Python 中设置许可证 – 完整指南](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [如何打印 Aspose.Barcode 的版本（Python）](/barcode/zh/python/general/how-to-print-version-of-aspose-barcode-python/)
+- 如何在 Aspose.BarCode for Python 中设置许可证 – 完整指南

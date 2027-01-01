@@ -228,6 +228,6 @@ Viel Spaß beim Programmieren und genießen Sie die Flexibilität, die der **asp
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode speichert und PDF417 mit Aspose in C# generiert](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [Wie man PDF417‑Barcode generiert und als PNG rendert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [Wie man PDF417‑Barcode in C# generiert und die Barcode‑Größe festlegt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Wie man Barcode speichert und PDF417 mit Aspose in C# generiert](/barcode/de/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Wie man PDF417‑Barcode generiert und als PNG rendert](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [Wie man PDF417‑Barcode in C# generiert und die Barcode‑Größe festlegt](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

@@ -221,6 +221,6 @@ Dále prozkoumejte související témata, jako je **čtení QR kódů**, **dávk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak číst PDF417 v C# – kompletní příklad čtečky čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Jak generovat obrázek PDF417 čárového kódu v C# s Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Čtení čárového kódu z obrázku – příklad čtečky čárových kódů v C#](/barcode/english/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)
+- [Jak číst PDF417 v C# – kompletní příklad čtečky čárových kódů](/barcode/cs/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Jak generovat obrázek PDF417 čárového kódu v C# s Aspose](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Čtení čárového kódu z obrázku – příklad čtečky čárových kódů v C#](/barcode/cs/net/one-dimensional-barcode-types/read-barcode-from-image-c-barcode-reader-example/)

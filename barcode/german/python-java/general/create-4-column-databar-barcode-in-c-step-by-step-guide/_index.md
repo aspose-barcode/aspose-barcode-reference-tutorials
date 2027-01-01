@@ -226,6 +226,6 @@ Passen Sie den Code gern für ASP.NET Core, Windows Forms oder Xamarin‑Projekt
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Barcode‑Bild in C# erstellen – Codablock F‑Zeilen & Spalten konfigurieren](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Wie man erweiterten DotCode‑Codetext mit Aspose.BarCode für .NET erstellt](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [DotCode‑Barcode‑Bild erstellen – Zeilen & Spalten (Aspose.BarCode)](/barcode/de/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Barcode‑Bild in C# erstellen – Codablock F‑Zeilen & Spalten konfigurieren](/barcode/de/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Wie man erweiterten DotCode‑Codetext mit Aspose.BarCode für .NET erstellt](/barcode/de/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

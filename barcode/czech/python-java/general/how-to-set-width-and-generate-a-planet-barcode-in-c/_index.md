@@ -175,6 +175,6 @@ Dále prozkoumejte související témata, jako je **jak přidat QR kódy na stej
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Planet čárový kód jako obrázek v C# – Jak generovat poštovní čárový kód](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Jak vytvořit Code128 čárový kód s prázdnými pruhy v Javě](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Vytvořit Planet čárový kód jako obrázek v C# – Jak generovat poštovní čárový kód](/barcode/cs/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Jak vytvořit Code128 čárový kód s prázdnými pruhy v Javě](/barcode/cs/java/image-manipulation/generating-barcode-empty-bars/)
+- [Jak generovat obrázek čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)

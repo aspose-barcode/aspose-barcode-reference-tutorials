@@ -244,6 +244,6 @@ Sinta‑se à vontade para experimentar diferentes valores de `XDimension`, core
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como gerar código de barras postal em C# com dimensões personalizadas](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [Como criar código de barras planet PNG com C# – guia passo a passo](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Como definir largura e gerar um código de barras Planet em C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Como gerar código de barras postal em C# com dimensões personalizadas](/barcode/pt/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Como criar código de barras planet PNG com C# – guia passo a passo](/barcode/pt/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Como definir largura e gerar um código de barras Planet em C#](/barcode/pt/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)

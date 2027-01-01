@@ -217,6 +217,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ PNG من مثال مولد الباركود في Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [كيفية إنشاء PNG لباركود Planet باستخدام Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [كيفية استخدام مولد باركود C# لإنشاء باركود Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [كيفية حفظ PNG من مثال مولد الباركود في Python](/barcode/ar/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [كيفية إنشاء PNG لباركود Planet باستخدام Python](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [كيفية استخدام مولد باركود C# لإنشاء باركود Planet](/barcode/ar/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

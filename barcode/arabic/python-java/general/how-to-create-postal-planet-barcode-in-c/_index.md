@@ -239,6 +239,6 @@ planetEmpty.Parameters.Barcode.BackColor = System.Drawing.Color.LightGray;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Create empty planet barcode, generate postal barcode in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Create empty planet barcode, generate postal barcode in C#](/barcode/ar/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [How to set width and generate a Planet barcode in C#](/barcode/ar/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/ar/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

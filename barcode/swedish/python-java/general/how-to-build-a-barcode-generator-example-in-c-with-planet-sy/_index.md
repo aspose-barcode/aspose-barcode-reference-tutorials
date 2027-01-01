@@ -202,6 +202,6 @@ Nästa steg kan vara att utforska andra symbologier som QR, Code128 eller DataMa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [skapa planet streckkodsbild – steg‑för‑steg‑guide](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Barcode generator C# – skapa Planet‑streckkod och RM4SCC‑exempel](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Skapa streckkodsbild C# med barcode‑generatorexempel](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [skapa planet streckkodsbild – steg‑för‑steg‑guide](/barcode/sv/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Barcode generator C# – skapa Planet‑streckkod och RM4SCC‑exempel](/barcode/sv/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Skapa streckkodsbild C# med barcode‑generatorexempel](/barcode/sv/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

@@ -309,6 +309,6 @@ ext_builder.add_eci_codetext(28, "文字列日本語")       # ISO‑8859‑2 (e
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صور باركود code128 في Java باستخدام Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: إنشاء باركود CODE_128 مع وحدة حجم](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [كيفية توليد باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [كيفية إنشاء صور باركود code128 في Java باستخدام Aspose.BarCode](/barcode/ar/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: إنشاء باركود CODE_128 مع وحدة حجم](/barcode/ar/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [كيفية توليد باركود – تكوين Code 39 باستخدام Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

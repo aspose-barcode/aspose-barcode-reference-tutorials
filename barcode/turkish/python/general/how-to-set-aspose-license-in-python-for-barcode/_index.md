@@ -222,6 +222,6 @@ Diğer Aspose ürünleriyle ilgileniyorsanız, aynı lisanslama deseni (`License
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose barkod lisanslama öğreticisi – Python’da lisansınızı kurun ve doğrulayın](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Python’da Aspose lisansını nasıl ayarlarsınız – io örneğiyle lisans yükleme](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [Python’da Aspose.BarCode kullanarak barkod görüntüleri nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Aspose barkod lisanslama öğreticisi – Python’da lisansınızı kurun ve doğrulayın](/barcode/tr/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Python’da Aspose lisansını nasıl ayarlarsınız – io örneğiyle lisans yükleme](/barcode/tr/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [Python’da Aspose.BarCode kullanarak barkod görüntüleri nasıl oluşturulur](/barcode/tr/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

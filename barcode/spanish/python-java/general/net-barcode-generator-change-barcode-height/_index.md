@@ -198,6 +198,6 @@ Hemos cubierto cómo **generar códigos de barras** usando un **.net barcode gen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar códigos de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cómo crear texto de código extendido dotcode con Aspose.BarCode for .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Cómo generar códigos de barras Aztec con relación de aspecto personalizada usando Aspose.BarCode for .NET](/barcode/es/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cómo crear texto de código extendido dotcode con Aspose.BarCode for .NET](/barcode/es/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Cómo generar códigos de barras DataMatrix (ECC 200) con Aspose.BarCode for .NET](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

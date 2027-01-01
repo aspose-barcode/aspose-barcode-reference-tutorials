@@ -178,6 +178,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **tùy chỉnh mà
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã được minh họa trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Ví dụ Trình tạo Mã vạch trong C# – Thiết lập Cột, Hàng & Xuất ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Hướng dẫn mã vạch databar expanded stacked – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Ví dụ Trình tạo Mã vạch trong C# – thiết lập chiều rộng và chiều cao](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Ví dụ Trình tạo Mã vạch trong C# – Thiết lập Cột, Hàng & Xuất ảnh](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Hướng dẫn mã vạch databar expanded stacked – cách tạo và định kích thước trong C#](/barcode/vi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Ví dụ Trình tạo Mã vạch trong C# – thiết lập chiều rộng và chiều cao](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

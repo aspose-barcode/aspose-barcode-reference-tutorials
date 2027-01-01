@@ -168,6 +168,6 @@ Lycka till med kodandet, och låt dina streckkoder göra det tunga arbetet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar PDF417-streckkod i C# – komplett steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Hur man genererar micro PDF417-streckkod i C# – steg‑för‑steg‑guide](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hur man ställer in felnivå i PDF417-streckkod – komplett guide](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Hur man genererar PDF417-streckkod i C# – komplett steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Hur man genererar micro PDF417-streckkod i C# – steg‑för‑steg‑guide](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hur man ställer in felnivå i PDF417-streckkod – komplett guide](/barcode/sv/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

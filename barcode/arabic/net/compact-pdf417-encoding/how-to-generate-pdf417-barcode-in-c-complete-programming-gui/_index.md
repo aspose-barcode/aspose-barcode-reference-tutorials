@@ -232,6 +232,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء رمز شريطي PDF417 في C# بأبعاد مخصصة](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [كيفية إنشاء رمز شريطي PDF417 في C# وتحديد حجم الرمز الشريطي](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-- [كيفية إنشاء رمز شريطي PDF417 في C# باستخدام مولد الرموز الشريطية](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)
+- [كيفية إنشاء رمز شريطي PDF417 في C# بأبعاد مخصصة](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [كيفية إنشاء رمز شريطي PDF417 في C# وتحديد حجم الرمز الشريطي](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [كيفية إنشاء رمز شريطي PDF417 في C# باستخدام مولد الرموز الشريطية](/barcode/ar/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcode-generator/)

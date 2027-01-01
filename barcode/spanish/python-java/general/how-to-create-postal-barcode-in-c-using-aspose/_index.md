@@ -153,6 +153,6 @@ Ahora sabe cómo **crear un código de barras postal** en C# con Aspose.Barcode,
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo crear un código de barras ITF-14 .NET – Tutoriales completos de Aspose.BarCode](/barcode/english/net/)
-- [Cómo crear una zona silenciosa para código de barras ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cómo crear zona silenciosa para código de barras .NET para Code 16K usando Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cómo crear un código de barras ITF-14 .NET – Tutoriales completos de Aspose.BarCode](/barcode/es/net/)
+- [Cómo crear una zona silenciosa para código de barras ITF-14 usando Aspose.BarCode para .NET](/barcode/es/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cómo crear zona silenciosa para código de barras .NET para Code 16K usando Aspose.BarCode](/barcode/es/net/code-16k-encoding/code-16k-quiet-zone-settings/)

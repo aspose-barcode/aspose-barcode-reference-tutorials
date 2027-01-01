@@ -234,6 +234,6 @@ namespace BarcodeDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움을 줍니다.
 
-- [C#에서 바코드 높이 변경 방법 – 완전 가이드](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [C# 바코드 생성기 예제 – 너비 및 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [C# 바코드 생성기를 사용하여 DataBar Omni‑directional 바코드 생성하는 방법](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C#에서 바코드 높이 변경 방법 – 완전 가이드](/barcode/ko/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [C# 바코드 생성기 예제 – 너비 및 높이 설정](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# 바코드 생성기를 사용하여 DataBar Omni‑directional 바코드 생성하는 방법](/barcode/ko/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

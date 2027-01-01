@@ -237,6 +237,6 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Databar Expanded Stacked बारकोड के लिए स्तंभ सेट करने का तरीका – पूर्ण C# गाइड](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar expanded stacked बारकोड गाइड – C# में इसे कैसे उत्पन्न और आकार दें](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C# में बारकोड जेनरेटर उदाहरण – स्तंभ, पंक्तियाँ सेट करें और छवि निर्यात करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Databar Expanded Stacked बारकोड के लिए स्तंभ सेट करने का तरीका – पूर्ण C# गाइड](/barcode/hi/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar expanded stacked बारकोड गाइड – C# में इसे कैसे उत्पन्न और आकार दें](/barcode/hi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C# में बारकोड जेनरेटर उदाहरण – स्तंभ, पंक्तियाँ सेट करें और छवि निर्यात करें](/barcode/hi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

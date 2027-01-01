@@ -226,6 +226,6 @@ Vous savez maintenant comment **créer des fichiers PNG de code‑barres** en C#
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un PNG de code‑barres en C# – guide étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Comment créer un PNG de code‑barres avec un ratio d'aspect personnalisé en C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Comment utiliser un générateur de code‑barres C# pour créer un code‑barres Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Comment créer un PNG de code‑barres en C# – guide étape par étape](/barcode/fr/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Comment créer un PNG de code‑barres avec un ratio d'aspect personnalisé en C#](/barcode/fr/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Comment utiliser un générateur de code‑barres C# pour créer un code‑barres Planet](/barcode/fr/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

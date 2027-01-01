@@ -213,6 +213,6 @@ Nyní víte, jak **vytvořit obrázek čárového kódu v Pythonu** projekty pom
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vygenerovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Jak vygenerovat DataMatrix čárový kód v Pythonu s Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [Generování Code128 čárového kódu s Aspose.Barcode Python – Kompletní průvodce](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Jak vygenerovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak vygenerovat DataMatrix čárový kód v Pythonu s Aspose.BarCode](/barcode/cs/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [Generování Code128 čárového kódu s Aspose.Barcode Python – Kompletní průvodce](/barcode/cs/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

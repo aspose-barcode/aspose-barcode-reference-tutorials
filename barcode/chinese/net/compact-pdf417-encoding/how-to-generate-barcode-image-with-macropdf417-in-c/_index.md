@@ -181,6 +181,6 @@ Barcode image saved to: C:\Projects\BarcodeDemo\ExtPDF417Meta.png
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在此基础上进一步掌握 API 功能并探索在项目中实现的替代方案。每个资源都包含完整的可运行代码示例和逐步说明。
 
-- [使用 Aspose.BarCode 在 C# 中生成 PDF417 条形码图像 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
-- [使用 Aspose.BarCode for .NET 生成带自定义文本的条形码](/barcode/english/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
-- [使用 C# 和 Aspose.BarCode 从图像读取条形码 – 步骤指南](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [使用 Aspose.BarCode 在 C# 中生成 PDF417 条形码图像 – 步骤指南](/barcode/zh/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [使用 Aspose.BarCode for .NET 生成带自定义文本的条形码](/barcode/zh/net/one-dimensional-barcode-types/how-to-generate-barcode-with-custom-text-using-aspose-barcod/)
+- [使用 C# 和 Aspose.BarCode 从图像读取条形码 – 步骤指南](/barcode/zh/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

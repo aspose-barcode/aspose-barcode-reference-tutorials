@@ -210,6 +210,6 @@ Neváhejte upravit ukázku, sdílet své výsledky nebo klást otázky v koment�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/english/net/one-dimensional-barcode-types/)
-- [Jak nastavit okraj pro přizpůsobení ITF-14 čárového kódu](/barcode/english/net/itf-14-barcode-customization/)
-- [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak generovat čárový kód – jednorozměrné typy čárových kódů](/barcode/cs/net/one-dimensional-barcode-types/)
+- [Jak nastavit okraj pro přizpůsobení ITF-14 čárového kódu](/barcode/cs/net/itf-14-barcode-customization/)
+- [Jak generovat DataMatrix čárové kódy (ECC 200) s Aspose.BarCode for .NET](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

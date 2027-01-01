@@ -130,6 +130,6 @@ RM4SCC هو الباركود الجديد لخدمة البريد الأمريك
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/ar/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/ar/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

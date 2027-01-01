@@ -190,6 +190,6 @@ if __name__ == "__main__":
 
 Следующие уроки охватывают близко связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [How to generate barcode with Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to create barcode image in Python with Aspose.BarCode](/barcode/ru/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [How to generate barcode with Aspose.BarCode in Python](/barcode/ru/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [How to create planet barcode PNG with Python](/barcode/ru/python-java/general/how-to-create-planet-barcode-png-with-python/)

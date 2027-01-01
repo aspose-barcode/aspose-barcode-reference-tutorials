@@ -220,6 +220,6 @@ Tiếp theo bạn nên làm gì? Hãy thử thêm chú thích văn bản dưới
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Barcode PNG – Tỷ lệ khung DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Cách lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Cách tạo ảnh barcode code128 trong Java với Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Tạo Barcode PNG – Tỷ lệ khung DataMatrix – Aspose.BarCode](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Cách lưu PNG bằng DataMatrix C40 với Aspose.BarCode](/barcode/vi/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Cách tạo ảnh barcode code128 trong Java với Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

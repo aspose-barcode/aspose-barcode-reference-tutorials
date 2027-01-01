@@ -209,6 +209,6 @@ Successivamente, esplora argomenti correlati come **generare barcode PDF417 stan
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come generare barcode PDF417 – Codifica PDF417 compatto](/barcode/english/net/compact-pdf417-encoding/)
-- [Crea immagine barcode C# – Esempio GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come generare barcode PDF417 – Codifica PDF417 compatto](/barcode/it/net/compact-pdf417-encoding/)
+- [Crea immagine barcode C# – Esempio GS1 DataMatrix](/barcode/it/net/gs1-barcode-encoding/gs1-datamatrix-example/)

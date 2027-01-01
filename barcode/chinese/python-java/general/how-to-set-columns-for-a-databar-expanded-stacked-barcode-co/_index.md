@@ -205,6 +205,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何生成条形码 - 一维条形码类型](/barcode/english/net/one-dimensional-barcode-types/)
-- [如何生成条形码 – 使用 Aspose.BarCode 的 Code 39 配置](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [如何生成条形码 - 一维条形码类型](/barcode/zh/net/one-dimensional-barcode-types/)
+- [如何生成条形码 – 使用 Aspose.BarCode 的 Code 39 配置](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [如何使用 Aspose.BarCode for .NET 生成自定义宽高比的 Aztec 条形码](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

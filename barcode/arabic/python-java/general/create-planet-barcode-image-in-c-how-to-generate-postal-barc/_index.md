@@ -270,6 +270,6 @@ using (MemoryStream ms = new MemoryStream())
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [كيفية إنشاء منطقة صمت للباركود Code 16K باستخدام Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [إنشاء صورة باركود – Code 93 مع Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [كيفية إنشاء منطقة صمت للباركود Code 16K باستخدام Aspose.BarCode for .NET](/barcode/ar/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [إنشاء صورة باركود – Code 93 مع Aspose.BarCode](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

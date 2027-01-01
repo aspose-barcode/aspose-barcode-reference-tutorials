@@ -212,6 +212,6 @@ Ezután fedezze fel a kapcsolódó témákat, például a **pdf417 vonalkód elr
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthassa a további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Hogyan mentsünk vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Hogyan generáljunk PDF417 vonalkódot – teljes programozási útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban – lépésről‑lépésre útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Hogyan mentsünk vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/hu/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Hogyan generáljunk PDF417 vonalkódot – teljes programozási útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

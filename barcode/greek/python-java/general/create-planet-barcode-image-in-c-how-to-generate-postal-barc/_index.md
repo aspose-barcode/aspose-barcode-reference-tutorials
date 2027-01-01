@@ -270,6 +270,6 @@ using (MemoryStream ms = new MemoryStream())
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Πώς να δημιουργήσετε ήσυχη ζώνη barcode για Code 16K χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Πώς να Αποθηκεύσετε PNG χρησιμοποιώντας DataMatrix C40 με Aspose.BarCode](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Πώς να δημιουργήσετε ήσυχη ζώνη barcode για Code 16K χρησιμοποιώντας Aspose.BarCode για .NET](/barcode/el/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Δημιουργία εικόνας barcode – Code 93 με Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

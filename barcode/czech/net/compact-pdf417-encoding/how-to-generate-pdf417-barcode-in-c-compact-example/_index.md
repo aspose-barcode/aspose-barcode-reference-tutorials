@@ -180,6 +180,6 @@ Odtud můžete zkoumat další funkce, jako je úroveň korekce chyb, vlastní b
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak uložit čárový kód v C# – Generování PDF417 čárových kódů](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [upravit velikost čárového kódu – C# průvodce generováním PDF417 čárových kódů](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Generovat PDF417 čárový kód v C# – Kompletní programovací průvodce](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [Jak uložit čárový kód v C# – Generování PDF417 čárových kódů](/barcode/cs/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [upravit velikost čárového kódu – C# průvodce generováním PDF417 čárových kódů](/barcode/cs/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Generovat PDF417 čárový kód v C# – Kompletní programovací průvodce](/barcode/cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

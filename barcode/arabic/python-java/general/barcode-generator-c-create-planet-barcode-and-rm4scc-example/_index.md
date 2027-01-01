@@ -194,6 +194,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [دروس مولد الباركود C# – تخصيص نسب أبعاد Code 16K Barcode مع Aspose.BarCode لـ .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [إنشاء باركود PNG – نسبة أبعاد DataMatrix – Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [كيفية حفظ PNG باستخدام DataMatrix C40 مع Aspose.BarCode](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [دروس مولد الباركود C# – تخصيص نسب أبعاد Code 16K Barcode مع Aspose.BarCode لـ .NET](/barcode/ar/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

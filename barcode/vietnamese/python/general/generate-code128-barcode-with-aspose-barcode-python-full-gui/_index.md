@@ -309,6 +309,6 @@ Một số máy quét legacy bỏ qua mã điều khiển ECI. Trong môi trư�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/vi/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/vi/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

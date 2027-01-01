@@ -311,6 +311,6 @@ ext_builder.add_eci_codetext(28, "文字列日本語")       # ISO‑8859‑2 (e
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/el/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/el/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/el/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

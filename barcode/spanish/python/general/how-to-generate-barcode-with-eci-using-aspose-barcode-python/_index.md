@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-19
 description: Cómo generar códigos de barras con ECI usando Aspose.Barcode para Python.
   Aprende a añadir datos ECI, mezclar texto plano y guardar la imagen en una guía
   clara.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -243,6 +243,6 @@ output_path = os.path.join(output_dir, "extended
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo generar una imagen de código de barras con personalización de espacio suplementario usando Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Cómo generar un código de barras DataMatrix con Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Cómo generar una imagen de código de barras con personalización de espacio suplementario usando Aspose.BarCode](/barcode/es/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Cómo generar una imagen de código de barras en Java con Aspose.BarCode](/barcode/es/java/barcode-rendering-techniques/)
+- [Cómo generar un código de barras DataMatrix con Aspose.BarCode para .NET](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)

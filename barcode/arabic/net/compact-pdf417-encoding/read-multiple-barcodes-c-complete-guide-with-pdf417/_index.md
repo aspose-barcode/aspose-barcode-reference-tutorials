@@ -252,9 +252,9 @@ license.SetLicense("Aspose.BarCode.lic");
 ج: يمكن استخدام ملف ترخيص واحد على عدة خوادم طالما أن العدد الإجمالي للنسخ المتزامنة لا يتجاوز عدد المقاعد المشتراة.
 
 ## مقالات ذات صلة
-- [كيفية إنشاء باركودات PDF417 – ترميز PDF417 المضغوط](/barcode/english/net/compact-pdf417-encoding/)
-- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/datamatrix-barcode-reading/)
+- [كيفية إنشاء باركودات PDF417 – ترميز PDF417 المضغوط](/barcode/ar/net/compact-pdf417-encoding/)
+- [كيفية إنشاء باركود – PDF417 مضغوط باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية قراءة باركودات DataMatrix باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/datamatrix-barcode-reading/)
 
 ---
 

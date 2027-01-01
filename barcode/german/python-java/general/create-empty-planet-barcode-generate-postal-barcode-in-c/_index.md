@@ -131,6 +131,6 @@ Post‑Scanner geben häufig eine minimale Modulbreite vor (z. B. 0,013 Zoll
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Planet‑Barcode‑PNG mit C# erstellt – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Post‑Barcode in C# generieren – Komplett‑Leitfaden mit Planet‑Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Wie man einen Post‑Barcode in C# mit Aspose.BarCode generiert](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Wie man einen Planet‑Barcode‑PNG mit C# erstellt – Schritt‑für‑Schritt‑Anleitung](/barcode/de/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Post‑Barcode in C# generieren – Komplett‑Leitfaden mit Planet‑Barcode](/barcode/de/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Wie man einen Post‑Barcode in C# mit Aspose.BarCode generiert](/barcode/de/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

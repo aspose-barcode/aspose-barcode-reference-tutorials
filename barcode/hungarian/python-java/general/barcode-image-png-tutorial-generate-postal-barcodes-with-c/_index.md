@@ -251,6 +251,6 @@ Boldog kódolást, és legyen a vonalkódod…
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Vonalkód PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode .NET-hez](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Vonalkód kép létrehozása C# – GS1 DataMatrix példa](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Vonalkód PNG létrehozása – DataMatrix képarány – Aspose.BarCode](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Hogyan generáljunk DataMatrix vonalkódokat (ECC 200) az Aspose.BarCode .NET-hez](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Vonalkód kép létrehozása C# – GS1 DataMatrix példa](/barcode/hu/net/gs1-barcode-encoding/gs1-datamatrix-example/)

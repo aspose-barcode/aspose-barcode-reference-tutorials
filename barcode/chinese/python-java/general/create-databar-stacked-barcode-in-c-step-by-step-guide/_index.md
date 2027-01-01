@@ -175,5 +175,5 @@ X 维度决定最小条（模块）的宽度。数值过小可能在低分辨率
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [一维 DataBar 条形码高度调整](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [生成条形码图像 – GS1 优惠券 UPC-A DataBar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [一维 DataBar 条形码高度调整](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [生成条形码图像 – GS1 优惠券 UPC-A DataBar](/barcode/zh/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

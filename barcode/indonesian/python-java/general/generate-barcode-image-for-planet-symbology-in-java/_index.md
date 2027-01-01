@@ -188,6 +188,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara membuat barcode planet dengan bar terisi dan kosong](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Buat gambar barcode planet – Panduan Langkah‑per‑Langkah](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [Cara membuat barcode planet dengan bar terisi dan kosong](/barcode/id/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Buat gambar barcode planet – Panduan Langkah‑per‑Langkah](/barcode/id/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Cara menghasilkan barcode java: Membuat Gambar Barcode yang Tepat](/barcode/id/java/barcode-basics/creating-image-exact-barcode/)

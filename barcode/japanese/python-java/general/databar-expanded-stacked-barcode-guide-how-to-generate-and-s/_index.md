@@ -270,6 +270,6 @@ generator.Parameters.Image.BackgroundColor = System.Drawing.Color.Transparent;
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは、完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [バーコード画像の生成 – GS1 クーポン UPC-A データバー](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Java でバーコードを生成する方法 – 完全設定ガイド](/barcode/english/java/barcode-configuration/)
-- [Aspose でバーコードを作成 – Java で X と Y の寸法を設定](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [バーコード画像の生成 – GS1 クーポン UPC-A データバー](/barcode/ja/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Java でバーコードを生成する方法 – 完全設定ガイド](/barcode/ja/java/barcode-configuration/)
+- [Aspose でバーコードを作成 – Java で X と Y の寸法を設定](/barcode/ja/java/barcode-configuration/managing-x-y-dimension-barcode/)

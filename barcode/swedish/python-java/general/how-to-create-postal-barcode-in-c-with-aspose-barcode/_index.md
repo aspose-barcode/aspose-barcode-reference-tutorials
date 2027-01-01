@@ -224,6 +224,6 @@ Genom att experimentera med dessa variationer kommer du att behärska **how to g
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar poststreckkod i C# med Aspose](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
-- [Hur man genererar poststreckkod i C# – planet‑exempel](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
-- [Hur man skapar poststreckkod i C# med anpassad storlek och PNG‑utdata](/barcode/english/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)
+- [Hur man skapar poststreckkod i C# med Aspose](/barcode/sv/python-java/general/how-to-create-postal-barcode-in-c-using-aspose/)
+- [Hur man genererar poststreckkod i C# – planet‑exempel](/barcode/sv/python-java/general/how-to-generate-postal-barcode-in-c-planet-example/)
+- [Hur man skapar poststreckkod i C# med anpassad storlek och PNG‑utdata](/barcode/sv/python-java/general/how-to-create-postal-barcode-in-c-with-custom-size-and-png-o/)

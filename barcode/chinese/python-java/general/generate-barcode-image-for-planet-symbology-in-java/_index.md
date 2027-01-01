@@ -186,6 +186,6 @@ public class PlanetBarcodeDemo {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何创建带实心和空心条的 planet 条形码](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [创建 planet 条形码图像 – 步骤指南](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [如何在 Java 中生成条形码：创建精确条形码图像](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [如何创建带实心和空心条的 planet 条形码](/barcode/zh/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [创建 planet 条形码图像 – 步骤指南](/barcode/zh/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [如何在 Java 中生成条形码：创建精确条形码图像](/barcode/zh/java/barcode-basics/creating-image-exact-barcode/)

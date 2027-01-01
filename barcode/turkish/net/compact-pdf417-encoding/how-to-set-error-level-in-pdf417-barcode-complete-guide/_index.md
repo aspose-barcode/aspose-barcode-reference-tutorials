@@ -173,6 +173,6 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin ya da k
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [.NET'te hata düzeltmeli Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-error-level-example/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Nasıl Barkod Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [.NET'te hata düzeltmeli Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-error-level-example/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları (ECC 200) Nasıl Oluşturulur](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

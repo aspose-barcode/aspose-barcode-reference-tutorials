@@ -309,6 +309,6 @@ A: 不可靠。若未使用 ECI，條碼會預設採用 ISO‑8859‑1 編碼，
 
 以下教學與本指南的技術緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [How to create code128 barcode images in Java with Aspose.BarCode](/barcode/zh-hant/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: Create CODE_128 barcode with size unit](/barcode/zh-hant/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [How to Generate Barcode – Code 39 Configuration with Aspose.BarCode](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

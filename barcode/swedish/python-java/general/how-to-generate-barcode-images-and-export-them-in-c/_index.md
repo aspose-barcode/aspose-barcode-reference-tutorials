@@ -191,6 +191,6 @@ Lycka till med kodningen, och låt dina streckkoder skanna smidigt!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Skapa GS1‑streckkodsbilder i C# – Hur man snabbt genererar streckkod i C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [hur man genererar streckkodsbilder med Aspose.BarCode i C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Hur man genererar DataMatrix‑streckkoder med Aspose.BarCode för .NET – Steg‑för‑steg‑guide](/barcode/sv/net/datamatrix-barcode-configuration/)
+- [Skapa GS1‑streckkodsbilder i C# – Hur man snabbt genererar streckkod i C#](/barcode/sv/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [hur man genererar streckkodsbilder med Aspose.BarCode i C#](/barcode/sv/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

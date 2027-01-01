@@ -189,6 +189,6 @@ Durch das Befolgen dieses **barcode generator tutorial** wissen Sie jetzt, wie S
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Planet‑Barcode PNG mit Python erstellt](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Wie man Barcode in Python generiert – vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Wie man Planet‑Barcode mit gefüllten und leeren Balken erstellt](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Wie man Planet‑Barcode PNG mit Python erstellt](/barcode/de/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Wie man Barcode in Python generiert – vollständige Schritt‑für‑Schritt‑Anleitung](/barcode/de/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Wie man Planet‑Barcode mit gefüllten und leeren Balken erstellt](/barcode/de/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

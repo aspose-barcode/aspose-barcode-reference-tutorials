@@ -188,6 +188,6 @@ public class PlanetBarcodeDemo {
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित निकट-संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [भरे और खाली बार के साथ planet बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [planet बारकोड इमेज बनाएं – चरण‑दर‑चरण गाइड](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [जावा में बारकोड कैसे जनरेट करें: एक सटीक बारकोड इमेज बनाएं](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [भरे और खाली बार के साथ planet बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [planet बारकोड इमेज बनाएं – चरण‑दर‑चरण गाइड](/barcode/hi/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [जावा में बारकोड कैसे जनरेट करें: एक सटीक बारकोड इमेज बनाएं](/barcode/hi/java/barcode-basics/creating-image-exact-barcode/)

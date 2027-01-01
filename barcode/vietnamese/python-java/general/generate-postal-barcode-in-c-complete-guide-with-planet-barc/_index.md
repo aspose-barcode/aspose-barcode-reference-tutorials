@@ -240,6 +240,6 @@ Hãy thử nghiệm, điều chỉnh độ rộng thanh, chơi với màu sắc,
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch java – Mã Bưu Chính Úc với Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Tạo hình ảnh mã vạch – Code 93 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
-- [Cách tạo mã vạch – Cấu hình Code 39 với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Cách tạo mã vạch java – Mã Bưu Chính Úc với Aspose](/barcode/vi/java/barcode-configuration/generating-australia-post-barcode/)
+- [Tạo hình ảnh mã vạch – Code 93 với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Cách tạo mã vạch – Cấu hình Code 39 với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

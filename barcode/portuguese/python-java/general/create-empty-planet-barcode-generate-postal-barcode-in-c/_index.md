@@ -131,6 +131,6 @@ Scanners postais frequentemente especificam uma largura mínima de módulo (por 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [How to create planet barcode PNG with C# – step‑by‑step guide](/barcode/pt/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Generate Postal Barcode in C# – Complete Guide with Planet Barcode](/barcode/pt/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [How to generate postal barcode in C# with Aspose.BarCode](/barcode/pt/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

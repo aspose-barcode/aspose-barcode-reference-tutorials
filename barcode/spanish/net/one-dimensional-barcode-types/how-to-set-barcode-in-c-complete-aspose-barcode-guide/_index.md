@@ -147,6 +147,6 @@ A continuación, explora otras simbologías (`EncodeTypes.QR`, `EncodeTypes.Code
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear zona silenciosa de código de barras para Code 16K usando Aspose.BarCode para .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Cómo crear texto de código extendido dotcode con Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Cómo establecer borde para personalización de código de barras ITF-14](/barcode/english/net/itf-14-barcode-customization/)
+- [Cómo crear zona silenciosa de código de barras para Code 16K usando Aspose.BarCode para .NET](/barcode/es/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cómo crear texto de código extendido dotcode con Aspose.BarCode para .NET](/barcode/es/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Cómo establecer borde para personalización de código de barras ITF-14](/barcode/es/net/itf-14-barcode-customization/)

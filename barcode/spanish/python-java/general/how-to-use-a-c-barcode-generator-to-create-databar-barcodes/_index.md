@@ -248,6 +248,6 @@ Cada uno de estos temas se basa en los fundamentos cubiertos aquí y te ayuda a 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer columnas y filas de código de barras con C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Ejemplo de Generador de Código de Barras en C# – Establecer Columnas, Filas y Exportar Imagen](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Cómo usar un generador de códigos de barras C# para crear códigos de barras DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Cómo establecer columnas y filas de código de barras con C# BarcodeGenerator](/barcode/es/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Ejemplo de Generador de Código de Barras en C# – Establecer Columnas, Filas y Exportar Imagen](/barcode/es/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Cómo usar un generador de códigos de barras C# para crear códigos de barras DataBar](/barcode/es/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

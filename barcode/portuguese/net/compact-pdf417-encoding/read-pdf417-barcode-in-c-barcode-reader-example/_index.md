@@ -222,9 +222,9 @@ Aspose.BarCode pode decodificar **mais de 30 tipos de código de barras** e proc
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como ler códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Ler código de barras DataMatrix C# – Gerar modo DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Ler código de barras de imagem – Dominando a extração de região de código de barras em Java com Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Como ler códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/pt/net/datamatrix-barcode-reading/)
+- [Ler código de barras DataMatrix C# – Gerar modo DataMatrix (Auto)](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Ler código de barras de imagem – Dominando a extração de região de código de barras em Java com Aspose.BarCode](/barcode/pt/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Perguntas frequentes
 

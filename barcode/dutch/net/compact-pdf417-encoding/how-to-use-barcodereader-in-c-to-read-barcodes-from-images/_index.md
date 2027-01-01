@@ -240,6 +240,6 @@ Voel je vrij om te experimenteren met verschillende barcode‑types en afbeeldin
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [c# barcode lezer tutorial – Macro PDF417 barcodes stap voor stap lezen met GroupDocs.Barcode](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Hoe een barcode generator C# te gebruiken voor Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [Barcode lezen uit afbeelding C# – volledige gids met Macro PDF417](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# barcode lezer tutorial – Macro PDF417 barcodes stap voor stap lezen met GroupDocs.Barcode](/barcode/nl/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Hoe een barcode generator C# te gebruiken voor Macro PDF417](/barcode/nl/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [Barcode lezen uit afbeelding C# – volledige gids met Macro PDF417](/barcode/nl/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

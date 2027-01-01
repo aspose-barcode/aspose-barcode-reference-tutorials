@@ -169,6 +169,6 @@ Gotowy na dalsze eksperymenty? Spróbuj generować inne symbologie pocztowe (np.
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz obraz kodu Planet w C# – Jak wygenerować kod pocztowy](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [Generator kodów C# – przykład kodu Planet i RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Utwórz kod Planet w C# – Pełny przewodnik krok po kroku](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Utwórz obraz kodu Planet w C# – Jak wygenerować kod pocztowy](/barcode/pl/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [Generator kodów C# – przykład kodu Planet i RM4SCC](/barcode/pl/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Utwórz kod Planet w C# – Pełny przewodnik krok po kroku](/barcode/pl/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

@@ -268,6 +268,6 @@ using (Bitmap logo = (Bitmap)Image.FromFile("logo.png"))
 
 以下のチュートリアルは、本ガイドで示した技術を踏まえてさらに深く学べる関連トピックです。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能や代替実装アプローチを自分のプロジェクトで試すのに役立ちます。
 
-- [How to create PDF417 barcode and save it as PNG in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
-- [How to create PDF417 barcode and set its size in C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
-- [How to create PDF417 barcode in C# with compact mode](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [How to create PDF417 barcode and save it as PNG in C#](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [How to create PDF417 barcode and set its size in C#](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-set-its-size-in-c/)
+- [How to create PDF417 barcode in C# with compact mode](/barcode/ja/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

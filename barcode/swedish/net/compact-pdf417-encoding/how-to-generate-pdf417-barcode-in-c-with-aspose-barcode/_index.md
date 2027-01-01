@@ -218,6 +218,6 @@ Känn dig fri att experimentera med olika felkorrigeringsnivåer, bildformat och
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar PDF417-streckkod i C# med Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [Hur man genererar PDF417-streckkod och renderar den som PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [Hur man genererar PDF417-streckkod i C# och ställer in streckkodens storlek](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Hur man genererar PDF417-streckkod i C# med Aspose.BarCode BarcodeGenerator](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [Hur man genererar PDF417-streckkod och renderar den som PNG](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [Hur man genererar PDF417-streckkod i C# och ställer in streckkodens storlek](/barcode/sv/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

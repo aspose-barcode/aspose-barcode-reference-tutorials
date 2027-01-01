@@ -165,6 +165,6 @@ Kopieer de onderstaande code naar een nieuw C#‑console‑project. Het compilee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een postbarcode‑afbeelding met aangepaste hoogtes in C#](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [Hoe maak je een RM4SCC‑barcode en genereer je een planet‑barcode in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Maak een postbarcode‑afbeelding in C# – stap‑voor‑stap‑gids](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Hoe maak je een postbarcode‑afbeelding met aangepaste hoogtes in C#](/barcode/nl/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [Hoe maak je een RM4SCC‑barcode en genereer je een planet‑barcode in C#](/barcode/nl/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Maak een postbarcode‑afbeelding in C# – stap‑voor‑stap‑gids](/barcode/nl/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

@@ -229,6 +229,6 @@ File.WriteAllBytes(Path.Combine(outputFolder, "ExampleQR.png"), qrBytes);
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีสร้างบาร์โค้ด code 128 ด้วย GS1 โดยใช้ Aspose.BarCode](/barcode/english/net/gs1-barcode-encoding/gs1-code-128-example/)
-- [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [วิธีสร้างบาร์โค้ด ITF-14 .NET – บทแนะนำ Aspose.BarCode อย่างครบถ้วน](/barcode/english/net/)
+- [วิธีสร้างบาร์โค้ด code 128 ด้วย GS1 โดยใช้ Aspose.BarCode](/barcode/th/net/gs1-barcode-encoding/gs1-code-128-example/)
+- [วิธีสร้าง Quiet Zone ของบาร์โค้ดสำหรับ ITF-14 ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [วิธีสร้างบาร์โค้ด ITF-14 .NET – บทแนะนำ Aspose.BarCode อย่างครบถ้วน](/barcode/th/net/)

@@ -202,6 +202,6 @@ Vous savez maintenant comment **créer des PNG de code‑barres** en C# et préc
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un PNG de code‑barres – Ratio d’aspect DataMatrix – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Comment générer un code‑barres Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Comment personnaliser le ratio d’aspect du code‑barres Codablock F avec Aspose.BarCode pour .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Créer un PNG de code‑barres – Ratio d’aspect DataMatrix – Aspose.BarCode](/barcode/fr/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Comment générer un code‑barres Aztec avec un ratio d’aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Comment personnaliser le ratio d’aspect du code‑barres Codablock F avec Aspose.BarCode pour .NET](/barcode/fr/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

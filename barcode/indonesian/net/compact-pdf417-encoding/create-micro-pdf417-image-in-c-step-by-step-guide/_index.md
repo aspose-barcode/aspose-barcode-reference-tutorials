@@ -208,6 +208,6 @@ Selanjutnya, jelajahi topik terkait seperti **menghasilkan barcode PDF417 standa
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Barcode – Compact PDF417 dengan Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Cara Menghasilkan Barcode PDF417 – Enkoding Compact PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Membuat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Cara Membuat Barcode – Compact PDF417 dengan Aspose.BarCode](/barcode/id/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Cara Menghasilkan Barcode PDF417 – Enkoding Compact PDF417](/barcode/id/net/compact-pdf417-encoding/)
+- [Membuat gambar barcode C# – Contoh GS1 DataMatrix](/barcode/id/net/gs1-barcode-encoding/gs1-datamatrix-example/)

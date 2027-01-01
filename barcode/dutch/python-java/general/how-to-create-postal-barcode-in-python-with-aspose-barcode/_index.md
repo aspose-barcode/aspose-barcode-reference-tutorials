@@ -187,6 +187,6 @@ Je weet nu hoe je een **postale barcode** kunt **maken** in Python met Aspose.Ba
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een barcode‑afbeelding in Python met Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
-- [Hoe genereer je een barcode met Aspose.BarCode in Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
-- [Hoe maak je een Planet‑barcode PNG met Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Hoe maak je een barcode‑afbeelding in Python met Aspose.BarCode](/barcode/nl/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [Hoe genereer je een barcode met Aspose.BarCode in Python](/barcode/nl/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [Hoe maak je een Planet‑barcode PNG met Python](/barcode/nl/python-java/general/how-to-create-planet-barcode-png-with-python/)

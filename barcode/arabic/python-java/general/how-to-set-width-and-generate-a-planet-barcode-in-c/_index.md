@@ -175,6 +175,6 @@ Both barcodes generated successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة باركود Planet في C# – كيفية إنشاء باركود بريدي](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [كيفية إنشاء باركود Code128 بأشرطة فارغة في Java](/barcode/english/java/image-manipulation/generating-barcode-empty-bars/)
-- [كيفية إنشاء صورة باركود في Java باستخدام Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [إنشاء صورة باركود Planet في C# – كيفية إنشاء باركود بريدي](/barcode/ar/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [كيفية إنشاء باركود Code128 بأشرطة فارغة في Java](/barcode/ar/java/image-manipulation/generating-barcode-empty-bars/)
+- [كيفية إنشاء صورة باركود في Java باستخدام Aspose.BarCode](/barcode/ar/java/barcode-rendering-techniques/)

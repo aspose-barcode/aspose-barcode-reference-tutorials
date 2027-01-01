@@ -176,6 +176,6 @@ Nästa steg är att utforska relaterade ämnen som **anpassa streckkodsfärger**
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [databar expanded stacked streckkodsguide – hur man genererar och dimensionerar den i C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Barcode generator‑exempel i C# – ställ in bredd och höjd](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [databar expanded stacked streckkodsguide – hur man genererar och dimensionerar den i C#](/barcode/sv/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Barcode generator‑exempel i C# – ställ in bredd och höjd](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

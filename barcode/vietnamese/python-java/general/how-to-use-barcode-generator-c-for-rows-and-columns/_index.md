@@ -234,6 +234,6 @@ Bạn có thể tự do thử nghiệm các kết hợp hàng/cột khác nhau, 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt cột cho mã vạch Databar Expanded Stacked – hướng dẫn C# đầy đủ](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [hướng dẫn mã vạch databar expanded stacked – cách tạo và định kích thước trong C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Ví dụ Barcode Generator trong C# – Đặt Cột, Hàng & Xuất Hình Ảnh](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Cách đặt cột cho mã vạch Databar Expanded Stacked – hướng dẫn C# đầy đủ](/barcode/vi/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [hướng dẫn mã vạch databar expanded stacked – cách tạo và định kích thước trong C#](/barcode/vi/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Ví dụ Barcode Generator trong C# – Đặt Cột, Hàng & Xuất Hình Ảnh](/barcode/vi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

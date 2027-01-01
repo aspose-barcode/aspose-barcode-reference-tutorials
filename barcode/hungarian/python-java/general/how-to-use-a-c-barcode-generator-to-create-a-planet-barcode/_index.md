@@ -167,6 +167,6 @@ Innen tovább kísérletezhetsz kötegelt generálással, különböző kimeneti
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot C#-ban](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Hogyan mentsünk vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Hogyan használjuk a barcode generator C#‑t Planet vonalkódhoz](/barcode/english/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)
+- [Hogyan állítsuk be a szélességet és generáljunk Planet vonalkódot C#-ban](/barcode/hu/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Hogyan mentsünk vonalkód képeket a Barcode Generator C#‑vel – lépésről‑lépésre útmutató](/barcode/hu/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Hogyan használjuk a barcode generator C#‑t Planet vonalkódhoz](/barcode/hu/python-java/general/how-to-use-barcode-generator-c-for-planet-barcode/)

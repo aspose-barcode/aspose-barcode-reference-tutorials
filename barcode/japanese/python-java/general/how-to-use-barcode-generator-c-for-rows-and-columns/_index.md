@@ -232,6 +232,6 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Databar Expanded Stacked バーコードの列設定方法 – 完全な C# ガイド](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [databar expanded stacked バーコードガイド – C# での生成とサイズ設定方法](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C# の Barcode Generator 例 – 列・行の設定と画像のエクスポート](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Databar Expanded Stacked バーコードの列設定方法 – 完全な C# ガイド](/barcode/ja/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [databar expanded stacked バーコードガイド – C# での生成とサイズ設定方法](/barcode/ja/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C# の Barcode Generator 例 – 列・行の設定と画像のエクスポート](/barcode/ja/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

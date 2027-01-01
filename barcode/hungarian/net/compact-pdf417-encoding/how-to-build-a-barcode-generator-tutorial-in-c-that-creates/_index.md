@@ -228,6 +228,6 @@ Boldog kódolást, és nyugodtan oszd meg a saját változataidat a **barcode ge
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan menthetünk vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [PDF417 vonalkód generálása kompakt beállításokkal C#‑ban](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Hogyan menthetünk vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/hu/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Hogyan generáljunk PDF417 vonalkódot C#‑ban egyedi méretekkel](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [PDF417 vonalkód generálása kompakt beállításokkal C#‑ban](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

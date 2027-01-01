@@ -185,6 +185,6 @@ Experimentieren Sie gern mit verschiedenen Spalten‑/Zeilen‑Einstellungen, Fa
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Wie man PDF417‑Barcode generiert – Compact PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Wie man Barcode‑Quiet‑Zone für ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Wie man Barcode erstellt – Compact PDF417 mit Aspose.BarCode](/barcode/de/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Wie man PDF417‑Barcode generiert – Compact PDF417 Encoding](/barcode/de/net/compact-pdf417-encoding/)
+- [Wie man Barcode‑Quiet‑Zone für ITF‑14 mit Aspose.BarCode für .NET erstellt](/barcode/de/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

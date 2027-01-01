@@ -245,6 +245,6 @@ namespace Pdf417BarcodeDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมถึงตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบทางเลือกในโครงการของคุณเอง
 
-- [สร้างบาร์โค้ด PDF417 ใน C# – คู่มือขั้นตอนเต็ม](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [สร้างเมตาดาต้าบาร์โค้ด PDF417 ใน C# – คู่มือขั้นตอนเต็ม](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [สร้างบาร์โค้ดพร้อมข้อความ – คู่มือ Macro PDF417 เต็มรูปแบบ](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [สร้างบาร์โค้ด PDF417 ใน C# – คู่มือขั้นตอนเต็ม](/barcode/th/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [สร้างเมตาดาต้าบาร์โค้ด PDF417 ใน C# – คู่มือขั้นตอนเต็ม](/barcode/th/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [สร้างบาร์โค้ดพร้อมข้อความ – คู่มือ Macro PDF417 เต็มรูปแบบ](/barcode/th/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)

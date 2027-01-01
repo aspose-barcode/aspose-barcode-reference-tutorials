@@ -189,6 +189,6 @@ Barcodes/
 
 以下教程涵盖了与本指南技术密切相关的主题，提供完整的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/english/net/one-dimensional-barcode-types/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
+- [How to Generate Barcode - One-Dimensional Barcode Types](/barcode/zh/net/one-dimensional-barcode-types/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/zh/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to generate barcode java – Australia Post Barcode with Aspose](/barcode/zh/java/barcode-configuration/generating-australia-post-barcode/)

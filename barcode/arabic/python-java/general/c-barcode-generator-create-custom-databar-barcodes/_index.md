@@ -235,6 +235,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وضبط ارتفاع الباركود لـ One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [إنشاء باركودات One-Dimensional Databar ثنائية الأبعاد باستخدام Aspose.BarCode .NET API](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
-- [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصفوف والأعمدة](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [كيفية إنشاء وضبط ارتفاع الباركود لـ One-Dimensional Databar باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [إنشاء باركودات One-Dimensional Databar ثنائية الأبعاد باستخدام Aspose.BarCode .NET API](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-2d-component-configuration/)
+- [إنشاء باركود Aspose.BarCode Databar باستخدام .NET API – تكوين الصفوف والأعمدة](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

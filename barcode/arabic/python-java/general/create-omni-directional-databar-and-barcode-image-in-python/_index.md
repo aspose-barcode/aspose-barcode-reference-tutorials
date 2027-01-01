@@ -203,6 +203,6 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [كيفية إنشاء صورة باركود وعرضها في Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [إنشاء صورة باركود – قسيمة GS1 UPC-A Databar](/barcode/ar/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [إنشاء صورة باركود DotCode – الصفوف والأعمدة (Aspose.BarCode)](/barcode/ar/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [كيفية إنشاء صورة باركود وعرضها في Java](/barcode/ar/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

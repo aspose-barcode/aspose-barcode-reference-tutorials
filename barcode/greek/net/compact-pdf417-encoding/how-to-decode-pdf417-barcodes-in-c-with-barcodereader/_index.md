@@ -217,6 +217,6 @@ Pdf417MacroTimestamp: 2024-07-15T10:23:45Z
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικούς τομείς που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Διαβάσετε PDF417 σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [Πώς να Διαβάσετε PDF417 σε C# – Πλήρες Παράδειγμα Barcode Reader](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [Πώς να Δημιουργήσετε Γραμμωτό Κώδικα PDF417 – Πλήρης Οδηγός Προγραμματισμού](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Πώς να Διαβάσετε PDF417 σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Πώς να Διαβάσετε PDF417 σε C# – Πλήρες Παράδειγμα Barcode Reader](/barcode/el/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [Πώς να Δημιουργήσετε Γραμμωτό Κώδικα PDF417 – Πλήρης Οδηγός Προγραμματισμού](/barcode/el/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

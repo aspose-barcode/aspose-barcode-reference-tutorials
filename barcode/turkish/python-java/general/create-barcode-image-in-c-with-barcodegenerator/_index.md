@@ -218,6 +218,6 @@ Aşağıda, başlatmadan doğrulamaya kadar tüm adımları içeren tam program 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod resmi oluştur – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [DotCode barkod resmi oluştur – satırlar ve sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Barkod resmi oluştur – GS1 Kupon UPC-A Databar](/barcode/tr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode barkod resmi oluştur – satırlar ve sütunlar (Aspose.BarCode)](/barcode/tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur – Aspose.BarCode for .NET](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

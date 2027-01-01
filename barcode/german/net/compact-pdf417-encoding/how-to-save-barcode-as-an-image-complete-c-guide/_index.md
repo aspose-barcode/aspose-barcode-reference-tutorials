@@ -212,9 +212,9 @@ A: Überprüfen Sie die X‑Dimension und Spalteneinstellungen, stellen Sie ausr
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PNG mit DataMatrix C40 speichert mit Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Wie man einen Rand für ITF-14 Barcode‑Anpassung setzt](/barcode/english/net/itf-14-barcode-customization/)
-- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Wie man PNG mit DataMatrix C40 speichert mit Aspose.BarCode](/barcode/de/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Wie man einen Rand für ITF-14 Barcode‑Anpassung setzt](/barcode/de/net/itf-14-barcode-customization/)
+- [Wie man Aztec‑Barcode mit benutzerdefiniertem Seitenverhältnis erzeugt mit Aspose.BarCode für .NET](/barcode/de/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ---
 

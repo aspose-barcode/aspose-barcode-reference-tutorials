@@ -264,6 +264,6 @@ You now know **how to generate barcode** in C# using Aspose.BarCode and, specifi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.BarCode for .NET를 사용하여 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose를 사용하여 C#에서 PDF417 바코드 이미지 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Aspose.BarCode for .NET를 사용하여 맞춤 종횡비로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET를 사용하여 DataMatrix 바코드 생성 방법 – 단계별 가이드](/barcode/ko/net/datamatrix-barcode-configuration/)
+- [Aspose를 사용하여 C#에서 PDF417 바코드 이미지 생성 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Aspose.BarCode for .NET를 사용하여 맞춤 종횡비로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

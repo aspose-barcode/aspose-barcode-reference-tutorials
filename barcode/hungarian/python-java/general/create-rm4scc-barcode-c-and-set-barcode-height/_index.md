@@ -144,6 +144,6 @@ Másolja az alábbi kódot a `Program.cs` fájlba. Építse fel és futtassa a p
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre code128 vonalkódot Java‑ban és állítsuk be a vonalmagasságot](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Hogyan állítsuk be a csendes zónát .NET‑ben a Code 16K‑hoz az Aspose.BarCode használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hogyan hozzunk létre Aztec vonalkódot az Aspose.BarCode for .NET‑vel](/barcode/english/net/aztec-barcode-encoding/)
+- [Hogyan hozzunk létre code128 vonalkódot Java‑ban és állítsuk be a vonalmagasságot](/barcode/hu/java/barcode-configuration/setting-bars-height/)
+- [Hogyan állítsuk be a csendes zónát .NET‑ben a Code 16K‑hoz az Aspose.BarCode használatával](/barcode/hu/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hogyan hozzunk létre Aztec vonalkódot az Aspose.BarCode for .NET‑vel](/barcode/hu/net/aztec-barcode-encoding/)

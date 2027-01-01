@@ -209,6 +209,6 @@ namespace BarcodeDemo
 
 以下教程涵盖与本指南紧密相关的主题，帮助你进一步掌握 API 的其他功能，并在自己的项目中探索替代实现方式。每篇资源都提供完整的可运行代码示例以及逐步解释。
 
-- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [创建 DotCode 条码图像 – 行与列配置（Aspose.BarCode）](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [创建 DataMatrix 条码 PNG – 调整宽高比（Aspose.BarCode）](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [如何使用 Aspose.BarCode 创建紧凑型 PDF417 条码](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [创建 DotCode 条码图像 – 行与列配置（Aspose.BarCode）](/barcode/zh/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [创建 DataMatrix 条码 PNG – 调整宽高比（Aspose.BarCode）](/barcode/zh/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)

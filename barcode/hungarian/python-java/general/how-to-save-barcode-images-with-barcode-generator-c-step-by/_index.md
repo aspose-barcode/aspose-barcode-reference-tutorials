@@ -259,6 +259,6 @@ Boldog kódolást, és legyenek a vonalkódjai mindig első próbálásra olvash
 
 ## Mit tanuljon meg legközelebb?
 
-* [Hogyan generáljon DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – lépésről‑lépésre útmutató](/barcode/english/net/datamatrix-barcode-configuration/)
-* [Hogyan generáljon Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-* [Hogyan generáljon és állítson be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+* [Hogyan generáljon DataMatrix vonalkódokat az Aspose.BarCode for .NET használatával – lépésről‑lépésre útmutató](/barcode/hu/net/datamatrix-barcode-configuration/)
+* [Hogyan generáljon Aztec vonalkódot egyedi képaránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+* [Hogyan generáljon és állítson be vonalkód magasságot egy dimenziós Databar esetén az Aspose.BarCode for .NET használatával](/barcode/hu/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

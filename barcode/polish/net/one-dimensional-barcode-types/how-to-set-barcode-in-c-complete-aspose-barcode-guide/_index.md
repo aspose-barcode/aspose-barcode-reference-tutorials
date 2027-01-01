@@ -147,6 +147,6 @@ Miłego kodowania i zachęcamy do eksperymentowania z różnymi wartościami mak
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Jak utworzyć rozszerzony tekst kodu dotcode przy użyciu Aspose.BarCode dla .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Jak ustawić obramowanie dla dostosowywania kodu kreskowego ITF-14](/barcode/english/net/itf-14-barcode-customization/)
+- [Jak utworzyć strefę ciszy kodu kreskowego dla Code 16K przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Jak utworzyć rozszerzony tekst kodu dotcode przy użyciu Aspose.BarCode dla .NET](/barcode/pl/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Jak ustawić obramowanie dla dostosowywania kodu kreskowego ITF-14](/barcode/pl/net/itf-14-barcode-customization/)

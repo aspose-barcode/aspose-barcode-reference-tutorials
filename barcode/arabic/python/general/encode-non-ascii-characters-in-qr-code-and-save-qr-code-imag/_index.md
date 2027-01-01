@@ -195,6 +195,6 @@ QR code saved to output/qr_extended.png
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية توليد صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [توليد باركود Code128 باستخدام Aspose.Barcode Python – دليل كامل](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [عرض اسم المنتج باستخدام مكتبة الباركود Python – دليل خطوة بخطوة](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [كيفية توليد صورة رمز QR في Python باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [توليد باركود Code128 باستخدام Aspose.Barcode Python – دليل كامل](/barcode/ar/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [عرض اسم المنتج باستخدام مكتبة الباركود Python – دليل خطوة بخطوة](/barcode/ar/python/general/display-product-name-using-python-barcode-library-step-by-st/)

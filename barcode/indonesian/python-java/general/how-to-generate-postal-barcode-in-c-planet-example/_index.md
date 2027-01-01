@@ -232,6 +232,6 @@ namespace PostalBarcodeDemo
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to create planet barcode with filled and empty bars](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [How to set width and generate a Planet barcode in C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Create Postal Barcode in C# – Full Generator Example](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [How to create planet barcode with filled and empty bars](/barcode/id/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [How to set width and generate a Planet barcode in C#](/barcode/id/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Create Postal Barcode in C# – Full Generator Example](/barcode/id/python-java/general/create-postal-barcode-in-c-full-generator-example/)

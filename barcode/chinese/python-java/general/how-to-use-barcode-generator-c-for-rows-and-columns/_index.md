@@ -230,6 +230,6 @@ static void GenerateDatabar(string text, int? rows, int? columns, string outputP
 
 ## 接下来您应该学习什么？
 
-- [如何为 Databar Expanded Stacked 条码设置列 – 完整 C# 指南](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Databar Expanded Stacked 条码指南 – 如何在 C# 中生成和设置大小](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [C# 中的条码生成器示例 – 设置列、行并导出图像](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [如何为 Databar Expanded Stacked 条码设置列 – 完整 C# 指南](/barcode/zh/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Databar Expanded Stacked 条码指南 – 如何在 C# 中生成和设置大小](/barcode/zh/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [C# 中的条码生成器示例 – 设置列、行并导出图像](/barcode/zh/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

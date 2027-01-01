@@ -242,6 +242,6 @@ Sorularınız mı var ya da kendi ayarlamalarınızı paylaşmak mı istiyorsunu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET kullanarak ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Aspose.BarCode for .NET kullanarak Code 16K için barkod sessiz bölgesi nasıl oluşturulur](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET kullanarak özel en‑boy oranı ile Aztec barkodu nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET kullanarak ITF-14 için Barkod Sessiz Bölgesi Nasıl Oluşturulur](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode for .NET kullanarak Code 16K için barkod sessiz bölgesi nasıl oluşturulur](/barcode/tr/net/code-16k-encoding/code-16k-quiet-zone-settings/)

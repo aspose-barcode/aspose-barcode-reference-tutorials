@@ -197,6 +197,6 @@ Innen tovább felfedezheted a további vonalkód típusokat, kísérletezhetsz s
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Barcode PNG létrehozása – DataMatrix arány – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Hogyan generáljunk Aztec vonalkódot egyedi aránnyal az Aspose.BarCode for .NET használatával](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hogyan testre szabjuk a vonalkódot – Codablock F arány az Aspose.BarCode for .NET‑tel](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Barcode PNG létrehozása – DataMatrix arány – Aspose.BarCode](/barcode/hu/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Hogyan generáljunk Aztec vonalkódot egyedi aránnyal az Aspose.BarCode for .NET használatával](/barcode/hu/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hogyan testre szabjuk a vonalkódot – Codablock F arány az Aspose.BarCode for .NET‑tel](/barcode/hu/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

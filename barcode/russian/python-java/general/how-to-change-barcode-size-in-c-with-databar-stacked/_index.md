@@ -199,6 +199,6 @@ void GenerateDatabar(string data, int xDim, int aspectRatio, string filePath)
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как настроить размер штрих‑кода – соотношение сторон Codablock F с Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Как генерировать и регулировать высоту штрих‑кода One‑Dimensional Databar с Aspose.BarCode for .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Как настроить размер штрих‑кода – соотношение сторон Codablock F с Aspose.BarCode for .NET](/barcode/ru/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Как сгенерировать Aztec‑штрих‑код с пользовательским соотношением сторон, используя Aspose.BarCode for .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как генерировать и регулировать высоту штрих‑кода One‑Dimensional Databar с Aspose.BarCode for .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

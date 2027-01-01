@@ -225,6 +225,6 @@ foreach (var val in values)
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [如何在 C# 中创建 PDF417 条形码并保存为 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
-- [如何在 C# 中生成 PDF417 条形码 – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [如何在 C# 中创建微型 PDF417 条形码并保存为 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [如何在 C# 中创建 PDF417 条形码并保存为 PNG](/barcode/zh/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-and-save-it-as-png/)
+- [如何在 C# 中生成 PDF417 条形码 – 步骤指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [如何在 C# 中创建微型 PDF417 条形码并保存为 PNG](/barcode/zh/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)

@@ -236,6 +236,6 @@ Artık Aspose.Barcode for .NET kullanarak C# ile **databar stacked barcode** olu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barcode Generator C# – DataBar Expanded Stacked Görüntüleri Oluşturma](/barcode/english/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
-- [databar expanded stacked barcode rehberi – C#'ta nasıl oluşturulur ve boyutlandırılır](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [.NET API kullanarak Aspose.BarCode Databar barkod oluşturma – Satır ve Sütun Yapılandırması](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)
+- [Barcode Generator C# – DataBar Expanded Stacked Görüntüleri Oluşturma](/barcode/tr/python-java/general/barcode-generator-c-create-databar-expanded-stacked-images/)
+- [databar expanded stacked barcode rehberi – C#'ta nasıl oluşturulur ve boyutlandırılır](/barcode/tr/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [.NET API kullanarak Aspose.BarCode Databar barkod oluşturma – Satır ve Sütun Yapılandırması](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-row-column-configuration/)

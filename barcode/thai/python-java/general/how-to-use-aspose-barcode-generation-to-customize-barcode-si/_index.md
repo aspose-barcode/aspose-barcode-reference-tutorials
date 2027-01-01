@@ -158,6 +158,6 @@ namespace BarcodeDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [วิธีปรับขนาดมิติของบาร์โค้ดใน Java ด้วย Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [วิธีตั้งค่าขนาดบาร์โค้ดแบบกำหนดเองใน Java ด้วย Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [ตั้งค่าขอบบาร์โค้ดใน Java – ปรับระยะห่างภาพบาร์โค้ดด้วย Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [วิธีปรับขนาดมิติของบาร์โค้ดใน Java ด้วย Aspose](/barcode/th/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [วิธีตั้งค่าขนาดบาร์โค้ดแบบกำหนดเองใน Java ด้วย Aspose.BarCode](/barcode/th/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [ตั้งค่าขอบบาร์โค้ดใน Java – ปรับระยะห่างภาพบาร์โค้ดด้วย Aspose](/barcode/th/java/image-manipulation/setting-margins-barcode-image/)

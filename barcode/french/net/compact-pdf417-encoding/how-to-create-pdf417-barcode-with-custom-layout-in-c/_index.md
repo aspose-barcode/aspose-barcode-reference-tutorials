@@ -243,6 +243,6 @@ Bon codage, et que vos codes-barres soient toujours lus du premier coup !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code-barres PDF417 en C# – guide étape par étape](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Comment générer un code-barres et personnaliser le code-barres PDF417 en C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [Comment créer un code-barres PDF417 et exporter le PNG en C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Comment générer un code-barres PDF417 en C# – guide étape par étape](/barcode/fr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Comment générer un code-barres et personnaliser le code-barres PDF417 en C#](/barcode/fr/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [Comment créer un code-barres PDF417 et exporter le PNG en C#](/barcode/fr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

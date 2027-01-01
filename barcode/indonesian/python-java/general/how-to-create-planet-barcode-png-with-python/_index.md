@@ -176,6 +176,6 @@ Silakan bereksperimen dengan nilai data yang berbeda, ukuran gambar, dan format 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat barcode png di Python – Panduan Lengkap Aspose.Barcode](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Buat barcode PNG di Python – panduan langkah demi langkah](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Cara membuat planet barcode dengan bar terisi dan kosong](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Buat barcode png di Python – Panduan Lengkap Aspose.Barcode](/barcode/id/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Buat barcode PNG di Python – panduan langkah demi langkah](/barcode/id/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Cara membuat planet barcode dengan bar terisi dan kosong](/barcode/id/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

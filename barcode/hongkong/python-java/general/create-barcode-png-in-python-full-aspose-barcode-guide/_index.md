@@ -218,6 +218,6 @@ for idx, data in enumerate(data_list, start=1):
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [建立條碼 PNG – DataMatrix 長寬比 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [如何使用 DataMatrix C40 以 PNG 儲存 – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [建立條碼 PNG – DataMatrix 長寬比 – Aspose.BarCode](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [如何使用 DataMatrix C40 以 PNG 儲存 – Aspose.BarCode](/barcode/zh-hant/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [如何在 Java 中使用 Aspose.BarCode 建立 code128 條碼影像](/barcode/zh-hant/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)

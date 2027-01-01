@@ -200,6 +200,6 @@ foreach (var gtin in gtins)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
 
-- [วิธีสร้างบาร์โค้ด databar stacked ใน C# ด้วย Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode ใน C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [วิธีปรับขนาดบาร์โค้ด – อัตราส่วน Codablock F ด้วย Aspose.BarCode สำหรับ .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [วิธีสร้างบาร์โค้ด databar stacked ใน C# ด้วย Aspose.Barcode](/barcode/th/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [วิธีสร้างภาพบาร์โค้ดด้วย Aspose.Barcode ใน C#](/barcode/th/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [วิธีปรับขนาดบาร์โค้ด – อัตราส่วน Codablock F ด้วย Aspose.BarCode สำหรับ .NET](/barcode/th/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

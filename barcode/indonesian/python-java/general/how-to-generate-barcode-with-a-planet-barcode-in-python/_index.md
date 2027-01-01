@@ -230,6 +230,6 @@ Selamat coding, semoga pemindaian Anda selalu tepat!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat barcode planet PNG dengan Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Cara membuat barcode dengan teks menggunakan format Planet di Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Cara membuat barcode planet dengan bar terisi dan kosong](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Cara membuat barcode planet PNG dengan Python](/barcode/id/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cara membuat barcode dengan teks menggunakan format Planet di Python](/barcode/id/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Cara membuat barcode planet dengan bar terisi dan kosong](/barcode/id/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

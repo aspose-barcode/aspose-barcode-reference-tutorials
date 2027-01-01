@@ -220,6 +220,6 @@ Aspose.Barcode는 `PdfGenerator` 클래스를 제공합니다. 이미지를 생�
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함합니다.
 
-- [Aspose.BarCode for .NET으로 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Aspose.BarCode for .NET으로 사용자 지정 종횡비를 가진 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode로 바코드 생성 – Code 39 구성 방법](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET으로 DataMatrix 바코드(ECC 200) 생성 방법](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode for .NET으로 사용자 지정 종횡비를 가진 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode로 바코드 생성 – Code 39 구성 방법](/barcode/ko/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

@@ -197,6 +197,6 @@ Parametrelerle denemeler yapmaktan çekinmeyin ve sonuçlarınızı yorumlarda v
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Macro PDF417 ile C# barkod oluşturma – tam örnek](/barcode/english/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
-- [PDF417 Barkodu Nasıl Oluşturulur – Tam Programlama Kılavuzu](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [C# içinde özel boyutlarla PDF417 barkodu nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [Macro PDF417 ile C# barkod oluşturma – tam örnek](/barcode/tr/net/compact-pdf417-encoding/generate-barcode-c-with-macro-pdf417-full-example/)
+- [PDF417 Barkodu Nasıl Oluşturulur – Tam Programlama Kılavuzu](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [C# içinde özel boyutlarla PDF417 barkodu nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)

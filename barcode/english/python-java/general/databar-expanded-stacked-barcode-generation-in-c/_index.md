@@ -182,6 +182,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [How to change barcode size in C# with DataBar Stacked](/barcode/english/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
-- [Databar expanded stacked: generate barcode image in C#](/barcode/english/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)
+- [How to set columns for a Databar Expanded Stacked barcode – complete C# guide](/barcode/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [How to change barcode size in C# with DataBar Stacked](/barcode/python-java/general/how-to-change-barcode-size-in-c-with-databar-stacked/)
+- [Databar expanded stacked: generate barcode image in C#](/barcode/python-java/general/databar-expanded-stacked-generate-barcode-image-in-c/)

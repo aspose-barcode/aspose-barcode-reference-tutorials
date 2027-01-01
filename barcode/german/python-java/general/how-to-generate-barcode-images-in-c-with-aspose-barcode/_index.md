@@ -285,6 +285,6 @@ Viel Spaß beim Coden, und lassen Sie Ihre Anwendungen mit dem Scannen beginnen!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to create postal barcode image in C# using Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [How to generate postal barcode in C# with custom dimensions](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [How to generate barcode image with Aspose.BarCode in C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [How to create postal barcode image in C# using Aspose.BarCode](/barcode/de/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [How to generate postal barcode in C# with custom dimensions](/barcode/de/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [How to generate barcode image with Aspose.BarCode in C#](/barcode/de/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

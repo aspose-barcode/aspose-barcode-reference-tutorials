@@ -233,6 +233,6 @@ foreach (int h in heights)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [C#에서 바코드 생성기 예제 – 너비와 높이 설정](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Aspose.BarCode를 사용한 C#에서 바코드 크기 조정 – 단계별 가이드](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [Barcode Generator C#로 바코드 이미지 저장 – 단계별 가이드](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [C#에서 바코드 생성기 예제 – 너비와 높이 설정](/barcode/ko/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Aspose.BarCode를 사용한 C#에서 바코드 크기 조정 – 단계별 가이드](/barcode/ko/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [Barcode Generator C#로 바코드 이미지 저장 – 단계별 가이드](/barcode/ko/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

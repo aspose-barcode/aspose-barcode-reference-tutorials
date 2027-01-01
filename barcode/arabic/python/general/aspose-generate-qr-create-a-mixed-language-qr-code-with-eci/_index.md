@@ -193,6 +193,6 @@ print(f"QR code saved to {output_file}")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [استخدام extcodetextbuilder Aspose: إنشاء رموز QR بنص ECI مختلط](/barcode/english/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
-- [كيفية إنشاء باركود مع ECI باستخدام Aspose.Barcode بايثون](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- [كيفية إنشاء صورة رمز QR في بايثون باستخدام Aspose.Barcode – دليل كامل](/barcode/ar/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [استخدام extcodetextbuilder Aspose: إنشاء رموز QR بنص ECI مختلط](/barcode/ar/python/general/use-extcodetextbuilder-aspose-generate-qr-codes-with-mixed-e/)
+- كيفية إنشاء باركود مع ECI باستخدام Aspose.Barcode بايثون

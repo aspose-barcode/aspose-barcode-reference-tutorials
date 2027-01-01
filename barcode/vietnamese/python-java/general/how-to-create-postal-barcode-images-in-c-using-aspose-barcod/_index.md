@@ -242,6 +242,6 @@ Khi thành thạo các kỹ thuật này, bạn sẽ có thể **tạo hình ả
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Cách tạo mã vạch RM4SCC và tạo mã vạch planet trong C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Đầy Đủ với Mã Vạch Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/vi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Cách tạo mã vạch RM4SCC và tạo mã vạch planet trong C#](/barcode/vi/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Tạo Mã Vạch Bưu Chính trong C# – Hướng Dẫn Đầy Đủ với Mã Vạch Planet](/barcode/vi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

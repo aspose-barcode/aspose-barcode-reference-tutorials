@@ -203,6 +203,6 @@ Boa codificação!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar imagens PNG de databar com C# e Aspose.BarCode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Como definir colunas para um código de barras Databar Expanded Stacked – guia completo em C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [Código de barras databar stacked omnidirectional em C# – Guia completo](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [Como criar imagens PNG de databar com C# e Aspose.BarCode](/barcode/pt/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Como definir colunas para um código de barras Databar Expanded Stacked – guia completo em C#](/barcode/pt/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [Código de barras databar stacked omnidirectional em C# – Guia completo](/barcode/pt/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)

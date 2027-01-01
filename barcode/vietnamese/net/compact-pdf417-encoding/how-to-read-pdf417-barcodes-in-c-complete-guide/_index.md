@@ -217,6 +217,6 @@ Biên dịch bằng `dotnet build` và chạy bằng `dotnet run`. Console sẽ 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch PDF417 – Mã hóa PDF417 Compact](/barcode/english/net/compact-pdf417-encoding/)
-- [Cách đọc mã vạch PDF417 với ký tự Thổ Nhĩ Kỳ trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Cách sử dụng Aspose cho mã vạch PDF417 (Tiếng Trung) trong Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Cách tạo mã vạch PDF417 – Mã hóa PDF417 Compact](/barcode/vi/net/compact-pdf417-encoding/)
+- [Cách đọc mã vạch PDF417 với ký tự Thổ Nhĩ Kỳ trong Java](/barcode/vi/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Cách sử dụng Aspose cho mã vạch PDF417 (Tiếng Trung) trong Java](/barcode/vi/java/multilingual-support/recognizing-pdf417-chinese-characters/)

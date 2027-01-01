@@ -217,6 +217,6 @@ barcodeGenerator.Save(fcc62OtherPath, BarCodeImageFormat.Png);
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [जावा में बारकोड कैसे जनरेट करें – ऑस्ट्रेलिया पोस्ट बारकोड Aspose के साथ](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Aspose.BarCode के साथ एक-आयामी डेटाबार GS1 एन्कोडिंग बनाएं](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Aspose.BarCode का उपयोग करके .NET में Code 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [जावा में बारकोड कैसे जनरेट करें – ऑस्ट्रेलिया पोस्ट बारकोड Aspose के साथ](/barcode/hi/java/barcode-configuration/generating-australia-post-barcode/)
+- [Aspose.BarCode के साथ एक-आयामी डेटाबार GS1 एन्कोडिंग बनाएं](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Aspose.BarCode का उपयोग करके .NET में Code 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं](/barcode/hi/net/code-16k-encoding/code-16k-quiet-zone-settings/)

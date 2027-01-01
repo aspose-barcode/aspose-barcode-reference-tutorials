@@ -244,6 +244,6 @@ Artık `BarCodeReader` kullanarak C#'ta **görüntüden barkod okuma**, tek bir 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode ile .NET için DataMatrix Barkodları Nasıl Okunur](/barcode/english/net/datamatrix-barcode-reading/)
-- [DataMatrix barkodunu C# ile okuma – DataMatrix Modu (Otomatik) Oluşturma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Aspose.BarCode ile .NET için DataMatrix Barkodları Nasıl Okunur](/barcode/tr/net/datamatrix-barcode-reading/)
+- [DataMatrix barkodunu C# ile okuma – DataMatrix Modu (Otomatik) Oluşturma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Görüntüden Barkod Okuma – Java'da Aspose.BarCode ile Barkod Bölgesi Çıkarma Uzmanlığı](/barcode/tr/java/advanced-settings-and-optimization/extracting-barcode-region-information/)

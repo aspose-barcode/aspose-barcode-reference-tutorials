@@ -156,6 +156,6 @@ namespace BarcodeDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在所示技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中使用 Aspose 自定义条形码尺寸](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [如何在 Java 中使用 Aspose.BarCode 设置自定义条形码尺寸](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [在 Java 中设置条形码边距 – 使用 Aspose 调整条形码图像间距](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [如何在 Java 中使用 Aspose 自定义条形码尺寸](/barcode/zh/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [如何在 Java 中使用 Aspose.BarCode 设置自定义条形码尺寸](/barcode/zh/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [在 Java 中设置条形码边距 – 使用 Aspose 调整条形码图像间距](/barcode/zh/java/image-manipulation/setting-margins-barcode-image/)

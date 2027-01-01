@@ -207,6 +207,6 @@ using (var macroPdf417 = new BarcodeGenerator(EncodeTypes.MacroPdf417, "Sample t
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать штрих‑код PDF417 – Полное программное руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [Как создать штрих‑код PDF417 в C# – пошаговое руководство](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Как создать изображение штрих‑кода PDF417 в C# с Aspose](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Как создать штрих‑код PDF417 – Полное программное руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Как создать штрих‑код PDF417 в C# – пошаговое руководство](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Как создать изображение штрих‑кода PDF417 в C# с Aspose](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

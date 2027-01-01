@@ -198,5 +198,5 @@ L'apertura di `ExtPDF417Meta.png` mostra un chiaro barcode Macro PDF417 pronto p
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un'immagine barcode PDF417 in C# con opzioni Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [Come leggere barcode da immagine usando C# con Aspose.BarCode – guida passo‑passo](/barcode/english/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)
+- [Come creare un'immagine barcode PDF417 in C# con opzioni Macro PDF417](/barcode/it/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Come leggere barcode da immagine usando C# con Aspose.BarCode – guida passo‑passo](/barcode/it/net/one-dimensional-barcode-types/how-to-read-barcodes-from-image-using-c-step-by-step-guide/)

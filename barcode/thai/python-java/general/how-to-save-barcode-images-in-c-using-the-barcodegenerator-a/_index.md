@@ -236,5 +236,5 @@ Aspose.BarCode รองรับหลายแพลตฟอร์ม โค�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีสร้างภาพบาร์โค้ดและปรับอัตราส่วนภาพใน C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [วิธีใช้ barcode generator C# เพื่อสร้างบาร์โค้ด DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [วิธีสร้างภาพบาร์โค้ดและปรับอัตราส่วนภาพใน C#](/barcode/th/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [วิธีใช้ barcode generator C# เพื่อสร้างบาร์โค้ด DataBar](/barcode/th/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

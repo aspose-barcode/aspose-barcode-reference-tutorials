@@ -40,7 +40,7 @@ Heb je ooit **PDF417 barcode** moeten genereren maar wist je niet welke instelli
 
 In deze tutorial lopen we stap voor stap door hoe je **barcode van tekst** genereert, de barcode‑grootte aanpast en aangepaste barcode‑afmetingen instelt — alles met de populaire Aspose.BarCode‑bibliotheek. Aan het einde heb je een kant‑klaar voorbeeld dat je in elk .NET‑project kunt gebruiken.
 
-[Voorbeeld van PDF417 barcode genereren](https://example.com/og-image.png "Voorbeeld van PDF417 barcode genereren")
+[Voorbeeld van PDF417 barcode genereren](og-image.png "Voorbeeld van PDF417 barcode genereren")
 
 ## Snelle antwoorden
 - **Welke bibliotheek maakt PDF417 barcodes in .NET?** Aspose.BarCode for .NET.
@@ -209,9 +209,9 @@ A: De `BarcodeGenerator` implementeert `IDisposable`. Plaats deze in een `using`
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Hoe barcode te genereren – één-dimensionale barcode‑typen](/barcode/english/net/one-dimensional-barcode-types/)
-- [DataMatrix barcode genereren – Pro‑gids met Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Hoe Aztec barcode te genereren met aangepaste beeldverhouding met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Hoe barcode te genereren – één-dimensionale barcode‑typen](/barcode/nl/net/one-dimensional-barcode-types/)
+- [DataMatrix barcode genereren – Pro‑gids met Aspose.BarCode](/barcode/nl/net/datamatrix-barcode-configuration/)
 
 ---
 

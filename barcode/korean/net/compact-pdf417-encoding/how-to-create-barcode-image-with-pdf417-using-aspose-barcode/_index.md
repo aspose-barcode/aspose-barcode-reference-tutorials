@@ -201,5 +201,5 @@ PNG 파일을 이미지 뷰어로 열어보세요. 높고 좁은 PDF417 바코�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 PDF417 바코드 이미지 생성 방법 – 완전 가이드](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [C#에서 매크로 PDF417 옵션으로 PDF417 바코드 이미지 생성 방법](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C#에서 PDF417 바코드 이미지 생성 방법 – 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [C#에서 매크로 PDF417 옵션으로 PDF417 바코드 이미지 생성 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)

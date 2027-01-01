@@ -142,6 +142,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีสร้างบาร์โค้ด code128 ด้วย Java และตั้งค่าความสูงของบาร์](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [วิธีสร้าง quiet zone ของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [วิธีสร้างบาร์โค้ด Aztec ด้วย Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [วิธีสร้างบาร์โค้ด code128 ด้วย Java และตั้งค่าความสูงของบาร์](/barcode/th/java/barcode-configuration/setting-bars-height/)
+- [วิธีสร้าง quiet zone ของบาร์โค้ด .NET สำหรับ Code 16K ด้วย Aspose.BarCode](/barcode/th/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [วิธีสร้างบาร์โค้ด Aztec ด้วย Aspose.BarCode for .NET](/barcode/th/net/aztec-barcode-encoding/)

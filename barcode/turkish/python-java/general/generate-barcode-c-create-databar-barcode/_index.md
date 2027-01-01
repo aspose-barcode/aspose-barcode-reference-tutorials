@@ -215,6 +215,6 @@ Bu konuların her biri aynı `BarcodeGenerator` nesnesi üzerine inşa edilir, b
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barkod görüntüsü oluştur – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Aspose.BarCode for .NET kullanarak özel en-boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [DataMatrix Barkod Oluştur – Aspose.BarCode ile Pro Rehber](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Barkod görüntüsü oluştur – GS1 Kupon UPC-A Databar](/barcode/tr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Aspose.BarCode for .NET kullanarak özel en-boy oranı ile Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [DataMatrix Barkod Oluştur – Aspose.BarCode ile Pro Rehber](/barcode/tr/net/datamatrix-barcode-configuration/)

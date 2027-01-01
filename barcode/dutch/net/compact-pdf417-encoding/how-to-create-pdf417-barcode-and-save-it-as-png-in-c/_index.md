@@ -239,6 +239,6 @@ Je weet nu hoe je **PDF417‑barcode kunt maken** in C# en **barcode‑PNG‑bes
 
 **Volgende stappen**
 
-* [Hoe PDF417-barcode te maken in C# – stapsgewijze gids](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-* [Hoe micro‑PDF417-barcode te genereren in C# – stapsgewijze gids](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-* [Hoe PDF417-barcode te maken in C# met compacte modus](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+* [Hoe PDF417-barcode te maken in C# – stapsgewijze gids](/barcode/nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+* [Hoe micro‑PDF417-barcode te genereren in C# – stapsgewijze gids](/barcode/nl/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+* [Hoe PDF417-barcode te maken in C# met compacte modus](/barcode/nl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

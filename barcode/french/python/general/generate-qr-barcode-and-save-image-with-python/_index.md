@@ -217,5 +217,5 @@ Feel free to experiment with different data payloads, error‑correction levels,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Comment générer une image de code QR en Python avec Aspose.Barcode – Guide complet](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Comment générer un code‑barres DataMatrix en Python avec Aspose.BarCode](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [Comment générer une image de code QR en Python avec Aspose.Barcode – Guide complet](/barcode/fr/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Comment générer un code‑barres DataMatrix en Python avec Aspose.BarCode](/barcode/fr/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)

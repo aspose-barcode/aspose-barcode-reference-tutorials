@@ -206,6 +206,6 @@ namespace Pdf417Demo
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で PDF417 バーコードを生成 – PDF417 バーコード C# を作成](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
-- [C# で Aspose.BarCode を使用して PDF417 バーコードを生成する方法](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-- [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [C# で PDF417 バーコードを生成 – PDF417 バーコード C# を作成](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
+- [C# で Aspose.BarCode を使用して PDF417 バーコードを生成する方法](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
+- [C# で PDF417 バーコード画像を作成する方法 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

@@ -209,6 +209,6 @@ namespace MacroPdf417Demo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步说明。
 
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/english/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to read barcode from PDF in Java using Aspose.BarCode](/barcode/zh/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Create Codabar Barcode with Aspose.Barcode – Generator & Reader API](/barcode/zh/)

@@ -227,6 +227,6 @@ Bạn có thể tùy chỉnh mã cho các dự án ASP.NET Core, Windows Forms, 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Tạo ảnh mã vạch c# – Cấu hình Codablock F Hàng & Cột](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Cách tạo dotcode với mã mở rộng bằng Aspose.BarCode cho .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Tạo ảnh mã vạch DotCode – hàng & cột (Aspose.BarCode)](/barcode/vi/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Tạo ảnh mã vạch c# – Cấu hình Codablock F Hàng & Cột](/barcode/vi/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Cách tạo dotcode với mã mở rộng bằng Aspose.BarCode cho .NET](/barcode/vi/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)

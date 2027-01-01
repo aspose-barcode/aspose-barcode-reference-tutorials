@@ -173,6 +173,6 @@ Innen tovább felfedezheted a további beállításokat, mint például a hibaja
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk PDF417 vonalkódot – Teljes programozási útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
-- [Hogyan generáljunk PDF417 vonalkódot C#-ban és állítsuk be a vonalkód méretét](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
-- [Hogyan generáljunk PDF417 vonalkódot Aspose-szal – Teljes útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Hogyan generáljunk PDF417 vonalkódot – Teljes programozási útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Hogyan generáljunk PDF417 vonalkódot C#-ban és állítsuk be a vonalkód méretét](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Hogyan generáljunk PDF417 vonalkódot Aspose-szal – Teljes útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)

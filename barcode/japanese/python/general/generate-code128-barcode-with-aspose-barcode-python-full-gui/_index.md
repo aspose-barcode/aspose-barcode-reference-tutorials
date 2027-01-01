@@ -307,6 +307,6 @@ A: 信頼性は低いです。ECI が無いとデフォルトは ISO‑8859‑1 
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能習得や別実装アプローチの検討に役立ちます。
 
-- [Java で Aspose.BarCode を使用して code128 バーコード画像を作成する](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [aspose barcode java: サイズ単位で CODE_128 バーコードを作成する](/barcode/english/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
-- [Aspose.BarCode で Code 39 バーコードを生成する方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Java で Aspose.BarCode を使用して code128 バーコード画像を作成する](/barcode/ja/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [aspose barcode java: サイズ単位で CODE_128 バーコードを作成する](/barcode/ja/java/advanced-settings-and-optimization/setting-size-unit-barcode-image/)
+- [Aspose.BarCode で Code 39 バーコードを生成する方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)

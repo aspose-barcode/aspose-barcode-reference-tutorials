@@ -206,6 +206,6 @@ Từ đây, bạn có thể khám phá các tính năng bổ sung như thêm vă
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo mã vạch planet trống, tạo mã vạch bưu chính trong C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Cách tạo mã vạch bưu chính trong C# với Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Tạo mã vạch planet trống, tạo mã vạch bưu chính trong C#](/barcode/vi/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Cách tạo mã vạch planet với các thanh đầy và trống](/barcode/vi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Cách tạo mã vạch bưu chính trong C# với Aspose.BarCode](/barcode/vi/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

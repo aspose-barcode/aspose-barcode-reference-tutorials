@@ -218,6 +218,6 @@ Experimentieren Sie gern mit verschiedenen Fehlerkorrektur‑Stufen, Bildformate
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417‑Barcode in C# mit Aspose.BarCode BarcodeGenerator generiert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [Wie man PDF417‑Barcode generiert und als PNG rendert](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [Wie man PDF417‑Barcode in C# generiert und die Barcode‑Größe festlegt](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Wie man PDF417‑Barcode in C# mit Aspose.BarCode BarcodeGenerator generiert](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [Wie man PDF417‑Barcode generiert und als PNG rendert](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [Wie man PDF417‑Barcode in C# generiert und die Barcode‑Größe festlegt](/barcode/de/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

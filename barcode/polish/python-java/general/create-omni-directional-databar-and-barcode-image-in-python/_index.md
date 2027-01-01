@@ -205,6 +205,6 @@ Następnie, eksploruj generowanie kodów QR, dodawanie kodu kreskowego do faktur
 
 Poniższe poradniki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Generuj obraz kodu kreskowego – GS1 Coupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Jak utworzyć obraz kodu kreskowego i renderować go w Javie](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [Generuj obraz kodu kreskowego – GS1 Coupon UPC-A Databar](/barcode/pl/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Utwórz obraz kodu DotCode – wiersze i kolumny (Aspose.BarCode)](/barcode/pl/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Jak utworzyć obraz kodu kreskowego i renderować go w Javie](/barcode/pl/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

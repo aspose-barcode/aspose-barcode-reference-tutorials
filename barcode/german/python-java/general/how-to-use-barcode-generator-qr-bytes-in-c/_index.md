@@ -244,6 +244,6 @@ Sie verfügen nun über eine vollständige **barcode generator QR bytes**‑Lös
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Aztec‑Bytes mit dem Barcode‑Generator .NET kodiert](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Wie man die Barcode‑Generierung von Aspose verwendet, um die Barcode‑Größe in C# anzupassen](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [Barcode‑Generator‑Tutorial: Erstellen und Anpassen von Barcodes](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [Wie man Aztec‑Bytes mit dem Barcode‑Generator .NET kodiert](/barcode/de/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Wie man die Barcode‑Generierung von Aspose verwendet, um die Barcode‑Größe in C# anzupassen](/barcode/de/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [Barcode‑Generator‑Tutorial: Erstellen und Anpassen von Barcodes](/barcode/de/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

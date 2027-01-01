@@ -197,6 +197,6 @@ Dále prozkoumejte související témata, jako je **jak generovat QR kódy v Pyt
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat obrázky čárových kódů v Pythonu pomocí Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
-- [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Jak generovat QR kód obrázek v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak generovat obrázky čárových kódů v Pythonu pomocí Aspose.BarCode](/barcode/cs/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Jak uložit PNG z příkladu generátoru čárových kódů v Pythonu](/barcode/cs/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Jak generovat QR kód obrázek v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

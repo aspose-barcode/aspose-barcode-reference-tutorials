@@ -229,6 +229,6 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как генерировать штрих‑код в Python – полный пошаговый гид](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Создать PNG‑штрих‑код в Python – пошаговый гид](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Как создать PNG‑штрих‑код Planet с помощью Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Как генерировать штрих‑код в Python – полный пошаговый гид](/barcode/ru/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Создать PNG‑штрих‑код в Python – пошаговый гид](/barcode/ru/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Как создать PNG‑штрих‑код Planet с помощью Python](/barcode/ru/python-java/general/how-to-create-planet-barcode-png-with-python/)

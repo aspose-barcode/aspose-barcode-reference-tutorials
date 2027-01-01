@@ -219,6 +219,6 @@ namespace Pdf417ReaderDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να δημιουργήσετε κωδικό PDF417 – Συμπαγής κωδικοποίηση PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Πώς να διαβάσετε κωδικούς PDF417 με τουρκικούς χαρακτήρες σε Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Πώς να χρησιμοποιήσετε Aspose για κωδικό PDF417 (Κινέζικα) σε Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Πώς να δημιουργήσετε κωδικό PDF417 – Συμπαγής κωδικοποίηση PDF417](/barcode/el/net/compact-pdf417-encoding/)
+- [Πώς να διαβάσετε κωδικούς PDF417 με τουρκικούς χαρακτήρες σε Java](/barcode/el/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Πώς να χρησιμοποιήσετε Aspose για κωδικό PDF417 (Κινέζικα) σε Java](/barcode/el/java/multilingual-support/recognizing-pdf417-chinese-characters/)

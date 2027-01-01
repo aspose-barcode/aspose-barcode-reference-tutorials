@@ -178,6 +178,6 @@ Następnie zapoznaj się z powiązanymi tematami, takimi jak **dostosowywanie ko
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, pomagając opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Przewodnik po kodzie DataBar Expanded Stacked – jak generować i ustawiać rozmiar w C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Przewodnik po kodzie DataBar Expanded Stacked – jak generować i ustawiać rozmiar w C#](/barcode/pl/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Przykład generatora kodów kreskowych w C# – ustaw szerokość i wysokość](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-width-and-height/)

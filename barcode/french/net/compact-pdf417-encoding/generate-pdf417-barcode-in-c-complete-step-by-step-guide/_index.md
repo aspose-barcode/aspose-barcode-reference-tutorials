@@ -38,7 +38,7 @@ url: /fr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-
 
 Vous avez déjà eu besoin de **générer un code‑barres PDF417** mais vous ne saviez pas quels paramètres ajuster ? Vous n'êtes pas le seul – de nombreux développeurs rencontrent le même obstacle lorsqu'ils manipulent pour la première fois les codes‑barres 2‑D. La bonne nouvelle ? En quelques lignes de C#, vous pouvez transformer n'importe quelle chaîne en une image PDF417 lisible, contrôler sa taille exacte et même définir une disposition personnalisée de colonnes et de lignes.
 
-[Exemple de génération de code‑barres PDF417](https://example.com/og-image.png "Exemple de génération de code‑barres PDF417")
+[Exemple de génération de code‑barres PDF417](og-image.png "Exemple de génération de code‑barres PDF417")
 
 ## Réponses rapides
 - **Quelle bibliothèque crée des codes‑barres PDF417 dans .NET ?** Aspose.BarCode for .NET.
@@ -207,9 +207,9 @@ R : Le `BarcodeGenerator` implémente `IDisposable`. Enveloppez‑le dans un b
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code‑barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Comment générer un code‑barres - Types de codes‑barres unidimensionnels](/barcode/english/net/one-dimensional-barcode-types/)
-- [Générer un code‑barres DataMatrix – Guide pro avec Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Comment générer un code‑barres Aztec avec un ratio d'aspect personnalisé en utilisant Aspose.BarCode pour .NET](/barcode/fr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Comment générer un code‑barres - Types de codes‑barres unidimensionnels](/barcode/fr/net/one-dimensional-barcode-types/)
+- [Générer un code‑barres DataMatrix – Guide pro avec Aspose.BarCode](/barcode/fr/net/datamatrix-barcode-configuration/)
 
 ---
 

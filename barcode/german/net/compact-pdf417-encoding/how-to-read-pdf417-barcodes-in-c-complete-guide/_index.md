@@ -219,6 +219,6 @@ Kompilieren Sie mit `dotnet build` und führen Sie es mit `dotnet run` aus. Die 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF417-Barcode generiert – Kompakte PDF417-Codierung](/barcode/english/net/compact-pdf417-encoding/)
-- [Wie man PDF417-Barcodes mit türkischen Zeichen in Java liest](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Wie man Aspose für PDF417-Barcode (Chinesisch) in Java verwendet](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Wie man PDF417-Barcode generiert – Kompakte PDF417-Codierung](/barcode/de/net/compact-pdf417-encoding/)
+- [Wie man PDF417-Barcodes mit türkischen Zeichen in Java liest](/barcode/de/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Wie man Aspose für PDF417-Barcode (Chinesisch) in Java verwendet](/barcode/de/java/multilingual-support/recognizing-pdf417-chinese-characters/)

@@ -208,6 +208,6 @@ Kodlamaktan keyif alın ve gönderileriniz sorunsuz taransın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#’ta posta barkod görüntüsü oluşturma – adım adım kılavuz](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
-- [Posta Barkod Görüntüleri Oluştur – Barkod Yüksekliğini Kolayca Değiştir](/barcode/english/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
-- [C#’ta özel boyutlarla posta barkodu nasıl oluşturulur](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [C#’ta posta barkod görüntüsü oluşturma – adım adım kılavuz](/barcode/tr/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Posta Barkod Görüntüleri Oluştur – Barkod Yüksekliğini Kolayca Değiştir](/barcode/tr/python-java/general/create-postal-barcode-images-change-barcode-height-easily/)
+- [C#’ta özel boyutlarla posta barkodu nasıl oluşturulur](/barcode/tr/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)

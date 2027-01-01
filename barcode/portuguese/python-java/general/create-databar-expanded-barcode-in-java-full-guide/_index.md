@@ -164,6 +164,6 @@ Boa codificação!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como gerar código de barras java: Criar uma Imagem de Código de Barras Exata](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Guia de código de barras databar expanded stacked – como gerar e dimensionar em C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [Como criar código de barras Databar omnidirecional em C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Como gerar código de barras java: Criar uma Imagem de Código de Barras Exata](/barcode/pt/java/barcode-basics/creating-image-exact-barcode/)
+- [Guia de código de barras databar expanded stacked – como gerar e dimensionar em C#](/barcode/pt/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [Como criar código de barras Databar omnidirecional em C#](/barcode/pt/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

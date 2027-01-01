@@ -217,6 +217,6 @@ Kompiluj poleceniem `dotnet build` i uruchom `dotnet run`. Konsola wypisze podst
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, pomagając opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować kod kreskowy PDF417 – kompaktowe kodowanie PDF417](/barcode/english/net/compact-pdf417-encoding/)
-- [Jak odczytać kody kreskowe PDF417 z tureckimi znakami w Javie](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Jak używać Aspose do kodu kreskowego PDF417 (chiński) w Javie](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Jak wygenerować kod kreskowy PDF417 – kompaktowe kodowanie PDF417](/barcode/pl/net/compact-pdf417-encoding/)
+- [Jak odczytać kody kreskowe PDF417 z tureckimi znakami w Javie](/barcode/pl/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Jak używać Aspose do kodu kreskowego PDF417 (chiński) w Javie](/barcode/pl/java/multilingual-support/recognizing-pdf417-chinese-characters/)

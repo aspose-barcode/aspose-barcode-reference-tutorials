@@ -212,6 +212,6 @@ Boldog kódolást, és élvezd a programozott vonalkód generálás rugalmasság
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan generáljunk QR Code képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Hogyan generáljunk DataMatrix vonalkódot Pythonban az Aspose.BarCode segítségével](/barcode/english/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
-- [Code128 vonalkód generálása Aspose.Barcode Python‑nal – Teljes útmutató](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [Hogyan generáljunk QR Code képet Pythonban az Aspose.Barcode segítségével – Teljes útmutató](/barcode/hu/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hogyan generáljunk DataMatrix vonalkódot Pythonban az Aspose.BarCode segítségével](/barcode/hu/python/general/how-to-generate-datamatrix-barcode-in-python-with-aspose-bar/)
+- [Code128 vonalkód generálása Aspose.Barcode Python‑nal – Teljes útmutató](/barcode/hu/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

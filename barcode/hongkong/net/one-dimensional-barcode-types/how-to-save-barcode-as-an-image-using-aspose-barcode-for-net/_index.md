@@ -165,8 +165,58 @@ using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf4
 
 以下為結合所有步驟的完整程式碼。將其複製到新的主控台專案中並執行。
 
+```csharp
+using System;
+using System.IO;
+using Aspose.BarCode;
+using Aspose.BarCode.Generation;
+using Aspose.BarCode.ReadRecognition;
+
+class Program
+{
+    static void Main()
+    {
+        // Define output path
+        string outputPath = Path.Combine(Environment.CurrentDirectory, "MacroPdf417.png");
+
+        // Step 1–4: Generate and save the barcode
+        using (BarcodeGenerator generator = new BarcodeGenerator(EncodeTypes.MacroPdf417, "Åspóse.Barcóde©"))
+        {
+            generator.Parameters.Barcode.XDimension.Pixels = 2;
+
+            generator.Parameters.Barcode.Pdf417.Columns = 5;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileID = 12345678;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentID = 12;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417SegmentsCount = 20;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileName = "file01";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Checksum = 1234;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417FileSize = 400_000;
+            generator.Parameters.Barcode.Pdf417.MacroPdf417TimeStamp = new DateTime(2019, 11, 1);
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Addressee = "street";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Sender = "aspose";
+            generator.Parameters.Barcode.Pdf417.MacroPdf417Terminator = Pdf417MacroTerminator.Set;
+
+            generator.Save(outputPath, BarCodeImageFormat.Png);
+        }
+
+        Console.WriteLine($"Barcode saved to: {outputPath}");
+
+        // Step 5: Verify the saved image (optional)
+        using (BarCodeReader reader = new BarCodeReader(outputPath, DecodeType.MacroPdf417))
+        {
+            if (reader.Read())
+            {
+                Console.WriteLine($"Decoded text: {reader.GetCodeText()}");
+                Console.WriteLine($"File ID: {reader.GetMacroPdf417FileId()}");
+                Console.WriteLine($"Segment ID: {reader.GetMacroPdf417SegmentId()}");
+            }
+        }
+    }
+}
+```
+
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中建立 PDF417 條碼並儲存為 PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)
+- [如何在 C# 中建立 PDF417 條碼並儲存為 PNG](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-save-it-as-png-in-c/)

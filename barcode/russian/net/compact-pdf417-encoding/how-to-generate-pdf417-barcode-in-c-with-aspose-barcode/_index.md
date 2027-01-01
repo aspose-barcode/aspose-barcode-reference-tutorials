@@ -217,6 +217,6 @@ generator.Save("Pdf417Vector.svg", BarCodeImageFormat.Svg);
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать штрих‑код PDF417 в C# с помощью Aspose.BarCode BarcodeGenerator](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
-- [Как сгенерировать штрих‑код PDF417 и отобразить его как PNG](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [Как сгенерировать штрих‑код PDF417 в C# и задать размер штрих‑кода](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Как сгенерировать штрих‑код PDF417 в C# с помощью Aspose.BarCode BarcodeGenerator](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-barcodegenerator/)
+- [Как сгенерировать штрих‑код PDF417 и отобразить его как PNG](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [Как сгенерировать штрих‑код PDF417 в C# и задать размер штрих‑кода](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

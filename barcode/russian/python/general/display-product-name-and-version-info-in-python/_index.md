@@ -238,6 +238,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [отображение названия продукта с использованием Python barcode library – пошаговое руководство](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
-- [Как вывести версию Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Как сгенерировать штрих‑код с помощью Aspose.BarCode в Python](/barcode/english/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)
+- [отображение названия продукта с использованием Python barcode library – пошаговое руководство](/barcode/ru/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [Как вывести версию Aspose.Barcode (Python)](/barcode/ru/python/general/how-to-print-version-of-aspose-barcode-python/)
+- [Как сгенерировать штрих‑код с помощью Aspose.BarCode в Python](/barcode/ru/python-java/general/how-to-generate-barcode-with-aspose-barcode-in-python/)

@@ -226,6 +226,6 @@ dotnet run
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε PNG barcode σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Πώς να δημιουργήσετε PNG barcode με προσαρμοσμένη αναλογία διαστάσεων σε C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Πώς να χρησιμοποιήσετε έναν γεννήτρια barcode C# για να δημιουργήσετε ένα Planet barcode](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Πώς να δημιουργήσετε PNG barcode σε C# – οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Πώς να δημιουργήσετε PNG barcode με προσαρμοσμένη αναλογία διαστάσεων σε C#](/barcode/el/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Πώς να χρησιμοποιήσετε έναν γεννήτρια barcode C# για να δημιουργήσετε ένα Planet barcode](/barcode/el/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

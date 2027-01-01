@@ -235,6 +235,6 @@ foreach (int h in heights)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مثال مولد باركود في C# – ضبط العرض والارتفاع](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [كيفية تغيير حجم الباركود في C# باستخدام Aspose.BarCode – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [كيفية حفظ صور الباركود باستخدام Barcode Generator C# – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [مثال مولد باركود في C# – ضبط العرض والارتفاع](/barcode/ar/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [كيفية تغيير حجم الباركود في C# باستخدام Aspose.BarCode – دليل خطوة بخطوة](/barcode/ar/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [كيفية حفظ صور الباركود باستخدام Barcode Generator C# – دليل خطوة بخطوة](/barcode/ar/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

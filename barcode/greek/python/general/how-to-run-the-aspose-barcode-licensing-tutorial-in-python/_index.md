@@ -178,6 +178,6 @@ license_stream.close()
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εφαρμόσετε άδεια στο Aspose.BarCode για Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [Πώς να ορίσετε άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Πώς να εκτυπώσετε την έκδοση της βιβλιοθήκης σε Python χρησιμοποιώντας Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [Πώς να εφαρμόσετε άδεια στο Aspose.BarCode για Python.NET](/barcode/el/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- Πώς να ορίσετε άδεια στο Aspose.BarCode για Python – Πλήρης Οδηγός
+- [Πώς να εκτυπώσετε την έκδοση της βιβλιοθήκης σε Python χρησιμοποιώντας Aspose.Barcode](/barcode/el/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

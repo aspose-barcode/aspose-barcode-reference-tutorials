@@ -196,6 +196,6 @@ Kodunuzu toplu işleme için uyarlamaktan veya isteğe bağlı barkod görüntü
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Barcode PNG Oluştur – DataMatrix En/Boy Oranı – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [DataMatrix C40 ile PNG Kaydetme – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [barcode generator tutorial c# – Code 16K Barkod En/Boy Oranlarını Aspose.BarCode ile .NET için Özelleştirme](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Barcode PNG Oluştur – DataMatrix En/Boy Oranı – Aspose.BarCode](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [DataMatrix C40 ile PNG Kaydetme – Aspose.BarCode](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [barcode generator tutorial c# – Code 16K Barkod En/Boy Oranlarını Aspose.BarCode ile .NET için Özelleştirme](/barcode/tr/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

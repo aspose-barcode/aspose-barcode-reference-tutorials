@@ -226,6 +226,6 @@ Następnie poznaj powiązane tematy, takie jak **jak generować kody QR** z ró�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć obraz kodu kreskowego przy użyciu Aspose.Barcode – przewodnik krok po kroku](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
-- [Utwórz obraz kodu kreskowego i zapisz w formacie PNG w C# przy użyciu Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Jak utworzyć kod kreskowy micro PDF417 i wygenerować PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [Jak utworzyć obraz kodu kreskowego przy użyciu Aspose.Barcode – przewodnik krok po kroku](/barcode/pl/python-java/general/how-to-create-barcode-image-with-aspose-barcode-step-by-step/)
+- [Utwórz obraz kodu kreskowego i zapisz w formacie PNG w C# przy użyciu Aspose.BarCode](/barcode/pl/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Jak utworzyć kod kreskowy micro PDF417 i wygenerować PNG w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

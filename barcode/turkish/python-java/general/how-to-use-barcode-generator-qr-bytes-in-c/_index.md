@@ -238,6 +238,6 @@ Artık ham bayt verilerini kodlayan ve `XDimension.Pixels` özelliği aracılı�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barcode Generator .NET kullanarak Aztec Baytlarını Kodlama](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Aspose barkod üretimini C#'ta barkod boyutunu özelleştirmek için nasıl kullanılır](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [Barkod jeneratörü öğreticisi: barkod oluşturma ve özelleştirme](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [Barcode Generator .NET kullanarak Aztec Baytlarını Kodlama](/barcode/tr/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Aspose barkod üretimini C#'ta barkod boyutunu özelleştirmek için nasıl kullanılır](/barcode/tr/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [Barkod jeneratörü öğreticisi: barkod oluşturma ve özelleştirme](/barcode/tr/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

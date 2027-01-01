@@ -275,9 +275,9 @@ Feliz codificação, e aproveite a confiabilidade que o Aspose.BarCode traz para
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Como gerar código de barras DataMatrix com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [Gerar código de barras Java - Definir texto do código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
+- [Como criar código de barras – PDF417 compacto com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Como gerar código de barras DataMatrix com Aspose.BarCode para .NET](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [Gerar código de barras Java - Definir texto do código usando Aspose.BarCode](/barcode/pt/java/text-and-styling/setting-code-text/)
 
 ---
 

@@ -227,6 +227,6 @@ Barcode saved to C:\Barcodes\MacroPdf417Main.png
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود PDF417 – ترميز PDF417 مضغوط](/barcode/english/net/compact-pdf417-encoding/)
-- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
-- [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/english/net/one-dimensional-barcode-types/)
+- [كيفية إنشاء باركود PDF417 – ترميز PDF417 مضغوط](/barcode/ar/net/compact-pdf417-encoding/)
+- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode for .NET](/barcode/ar/net/datamatrix-barcode-configuration/datamatrix-macro-configuration/)
+- [كيفية إنشاء باركود - أنواع الباركود أحادية الأبعاد](/barcode/ar/net/one-dimensional-barcode-types/)

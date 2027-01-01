@@ -233,9 +233,9 @@ namespace MacroPdf417Demo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα – Compact PDF417 με το Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Πώς να δημιουργήσετε ήσυχη ζώνη γραμμωτού κώδικα για Code 16K χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Πώς να δημιουργήσετε ήσυχη ζώνη γραμμωτού κώδικα για ITF-14 χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα – Compact PDF417 με το Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Πώς να δημιουργήσετε ήσυχη ζώνη γραμμωτού κώδικα για Code 16K χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/el/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Πώς να δημιουργήσετε ήσυχη ζώνη γραμμωτού κώδικα για ITF-14 χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/el/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
 ---
 

@@ -224,6 +224,6 @@ Odtud můžete prozkoumat další symbologie, přidat lidsky čitelný text nebo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit barcode PNG v C# – krok za krokem](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Jak vytvořit barcode PNG s vlastním poměrem stran v C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Jak použít C# generátor čárových kódů k vytvoření Planet čárového kódu](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Jak vytvořit barcode PNG v C# – krok za krokem](/barcode/cs/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Jak vytvořit barcode PNG s vlastním poměrem stran v C#](/barcode/cs/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Jak použít C# generátor čárových kódů k vytvoření Planet čárového kódu](/barcode/cs/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

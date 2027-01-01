@@ -243,6 +243,6 @@ Voilà—δύο τέλεια αποδομένες PNG εικόνες γραμμ�
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να προσαρμόσετε τον γραμμωτό κώδικα - Αναλογία διαστάσεων Codablock F με το Aspose.BarCode για .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε γραμμωτούς κώδικες DataMatrix (ECC 200) με το Aspose.BarCode για .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα Aztec με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να προσαρμόσετε τον γραμμωτό κώδικα - Αναλογία διαστάσεων Codablock F με το Aspose.BarCode για .NET](/barcode/el/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε γραμμωτούς κώδικες DataMatrix (ECC 200) με το Aspose.BarCode για .NET](/barcode/el/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

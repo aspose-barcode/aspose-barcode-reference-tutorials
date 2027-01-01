@@ -243,6 +243,6 @@ Nyní víte, jak **vytvořit PDF417 čárový kód** v C# a **generovat PNG soub
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit pdf417 čárový kód v C# – krok za krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
-- [Jak vygenerovat micro pdf417 čárový kód v C# – krok za krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Jak vytvořit PDF417 čárový kód v C# s kompaktním režimem](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)
+- [Jak vytvořit pdf417 čárový kód v C# – krok za krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-step-by-step-guide/)
+- [Jak vygenerovat micro pdf417 čárový kód v C# – krok za krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Jak vytvořit PDF417 čárový kód v C# s kompaktním režimem](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-compact-mode/)

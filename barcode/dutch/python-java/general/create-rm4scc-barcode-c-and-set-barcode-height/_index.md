@@ -143,6 +143,6 @@ Kopieer de volgende code naar `Program.cs`. Bouw en voer het project uit; drie P
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een code128 barcode Java en stel je de balkhoogte in](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Hoe maak je een barcode‑quiet zone .NET voor Code 16K met Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hoe maak je een Aztec barcode met Aspose.BarCode voor .NET](/barcode/english/net/aztec-barcode-encoding/)
+- [Hoe maak je een code128 barcode Java en stel je de balkhoogte in](/barcode/nl/java/barcode-configuration/setting-bars-height/)
+- [Hoe maak je een barcode‑quiet zone .NET voor Code 16K met Aspose.BarCode](/barcode/nl/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hoe maak je een Aztec barcode met Aspose.BarCode voor .NET](/barcode/nl/net/aztec-barcode-encoding/)

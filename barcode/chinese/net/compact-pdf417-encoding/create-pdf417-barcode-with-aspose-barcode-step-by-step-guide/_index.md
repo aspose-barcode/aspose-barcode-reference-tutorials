@@ -210,6 +210,6 @@ qrGenerator.Save("QRCode.png", BarCodeImageFormat.Png);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何创建条形码 – 使用 Aspose.BarCode 的紧凑 PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何生成 PDF417 条形码 – 紧凑 PDF417 编码](/barcode/english/net/compact-pdf417-encoding/)
-- [如何在 Java 中使用 Aspose.BarCode 从 PDF 读取条形码](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [如何创建条形码 – 使用 Aspose.BarCode 的紧凑 PDF417](/barcode/zh/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何生成 PDF417 条形码 – 紧凑 PDF417 编码](/barcode/zh/net/compact-pdf417-encoding/)
+- [如何在 Java 中使用 Aspose.BarCode 从 PDF 读取条形码](/barcode/zh/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)

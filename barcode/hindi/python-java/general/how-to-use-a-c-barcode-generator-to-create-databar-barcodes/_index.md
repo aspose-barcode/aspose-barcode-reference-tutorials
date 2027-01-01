@@ -247,6 +247,6 @@ namespace DatabarDemo
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# BarcodeGenerator के साथ बारकोड कॉलम और रो कैसे सेट करें](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [C# में बारकोड जेनरेटर उदाहरण – कॉलम, रो सेट करें और इमेज एक्सपोर्ट करें](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [C# बारकोड जेनरेटर का उपयोग करके DataBar बारकोड कैसे बनाएं](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [C# BarcodeGenerator के साथ बारकोड कॉलम और रो कैसे सेट करें](/barcode/hi/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [C# में बारकोड जेनरेटर उदाहरण – कॉलम, रो सेट करें और इमेज एक्सपोर्ट करें](/barcode/hi/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [C# बारकोड जेनरेटर का उपयोग करके DataBar बारकोड कैसे बनाएं](/barcode/hi/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

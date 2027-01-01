@@ -182,6 +182,6 @@ namespace Pdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [إنشاء بيانات تعريفية لباركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
-- [كيفية قراءة PDF417 في C# – مثال كامل للباركود](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
-- [إنشاء باركود PDF417 في C# – دليل برمجة كامل](/barcode/english/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)
+- [إنشاء بيانات تعريفية لباركود PDF417 في C# – دليل خطوة بخطوة كامل](/barcode/ar/net/compact-pdf417-encoding/create-pdf417-barcode-metadata-in-c-complete-step-by-step-gu/)
+- [كيفية قراءة PDF417 في C# – مثال كامل للباركود](/barcode/ar/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-example/)
+- [إنشاء باركود PDF417 في C# – دليل برمجة كامل](/barcode/ar/net/compact-pdf417-encoding/create-pdf417-barcode-in-c-complete-programming-guide/)

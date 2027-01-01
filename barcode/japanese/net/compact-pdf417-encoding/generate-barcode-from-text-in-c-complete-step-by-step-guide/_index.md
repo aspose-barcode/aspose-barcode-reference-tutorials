@@ -256,9 +256,9 @@ Feel free to experiment with different dimensions, column settings, and encode t
 ## What should you learn next?
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [バーコード生成方法 – 一次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
+- [バーコードの作成方法 – Aspose.BarCode を使用したコンパクト PDF417](/barcode/ja/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [バーコード生成方法 – Aspose.BarCode を使用した Code 39 設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [バーコード生成方法 – 一次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)
 
 ## Frequently asked questions
 

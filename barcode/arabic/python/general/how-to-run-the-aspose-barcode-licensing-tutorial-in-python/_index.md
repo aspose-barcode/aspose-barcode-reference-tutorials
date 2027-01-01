@@ -175,6 +175,6 @@ license_stream.close()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تطبيق الترخيص في Aspose.BarCode لـ Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
-- [كيفية تعيين الترخيص في Aspose.BarCode للبايثون – دليل كامل](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [كيفية طباعة نسخة المكتبة في بايثون باستخدام Aspose.Barcode](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- [كيفية تطبيق الترخيص في Aspose.BarCode لـ Python.NET](/barcode/ar/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- كيفية تعيين الترخيص في Aspose.BarCode للبايثون – دليل كامل
+- [كيفية طباعة نسخة المكتبة في بايثون باستخدام Aspose.Barcode](/barcode/ar/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)

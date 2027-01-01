@@ -252,6 +252,6 @@ Experimenta con diferentes cargas de datos y configuraciones visuales para adapt
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear codetext extendido de dotcode con Aspose.BarCode para .NET](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Crear código de barras aspose .net - Configuración del texto de DataMatrix](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Cómo crear zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cómo crear codetext extendido de dotcode con Aspose.BarCode para .NET](/barcode/es/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Crear código de barras aspose .net - Configuración del texto de DataMatrix](/barcode/es/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Cómo crear zona silenciosa de código de barras para ITF-14 usando Aspose.BarCode para .NET](/barcode/es/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

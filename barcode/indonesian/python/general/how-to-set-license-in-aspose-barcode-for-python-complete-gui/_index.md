@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Cara mengatur lisensi di Aspose.BarCode Python dengan cepat, mencakup
   pengaturan lisensi Aspose, penetapan jalur lisensi, dan konfigurasi lisensi barcode
   untuk menghasilkan barcode secara mulus.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -267,6 +267,6 @@ def main():
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Buat Barcode Java - Atur Teks Kode menggunakan Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Buat Barcode dengan Aspose - Atur Dimensi X & Y di Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)
+- [Buat Barcode Java - Atur Teks Kode menggunakan Aspose.BarCode](/barcode/id/java/text-and-styling/setting-code-text/)
+- [Buat Barcode dengan Aspose - Atur Dimensi X & Y di Java](/barcode/id/java/barcode-configuration/managing-x-y-dimension-barcode/)

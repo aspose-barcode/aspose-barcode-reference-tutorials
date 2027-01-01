@@ -187,6 +187,6 @@ Selamat coding, dan nikmati fleksibilitas pembuatan barcode secara programatik!
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyimpan gambar barcode dengan Barcode Generator C# – panduan langkah demi langkah](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Cara membuat PNG barcode dengan rasio aspek khusus di C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cara menyimpan gambar barcode dengan Barcode Generator C# – panduan langkah demi langkah](/barcode/id/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Cara membuat PNG barcode dengan rasio aspek khusus di C#](/barcode/id/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Cara menghasilkan barcode dengan ukuran khusus dan menyimpan gambar di C#](/barcode/id/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

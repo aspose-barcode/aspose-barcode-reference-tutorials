@@ -252,9 +252,9 @@ C: Kütüphane, **200 MP** (yaklaşık 20 000 × 20 000 piksel) gör
 C: Tek bir lisans dosyası, toplam eşzamanlı örnek sayısı satın alınan koltuk sayısını aşmadığı sürece birden fazla sunucuda kullanılabilir.
 
 ## İlgili makaleler
-- [PDF417 Barkodları Nasıl Oluşturulur – Sıkıştırılmış PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
-- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Sıkıştırılmış PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları Nasıl Okunur](/barcode/english/net/datamatrix-barcode-reading/)
+- [PDF417 Barkodları Nasıl Oluşturulur – Sıkıştırılmış PDF417 Kodlaması](/barcode/tr/net/compact-pdf417-encoding/)
+- [Barkod Nasıl Oluşturulur – Aspose.BarCode ile Sıkıştırılmış PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları Nasıl Okunur](/barcode/tr/net/datamatrix-barcode-reading/)
 
 ---
 

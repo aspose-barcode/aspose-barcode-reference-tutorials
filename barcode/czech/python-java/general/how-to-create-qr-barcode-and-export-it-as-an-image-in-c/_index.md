@@ -201,6 +201,6 @@ Zvládnutím **create QR barcode**, **generate QR code image**, **how to enable 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak generovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Jak generovat QR kód v Java pomocí knihovny Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Jak vytvořit obrázek PDF417 čárového kódu v C# – kompletní průvodce](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Jak generovat obrázek QR kódu v Pythonu s Aspose.Barcode – Kompletní průvodce](/barcode/cs/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Jak generovat QR kód v Java pomocí knihovny Aspose.BarCode](/barcode/cs/java/barcode-rendering-techniques/)
+- [Jak vytvořit obrázek PDF417 čárového kódu v C# – kompletní průvodce](/barcode/cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

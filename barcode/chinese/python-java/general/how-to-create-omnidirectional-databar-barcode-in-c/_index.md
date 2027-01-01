@@ -179,6 +179,6 @@ foreach (var ratio in ratios)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步使用这些技巧。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
-- [databar stacked omnidirectional barcode in C# – Complete Guide](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [How to generate barcode in C# – create barcode image c# with DataBar Expanded](/barcode/english/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)
+- [How to use a barcode generator C# to create DataBar Omni‑directional barcodes](/barcode/zh/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [databar stacked omnidirectional barcode in C# – Complete Guide](/barcode/zh/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [How to generate barcode in C# – create barcode image c# with DataBar Expanded](/barcode/zh/python-java/general/how-to-generate-barcode-in-c-create-barcode-image-c-with-dat/)

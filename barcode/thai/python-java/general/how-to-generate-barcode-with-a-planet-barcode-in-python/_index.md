@@ -229,6 +229,6 @@ if not data.isdigit() or len(data) > 6:
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่นในโครงการของคุณ
 
-- [วิธีสร้าง Planet barcode PNG ด้วย Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [วิธีสร้างบาร์โค้ดพร้อมข้อความโดยใช้รูปแบบ Planet ใน Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [วิธีสร้าง Planet barcode พร้อมบาร์เต็มและบาร์ว่าง](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [วิธีสร้าง Planet barcode PNG ด้วย Python](/barcode/th/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [วิธีสร้างบาร์โค้ดพร้อมข้อความโดยใช้รูปแบบ Planet ใน Python](/barcode/th/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [วิธีสร้าง Planet barcode พร้อมบาร์เต็มและบาร์ว่าง](/barcode/th/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

@@ -197,6 +197,6 @@ class Program
 
 ### 接下來可以探索的內容
 
-- [如何在 C# 中建立可調整高度的條碼圖像](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [如何在 C# 中產生自訂尺寸的條碼集合並儲存圖像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [使用條碼產生器範例在 C# 中建立條碼圖像](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [如何在 C# 中建立可調整高度的條碼圖像](/barcode/zh-hant/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [如何在 C# 中產生自訂尺寸的條碼集合並儲存圖像](/barcode/zh-hant/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [使用條碼產生器範例在 C# 中建立條碼圖像](/barcode/zh-hant/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

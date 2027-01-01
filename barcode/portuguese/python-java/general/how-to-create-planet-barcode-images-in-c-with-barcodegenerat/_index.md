@@ -192,6 +192,6 @@ Executar o programa cria dois arquivos PNG no diretório de trabalho do executá
 
 Agora que você pode **criar imagens de código de barras planetário**, considere explorar estes tópicos relacionados:
 
-- [Criar código de barras Planet em C# – Guia completo passo a passo](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [Gerador de código de barras C# – exemplo de criação de código de barras Planet e RM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Gerar código de barras postal em C# – Guia completo com código de barras Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Criar código de barras Planet em C# – Guia completo passo a passo](/barcode/pt/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [Gerador de código de barras C# – exemplo de criação de código de barras Planet e RM4SCC](/barcode/pt/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Gerar código de barras postal em C# – Guia completo com código de barras Planet](/barcode/pt/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

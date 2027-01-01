@@ -237,6 +237,6 @@ Happy coding!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Vonalkód generálása szöveggel – Teljes PDF417 Macro útmutató](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [vonalkód méretének beállítása – C# útmutató PDF417 vonalkódok generálásához](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Hogyan generáljunk PDF417 vonalkódot – Teljes programozási útmutató](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Vonalkód generálása szöveggel – Teljes PDF417 Macro útmutató](/barcode/hu/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [vonalkód méretének beállítása – C# útmutató PDF417 vonalkódok generálásához](/barcode/hu/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Hogyan generáljunk PDF417 vonalkódot – Teljes programozási útmutató](/barcode/hu/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

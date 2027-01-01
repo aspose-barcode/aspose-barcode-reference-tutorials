@@ -222,6 +222,6 @@ Vanaf hier kun je andere symbologieën verkennen, leesbare tekst toevoegen, of d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een barcode PNG te maken in C# – stap‑voor‑stap gids](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [Hoe een barcode PNG te maken met een aangepast beeldverhouding in C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Hoe een C# barcode‑generator te gebruiken om een Planet‑barcode te maken](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Hoe een barcode PNG te maken in C# – stap‑voor‑stap gids](/barcode/nl/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [Hoe een barcode PNG te maken met een aangepast beeldverhouding in C#](/barcode/nl/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Hoe een C# barcode‑generator te gebruiken om een Planet‑barcode te maken](/barcode/nl/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

@@ -263,9 +263,9 @@ A: Aspose.BarCode สามารถจัดการไฟล์ขนาด�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [วิธีสร้าง Barcode – Compact PDF417 ด้วย Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [ไลบรารี barcode ของ Java – เพิ่ม barcode ลงใน PDF ด้วย Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
-- [วิธีสร้าง Barcode – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode](/barcode/german/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [วิธีสร้าง Barcode – Compact PDF417 ด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [ไลบรารี barcode ของ Java – เพิ่ม barcode ลงใน PDF ด้วย Aspose](/barcode/th/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [วิธีสร้าง Barcode – PDF417 แบบกะทัดรัดด้วย Aspose.BarCode](/barcode/th/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
 
 ---
 

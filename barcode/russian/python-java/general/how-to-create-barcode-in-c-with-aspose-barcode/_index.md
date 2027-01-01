@@ -262,6 +262,6 @@ catch (ArgumentException ex)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.  
 
-- [Как генерировать и настраивать высоту штрих‑кода для одностороннего Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
-- [Как создать PNG‑файл штрих‑кода с регулируемой высотой в C#](/barcode/english/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
-- [Как генерировать штрих‑код в C# – Полное руководство Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  
+- [Как генерировать и настраивать высоту штрих‑кода для одностороннего Databar с помощью Aspose.BarCode для .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)  
+- [Как создать PNG‑файл штрих‑кода с регулируемой высотой в C#](/barcode/ru/python-java/general/how-to-create-a-barcode-png-file-with-adjustable-height-in-c/)  
+- [Как генерировать штрих‑код в C# – Полное руководство Aspose.BarCode](/barcode/ru/python-java/general/how-to-generate-barcode-in-c-complete-aspose-barcode-guide/)  

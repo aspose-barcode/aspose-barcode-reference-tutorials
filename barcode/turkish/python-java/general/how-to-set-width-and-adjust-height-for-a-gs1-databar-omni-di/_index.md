@@ -237,6 +237,6 @@ Bundan sonra şunları yapabilirsiniz:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [C#’ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [C#’ta Barkod Üreteci Örneği – Genişlik ve Yükseklik Ayarı](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [C# ile DataBar Omni‑directional barkod oluşturmak için barkod üreteci kullanma](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [C#’ta Barkod Yüksekliğini Değiştirme – Tam Kılavuz](/barcode/tr/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [C#’ta Barkod Üreteci Örneği – Genişlik ve Yükseklik Ayarı](/barcode/tr/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [C# ile DataBar Omni‑directional barkod oluşturmak için barkod üreteci kullanma](/barcode/tr/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

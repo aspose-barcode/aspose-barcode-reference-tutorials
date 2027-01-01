@@ -269,6 +269,6 @@ A: Absolutely. Use `generator.Parameters.Barcode.BarColor = Color.Blue;` before 
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコードサンプルが含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose.BarCode を使用した DataMatrix C40 で PNG を保存する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
-- [Aspose.BarCode for .NET で Code 16K の静音領域（quiet zone）を作成する方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode で Code 93 のバーコード画像を生成する方法](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)
+- [Aspose.BarCode を使用した DataMatrix C40 で PNG を保存する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-c40/)
+- [Aspose.BarCode for .NET で Code 16K の静音領域（quiet zone）を作成する方法](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode で Code 93 のバーコード画像を生成する方法](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-93-configuration/)

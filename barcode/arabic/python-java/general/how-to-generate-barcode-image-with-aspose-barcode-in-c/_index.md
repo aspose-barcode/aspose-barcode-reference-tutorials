@@ -252,6 +252,6 @@ Encoding error: The code text does not follow the GS1 format.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وضبط ارتفاع الباركود أحادي البعد Databar باستخدام Aspose.BarCode للـ .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode للـ .NET – دليل خطوة بخطوة](/barcode/english/net/datamatrix-barcode-configuration/)
-- [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode للـ .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [كيفية إنشاء وضبط ارتفاع الباركود أحادي البعد Databar باستخدام Aspose.BarCode للـ .NET](/barcode/ar/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [كيفية إنشاء باركود DataMatrix باستخدام Aspose.BarCode للـ .NET – دليل خطوة بخطوة](/barcode/ar/net/datamatrix-barcode-configuration/)
+- [كيفية إنشاء باركود Aztec بنسبة أبعاد مخصصة باستخدام Aspose.BarCode للـ .NET](/barcode/ar/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

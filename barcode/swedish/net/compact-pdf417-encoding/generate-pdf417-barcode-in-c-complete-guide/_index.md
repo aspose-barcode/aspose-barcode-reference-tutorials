@@ -193,9 +193,9 @@ Lycka till med kodningen, och må dina streckkoder alltid skannas på första f�
 ## Vad bör du lära dig härnäst?
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man genererar streckkod bild i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Hur man skapar streckkod – Kompakt PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man genererar streckkod bild i Java med Aspose.BarCode](/barcode/sv/java/barcode-rendering-techniques/)
+- [Generera streckkod Java – Ställ in bildupplösning med Aspose.BarCode](/barcode/sv/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Vanliga frågor
 

@@ -215,6 +215,6 @@ Ezután fedezd fel a kapcsolódó témákat, például **a szélesség módosít
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is kipróbálhass saját projektjeidben.
 
-- [Hogyan változtassuk meg a vonalkód magasságát C#-ban – Teljes útmutató](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Vonalkód generátor példa – Planet és RM4SCC vonalkódok létrehozása egyedi magassággal](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [Hogyan hozzunk létre rm4scc vonalkódot és szabályozzuk annak magasságát C#-ban](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [Hogyan változtassuk meg a vonalkód magasságát C#-ban – Teljes útmutató](/barcode/hu/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Vonalkód generátor példa – Planet és RM4SCC vonalkódok létrehozása egyedi magassággal](/barcode/hu/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [Hogyan hozzunk létre rm4scc vonalkódot és szabályozzuk annak magasságát C#-ban](/barcode/hu/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

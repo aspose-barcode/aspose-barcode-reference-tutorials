@@ -161,6 +161,6 @@ Dále vyzkoušejte pokročilá nastavení **pdf417 barcode generator C#**, jako 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Generovat PDF417 čárový kód v C# – kompletní průvodce s kompaktním rozvržením](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Příklad Aspose barcode: generovat Macro PDF417 v C#](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [Jak uložit čárový kód v C# – generovat PDF417 čárové kódy](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Generovat PDF417 čárový kód v C# – kompletní průvodce s kompaktním rozvržením](/barcode/cs/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Příklad Aspose barcode: generovat Macro PDF417 v C#](/barcode/cs/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Jak uložit čárový kód v C# – generovat PDF417 čárové kódy](/barcode/cs/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

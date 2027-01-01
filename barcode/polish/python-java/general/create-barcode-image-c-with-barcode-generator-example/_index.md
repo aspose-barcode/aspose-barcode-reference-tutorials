@@ -189,6 +189,6 @@ Miłego kodowania i ciesz się elastycznością, jaką C# zapewnia przy tworzeni
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Utwórz obraz kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
-- [Przykład generatora kodów kreskowych – Tworzenie obrazu DataBar w C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Przykład generatora kodów kreskowych w C# – Ustaw kolumny, wiersze i eksportuj obraz](/barcode/pl/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Utwórz obraz kodu kreskowego C# – Przykład GS1 DataMatrix](/barcode/pl/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Przykład generatora kodów kreskowych – Tworzenie obrazu DataBar w C#](/barcode/pl/python-java/general/barcode-generator-example-build-databar-image-in-c/)

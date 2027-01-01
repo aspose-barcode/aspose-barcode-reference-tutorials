@@ -211,6 +211,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создание изображений GS1 штрих‑кода в C# – Как быстро генерировать штрих‑код в C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Как генерировать и регулировать высоту штрих‑кода для одностороннего Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Как создать изображение штрих‑кода в C# – Руководство по MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [Создание изображений GS1 штрих‑кода в C# – Как быстро генерировать штрих‑код в C#](/barcode/ru/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Как генерировать и регулировать высоту штрих‑кода для одностороннего Databar с помощью Aspose.BarCode для .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Как создать изображение штрих‑кода в C# – Руководство по MicroPdf417](/barcode/ru/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

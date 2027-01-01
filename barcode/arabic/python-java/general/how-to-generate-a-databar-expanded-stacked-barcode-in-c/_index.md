@@ -298,6 +298,6 @@ namespace DatabarExpandedStackedDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية ضبط الأعمدة لباركود Databar Expanded Stacked – دليل كامل C#](/barcode/english/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
-- [كيفية بناء مثال مولد باركود في C# باستخدام DataBar Expanded Stacked](/barcode/english/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
-- [دليل باركود databar expanded stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [كيفية ضبط الأعمدة لباركود Databar Expanded Stacked – دليل كامل C#](/barcode/ar/python-java/general/how-to-set-columns-for-a-databar-expanded-stacked-barcode-co/)
+- [كيفية بناء مثال مولد باركود في C# باستخدام DataBar Expanded Stacked](/barcode/ar/python-java/general/how-to-build-a-barcode-generator-example-in-c-with-databar-e/)
+- [دليل باركود databar expanded stacked – كيفية الإنشاء وتحديد الحجم في C#](/barcode/ar/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)

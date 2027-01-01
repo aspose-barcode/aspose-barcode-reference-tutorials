@@ -242,6 +242,6 @@ Als je deze gids nuttig vond, geef hem een ster op GitHub, deel hem met teamgeno
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Barcode met aangepaste hoogte maken – Eén-dimensionale barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Eén-dimensionale Databar barcode hoogte‑aanpassing](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [barcode generator tutorial c# – Pas Code 16K barcode aspect ratio aan met Aspose.BarCode for .NET](/barcode/english/net/code-16k-encoding/code-16k-aspect-ratio-customization/)
+- [Barcode met aangepaste hoogte maken – Eén-dimensionale barcodes](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Eén-dimensionale Databar barcode hoogte‑aanpassing](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [barcode generator tutorial c# – Pas Code 16K barcode aspect ratio aan met Aspose.BarCode for .NET](/barcode/nl/net/code-16k-encoding/code-16k-aspect-ratio-customization/)

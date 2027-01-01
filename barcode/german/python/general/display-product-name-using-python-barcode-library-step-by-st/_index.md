@@ -219,6 +219,6 @@ Viel Spaß beim Coden, und passen Sie das Beispiel gern an die Bedürfnisse Ihre
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Barcode in Java generiert – Komplett‑Konfigurations‑Leitfaden](/barcode/english/java/barcode-configuration/)
-- [Wie man einer Barcode in Java mit Aspose.BarCode eine Beschriftung hinzufügt](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Wie man ein Barcode‑Bild in Java mit Aspose.BarCode generiert](/barcode/english/java/barcode-rendering-techniques/)
+- [Wie man Barcode in Java generiert – Komplett‑Konfigurations‑Leitfaden](/barcode/de/java/barcode-configuration/)
+- [Wie man einer Barcode in Java mit Aspose.BarCode eine Beschriftung hinzufügt](/barcode/de/java/text-and-styling/adding-caption-barcode/)
+- [Wie man ein Barcode‑Bild in Java mit Aspose.BarCode generiert](/barcode/de/java/barcode-rendering-techniques/)

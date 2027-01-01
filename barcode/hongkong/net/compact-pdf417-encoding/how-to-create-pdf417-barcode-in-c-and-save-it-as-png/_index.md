@@ -182,6 +182,6 @@ namespace Pdf417Demo
 
 以下教學與本指南緊密相關，能進一步深化您在專案中使用的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能與替代實作方式。
 
-- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何產生緊湊型 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/)
-- [如何為 ITF-14 條碼建立靜音區（Quiet Zone）](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [如何使用 Aspose.BarCode 建立緊湊型 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何產生緊湊型 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/)
+- [如何為 ITF-14 條碼建立靜音區（Quiet Zone）](/barcode/zh-hant/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

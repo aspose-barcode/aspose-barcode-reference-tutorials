@@ -273,6 +273,6 @@ static void Main(string[] args)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία εικόνας barcode DotCode – γραμμές & στήλες (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Δημιουργία εικόνας barcode c# – Διαμόρφωση Codablock F Γραμμές & Στήλες](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Δημιουργία εικόνας barcode DotCode – γραμμές & στήλες (Aspose.BarCode)](/barcode/el/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Δημιουργία εικόνας barcode c# – Διαμόρφωση Codablock F Γραμμές & Στήλες](/barcode/el/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Δημιουργία εικόνας barcode C# – Παράδειγμα GS1 DataMatrix](/barcode/el/net/gs1-barcode-encoding/gs1-datamatrix-example/)

@@ -40,7 +40,7 @@ Bạn đã bao giờ cần **generate PDF417 barcode** nhưng không chắc ph�
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách **generate barcode from text**, điều chỉnh kích thước mã vạch, và đặt kích thước mã vạch tùy chỉnh — tất cả đều sử dụng thư viện Aspose.BarCode phổ biến. Khi kết thúc, bạn sẽ có một mẫu sẵn sàng chạy mà bạn có thể chèn vào bất kỳ dự án .NET nào.
 
-[Ví dụ mã vạch PDF417](https://example.com/og-image.png "Ví dụ mã vạch PDF417")
+[Ví dụ mã vạch PDF417](og-image.png "Ví dụ mã vạch PDF417")
 
 ## Câu trả lời nhanh
 - **Thư viện nào tạo PDF417 barcodes trong .NET?** Aspose.BarCode for .NET.
@@ -207,9 +207,9 @@ A: `BarcodeGenerator` thực hiện giao diện `IDisposable`. Đặt nó trong 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/english/net/one-dimensional-barcode-types/)
-- [Tạo mã vạch DataMatrix – Hướng dẫn chuyên sâu với Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Cách tạo mã vạch Aztec với tỷ lệ khung tùy chỉnh bằng Aspose.BarCode cho .NET](/barcode/vi/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Cách tạo mã vạch - Các loại mã vạch một chiều](/barcode/vi/net/one-dimensional-barcode-types/)
+- [Tạo mã vạch DataMatrix – Hướng dẫn chuyên sâu với Aspose.BarCode](/barcode/vi/net/datamatrix-barcode-configuration/)
 
 ---
 

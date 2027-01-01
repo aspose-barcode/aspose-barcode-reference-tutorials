@@ -239,6 +239,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da resm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [DotCode barkod görüntüsü oluştur – satırlar & sütunlar (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Barkod görüntüsü oluştur c# – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Barkod görüntüsü oluştur – GS1 Kupon UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode barkod görüntüsü oluştur – satırlar & sütunlar (Aspose.BarCode)](/barcode/tr/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Barkod görüntüsü oluştur c# – Codablock F Satır ve Sütunlarını Yapılandır](/barcode/tr/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Barkod görüntüsü oluştur – GS1 Kupon UPC-A Databar](/barcode/tr/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

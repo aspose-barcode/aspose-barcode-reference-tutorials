@@ -187,6 +187,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [PythonでAspose.BarCodeを使用して郵便バーコードを作成する方法](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [PythonでバーコードPNGを作成する – 完全ガイド](/barcode/english/python-java/general/create-barcode-png-in-python-complete-guide/)
-- [PythonでPlanetバーコードPNGを作成する方法](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [PythonでAspose.BarCodeを使用して郵便バーコードを作成する方法](/barcode/ja/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [PythonでバーコードPNGを作成する – 完全ガイド](/barcode/ja/python-java/general/create-barcode-png-in-python-complete-guide/)
+- [PythonでPlanetバーコードPNGを作成する方法](/barcode/ja/python-java/general/how-to-create-planet-barcode-png-with-python/)

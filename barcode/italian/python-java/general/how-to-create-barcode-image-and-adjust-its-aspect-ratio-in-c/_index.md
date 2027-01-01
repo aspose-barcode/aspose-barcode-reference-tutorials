@@ -202,6 +202,6 @@ Sentiti libero di adattare il campione, condividere i tuoi risultati o porre dom
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un codice a barre databar stacked in C# con Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Come creare un'immagine di codice a barre con Aspose.Barcode in C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Come regolare la dimensione del codice a barre – Rapporto d'aspetto Codablock F con Aspose.BarCode per .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Come creare un codice a barre databar stacked in C# con Aspose.Barcode](/barcode/it/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Come creare un'immagine di codice a barre con Aspose.Barcode in C#](/barcode/it/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Come regolare la dimensione del codice a barre – Rapporto d'aspetto Codablock F con Aspose.BarCode per .NET](/barcode/it/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

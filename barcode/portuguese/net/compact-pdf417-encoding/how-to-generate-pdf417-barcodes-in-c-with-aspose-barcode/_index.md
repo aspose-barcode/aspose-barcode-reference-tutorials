@@ -243,6 +243,6 @@ Happy coding!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Gerar código de barras com texto – Guia completo Macro PDF417](/barcode/english/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
-- [Ajustar tamanho do código de barras – Guia C# para gerar códigos de barras PDF417](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [Como gerar código de barras PDF417 – Guia completo de programação](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [Gerar código de barras com texto – Guia completo Macro PDF417](/barcode/pt/net/compact-pdf417-encoding/generate-barcode-with-text-full-pdf417-macro-guide/)
+- [Ajustar tamanho do código de barras – Guia C# para gerar códigos de barras PDF417](/barcode/pt/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [Como gerar código de barras PDF417 – Guia completo de programação](/barcode/pt/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

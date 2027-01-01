@@ -178,5 +178,5 @@ Aşağıdaki tam programı yeni bir konsol projesine kopyalayıp çalıştırın
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Özel Karakterlerle Barkod – PDF417 Oluşturma Tam Kılavuzu](/barcode/english/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
-- [Aspose ile C#'ta PDF417 Barkod Görüntüsü Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Özel Karakterlerle Barkod – PDF417 Oluşturma Tam Kılavuzu](/barcode/tr/net/compact-pdf417-encoding/barcode-with-special-characters-complete-guide-to-generating/)
+- [Aspose ile C#'ta PDF417 Barkod Görüntüsü Oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)

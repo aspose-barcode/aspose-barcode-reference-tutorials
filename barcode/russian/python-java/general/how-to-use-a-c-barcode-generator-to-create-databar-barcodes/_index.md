@@ -247,6 +247,6 @@ namespace DatabarDemo
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как задать столбцы и строки штрих‑кода с C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Пример генератора штрих‑кодов на C# – установка столбцов, строк и экспорт изображения](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Как использовать генератор штрих‑кодов C# для создания DataBar штрих‑кодов](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Как задать столбцы и строки штрих‑кода с C# BarcodeGenerator](/barcode/ru/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Пример генератора штрих‑кодов на C# – установка столбцов, строк и экспорт изображения](/barcode/ru/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Как использовать генератор штрих‑кодов C# для создания DataBar штрих‑кодов](/barcode/ru/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

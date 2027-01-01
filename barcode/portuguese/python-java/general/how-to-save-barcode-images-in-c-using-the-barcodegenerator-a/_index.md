@@ -240,5 +240,5 @@ Bom codificação, e que suas aplicações comecem a entregar códigos de barras
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar imagem de código de barras e ajustar sua proporção em C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Como usar um gerador de código de barras C# para criar códigos de barras DataBar](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [Como criar imagem de código de barras e ajustar sua proporção em C#](/barcode/pt/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Como usar um gerador de código de barras C# para criar códigos de barras DataBar](/barcode/pt/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

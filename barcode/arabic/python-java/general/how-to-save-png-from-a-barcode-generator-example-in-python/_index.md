@@ -187,6 +187,6 @@ else:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ صور الباركود باستخدام Barcode Generator C# – دليل خطوة بخطوة](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [كيفية إنشاء PNG للباركود بنسبة عرض إلى ارتفاع مخصصة في C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [كيفية حفظ صور الباركود باستخدام Barcode Generator C# – دليل خطوة بخطوة](/barcode/ar/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [كيفية إنشاء PNG للباركود بنسبة عرض إلى ارتفاع مخصصة في C#](/barcode/ar/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [كيفية توليد مجموعة باركود بحجم مخصص وحفظ الصورة في C#](/barcode/ar/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

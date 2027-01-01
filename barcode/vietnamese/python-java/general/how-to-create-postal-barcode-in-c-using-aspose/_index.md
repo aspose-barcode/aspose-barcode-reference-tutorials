@@ -152,6 +152,6 @@ Sẵn sàng khám phá thêm? Hãy thử thêm mã QR vào cùng tài liệu, ho
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode](/barcode/english/net/)
-- [Cách tạo vùng yên tĩnh (Quiet Zone) cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Cách tạo vùng yên tĩnh cho mã vạch .NET cho Code 16K sử dụng Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cách tạo mã vạch ITF-14 .NET – Hướng dẫn toàn diện Aspose.BarCode](/barcode/vi/net/)
+- [Cách tạo vùng yên tĩnh (Quiet Zone) cho mã vạch ITF-14 bằng Aspose.BarCode cho .NET](/barcode/vi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Cách tạo vùng yên tĩnh cho mã vạch .NET cho Code 16K sử dụng Aspose.BarCode](/barcode/vi/net/code-16k-encoding/code-16k-quiet-zone-settings/)

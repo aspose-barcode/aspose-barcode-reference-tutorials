@@ -210,6 +210,6 @@ A continuación, explora temas relacionados como **change barcode height** diná
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear imágenes de códigos de barras GS1 en C# – Cómo generar códigos de barras C# rápidamente](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Cómo generar una imagen de código de barras en C# – Guía MicroPdf417](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [Crear imágenes de códigos de barras GS1 en C# – Cómo generar códigos de barras C# rápidamente](/barcode/es/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Cómo generar y ajustar la altura del código de barras para Databar unidimensional usando Aspose.BarCode para .NET](/barcode/es/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Cómo generar una imagen de código de barras en C# – Guía MicroPdf417](/barcode/es/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

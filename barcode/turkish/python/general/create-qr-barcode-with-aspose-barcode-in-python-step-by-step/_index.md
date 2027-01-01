@@ -251,6 +251,6 @@ Uygulamanızın marka kimliğine ve tarama gereksinimlerine uygun farklı veri y
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode ile .NET için dotcode genişletilmiş kod metni oluşturma](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Aspose .NET ile barkod oluşturma – DataMatrix kod metnini yapılandırma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [Aspose.BarCode ile .NET için ITF-14 Barkod Sessiz Bölgesi Oluşturma](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode ile .NET için dotcode genişletilmiş kod metni oluşturma](/barcode/tr/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Aspose .NET ile barkod oluşturma – DataMatrix kod metnini yapılandırma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [Aspose.BarCode ile .NET için ITF-14 Barkod Sessiz Bölgesi Oluşturma](/barcode/tr/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)

@@ -130,6 +130,6 @@ Máy quét bưu chính thường chỉ định độ rộng mô-đun tối thi�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ code hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch planet PNG bằng C# – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [Tạo Mã Vạch Bưu Chính bằng C# – Hướng Dẫn Đầy Đủ với Mã Vạch Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Cách tạo mã vạch bưu chính bằng C# với Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Cách tạo mã vạch planet PNG bằng C# – hướng dẫn từng bước](/barcode/vi/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [Tạo Mã Vạch Bưu Chính bằng C# – Hướng Dẫn Đầy Đủ với Mã Vạch Planet](/barcode/vi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Cách tạo mã vạch bưu chính bằng C# với Aspose.BarCode](/barcode/vi/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

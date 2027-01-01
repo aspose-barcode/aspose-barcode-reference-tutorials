@@ -202,6 +202,6 @@ class Program
 
 ### Что изучать дальше
 
-- [Как создать изображение штрих‑кода в C# с регулируемой высотой](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Как сгенерировать набор штрих‑кодов пользовательского размера и сохранить изображение в C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Создать изображение штрих‑кода в C# с примером barcode generator](/barcode/english/python-java/general/create-barcode-image-c-with-barcode-generator-example/)
+- [Как создать изображение штрих‑кода в C# с регулируемой высотой](/barcode/ru/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Как сгенерировать набор штрих‑кодов пользовательского размера и сохранить изображение в C#](/barcode/ru/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Создать изображение штрих‑кода в C# с примером barcode generator](/barcode/ru/python-java/general/create-barcode-image-c-with-barcode-generator-example/)

@@ -266,6 +266,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da daha
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose ile Barkod Oluşturma - Java'da X & Y Boyutlarını Ayarlama](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Java'da Aspose.BarCode ile code128 barkod görüntüleri oluşturma](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Java'da code128 barkod oluşturma ve çubuk yüksekliğini ayarlama](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Aspose ile Barkod Oluşturma - Java'da X & Y Boyutlarını Ayarlama](/barcode/tr/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Java'da Aspose.BarCode ile code128 barkod görüntüleri oluşturma](/barcode/tr/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Java'da code128 barkod oluşturma ve çubuk yüksekliğini ayarlama](/barcode/tr/java/barcode-configuration/setting-bars-height/)

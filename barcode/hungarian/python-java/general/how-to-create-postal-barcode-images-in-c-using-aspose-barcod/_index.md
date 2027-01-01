@@ -242,6 +242,6 @@ Ezeknek a technikáknak a elsajátításával képes leszel **planet vonalkód**
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk planet vonalkódot kitöltött és üres sávokkal](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Hogyan készítsünk RM4SCC vonalkódot és generáljunk planet vonalkódot C#‑ban](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Postai vonalkód generálása C#‑ban – Teljes útmutató Planet vonalkóddal](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Hogyan készítsünk planet vonalkódot kitöltött és üres sávokkal](/barcode/hu/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hogyan készítsünk RM4SCC vonalkódot és generáljunk planet vonalkódot C#‑ban](/barcode/hu/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Postai vonalkód generálása C#‑ban – Teljes útmutató Planet vonalkóddal](/barcode/hu/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

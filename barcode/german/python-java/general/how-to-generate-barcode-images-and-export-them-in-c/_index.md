@@ -192,6 +192,6 @@ Viel Spaß beim Programmieren und lassen Sie Ihre Barcodes reibungslos scannen!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/english/net/datamatrix-barcode-configuration/)
-- [GS1‑Barcode‑Bilder in C# erstellen – Wie man Barcodes in C# schnell generiert](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [Wie man Barcode‑Bilder mit Aspose.BarCode in C# generiert](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Wie man DataMatrix‑Barcodes mit Aspose.BarCode für .NET generiert – Schritt‑für‑Schritt‑Anleitung](/barcode/de/net/datamatrix-barcode-configuration/)
+- [GS1‑Barcode‑Bilder in C# erstellen – Wie man Barcodes in C# schnell generiert](/barcode/de/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [Wie man Barcode‑Bilder mit Aspose.BarCode in C# generiert](/barcode/de/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

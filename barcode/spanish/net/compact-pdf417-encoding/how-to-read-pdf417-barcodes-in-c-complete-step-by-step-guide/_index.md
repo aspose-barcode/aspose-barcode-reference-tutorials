@@ -245,6 +245,6 @@ Ahora sabes **how to read pdf417** códigos de barras en C# y tienes un **c# bar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar códigos de barras en C# – Generar códigos PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [Cómo leer PDF417 en C# – Guía completa paso a paso](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [Cómo establecer nivel de error en código de barras PDF417 – Guía completa](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Cómo guardar códigos de barras en C# – Generar códigos PDF417](/barcode/es/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [Cómo leer PDF417 en C# – Guía completa paso a paso](/barcode/es/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [Cómo establecer nivel de error en código de barras PDF417 – Guía completa](/barcode/es/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

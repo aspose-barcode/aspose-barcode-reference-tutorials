@@ -227,6 +227,6 @@ Happy coding, and enjoy the flexibility that the **aspose barcode generator** br
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 되는 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Aspose를 사용하여 C#에서 바코드를 저장하고 PDF417 생성하기](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
-- [PDF417 바코드 생성 및 PNG로 렌더링하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
-- [C#에서 PDF417 바코드 생성 및 바코드 크기 설정하기](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)
+- [Aspose를 사용하여 C#에서 바코드를 저장하고 PDF417 생성하기](/barcode/ko/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [PDF417 바코드 생성 및 PNG로 렌더링하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-and-render-it-as-png/)
+- [C#에서 PDF417 바코드 생성 및 바코드 크기 설정하기](/barcode/ko/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-and-set-barcode-size/)

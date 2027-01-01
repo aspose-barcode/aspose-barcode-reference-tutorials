@@ -225,6 +225,6 @@ Artık C#'ta barkod nasıl oluşturulur ve 2‑D birleşik bileşen üzerinde ta
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Aspose.BarCode for .NET Kullanarak Tek Boyutlu Databar İçin Barkod Yüksekliği Nasıl Oluşturulur ve Ayarlanır](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [Aspose.BarCode for .NET Kullanarak Özel En‑Boy Oranı ile Aztec Barkod Nasıl Oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET Kullanarak DataMatrix Barkodları Nasıl Oluşturulur – Adım Adım Kılavuz](/barcode/tr/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET Kullanarak Tek Boyutlu Databar İçin Barkod Yüksekliği Nasıl Oluşturulur ve Ayarlanır](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Aspose.BarCode for .NET Kullanarak Özel En‑Boy Oranı ile Aztec Barkod Nasıl Oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

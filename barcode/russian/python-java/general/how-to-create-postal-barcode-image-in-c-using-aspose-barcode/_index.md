@@ -249,6 +249,6 @@ catch (ArgumentException ex)
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать изображение почтового штрихкода в C# – Полное пошаговое руководство](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Генерировать почтовый штрихкод в C# – Полное руководство с штрихкодом Planet](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Как генерировать почтовый штрихкод в C# с Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Создать изображение почтового штрихкода в C# – Полное пошаговое руководство](/barcode/ru/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Генерировать почтовый штрихкод в C# – Полное руководство с штрихкодом Planet](/barcode/ru/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Как генерировать почтовый штрихкод в C# с Aspose.BarCode](/barcode/ru/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

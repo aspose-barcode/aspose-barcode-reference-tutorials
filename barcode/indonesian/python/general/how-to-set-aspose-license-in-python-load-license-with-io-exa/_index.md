@@ -205,5 +205,5 @@ Terapkan pola ini pada produk Aspose apa pun yang mendukung Python .NET, dan s
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tutorial lisensi barcode Aspose – menyiapkan dan memverifikasi lisensi Anda di Python](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Cara Menerapkan Lisensi di Aspose.BarCode untuk Python.NET](/barcode/english/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)
+- [Tutorial lisensi barcode Aspose – menyiapkan dan memverifikasi lisensi Anda di Python](/barcode/id/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Cara Menerapkan Lisensi di Aspose.BarCode untuk Python.NET](/barcode/id/python/general/how-to-apply-license-in-aspose-barcode-for-python-net/)

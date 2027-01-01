@@ -240,6 +240,6 @@ Nyní víte, jak **vytvořit pdf417 čárový kód** od začátku až do konce, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vygenerovat PDF417 čárový kód v C# – krok za krokem průvodce](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Jak vygenerovat čárový kód a přizpůsobit PDF417 čárový kód v C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [Jak vytvořit PDF417 čárový kód a exportovat PNG v C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Jak vygenerovat PDF417 čárový kód v C# – krok za krokem průvodce](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Jak vygenerovat čárový kód a přizpůsobit PDF417 čárový kód v C#](/barcode/cs/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [Jak vytvořit PDF417 čárový kód a exportovat PNG v C#](/barcode/cs/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

@@ -228,6 +228,6 @@ Sütun/satır oranları, hata düzeltme seviyeleri ve görüntü çözünürlü�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#’ta PDF417 barkod resmi nasıl oluşturulur – tam kılavuz](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [C#’ta Macro PDF417 seçenekleriyle PDF417 barkod resmi nasıl oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
-- [C#’ta mikro pdf417 barkodu nasıl oluşturulur ve PNG üretilir](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)
+- [C#’ta PDF417 barkod resmi nasıl oluşturulur – tam kılavuz](/barcode/tr/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [C#’ta Macro PDF417 seçenekleriyle PDF417 barkod resmi nasıl oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [C#’ta mikro pdf417 barkodu nasıl oluşturulur ve PNG üretilir](/barcode/tr/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-and-generate-png-in-c/)

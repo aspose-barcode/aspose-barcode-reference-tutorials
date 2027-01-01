@@ -220,6 +220,6 @@ Pokud máte zájem o další produkty Aspose, stejný licenční vzor (`License(
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Tutoriál licencování Aspose barcode – nastavení a ověření licence v Pythonu](/barcode/english/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
-- [Jak nastavit licenci Aspose v Pythonu – načtení licence pomocí příkladu s io](/barcode/english/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
-- [Jak generovat obrázky čárových kódů v Pythonu pomocí Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)
+- [Tutoriál licencování Aspose barcode – nastavení a ověření licence v Pythonu](/barcode/cs/python/general/aspose-barcode-licensing-tutorial-set-up-and-verify-your-lic/)
+- [Jak nastavit licenci Aspose v Pythonu – načtení licence pomocí příkladu s io](/barcode/cs/python/general/how-to-set-aspose-license-in-python-load-license-with-io-exa/)
+- [Jak generovat obrázky čárových kódů v Pythonu pomocí Aspose.BarCode](/barcode/cs/python-java/general/how-to-generate-barcode-images-in-python-using-aspose-barcod/)

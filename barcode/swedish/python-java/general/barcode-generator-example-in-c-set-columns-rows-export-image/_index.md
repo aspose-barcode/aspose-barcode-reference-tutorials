@@ -270,6 +270,6 @@ Har du frågor om att skapa barcode image c#‑program, eller behöver hjälp me
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa DotCode streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Skapa streckkodsbild c# – Konfigurera Codablock F rader & kolumner](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Skapa DotCode streckkodsbild – rader & kolumner (Aspose.BarCode)](/barcode/sv/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Skapa streckkodsbild c# – Konfigurera Codablock F rader & kolumner](/barcode/sv/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Skapa streckkodsbild C# – GS1 DataMatrix‑exempel](/barcode/sv/net/gs1-barcode-encoding/gs1-datamatrix-example/)

@@ -239,6 +239,6 @@ Experimentujte s různými hodnotami sloupců a řádků, abyste viděli, jak ov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Vytvořit obrázek čárového kódu DotCode – řádky a sloupce (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Vytvořit obrázek čárového kódu c# – nastavit řádky a sloupce Codablock F](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [Jednorozměrné nastavení výšky čárového kódu Databar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Vytvořit obrázek čárového kódu DotCode – řádky a sloupce (Aspose.BarCode)](/barcode/cs/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Vytvořit obrázek čárového kódu c# – nastavit řádky a sloupce Codablock F](/barcode/cs/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [Jednorozměrné nastavení výšky čárového kódu Databar](/barcode/cs/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

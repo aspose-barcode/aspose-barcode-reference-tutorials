@@ -240,6 +240,6 @@ namespace BarcodeDemo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε εικόνα Barcode με προσαρμογή του επιπλέον διαστήματος χρησιμοποιώντας Aspose.BarCode](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Πώς να δημιουργήσετε DataMatrix Barcodes χρησιμοποιώντας Aspose.BarCode for .NET – Οδηγός βήμα‑βήμα](/barcode/english/net/datamatrix-barcode-configuration/)
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε εικόνα Barcode με προσαρμογή του επιπλέον διαστήματος χρησιμοποιώντας Aspose.BarCode](/barcode/el/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Πώς να δημιουργήσετε DataMatrix Barcodes χρησιμοποιώντας Aspose.BarCode for .NET – Οδηγός βήμα‑βήμα](/barcode/el/net/datamatrix-barcode-configuration/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας Aspose.BarCode for .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

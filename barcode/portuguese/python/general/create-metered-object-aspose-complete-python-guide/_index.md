@@ -296,6 +296,6 @@ Feliz codificação, e que seus projetos de código de barras sejam sempre livre
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar Código de Barras Codabar com Aspose.Barcode – API de Gerador & Leitor](/barcode/english/)
-- [Gerar Código de Barras Java - Definir Texto do Código usando Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Gerar Código de Barras Java – Definir Resolução da Imagem com Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Criar Código de Barras Codabar com Aspose.Barcode – API de Gerador & Leitor](/barcode/pt/)
+- [Gerar Código de Barras Java - Definir Texto do Código usando Aspose.BarCode](/barcode/pt/java/text-and-styling/setting-code-text/)
+- [Gerar Código de Barras Java – Definir Resolução da Imagem com Aspose.BarCode](/barcode/pt/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)

@@ -310,9 +310,9 @@ namespace Pdf417ReaderDemo
 * **Integrate with ASP.NET Core** – exponha um endpoint web que aceita uma imagem enviada e retorna JSON com os campos decodificados.  
 
 ### Links úteis adicionais
-- [Como ler códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/english/net/datamatrix-barcode-reading/)  
-- [Como criar código de barras – Compact PDF417 com Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
-- [Ler código de barras DataMatrix C# – Gerar modo DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Como ler códigos de barras DataMatrix com Aspose.BarCode para .NET](/barcode/pt/net/datamatrix-barcode-reading/)  
+- [Como criar código de barras – Compact PDF417 com Aspose.BarCode](/barcode/pt/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)  
+- [Ler código de barras DataMatrix C# – Gerar modo DataMatrix (Auto)](/barcode/pt/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
 
 Sinta‑se à vontade para experimentar: altere o caminho da imagem, coloque um PDF417 simples na mesma pasta ou ajuste as flags `DecodeType` para ver como a biblioteca se comporta. Quanto mais você brincar, mais confortável ficará com cenários de **read barcode image c#**.
 

@@ -204,6 +204,6 @@ Running `VerifyBarcodes()` prints `Decoded value: 123456`, confirming that the c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.BarCode for .NET를 사용한 맞춤 종횡비 Aztec 바코드 생성](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 (ECC 200) 생성](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET를 사용한 맞춤 종횡비 Aztec 바코드 생성](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET를 사용한 DataMatrix 바코드 (ECC 200) 생성](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode를 사용한 Compact PDF417 바코드 생성](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)

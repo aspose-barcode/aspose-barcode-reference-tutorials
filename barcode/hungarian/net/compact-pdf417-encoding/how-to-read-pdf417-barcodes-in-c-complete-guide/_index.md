@@ -219,6 +219,6 @@ Fordítsa le `dotnet build`‑kel, majd futtassa `dotnet run`‑nal. A konzol ki
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan olvassuk be a PDF417 vonalkódokat török karakterekkel Java‑ban](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Hogyan használjuk az Aspose‑t PDF417 vonalkódhoz (kínai) Java‑ban](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Hogyan generáljunk PDF417 vonalkódot – Kompakt PDF417 kódolás](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan olvassuk be a PDF417 vonalkódokat török karakterekkel Java‑ban](/barcode/hu/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Hogyan használjuk az Aspose‑t PDF417 vonalkódhoz (kínai) Java‑ban](/barcode/hu/java/multilingual-support/recognizing-pdf417-chinese-characters/)

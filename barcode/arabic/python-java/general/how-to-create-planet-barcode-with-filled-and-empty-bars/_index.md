@@ -228,6 +228,6 @@ using (BarCodeReader reader = new BarCodeReader(emptyPath, DecodeType.Planet))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء باركود كوكب في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
-- [إنشاء باركود كوكب في C# – دليل برمجة كامل](/barcode/english/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
-- [مولد باركود C# – مثال إنشاء باركود كوكب وRM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [إنشاء باركود كوكب في C# – دليل كامل خطوة بخطوة](/barcode/ar/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [إنشاء باركود كوكب في C# – دليل برمجة كامل](/barcode/ar/python-java/general/create-planet-barcode-in-c-complete-programming-guide/)
+- [مولد باركود C# – مثال إنشاء باركود كوكب وRM4SCC](/barcode/ar/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)

@@ -204,6 +204,6 @@ Vanaf hier kun je extra functies verkennen, zoals het toevoegen van menselijk le
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Lege planet‑barcode maken, post‑barcode genereren in C#](/barcode/english/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
-- [Hoe planet‑barcode te maken met gevulde en lege balken](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Hoe post‑barcode te genereren in C# met Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Lege planet‑barcode maken, post‑barcode genereren in C#](/barcode/nl/python-java/general/create-empty-planet-barcode-generate-postal-barcode-in-c/)
+- [Hoe planet‑barcode te maken met gevulde en lege balken](/barcode/nl/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Hoe post‑barcode te genereren in C# met Aspose.BarCode](/barcode/nl/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

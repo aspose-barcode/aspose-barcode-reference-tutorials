@@ -240,6 +240,6 @@ Ready for the next step? Try swapping the image format to SVG, experiment with l
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.BarCode के साथ कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [जावा में चीनी अक्षरों के साथ PDF417 बारकोड को पहचानना](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
-- [जावा में तुर्की अक्षरों के साथ PDF417 बारकोड को पहचानना](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Aspose.BarCode के साथ कॉम्पैक्ट PDF417 कैसे बनाएं](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [जावा में चीनी अक्षरों के साथ PDF417 बारकोड को पहचानना](/barcode/hi/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [जावा में तुर्की अक्षरों के साथ PDF417 बारकोड को पहचानना](/barcode/hi/java/multilingual-support/recognizing-pdf417-turkish-characters/)

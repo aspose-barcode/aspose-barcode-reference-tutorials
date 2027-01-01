@@ -145,9 +145,9 @@ generator.Parameters.Barcode.Pdf417.Truncate = true; // Enable compact mode
 이제 PDF417 바코드를 생성하고 저장할 수 있으니 QR 코드 생성, PDF 문서에 바코드 삽입, 브랜드 색상 맞춤 등 관련 기능을 탐색해 볼 수 있습니다. 이 모든 작업은 동일한 `BarcodeGenerator` API를 사용하므로 최소한의 노력으로 샘플을 확장할 수 있습니다.
 
 ## 관련 가이드
-- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [How to Create Barcode – Compact PDF417 with Aspose.BarCode](/barcode/ko/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [How to Generate DataMatrix Barcodes (ECC 200) with Aspose.BarCode for .NET](/barcode/ko/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [How to generate Aztec barcode with custom aspect ratio using Aspose.BarCode for .NET](/barcode/ko/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## 자주 묻는 질문
 

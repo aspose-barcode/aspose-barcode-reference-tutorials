@@ -210,4 +210,4 @@ Sonraki adım olarak diğer sembolojileri (`EncodeTypes.Code128`, `EncodeTypes.Q
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API özelliklerini adım adım açıklayan tam çalışan kod örnekleri içerir.
 
-- [How to generate barcode with ECI using Aspose.Barcode Python](/barcode/english/python/general/how-to-generate-barcode-with-eci-using-aspose-barcode-python/)
+- How to generate barcode with ECI using Aspose.Barcode Python

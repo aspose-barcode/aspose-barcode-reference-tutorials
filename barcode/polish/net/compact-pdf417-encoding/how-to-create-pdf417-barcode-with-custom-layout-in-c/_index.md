@@ -242,6 +242,6 @@ Szczęśliwego kodowania i niech Twoje kody kreskowe zawsze skanują się za pie
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wygenerować kod kreskowy PDF417 w C# – przewodnik krok po kroku](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
-- [Jak wygenerować kod kreskowy i dostosować kod kreskowy PDF417 w C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
-- [Jak utworzyć kod kreskowy PDF417 i wyeksportować PNG w C#](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Jak wygenerować kod kreskowy PDF417 w C# – przewodnik krok po kroku](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-step-by-step-guide/)
+- [Jak wygenerować kod kreskowy i dostosować kod kreskowy PDF417 w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-generate-barcode-and-customize-pdf417-barcode-in-c/)
+- [Jak utworzyć kod kreskowy PDF417 i wyeksportować PNG w C#](/barcode/pl/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)

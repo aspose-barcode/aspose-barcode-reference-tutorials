@@ -208,6 +208,6 @@ Sonraki adımda, `DecodeType` enum'ını değiştirerek QR kod, DataMatrix veya 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C# ile Aspose.BarCode kullanarak macro PDF417 barkodu okuma](/barcode/english/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
-- [C# içinde PDF417 barkodlarını çözme ve barkod görüntüsü okuma](/barcode/english/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
-- [C# ile Aspose.BarCode kullanarak PDF417 barkod görüntüsü oluşturma – adım‑adım rehber](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)
+- [C# ile Aspose.BarCode kullanarak macro PDF417 barkodu okuma](/barcode/tr/net/compact-pdf417-encoding/how-to-read-macro-pdf417-barcode-in-c-with-aspose-barcode/)
+- [C# içinde PDF417 barkodlarını çözme ve barkod görüntüsü okuma](/barcode/tr/net/compact-pdf417-encoding/how-to-decode-pdf417-barcodes-in-c-and-read-barcode-image-c/)
+- [C# ile Aspose.BarCode kullanarak PDF417 barkod görüntüsü oluşturma – adım‑adım rehber](/barcode/tr/net/compact-pdf417-encoding/how-to-create-barcode-image-with-pdf417-in-c-step-by-step-gu/)

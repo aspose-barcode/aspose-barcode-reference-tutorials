@@ -243,6 +243,6 @@ V tomto tutoriálu jste se naučili, jak **vytvořit obrázky poštovních čár
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit obrázek poštovního čárového kódu v C# – Kompletní průvodce krok za krokem](/barcode/english/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
-- [Generovat poštovní čárový kód v C# – Kompletní průvodce s Planet čárovým kódem](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [Jak generovat poštovní čárový kód v C# pomocí Aspose.BarCode](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [Vytvořit obrázek poštovního čárového kódu v C# – Kompletní průvodce krok za krokem](/barcode/cs/python-java/general/create-postal-barcode-image-in-c-full-step-by-step-guide/)
+- [Generovat poštovní čárový kód v C# – Kompletní průvodce s Planet čárovým kódem](/barcode/cs/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Jak generovat poštovní čárový kód v C# pomocí Aspose.BarCode](/barcode/cs/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

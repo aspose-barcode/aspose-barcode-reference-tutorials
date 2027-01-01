@@ -237,6 +237,6 @@ Saved row barcode → C:\MyProject\DatabarRows3.png
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제를 제공합니다.
 
-- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [barcode image c# 생성 – Codablock F 행 및 열 구성](/barcode/english/net/codablock-f-encoding/codablock-f-row-column-configuration/)
-- [barcode image 생성 – GS1 쿠폰 UPC-A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [DotCode 바코드 이미지 생성 – 행 및 열 (Aspose.BarCode)](/barcode/ko/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [barcode image c# 생성 – Codablock F 행 및 열 구성](/barcode/ko/net/codablock-f-encoding/codablock-f-row-column-configuration/)
+- [barcode image 생성 – GS1 쿠폰 UPC-A Databar](/barcode/ko/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)

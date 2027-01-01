@@ -224,6 +224,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε PNG από ένα παράδειγμα δημιουργού barcode σε Python](/barcode/english/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
-- [Πώς να δημιουργήσετε PNG κωδικού Planet με Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για να δημιουργήσετε κωδικό Planet](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [Πώς να αποθηκεύσετε PNG από ένα παράδειγμα δημιουργού barcode σε Python](/barcode/el/python-java/general/how-to-save-png-from-a-barcode-generator-example-in-python/)
+- [Πώς να δημιουργήσετε PNG κωδικού Planet με Python](/barcode/el/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Πώς να χρησιμοποιήσετε έναν δημιουργό barcode C# για να δημιουργήσετε κωδικό Planet](/barcode/el/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

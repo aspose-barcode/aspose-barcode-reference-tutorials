@@ -173,6 +173,6 @@ Innen tovább felfedezheted a többi szimbólumot, beágyazhatod a képeket jele
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkód képet C#‑ban állítható magassággal](/barcode/english/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
-- [Hogyan változtassuk meg a vonalkód magasságát C#‑ban – Teljes útmutató](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Hogyan hozzunk létre PDF417 vonalkódot C#‑ban egy vonalkód generátorral](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)
+- [Hogyan hozzunk létre vonalkód képet C#‑ban állítható magassággal](/barcode/hu/python-java/general/how-to-create-barcode-image-in-c-with-adjustable-height/)
+- [Hogyan változtassuk meg a vonalkód magasságát C#‑ban – Teljes útmutató](/barcode/hu/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Hogyan hozzunk létre PDF417 vonalkódot C#‑ban egy vonalkód generátorral](/barcode/hu/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-in-c-with-a-barcode-generator/)

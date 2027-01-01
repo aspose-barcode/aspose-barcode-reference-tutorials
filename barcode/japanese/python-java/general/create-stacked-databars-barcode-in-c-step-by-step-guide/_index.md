@@ -190,6 +190,6 @@ namespace StackedDataBarDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# でデータバー スタック型バーコードを作成する – ステップバイステップガイド](/barcode/english/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
-- [C# でデータバー スタック型全方向バーコード – 完全ガイド](/barcode/english/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
-- [C# と Aspose.BarCode でデータバー PNG 画像を作成する方法](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [C# でデータバー スタック型バーコードを作成する – ステップバイステップガイド](/barcode/ja/python-java/general/create-databar-stacked-barcode-in-c-step-by-step-guide/)
+- [C# でデータバー スタック型全方向バーコード – 完全ガイド](/barcode/ja/python-java/general/databar-stacked-omnidirectional-barcode-in-c-complete-guide/)
+- [C# と Aspose.BarCode でデータバー PNG 画像を作成する方法](/barcode/ja/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)

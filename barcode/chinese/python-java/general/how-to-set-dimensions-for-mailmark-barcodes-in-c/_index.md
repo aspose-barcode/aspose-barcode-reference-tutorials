@@ -169,6 +169,6 @@ void ApplyStandardDimensions(BarcodeGenerator generator)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步说明。
 
-- [如何为 ITF-14 条形码自定义边框](/barcode/english/net/itf-14-barcode-customization/)
-- [如何使用 Aspose.BarCode for .NET 配置 Patch Code 条形码](/barcode/english/net/patch-code-configuration/)
-- [使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码的逐步指南](/barcode/english/net/datamatrix-barcode-configuration/)
+- [如何为 ITF-14 条形码自定义边框](/barcode/zh/net/itf-14-barcode-customization/)
+- [如何使用 Aspose.BarCode for .NET 配置 Patch Code 条形码](/barcode/zh/net/patch-code-configuration/)
+- [使用 Aspose.BarCode for .NET 生成 DataMatrix 条形码的逐步指南](/barcode/zh/net/datamatrix-barcode-configuration/)

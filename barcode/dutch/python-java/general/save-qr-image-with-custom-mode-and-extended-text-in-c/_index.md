@@ -230,6 +230,6 @@ Voel je vrij om te experimenteren met verschillende ECIs, modulegroottes en kleu
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe barcode op te slaan als afbeelding – volledige C#‑gids](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
-- [Barcode‑afbeelding maken en PNG‑formaat opslaan in C# met Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
-- [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – volledige gids](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Hoe barcode op te slaan als afbeelding – volledige C#‑gids](/barcode/nl/net/compact-pdf417-encoding/how-to-save-barcode-as-an-image-complete-c-guide/)
+- [Barcode‑afbeelding maken en PNG‑formaat opslaan in C# met Aspose.BarCode](/barcode/nl/net/one-dimensional-barcode-types/create-barcode-image-and-save-png-format-in-c/)
+- [Hoe QR‑code‑afbeelding te genereren in Python met Aspose.Barcode – volledige gids](/barcode/nl/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)

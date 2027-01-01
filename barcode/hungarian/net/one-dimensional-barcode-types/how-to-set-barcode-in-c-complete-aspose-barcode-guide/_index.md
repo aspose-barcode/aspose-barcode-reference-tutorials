@@ -149,6 +149,6 @@ Boldog kódolást, és nyugodtan kísérletezzen különböző makró értékekk
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozzunk létre csendes zónát a Code 16K vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Hogyan hozzunk létre kiterjesztett dotcode szöveget az Aspose.BarCode for .NET használatával](/barcode/english/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
-- [Hogyan állítsunk be keretet az ITF-14 vonalkód testreszabásához](/barcode/english/net/itf-14-barcode-customization/)
+- [Hogyan hozzunk létre csendes zónát a Code 16K vonalkódhoz az Aspose.BarCode for .NET használatával](/barcode/hu/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Hogyan hozzunk létre kiterjesztett dotcode szöveget az Aspose.BarCode for .NET használatával](/barcode/hu/net/dotcode-barcode-configuration/dotcode-extended-code-text-configuration/)
+- [Hogyan állítsunk be keretet az ITF-14 vonalkód testreszabásához](/barcode/hu/net/itf-14-barcode-customization/)

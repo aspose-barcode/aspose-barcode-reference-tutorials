@@ -209,6 +209,6 @@ namespace MacroPdf417Demo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء باركود – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية قراءة باركود من PDF في Java باستخدام Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [إنشاء باركود Codabar باستخدام Aspose.Barcode – واجهة المولد والقارئ](/barcode/english/)
+- [كيفية إنشاء باركود – PDF417 مدمج باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية قراءة باركود من PDF في Java باستخدام Aspose.BarCode](/barcode/ar/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [إنشاء باركود Codabar باستخدام Aspose.Barcode – واجهة المولد والقارئ](/barcode/ar/)

@@ -161,6 +161,6 @@ Ezután próbáld ki a **pdf417 barcode generator C#** haladó beállításait, 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF417 vonalkód generálása C#‑ban – teljes útmutató kompakt elrendezéssel](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
-- [Aspose barcode példa: Macro PDF417 generálása C#‑ban](/barcode/english/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
-- [Hogyan menthetünk vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [PDF417 vonalkód generálása C#‑ban – teljes útmutató kompakt elrendezéssel](/barcode/hu/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide-with-compact-lay/)
+- [Aspose barcode példa: Macro PDF417 generálása C#‑ban](/barcode/hu/net/compact-pdf417-encoding/aspose-barcode-example-generate-macro-pdf417-in-c/)
+- [Hogyan menthetünk vonalkódot C#‑ban – PDF417 vonalkódok generálása](/barcode/hu/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

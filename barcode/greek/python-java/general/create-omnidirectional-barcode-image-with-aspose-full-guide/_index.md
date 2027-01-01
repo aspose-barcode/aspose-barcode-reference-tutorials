@@ -280,6 +280,6 @@ catch (ArgumentException ex)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Πώς να δημιουργήσετε Barcode Aspose Java - Ρύθμιση Ποιότητας Εικόνας](/barcode/english/java/image-manipulation/adjusting-image-quality-barcode/)
-- [Πώς να δημιουργήσετε Εικόνα Barcode σε Java με το Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Πώς να δημιουργήσετε Aztec barcode με προσαρμοσμένη αναλογία διαστάσεων χρησιμοποιώντας το Aspose.BarCode για .NET](/barcode/el/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Πώς να δημιουργήσετε Barcode Aspose Java - Ρύθμιση Ποιότητας Εικόνας](/barcode/el/java/image-manipulation/adjusting-image-quality-barcode/)
+- [Πώς να δημιουργήσετε Εικόνα Barcode σε Java με το Aspose.BarCode](/barcode/el/java/barcode-rendering-techniques/)

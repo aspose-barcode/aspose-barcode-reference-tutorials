@@ -178,6 +178,6 @@ Programı çalıştırdığınızda aşağıdaki gibi bir PNG dosyası üretilir
 
 Şimdi **create PDF417 barcode** yapabildiğinize göre, aşağıdaki ilgili konuları keşfetmeyi düşünün:
 
-- [C# ile Aspose kullanarak PDF417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [Aspose ile PDF417 Barkod Nasıl Oluşturulur – Tam Adım Adım Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
-- [C#'ta Barkod Nasıl Kaydedilir – PDF417 Barkodları Oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [C# ile Aspose kullanarak PDF417 Barkod Görüntüsü Nasıl Oluşturulur](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [Aspose ile PDF417 Barkod Nasıl Oluşturulur – Tam Adım Adım Kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-with-aspose-complete-step-by-st/)
+- [C#'ta Barkod Nasıl Kaydedilir – PDF417 Barkodları Oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)

@@ -162,6 +162,6 @@ Chcete-li objevovat dál? Zkuste změnit `EncodeTypes` pro vytvoření QR kódů
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přizpůsobit rozměry čárového kódu v Javě s Aspose](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Jak nastavit vlastní velikost čárového kódu v Javě s Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
-- [Nastavení okrajů čárového kódu v Javě – Úprava mezery obrázku čárového kódu s Aspose](/barcode/english/java/image-manipulation/setting-margins-barcode-image/)
+- [Jak přizpůsobit rozměry čárového kódu v Javě s Aspose](/barcode/cs/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Jak nastavit vlastní velikost čárového kódu v Javě s Aspose.BarCode](/barcode/cs/java/advanced-settings-and-optimization/configuring-custom-size-barcode/)
+- [Nastavení okrajů čárového kódu v Javě – Úprava mezery obrázku čárového kódu s Aspose](/barcode/cs/java/image-manipulation/setting-margins-barcode-image/)

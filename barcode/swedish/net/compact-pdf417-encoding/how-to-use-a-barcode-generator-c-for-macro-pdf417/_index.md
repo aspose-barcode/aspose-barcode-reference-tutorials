@@ -212,6 +212,6 @@ När programmet körs skapas en fil med namnet **MacroPdf417.png** i projektets 
 
 Följande tutorials behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hur man läser streckkod från PDF i Java med Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [Skapa Codabar‑streckkod med Aspose.Barcode – Generator & Reader API](/barcode/english/)
+- [Hur man skapar streckkod – Compact PDF417 med Aspose.BarCode](/barcode/sv/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hur man läser streckkod från PDF i Java med Aspose.BarCode](/barcode/sv/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Skapa Codabar‑streckkod med Aspose.Barcode – Generator & Reader API](/barcode/sv/)

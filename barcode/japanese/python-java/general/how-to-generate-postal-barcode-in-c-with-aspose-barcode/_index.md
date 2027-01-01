@@ -195,6 +195,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは、ステップバイステップの解説と完全な動作コード例を含み、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.BarCode を使用した補足スペースカスタマイズでバーコード画像を生成する方法](/barcode/english/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
-- [Aspose.BarCode でバーコードを生成 – Code 39 設定](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Aspose.BarCode を使用した補足スペースカスタマイズでバーコード画像を生成する方法](/barcode/ja/net/supplemental-barcode-data/supplemental-barcode-space-customization/)
+- [Aspose.BarCode でバーコードを生成 – Code 39 設定](/barcode/ja/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Aspose.BarCode for .NET で DataMatrix バーコード (ECC 200) を生成する方法](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)

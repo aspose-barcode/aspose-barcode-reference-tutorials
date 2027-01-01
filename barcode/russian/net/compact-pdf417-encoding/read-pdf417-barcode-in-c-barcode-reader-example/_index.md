@@ -220,9 +220,9 @@ Aspose.BarCode может декодировать **30+ типов штрихк
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как читать штрихкоды DataMatrix с помощью Aspose.BarCode for .NET](/barcode/english/net/datamatrix-barcode-reading/)
-- [Чтение штрихкода DataMatrix C# – Генерация режима DataMatrix (Auto)](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
-- [Чтение штрихкода с изображения – Извлечение области штрихкода в Java с Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
+- [Как читать штрихкоды DataMatrix с помощью Aspose.BarCode for .NET](/barcode/ru/net/datamatrix-barcode-reading/)
+- [Чтение штрихкода DataMatrix C# – Генерация режима DataMatrix (Auto)](/barcode/ru/net/datamatrix-barcode-configuration/datamatrix-encoding-mode-auto/)
+- [Чтение штрихкода с изображения – Извлечение области штрихкода в Java с Aspose.BarCode](/barcode/ru/java/advanced-settings-and-optimization/extracting-barcode-region-information/)
 
 ## Часто задаваемые вопросы
 

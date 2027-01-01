@@ -256,9 +256,9 @@ class Program
 ## अगला आप क्या सीखें?
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे उत्पन्न करें – चरण‑दर‑चरण गाइड](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [बारकोड कैसे उत्पन्न करें - एक‑आयामी बारकोड प्रकार](/barcode/english/net/one-dimensional-barcode-types/)
+- [बारकोड कैसे बनाएं – Aspose.BarCode के साथ कॉम्पैक्ट PDF417](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Aspose.BarCode for .NET का उपयोग करके DataMatrix बारकोड कैसे उत्पन्न करें – चरण‑दर‑चरण गाइड](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [बारकोड कैसे उत्पन्न करें - एक‑आयामी बारकोड प्रकार](/barcode/hi/net/one-dimensional-barcode-types/)
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

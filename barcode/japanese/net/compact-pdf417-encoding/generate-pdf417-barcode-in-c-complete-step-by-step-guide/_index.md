@@ -38,7 +38,7 @@ PDF417 バーコードを**生成**したことがありますか、しかしど
 
 このチュートリアルでは、**テキストからバーコードを生成**する方法、バーコードサイズの調整、カスタムバーコード寸法の設定について解説します—すべて人気の Aspose.BarCode ライブラリを使用します。最後まで読むと、任意の .NET プロジェクトに組み込める実行可能なサンプルが手に入ります。
 
-[PDF417 バーコード生成例](https://example.com/og-image.png "PDF417 バーコード生成例")
+[PDF417 バーコード生成例](og-image.png "PDF417 バーコード生成例")
 
 ## クイック回答
 - **.NET で PDF417 バーコードを生成するライブラリは何ですか？** Aspose.BarCode for .NET.
@@ -209,9 +209,9 @@ A: `BarcodeGenerator` は `IDisposable` を実装しています。`using` ブ�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装方法を探求するのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用してカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [バーコード生成方法 - 1 次元バーコードタイプ](/barcode/english/net/one-dimensional-barcode-types/)
-- [DataMatrix バーコード生成 – Aspose.BarCode のプロガイド](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Aspose.BarCode for .NET を使用してカスタムアスペクト比の Aztec バーコードを生成する方法](/barcode/ja/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [バーコード生成方法 - 1 次元バーコードタイプ](/barcode/ja/net/one-dimensional-barcode-types/)
+- [DataMatrix バーコード生成 – Aspose.BarCode のプロガイド](/barcode/ja/net/datamatrix-barcode-configuration/)
 
 ---
 

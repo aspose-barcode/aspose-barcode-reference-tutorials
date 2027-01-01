@@ -232,9 +232,9 @@ namespace MacroPdf417Demo
 ## आगे आप क्या सीखें?
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को खोजने में मदद करती हैं।
 
-- [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [कैसे बनाएं बारकोड क्वाइट ज़ोन Code 16K के लिए Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [कैसे बनाएं बारकोड क्वाइट ज़ोन ITF-14 के लिए Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [कैसे बनाएं बारकोड – कॉम्पैक्ट PDF417 Aspose.BarCode के साथ](/barcode/hi/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [कैसे बनाएं बारकोड क्वाइट ज़ोन Code 16K के लिए Aspose.BarCode for .NET का उपयोग करके](/barcode/hi/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [कैसे बनाएं बारकोड क्वाइट ज़ोन ITF-14 के लिए Aspose.BarCode for .NET का उपयोग करके](/barcode/hi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
 ---
 

@@ -235,6 +235,6 @@ namespace BarcodeDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [วิธีเปลี่ยนความสูงของบาร์โค้ดใน C# – คู่มือฉบับสมบูรณ์](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [ตัวอย่างตัวสร้างบาร์โค้ดใน C# – ตั้งความกว้างและความสูง](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [วิธีใช้ตัวสร้างบาร์โค้ด C# เพื่อสร้างบาร์โค้ด DataBar Omni‑directional](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)
+- [วิธีเปลี่ยนความสูงของบาร์โค้ดใน C# – คู่มือฉบับสมบูรณ์](/barcode/th/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [ตัวอย่างตัวสร้างบาร์โค้ดใน C# – ตั้งความกว้างและความสูง](/barcode/th/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [วิธีใช้ตัวสร้างบาร์โค้ด C# เพื่อสร้างบาร์โค้ด DataBar Omni‑directional](/barcode/th/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-omni-dire/)

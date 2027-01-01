@@ -204,6 +204,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء صورة باركود في C# باستخدام DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [كيفية إنشاء صورة باركود وضبط نسبة عرضها إلى ارتفاعها في C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [كيفية حفظ صور الباركود في C# باستخدام BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [كيفية إنشاء صورة باركود في C# باستخدام DataBar Stacked Omni‑Directional](/barcode/ar/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [كيفية إنشاء صورة باركود وضبط نسبة عرضها إلى ارتفاعها في C#](/barcode/ar/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [كيفية حفظ صور الباركود في C# باستخدام BarcodeGenerator API](/barcode/ar/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

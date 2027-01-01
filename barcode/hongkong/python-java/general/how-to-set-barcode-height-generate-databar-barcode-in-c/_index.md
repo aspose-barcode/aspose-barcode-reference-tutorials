@@ -190,6 +190,6 @@ class Program
 
 以下教學與本指南示範的技巧緊密相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.BarCode for .NET 產生與調整單維 DataBar 條碼高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [如何使用 C# 與 Aspose.BarCode 建立 DataBar PNG 影像](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [如何產生自訂尺寸的條碼並以 C# 儲存影像](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [如何使用 Aspose.BarCode for .NET 產生與調整單維 DataBar 條碼高度](/barcode/zh-hant/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [如何使用 C# 與 Aspose.BarCode 建立 DataBar PNG 影像](/barcode/zh-hant/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [如何產生自訂尺寸的條碼並以 C# 儲存影像](/barcode/zh-hant/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

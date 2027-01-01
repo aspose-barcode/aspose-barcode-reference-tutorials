@@ -133,6 +133,6 @@ Tüm adımları bir araya getirdiğinizde dört PNG dosyası oluşturan tek bir,
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Barkod Özel Yükseklik Oluştur – Tek Boyutlu Barkodlar](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
-- [Barkod PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Barkod Görüntüsü C# Oluştur – GS1 DataMatrix Örneği](/barcode/english/net/gs1-barcode-encoding/gs1-datamatrix-example/)
+- [Barkod Özel Yükseklik Oluştur – Tek Boyutlu Barkodlar](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Barkod PNG Oluştur – DataMatrix En‑Boy Oranı – Aspose.BarCode](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Barkod Görüntüsü C# Oluştur – GS1 DataMatrix Örneği](/barcode/tr/net/gs1-barcode-encoding/gs1-datamatrix-example/)

@@ -199,6 +199,6 @@ Buradan, ek barkod türlerini keşfedebilir, renklerle deneyler yapabilir veya �
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Barcode PNG Oluştur – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
-- [Aspose.BarCode for .NET kullanarak özel aspect ratio ile Aztec barkod nasıl oluşturulur](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Barcode Özelleştirme – Codablock F Aspect Ratio – Aspose.BarCode for .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Barcode PNG Oluştur – DataMatrix Aspect Ratio – Aspose.BarCode](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-aspect-ratio-customization/)
+- [Aspose.BarCode for .NET kullanarak özel aspect ratio ile Aztec barkod nasıl oluşturulur](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Barcode Özelleştirme – Codablock F Aspect Ratio – Aspose.BarCode for .NET](/barcode/tr/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)

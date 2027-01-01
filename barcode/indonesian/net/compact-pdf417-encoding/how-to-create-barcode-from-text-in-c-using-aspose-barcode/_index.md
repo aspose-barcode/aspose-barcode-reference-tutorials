@@ -207,6 +207,6 @@ Selamat coding, dan nikmati mengintegrasikan barcode ke dalam solusi .NET Anda!
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Hasilkan Barcode PDF417 di C# – Buat Barcode PDF417 C#](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
-- [Cara menghasilkan barcode PDF417 dengan Aspose.BarCode di C#](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
-- [Cara membuat gambar barcode PDF417 di C# – panduan lengkap](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Hasilkan Barcode PDF417 di C# – Buat Barcode PDF417 C#](/barcode/id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-create-pdf417-barcode-c/)
+- [Cara menghasilkan barcode PDF417 dengan Aspose.BarCode di C#](/barcode/id/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-barcode-in-c/)
+- [Cara membuat gambar barcode PDF417 di C# – panduan lengkap](/barcode/id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)

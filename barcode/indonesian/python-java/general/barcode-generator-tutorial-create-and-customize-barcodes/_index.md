@@ -178,6 +178,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Pelajari Cara Menghasilkan dan Menempatkan Teks Barcode di Java dengan Aspose.BarCode – Sesuaikan Teks dan Gaya](/barcode/english/java/text-and-styling/)
-- [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Pelajari Cara Menghasilkan dan Menempatkan Teks Barcode di Java dengan Aspose.BarCode – Sesuaikan Teks dan Gaya](/barcode/id/java/text-and-styling/)
+- [Cara membuat gambar barcode code128 di Java dengan Aspose.BarCode](/barcode/id/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Cara Menghasilkan Gambar Barcode di Java dengan Aspose.BarCode](/barcode/id/java/barcode-rendering-techniques/)

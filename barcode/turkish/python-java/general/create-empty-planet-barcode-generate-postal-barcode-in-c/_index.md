@@ -131,6 +131,6 @@ Posta tarayıcıları genellikle minimum modül genişliği belirtir (ör. 0.013
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri içerir.
 
-- [C# ile planet barkodu PNG oluşturma – adım adım kılavuz](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
-- [C# ile Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
-- [C# ile Aspose.BarCode kullanarak posta barkodu oluşturma](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)
+- [C# ile planet barkodu PNG oluşturma – adım adım kılavuz](/barcode/tr/python-java/general/how-to-create-planet-barcode-png-with-c-step-by-step-guide/)
+- [C# ile Posta Barkodu Oluşturma – Planet Barkodu ile Tam Kılavuz](/barcode/tr/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [C# ile Aspose.BarCode kullanarak posta barkodu oluşturma](/barcode/tr/python-java/general/how-to-generate-postal-barcode-in-c-with-aspose-barcode/)

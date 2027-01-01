@@ -217,6 +217,6 @@ Kompilera med `dotnet build` och kör med `dotnet run`. Konsolen skriver ut varj
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar PDF417‑streckkod – kompakt PDF417‑kodning](/barcode/english/net/compact-pdf417-encoding/)
-- [Hur man läser PDF417‑streckkoder med turkiska tecken i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-turkish-characters/)
-- [Hur man använder Aspose för PDF417‑streckkod (kinesiska) i Java](/barcode/english/java/multilingual-support/recognizing-pdf417-chinese-characters/)
+- [Hur man genererar PDF417‑streckkod – kompakt PDF417‑kodning](/barcode/sv/net/compact-pdf417-encoding/)
+- [Hur man läser PDF417‑streckkoder med turkiska tecken i Java](/barcode/sv/java/multilingual-support/recognizing-pdf417-turkish-characters/)
+- [Hur man använder Aspose för PDF417‑streckkod (kinesiska) i Java](/barcode/sv/java/multilingual-support/recognizing-pdf417-chinese-characters/)

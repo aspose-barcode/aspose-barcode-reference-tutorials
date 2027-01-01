@@ -223,5 +223,5 @@ Artık farklı veri yükleri, görüntü formatları veya düzen gereksinimleri 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C#'ta PDF417 barkod oluşturma ve PNG olarak dışa aktarma](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
-- [Aspose.BarCode ile C#'ta PDF417 barkodları oluşturma](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)
+- [C#'ta PDF417 barkod oluşturma ve PNG olarak dışa aktarma](/barcode/tr/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-and-export-png-in-c/)
+- [Aspose.BarCode ile C#'ta PDF417 barkodları oluşturma](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcodes-in-c-with-aspose-barcode/)

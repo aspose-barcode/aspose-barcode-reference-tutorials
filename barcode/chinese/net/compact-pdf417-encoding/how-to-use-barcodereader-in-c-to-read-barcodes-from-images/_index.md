@@ -239,6 +239,6 @@ class Program
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [c# 条形码读取器教程 – 使用 GroupDocs.Barcode 步骤式读取 Macro PDF417 条形码](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [如何在 C# 中使用条形码生成器生成 Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [从图像读取条形码 C# – 包含 Macro PDF417 的完整指南](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# 条形码读取器教程 – 使用 GroupDocs.Barcode 步骤式读取 Macro PDF417 条形码](/barcode/zh/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [如何在 C# 中使用条形码生成器生成 Macro PDF417](/barcode/zh/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [从图像读取条形码 C# – 包含 Macro PDF417 的完整指南](/barcode/zh/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

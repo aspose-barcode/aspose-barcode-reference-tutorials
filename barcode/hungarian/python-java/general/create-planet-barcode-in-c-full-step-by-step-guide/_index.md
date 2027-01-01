@@ -266,6 +266,6 @@ Ha bármilyen problémába ütközöl, hagyj megjegyzést alább, vagy nézd meg
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Készíts vonalkódot Aspose‑val – X és Y dimenziók beállítása Java‑ban](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
-- [Hogyan hozz létre code128 vonalkód képeket Java‑ban az Aspose.BarCode‑dal](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Hogyan hozz létre code128 vonalkódot Java‑ban és állítsd be a vonalmagasságot](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Készíts vonalkódot Aspose‑val – X és Y dimenziók beállítása Java‑ban](/barcode/hu/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hogyan hozz létre code128 vonalkód képeket Java‑ban az Aspose.BarCode‑dal](/barcode/hu/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Hogyan hozz létre code128 vonalkódot Java‑ban és állítsd be a vonalmagasságot](/barcode/hu/java/barcode-configuration/setting-bars-height/)

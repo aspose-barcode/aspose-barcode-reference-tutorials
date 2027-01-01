@@ -241,6 +241,6 @@ Farklı barkod tipleri ve görüntü kaynaklarıyla denemeler yapmaktan çekinme
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [c# barkod okuyucu öğreticisi – GroupDocs.Barcode kullanarak Macro PDF417 barkodlarını adım adım okuma](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Macro PDF417 için C# barkod oluşturucu nasıl kullanılır](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [C# ile görüntüden barkod okuma – Macro PDF417 içeren tam kılavuz](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# barkod okuyucu öğreticisi – GroupDocs.Barcode kullanarak Macro PDF417 barkodlarını adım adım okuma](/barcode/tr/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Macro PDF417 için C# barkod oluşturucu nasıl kullanılır](/barcode/tr/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [C# ile görüntüden barkod okuma – Macro PDF417 içeren tam kılavuz](/barcode/tr/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

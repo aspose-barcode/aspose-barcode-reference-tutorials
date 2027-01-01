@@ -178,6 +178,6 @@ Farklı veri değerleri, görüntü boyutları ve çıktı formatlarıyla deneme
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde ek API özelliklerini keşfetmenize ve alternatif uygulama yaklaşımlarını denemenize yardımcı olur.
 
-- [Python'da barkod png oluşturma – Tam Aspose.Barcode Rehberi](/barcode/english/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
-- [Python'da barkod PNG oluşturma – adım adım rehber](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [Dolu ve boş çubuklu planet barkod nasıl oluşturulur](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Python'da barkod png oluşturma – Tam Aspose.Barcode Rehberi](/barcode/tr/python-java/general/create-barcode-png-in-python-full-aspose-barcode-guide/)
+- [Python'da barkod PNG oluşturma – adım adım rehber](/barcode/tr/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [Dolu ve boş çubuklu planet barkod nasıl oluşturulur](/barcode/tr/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

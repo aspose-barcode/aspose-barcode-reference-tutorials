@@ -180,6 +180,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dowiedz się, jak generować i pozycjonować tekst kodu kreskowego w Javie z Aspose.BarCode – Dostosowywanie tekstu i stylu](/barcode/english/java/text-and-styling/)
-- [Jak tworzyć obrazy kodów kreskowych code128 w Javie z Aspose.BarCode](/barcode/english/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
-- [Jak generować obraz kodu kreskowego w Javie z Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Dowiedz się, jak generować i pozycjonować tekst kodu kreskowego w Javie z Aspose.BarCode – Dostosowywanie tekstu i stylu](/barcode/pl/java/text-and-styling/)
+- [Jak tworzyć obrazy kodów kreskowych code128 w Javie z Aspose.BarCode](/barcode/pl/java/advanced-settings-and-optimization/saving-barcode-images-different-formats/)
+- [Jak generować obraz kodu kreskowego w Javie z Aspose.BarCode](/barcode/pl/java/barcode-rendering-techniques/)

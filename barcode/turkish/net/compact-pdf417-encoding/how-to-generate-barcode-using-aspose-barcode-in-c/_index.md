@@ -237,5 +237,5 @@ Daha fazlasını keşfetmeye hazır mısınız? URL kısaltma için QR kodları 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve API özelliklerini daha iyi kavramanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose ile PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [Aspose.BarCode for .NET ile DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Aspose ile PDF417 Barkod Oluşturma – Tam Kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [Aspose.BarCode for .NET ile DataMatrix Barkodları Oluşturma – Adım Adım Kılavuz](/barcode/tr/net/datamatrix-barcode-configuration/)

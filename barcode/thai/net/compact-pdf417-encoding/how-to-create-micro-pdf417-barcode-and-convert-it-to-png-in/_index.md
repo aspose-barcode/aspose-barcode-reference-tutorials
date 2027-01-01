@@ -181,6 +181,6 @@ Barcode generation complete.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [วิธีสร้าง micro pdf417 barcode ใน C# และบันทึกเป็น PNG](/barcode/english/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
-- [สร้าง PNG ของบาร์โค้ดใน C# – คู่มือเต็มสำหรับ GS1 Micro PDF417](/barcode/english/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
-- [สร้าง Micro PDF417 Barcode ใน C# – คู่มือเต็ม](/barcode/english/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)
+- [วิธีสร้าง micro pdf417 barcode ใน C# และบันทึกเป็น PNG](/barcode/th/net/compact-pdf417-encoding/how-to-create-micro-pdf417-barcode-in-c-and-save-it-as-png/)
+- [สร้าง PNG ของบาร์โค้ดใน C# – คู่มือเต็มสำหรับ GS1 Micro PDF417](/barcode/th/net/gs1-barcode-encoding/create-barcode-png-in-c-full-guide-to-gs1-micro-pdf417/)
+- [สร้าง Micro PDF417 Barcode ใน C# – คู่มือเต็ม](/barcode/th/net/compact-pdf417-encoding/generate-micro-pdf417-barcode-in-c-complete-guide/)

@@ -196,6 +196,6 @@ Nyugodtan kísérletezz különböző X‑dimenzió értékekkel, színekkel és
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre postai vonalkód képet C#‑ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [Hogyan generáljunk vonalkódot egyedi mérettel és mentsük el a képet C#‑ban](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Hogyan hozzunk létre postai vonalkód képet C#‑ban az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Postai vonalkód létrehozása C#‑ban – Teljes generátor példa](/barcode/hu/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Hogyan generáljunk vonalkódot egyedi mérettel és mentsük el a képet C#‑ban](/barcode/hu/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

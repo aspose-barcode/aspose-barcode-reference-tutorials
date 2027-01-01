@@ -205,6 +205,6 @@ generator = BarcodeGenerator(EncodeTypes.DATABAR_EXPANDED, "(01)12345678901231")
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Генерация изображения штрихкода – GS1 Coupon UPC‑A Databar](/barcode/english/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
-- [Создание изображения штрихкода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/english/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
-- [Как создать изображение штрихкода и отобразить его в Java](/barcode/english/java/barcode-rendering-techniques/rendering-barcode-image-instance/)
+- [Генерация изображения штрихкода – GS1 Coupon UPC‑A Databar](/barcode/ru/net/gs1-barcode-encoding/gs1-coupon-upc-a-databar-configuration/)
+- [Создание изображения штрихкода DotCode – строки и столбцы (Aspose.BarCode)](/barcode/ru/net/dotcode-barcode-configuration/dotcode-rows-columns-configuration/)
+- [Как создать изображение штрихкода и отобразить его в Java](/barcode/ru/java/barcode-rendering-techniques/rendering-barcode-image-instance/)

@@ -193,6 +193,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to create postal barcode in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
-- [How to create barcode from string in Python using Aspose](/barcode/english/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
-- [How to create barcode image in Python with Aspose.BarCode](/barcode/english/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)
+- [How to create postal barcode in Python with Aspose.BarCode](/barcode/ru/python-java/general/how-to-create-postal-barcode-in-python-with-aspose-barcode/)
+- [How to create barcode from string in Python using Aspose](/barcode/ru/python-java/general/how-to-create-barcode-from-string-in-python-using-aspose/)
+- [How to create barcode image in Python with Aspose.BarCode](/barcode/ru/python-java/general/how-to-create-barcode-image-in-python-with-aspose-barcode/)

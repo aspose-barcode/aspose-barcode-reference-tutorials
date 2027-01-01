@@ -212,6 +212,6 @@ L'exécution du programme crée un fichier nommé **MacroPdf417.png** dans le r�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer un code-barres – PDF417 compact avec Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Comment lire un code-barres depuis un PDF en Java avec Aspose.BarCode](/barcode/english/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
-- [Créer un code-barres Codabar avec Aspose.Barcode – API Générateur & Lecteur](/barcode/english/)
+- [Comment créer un code-barres – PDF417 compact avec Aspose.BarCode](/barcode/fr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Comment lire un code-barres depuis un PDF en Java avec Aspose.BarCode](/barcode/fr/java/document-barcode-recognition/recognizing-barcodes-from-pdf/)
+- [Créer un code-barres Codabar avec Aspose.Barcode – API Générateur & Lecteur](/barcode/fr/)

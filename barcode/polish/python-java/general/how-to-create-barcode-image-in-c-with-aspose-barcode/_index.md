@@ -219,6 +219,6 @@ Miłego kodowania i zachęcamy do eksperymentowania z innymi symbologiami kodów
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak ustawić kolumny i wiersze kodu kreskowego przy użyciu C# BarcodeGenerator](/barcode/english/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
-- [Jak wygenerować kod kreskowy, ustawić niestandardowy rozmiar i zapisać obraz w C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
-- [Jak utworzyć obraz kodu kreskowego z Aspose.Barcode w C#](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Jak ustawić kolumny i wiersze kodu kreskowego przy użyciu C# BarcodeGenerator](/barcode/pl/python-java/general/how-to-set-barcode-columns-and-rows-with-c-barcodegenerator/)
+- [Jak wygenerować kod kreskowy, ustawić niestandardowy rozmiar i zapisać obraz w C#](/barcode/pl/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Jak utworzyć obraz kodu kreskowego z Aspose.Barcode w C#](/barcode/pl/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)

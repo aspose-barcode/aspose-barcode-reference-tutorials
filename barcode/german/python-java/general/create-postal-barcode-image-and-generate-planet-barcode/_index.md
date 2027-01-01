@@ -167,6 +167,6 @@ Kopieren Sie den untenstehenden Code in ein neues C#‑Konsolenprojekt. Es kompi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein postal barcode Bild mit benutzerdefinierten Höhen in C# erstellt](/barcode/english/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
-- [Wie man einen RM4SCC barcode erstellt und einen planet barcode in C# generiert](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [Postal barcode Bild in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/english/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)
+- [Wie man ein postal barcode Bild mit benutzerdefinierten Höhen in C# erstellt](/barcode/de/python-java/general/how-to-create-postal-barcode-image-with-custom-heights-in-c/)
+- [Wie man einen RM4SCC barcode erstellt und einen planet barcode in C# generiert](/barcode/de/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [Postal barcode Bild in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/barcode/de/python-java/general/create-postal-barcode-image-in-c-step-by-step-guide/)

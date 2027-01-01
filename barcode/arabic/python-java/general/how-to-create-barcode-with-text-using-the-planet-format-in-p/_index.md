@@ -229,6 +229,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة عمل كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/english/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
-- [Create barcode PNG in Python – step‑by‑step guide](/barcode/english/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
-- [How to create planet barcode PNG with Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [How to generate barcode in Python – complete step‑by‑step guide](/barcode/ar/python-java/general/how-to-generate-barcode-in-python-complete-step-by-step-guid/)
+- [Create barcode PNG in Python – step‑by‑step guide](/barcode/ar/python-java/general/create-barcode-png-in-python-step-by-step-guide/)
+- [How to create planet barcode PNG with Python](/barcode/ar/python-java/general/how-to-create-planet-barcode-png-with-python/)

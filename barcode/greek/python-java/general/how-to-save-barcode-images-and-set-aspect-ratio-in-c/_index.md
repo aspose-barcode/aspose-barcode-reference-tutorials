@@ -208,6 +208,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να δημιουργήσετε εικόνα barcode σε C# με DataBar Stacked Omni‑Directional](/barcode/english/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
-- [Πώς να δημιουργήσετε εικόνα barcode και να προσαρμόσετε την αναλογία διαστάσεων σε C#](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [Πώς να αποθηκεύσετε εικόνες barcode σε C# χρησιμοποιώντας το BarcodeGenerator API](/barcode/english/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)
+- [Πώς να δημιουργήσετε εικόνα barcode σε C# με DataBar Stacked Omni‑Directional](/barcode/el/python-java/general/how-to-generate-barcode-image-in-c-with-databar-stacked-omni/)
+- [Πώς να δημιουργήσετε εικόνα barcode και να προσαρμόσετε την αναλογία διαστάσεων σε C#](/barcode/el/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [Πώς να αποθηκεύσετε εικόνες barcode σε C# χρησιμοποιώντας το BarcodeGenerator API](/barcode/el/python-java/general/how-to-save-barcode-images-in-c-using-the-barcodegenerator-a/)

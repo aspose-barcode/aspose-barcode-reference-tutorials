@@ -168,6 +168,6 @@ Este **tutorial de generador de códigos de barras C#** te mostró cómo crear u
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer el ancho y ajustar la altura para un código de barras GS1 DataBar omnidireccional](/barcode/english/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
-- [Cómo establecer la altura del código de barras, generar código de barras DataBar en C#](/barcode/english/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
-- [Cómo crear un código de barras Databar omnidireccional en C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [Cómo establecer el ancho y ajustar la altura para un código de barras GS1 DataBar omnidireccional](/barcode/es/python-java/general/how-to-set-width-and-adjust-height-for-a-gs1-databar-omni-di/)
+- [Cómo establecer la altura del código de barras, generar código de barras DataBar en C#](/barcode/es/python-java/general/how-to-set-barcode-height-generate-databar-barcode-in-c/)
+- [Cómo crear un código de barras Databar omnidireccional en C#](/barcode/es/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

@@ -235,9 +235,9 @@ namespace MacroPdf417Demo
 
 تغطي الدروس التالية مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء رمز شريطي – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [كيفية إنشاء منطقة هادئة للرمز الشريطي Code 16K باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [كيفية إنشاء منطقة هادئة للرمز الشريطي ITF-14 باستخدام Aspose.BarCode لـ .NET](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [كيفية إنشاء رمز شريطي – PDF417 المدمج باستخدام Aspose.BarCode](/barcode/ar/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [كيفية إنشاء منطقة هادئة للرمز الشريطي Code 16K باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [كيفية إنشاء منطقة هادئة للرمز الشريطي ITF-14 باستخدام Aspose.BarCode لـ .NET](/barcode/ar/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
 
 ---
 

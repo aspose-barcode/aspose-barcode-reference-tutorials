@@ -40,7 +40,7 @@ Hai mai avuto bisogno di **generare un codice a barre PDF417** ma non eri sicuro
 
 In questo tutorial vedremo come **generare un codice a barre da testo**, regolare le dimensioni del codice a barre e impostare dimensioni personalizzate del codice a barre — tutto usando la popolare libreria Aspose.BarCode. Alla fine avrai un esempio pronto da eseguire da inserire in qualsiasi progetto .NET.
 
-[Esempio di generazione codice a barre PDF417](https://example.com/og-image.png "Esempio di generazione codice a barre PDF417")
+[Esempio di generazione codice a barre PDF417](og-image.png "Esempio di generazione codice a barre PDF417")
 
 ## Risposte rapide
 - **Quale libreria crea codici a barre PDF417 in .NET?** Aspose.BarCode for .NET.
@@ -209,9 +209,9 @@ R: Il `BarcodeGenerator` implementa `IDisposable`. Avvolgilo in un blocco `using
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Come generare codici a barre - Tipi di codici a barre unidimensionali](/barcode/english/net/one-dimensional-barcode-types/)
-- [Generare codice a barre DataMatrix – Guida professionale con Aspose.BarCode](/barcode/english/net/datamatrix-barcode-configuration/)
+- [Come generare un codice a barre Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Come generare codici a barre - Tipi di codici a barre unidimensionali](/barcode/it/net/one-dimensional-barcode-types/)
+- [Generare codice a barre DataMatrix – Guida professionale con Aspose.BarCode](/barcode/it/net/datamatrix-barcode-configuration/)
 
 ---
 

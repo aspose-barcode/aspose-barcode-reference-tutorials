@@ -185,6 +185,6 @@ Chúc lập trình vui vẻ, và tận hưởng sự linh hoạt của việc t�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu hình ảnh mã vạch với Barcode Generator C# – hướng dẫn từng bước](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
-- [Cách tạo PNG mã vạch với tỷ lệ khung hình tùy chỉnh trong C#](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu ảnh trong C#](/barcode/english/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)
+- [Cách lưu hình ảnh mã vạch với Barcode Generator C# – hướng dẫn từng bước](/barcode/vi/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Cách tạo PNG mã vạch với tỷ lệ khung hình tùy chỉnh trong C#](/barcode/vi/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [Cách tạo bộ mã vạch kích thước tùy chỉnh và lưu ảnh trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-set-custom-size-and-save-image-in-c/)

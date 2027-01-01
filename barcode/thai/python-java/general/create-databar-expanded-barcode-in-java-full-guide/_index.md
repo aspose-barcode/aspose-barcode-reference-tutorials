@@ -162,6 +162,6 @@ Databar Expanded ให้คุณควบคุมจำนวนคอลั
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [How to generate barcode java: Create an Exact Barcode Image](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/english/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
-- [How to create omnidirectional Databar barcode in C#](/barcode/english/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)
+- [How to generate barcode java: Create an Exact Barcode Image](/barcode/th/java/barcode-basics/creating-image-exact-barcode/)
+- [databar expanded stacked barcode guide – how to generate and size it in C#](/barcode/th/python-java/general/databar-expanded-stacked-barcode-guide-how-to-generate-and-s/)
+- [How to create omnidirectional Databar barcode in C#](/barcode/th/python-java/general/how-to-create-omnidirectional-databar-barcode-in-c/)

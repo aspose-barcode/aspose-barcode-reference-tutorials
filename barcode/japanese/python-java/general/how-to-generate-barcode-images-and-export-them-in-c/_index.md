@@ -188,6 +188,6 @@ foreach (var value in values)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成方法 – ステップバイステップガイド](/barcode/english/net/datamatrix-barcode-configuration/)
-- [C# で GS1 バーコード画像を作成する – バーコード C# を迅速に生成する方法](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Aspose.BarCode for .NET を使用した DataMatrix バーコードの生成方法 – ステップバイステップガイド](/barcode/ja/net/datamatrix-barcode-configuration/)
+- [C# で GS1 バーコード画像を作成する – バーコード C# を迅速に生成する方法](/barcode/ja/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [C# で Aspose.BarCode を使用してバーコード画像を生成する方法](/barcode/ja/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

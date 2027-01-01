@@ -227,6 +227,6 @@ Kodlamaktan keyif alın ve herhangi bir sorunla karşılaşırsanız yorum bıra
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile Barkod Oluşturma - Aspose.BarCode kullanarak Kod Metnini Ayarlama](/barcode/english/java/text-and-styling/setting-code-text/)
-- [aspose .net ile barkod oluşturma - DataMatrix Kod Metnini yapılandırma](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [.NET için Aspose.BarCode ile Aztec Kod Metni Kodlaması](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Java ile Barkod Oluşturma - Aspose.BarCode kullanarak Kod Metnini Ayarlama](/barcode/tr/java/text-and-styling/setting-code-text/)
+- [aspose .net ile barkod oluşturma - DataMatrix Kod Metnini yapılandırma](/barcode/tr/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [.NET için Aspose.BarCode ile Aztec Kod Metni Kodlaması](/barcode/tr/net/aztec-barcode-encoding/aztec-code-text-encoding/)

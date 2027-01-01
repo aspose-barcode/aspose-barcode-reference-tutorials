@@ -142,6 +142,6 @@ planetEmptyBars.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageFor
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 다양한 구현 방법을 탐색할 수 있습니다.
 
-- [Java에서 code128 바코드 생성 및 바 높이 설정 방법](/barcode/english/java/barcode-configuration/setting-bars-height/)
-- [Aspose.BarCode를 사용하여 .NET에서 Code 16K 바코드 Quiet Zone 생성 방법](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
-- [Aspose.BarCode for .NET으로 Aztec 바코드 생성 방법](/barcode/english/net/aztec-barcode-encoding/)
+- [Java에서 code128 바코드 생성 및 바 높이 설정 방법](/barcode/ko/java/barcode-configuration/setting-bars-height/)
+- [Aspose.BarCode를 사용하여 .NET에서 Code 16K 바코드 Quiet Zone 생성 방법](/barcode/ko/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Aspose.BarCode for .NET으로 Aztec 바코드 생성 방법](/barcode/ko/net/aztec-barcode-encoding/)

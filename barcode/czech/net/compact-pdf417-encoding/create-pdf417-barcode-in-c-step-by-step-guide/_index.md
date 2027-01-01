@@ -148,9 +148,9 @@ Tyto varianty vám umožní přizpůsobit čárový kód konkrétním zařízen�
 Nyní, když můžete generovat a ukládat PDF417 čárový kód, můžete prozkoumat související možnosti, jako je generování QR kódů, vkládání čárových kódů do PDF dokumentů nebo přizpůsobení barev pro sladění se značkou. Všechny tyto funkce používají stejnou API `BarcodeGenerator`, takže můžete rozšířit ukázku s minimálním úsilím.
 
 ## Související návody
-- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Jak generovat DataMatrix čárové kódy (ECC 200) pomocí Aspose.BarCode pro .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Jak vytvořit čárový kód – Kompaktní PDF417 s Aspose.BarCode](/barcode/cs/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Jak generovat DataMatrix čárové kódy (ECC 200) pomocí Aspose.BarCode pro .NET](/barcode/cs/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Jak generovat Aztec čárový kód s vlastním poměrem stran pomocí Aspose.BarCode pro .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Často kladené otázky
 

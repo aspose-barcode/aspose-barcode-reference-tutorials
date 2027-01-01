@@ -229,6 +229,6 @@ if not data.isdigit() or len(data) > 6:
 
 以下教程涵盖与本指南紧密相关的主题，构建在所示技术之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Python 创建 planet barcode PNG](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [如何在 Python 中使用 Planet 格式创建带文本的 barcode](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [如何创建带实心和空白条的 planet barcode](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [如何使用 Python 创建 planet barcode PNG](/barcode/zh/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [如何在 Python 中使用 Planet 格式创建带文本的 barcode](/barcode/zh/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [如何创建带实心和空白条的 planet barcode](/barcode/zh/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

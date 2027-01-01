@@ -221,6 +221,6 @@ dotnet run
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中创建条形码 PNG – 步骤指南](/barcode/english/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
-- [如何在 C# 中使用自定义宽高比创建条形码 PNG](/barcode/english/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
-- [如何使用 C# 条形码生成器创建 Planet 条形码](/barcode/english/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)
+- [如何在 C# 中创建条形码 PNG – 步骤指南](/barcode/zh/net/compact-pdf417-encoding/how-to-create-barcode-png-in-c-step-by-step-guide/)
+- [如何在 C# 中使用自定义宽高比创建条形码 PNG](/barcode/zh/python-java/general/how-to-create-barcode-png-with-a-custom-aspect-ratio-in-c/)
+- [如何使用 C# 条形码生成器创建 Planet 条形码](/barcode/zh/python-java/general/how-to-use-a-c-barcode-generator-to-create-a-planet-barcode/)

@@ -194,5 +194,5 @@ Veel plezier met coderen, en houd je applicaties versie‑bewust!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe de versie van Aspose.Barcode af te drukken (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Hoe een licentie in te stellen in Aspose.BarCode voor Python – Complete gids](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Hoe de versie van Aspose.Barcode af te drukken (Python)](/barcode/nl/python/general/how-to-print-version-of-aspose-barcode-python/)
+- Hoe een licentie in te stellen in Aspose.BarCode voor Python – Complete gids

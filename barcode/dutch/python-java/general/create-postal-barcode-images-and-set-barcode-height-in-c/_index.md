@@ -257,6 +257,6 @@ Elke
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak postbarcode in C# – Volledig generator‑voorbeeld](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
-- [.net barcode‑generator – barcodehoogte wijzigen](/barcode/english/python-java/general/net-barcode-generator-change-barcode-height/)
-- [Maak barcode met aangepaste hoogte – Eén‑dimensionale barcodes](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)
+- [Maak postbarcode in C# – Volledig generator‑voorbeeld](/barcode/nl/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [.net barcode‑generator – barcodehoogte wijzigen](/barcode/nl/python-java/general/net-barcode-generator-change-barcode-height/)
+- [Maak barcode met aangepaste hoogte – Eén‑dimensionale barcodes](/barcode/nl/net/one-dimensional-barcode-types/one-dimensional-barcode-height-adjustment/)

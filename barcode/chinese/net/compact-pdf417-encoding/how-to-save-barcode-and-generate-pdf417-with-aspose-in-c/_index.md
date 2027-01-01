@@ -180,6 +180,6 @@ Aspose.BarCode 提供了许多 PDF417 专用参数。以下是你可能会用到
 
 以下教程与本指南紧密相关，进一步扩展了本篇演示的技术要点。每篇资源均提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose 生成 PDF417 条形码 – 完整指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [如何在 C# 中使用 Aspose 生成 PDF417 条形码图像](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
-- [如何在 C# 中使用 Aspose.BarCode 生成条形码并添加元数据](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)
+- [如何使用 Aspose 生成 PDF417 条形码 – 完整指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [如何在 C# 中使用 Aspose 生成 PDF417 条形码图像](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-image-in-c-with-aspose/)
+- [如何在 C# 中使用 Aspose.BarCode 生成条形码并添加元数据](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-barcode-in-c-with-aspose-barcode-and-add-met/)

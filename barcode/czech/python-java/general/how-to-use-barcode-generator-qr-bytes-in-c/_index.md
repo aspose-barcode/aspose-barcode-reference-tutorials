@@ -235,6 +235,6 @@ Nyní máte kompletní řešení **barcode generator QR bytes**, které kóduje 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak kódovat Aztec bajty pomocí Barcode Generator .NET](/barcode/english/net/aztec-barcode-encoding/aztec-bytes-encoding/)
-- [Jak použít generování čárových kódů Aspose k přizpůsobení velikosti čárového kódu v C#](/barcode/english/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
-- [Tutorial generátoru čárových kódů: vytvořit a přizpůsobit čárové kódy](/barcode/english/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)
+- [Jak kódovat Aztec bajty pomocí Barcode Generator .NET](/barcode/cs/net/aztec-barcode-encoding/aztec-bytes-encoding/)
+- [Jak použít generování čárových kódů Aspose k přizpůsobení velikosti čárového kódu v C#](/barcode/cs/python-java/general/how-to-use-aspose-barcode-generation-to-customize-barcode-si/)
+- [Tutorial generátoru čárových kódů: vytvořit a přizpůsobit čárové kódy](/barcode/cs/python-java/general/barcode-generator-tutorial-create-and-customize-barcodes/)

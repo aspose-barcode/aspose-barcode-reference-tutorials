@@ -245,5 +245,5 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wydrukować wersję Aspose.Barcode (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Jak ustawić licencję w Aspose.Barcode dla Pythona – Kompletny przewodnik](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Jak wydrukować wersję Aspose.Barcode (Python)](/barcode/pl/python/general/how-to-print-version-of-aspose-barcode-python/)
+- Jak ustawić licencję w Aspose.Barcode dla Pythona – Kompletny przewodnik

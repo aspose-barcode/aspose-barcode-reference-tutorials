@@ -170,6 +170,6 @@ Em seguida, você pode explorar **como definir a proporção de aspecto** para o
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar imagens databar PNG com C# e Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
-- [Como criar barcode databar empilhado em C# com Aspose.Barcode](/barcode/english/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
-- [Personalizar a proporção de aspecto do databar empilhado omnidirecional no .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)
+- [Como criar imagens databar PNG com C# e Aspose.Barcode](/barcode/pt/python-java/general/how-to-create-databar-png-images-with-c-and-aspose-barcode/)
+- [Como criar barcode databar empilhado em C# com Aspose.Barcode](/barcode/pt/python-java/general/how-to-create-databar-stacked-barcode-in-c-with-aspose-barco/)
+- [Personalizar a proporção de aspecto do databar empilhado omnidirecional no .NET](/barcode/pt/net/one-dimensional-barcode-types/one-dimensional-databar-aspect-ratio-customization/)

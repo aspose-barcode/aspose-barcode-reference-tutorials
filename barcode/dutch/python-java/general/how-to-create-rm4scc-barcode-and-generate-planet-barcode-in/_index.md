@@ -213,6 +213,6 @@ Door deze gids te volgen, weet je nu hoe je **een RM4SCC-barcode** kunt **maken*
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak RM4SCC-barcode in C# – Volledige gids voor het instellen van de hoogte](/barcode/english/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
-- [Barcodegenerator C# – maak Planet-barcode en RM4SCC-voorbeeld](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [Genereer postale barcode in C# – Complete gids met Planet-barcode](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [Maak RM4SCC-barcode in C# – Volledige gids voor het instellen van de hoogte](/barcode/nl/python-java/general/create-rm4scc-barcode-in-c-full-guide-to-set-height/)
+- [Barcodegenerator C# – maak Planet-barcode en RM4SCC-voorbeeld](/barcode/nl/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [Genereer postale barcode in C# – Complete gids met Planet-barcode](/barcode/nl/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

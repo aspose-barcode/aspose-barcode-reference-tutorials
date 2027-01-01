@@ -230,6 +230,6 @@ namespace PostalBarcodeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα-βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε barcode Planet με γεμιστές και κενές γραμμές](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [Πώς να ορίσετε πλάτος και να δημιουργήσετε barcode Planet σε C#](/barcode/english/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
-- [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας](/barcode/english/python-java/general/create-postal-barcode-in-c-full-generator-example/)
+- [Πώς να δημιουργήσετε barcode Planet με γεμιστές και κενές γραμμές](/barcode/el/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Πώς να ορίσετε πλάτος και να δημιουργήσετε barcode Planet σε C#](/barcode/el/python-java/general/how-to-set-width-and-generate-a-planet-barcode-in-c/)
+- [Δημιουργία Ταχυδρομικού Barcode σε C# – Πλήρες Παράδειγμα Γεννήτριας](/barcode/el/python-java/general/create-postal-barcode-in-c-full-generator-example/)

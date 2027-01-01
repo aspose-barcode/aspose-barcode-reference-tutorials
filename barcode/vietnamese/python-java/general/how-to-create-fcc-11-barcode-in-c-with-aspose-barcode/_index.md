@@ -242,6 +242,6 @@ class Program
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo mã vạch java – Mã vạch Australia Post với Aspose](/barcode/english/java/barcode-configuration/generating-australia-post-barcode/)
-- [Tạo One-Dimensional Databar GS1 Encoding với Aspose.BarCode](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
-- [Cách tạo vùng yên tĩnh (quiet zone) cho mã Code 16K trong .NET bằng Aspose.BarCode](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [Cách tạo mã vạch java – Mã vạch Australia Post với Aspose](/barcode/vi/java/barcode-configuration/generating-australia-post-barcode/)
+- [Tạo One-Dimensional Databar GS1 Encoding với Aspose.BarCode](/barcode/vi/net/one-dimensional-barcode-types/one-dimensional-databar-gs1-encoding/)
+- [Cách tạo vùng yên tĩnh (quiet zone) cho mã Code 16K trong .NET bằng Aspose.BarCode](/barcode/vi/net/code-16k-encoding/code-16k-quiet-zone-settings/)

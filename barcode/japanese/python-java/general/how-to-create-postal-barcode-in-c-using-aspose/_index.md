@@ -149,6 +149,6 @@ generator.Save(outputPath, BarCodeImageFormat.Png);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [ITF-14 バーコードを .NET で作成する方法 – 包括的な Aspose.BarCode チュートリアル](/barcode/english/net/)
-- [Aspose.BarCode for .NET を使用して ITF-14 のバーコードクワイエットゾーンを作成する方法](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [Aspose.BarCode を使用して Code 16K のバーコードクワイエットゾーンを .NET で作成する方法](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [ITF-14 バーコードを .NET で作成する方法 – 包括的な Aspose.BarCode チュートリアル](/barcode/ja/net/)
+- [Aspose.BarCode for .NET を使用して ITF-14 のバーコードクワイエットゾーンを作成する方法](/barcode/ja/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [Aspose.BarCode を使用して Code 16K のバーコードクワイエットゾーンを .NET で作成する方法](/barcode/ja/net/code-16k-encoding/code-16k-quiet-zone-settings/)

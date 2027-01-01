@@ -244,6 +244,6 @@ Tipik hatalar arasında yetersiz yazma izinleri veya desteklenmeyen bir görünt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose ile PDF417 Barkod Nasıl Oluşturulur – Tam Kılavuz](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
-- [C#'ta kompakt ayarlarla PDF417 barkod oluşturma](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
-- [Aspose ile barkodu kaydetme ve PDF417 oluşturma C#'ta](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)
+- [Aspose ile PDF417 Barkod Nasıl Oluşturulur – Tam Kılavuz](/barcode/tr/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-with-aspose-complete-guide/)
+- [C#'ta kompakt ayarlarla PDF417 barkod oluşturma](/barcode/tr/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [Aspose ile barkodu kaydetme ve PDF417 oluşturma C#'ta](/barcode/tr/net/compact-pdf417-encoding/how-to-save-barcode-and-generate-pdf417-with-aspose-in-c/)

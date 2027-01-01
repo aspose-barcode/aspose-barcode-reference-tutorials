@@ -223,6 +223,6 @@ python show_version.py
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Python용 Aspose.BarCode 라이선스 설정 방법 – 완전 가이드](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
-- [Python에서 Aspose.Barcode으로 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- Python용 Aspose.BarCode 라이선스 설정 방법 – 완전 가이드
+- [Python에서 Aspose.Barcode으로 QR 코드 이미지 생성 방법 – 전체 가이드](/barcode/ko/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [Aspose.Barcode Python으로 Code128 바코드 생성 – 전체 가이드](/barcode/ko/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)

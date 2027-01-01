@@ -168,6 +168,6 @@ emptyBarGenerator.Save($"{outputFolder}PostalPlanetEmptyBars.png", BarCodeImageF
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء صورة رمز شريطي Planet في C# – كيفية توليد رمز شريطي بريدي](/barcode/english/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
-- [مولد رمز شريطي C# – مثال إنشاء رمز شريطي Planet وRM4SCC](/barcode/english/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
-- [إنشاء رمز شريطي Planet في C# – دليل كامل خطوة بخطوة](/barcode/english/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)
+- [إنشاء صورة رمز شريطي Planet في C# – كيفية توليد رمز شريطي بريدي](/barcode/ar/python-java/general/create-planet-barcode-image-in-c-how-to-generate-postal-barc/)
+- [مولد رمز شريطي C# – مثال إنشاء رمز شريطي Planet وRM4SCC](/barcode/ar/python-java/general/barcode-generator-c-create-planet-barcode-and-rm4scc-example/)
+- [إنشاء رمز شريطي Planet في C# – دليل كامل خطوة بخطوة](/barcode/ar/python-java/general/create-planet-barcode-in-c-full-step-by-step-guide/)

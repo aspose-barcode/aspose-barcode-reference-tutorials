@@ -189,6 +189,6 @@ Känn dig fri att experimentera med olika datasträngar, dimensioner och bildfor
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera streckkod C# – Skapa DataBar‑streckkod](/barcode/english/python-java/general/generate-barcode-c-create-databar-barcode/)
-- [Barcode Generator‑exempel – Bygg DataBar‑bild i C#](/barcode/english/python-java/general/barcode-generator-example-build-databar-image-in-c/)
-- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Generera streckkod C# – Skapa DataBar‑streckkod](/barcode/sv/python-java/general/generate-barcode-c-create-databar-barcode/)
+- [Barcode Generator‑exempel – Bygg DataBar‑bild i C#](/barcode/sv/python-java/general/barcode-generator-example-build-databar-image-in-c/)
+- [Barcode Generator‑exempel i C# – Ställ in kolumner, rader & exportera bild](/barcode/sv/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)

@@ -226,6 +226,6 @@ qr_generator.save("qr_custom.png", BarCodeImageFormat.PNG, 300)  # 300 DPI
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java でバーコード生成 - Aspose.BarCode を使用したコードテキストの設定](/barcode/english/java/text-and-styling/setting-code-text/)
-- [.NET でバーコード作成 - DataMatrix コードテキストの設定](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
-- [.NET 用 Aspose.BarCode の Aztec コードテキストエンコーディング](/barcode/english/net/aztec-barcode-encoding/aztec-code-text-encoding/)
+- [Java でバーコード生成 - Aspose.BarCode を使用したコードテキストの設定](/barcode/ja/java/text-and-styling/setting-code-text/)
+- [.NET でバーコード作成 - DataMatrix コードテキストの設定](/barcode/ja/net/datamatrix-barcode-configuration/datamatrix-extended-code-text-configuration/)
+- [.NET 用 Aspose.BarCode の Aztec コードテキストエンコーディング](/barcode/ja/net/aztec-barcode-encoding/aztec-code-text-encoding/)

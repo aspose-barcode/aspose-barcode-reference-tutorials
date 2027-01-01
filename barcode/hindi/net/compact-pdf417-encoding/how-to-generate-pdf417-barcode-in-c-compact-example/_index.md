@@ -179,6 +179,6 @@ namespace Pdf417Demo
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# में बारकोड कैसे सहेजें – PDF417 बारकोड जेनरेट करें](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [बारकोड आकार समायोजित करें – PDF417 बारकोड जेनरेट करने के लिए C# गाइड](/barcode/english/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
-- [C# में PDF417 बारकोड जेनरेट करें – पूर्ण प्रोग्रामिंग गाइड](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)
+- [C# में बारकोड कैसे सहेजें – PDF417 बारकोड जेनरेट करें](/barcode/hi/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [बारकोड आकार समायोजित करें – PDF417 बारकोड जेनरेट करने के लिए C# गाइड](/barcode/hi/net/compact-pdf417-encoding/adjust-barcode-size-c-guide-to-generate-pdf417-barcodes/)
+- [C# में PDF417 बारकोड जेनरेट करें – पूर्ण प्रोग्रामिंग गाइड](/barcode/hi/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-programming-guide/)

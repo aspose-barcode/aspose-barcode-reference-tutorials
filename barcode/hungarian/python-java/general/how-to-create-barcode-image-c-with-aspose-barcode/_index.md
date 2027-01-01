@@ -204,6 +204,6 @@ Nyugodtan igazítsd a kódot a saját munkafolyamatodhoz – legyen szó egyetle
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozhatunk létre vonalkód képet az Aspose.Barcode segítségével C#-ban](/barcode/english/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
-- [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/english/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
-- [Hogyan hozhatunk létre postai vonalkód képet C#-ban az Aspose.BarCode használatával](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Hogyan hozhatunk létre vonalkód képet az Aspose.Barcode segítségével C#-ban](/barcode/hu/python-java/general/how-to-create-barcode-image-with-aspose-barcode-in-c/)
+- [Vonalkód generátor példa C#-ban – Oszlopok, sorok beállítása és kép exportálása](/barcode/hu/python-java/general/barcode-generator-example-in-c-set-columns-rows-export-image/)
+- [Hogyan hozhatunk létre postai vonalkód képet C#-ban az Aspose.BarCode használatával](/barcode/hu/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)

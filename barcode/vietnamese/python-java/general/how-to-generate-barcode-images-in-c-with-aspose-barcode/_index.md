@@ -287,6 +287,6 @@ Chúc lập trình vui vẻ, và để ứng dụng của bạn bắt đầu qu�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.BarCode](/barcode/english/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
-- [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh](/barcode/english/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
-- [Cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/english/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)
+- [Cách tạo hình ảnh mã vạch bưu chính trong C# bằng Aspose.BarCode](/barcode/vi/python-java/general/how-to-create-postal-barcode-image-in-c-using-aspose-barcode/)
+- [Cách tạo mã vạch bưu chính trong C# với kích thước tùy chỉnh](/barcode/vi/python-java/general/how-to-generate-postal-barcode-in-c-with-custom-dimensions/)
+- [Cách tạo hình ảnh mã vạch với Aspose.BarCode trong C#](/barcode/vi/python-java/general/how-to-generate-barcode-image-with-aspose-barcode-in-c/)

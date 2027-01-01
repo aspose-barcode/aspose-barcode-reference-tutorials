@@ -223,6 +223,6 @@ barcodeGenerator.Parameters.Barcode.Pdf417.ErrorCorrectionLevel = 5;
 
 以下教學與本指南所示技術密切相關，能幫助你進一步掌握 API 功能，並在專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何在 C# 中儲存條碼 – 產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
-- [如何在 C# 中使用自訂尺寸產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
-- [在 C# 中使用緊湊設定產生 PDF417 條碼](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)
+- [如何在 C# 中儲存條碼 – 產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-save-barcode-in-c-generate-pdf417-barcodes/)
+- [如何在 C# 中使用自訂尺寸產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-in-c-with-custom-dimensions/)
+- [在 C# 中使用緊湊設定產生 PDF417 條碼](/barcode/zh-hant/net/compact-pdf417-encoding/generate-pdf417-barcode-with-compact-settings-in-c/)

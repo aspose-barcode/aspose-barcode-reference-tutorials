@@ -258,9 +258,9 @@ Farklı boyutlar, sütun ayarları ve kodlama türleriyle denemeler yapmaktan ç
 ## Sonraki öğrenmeniz gerekenler
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Barcode Nasıl Oluşturulur – Code 39 Konfigürasyonu Aspose.BarCode ile](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [Barcode Nasıl Oluşturulur – Tek Boyutlu Barkod Türleri](/barcode/english/net/one-dimensional-barcode-types/)
+- [Barcode Nasıl Oluşturulur – Aspose.BarCode ile Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Barcode Nasıl Oluşturulur – Code 39 Konfigürasyonu Aspose.BarCode ile](/barcode/tr/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [Barcode Nasıl Oluşturulur – Tek Boyutlu Barkod Türleri](/barcode/tr/net/one-dimensional-barcode-types/)
 
 ## Sıkça Sorulan Sorular
 

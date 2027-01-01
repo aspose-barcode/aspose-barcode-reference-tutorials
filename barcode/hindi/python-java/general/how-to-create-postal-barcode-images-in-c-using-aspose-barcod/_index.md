@@ -243,6 +243,6 @@ class PostalBarcodeDemo
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित निकट-संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच खोजने में मदद करेंगे।
 
-- [भरे और खाली बार के साथ planet barcode कैसे बनाएं](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [C# में RM4SCC बारकोड कैसे बनाएं और planet barcode जेनरेट करें](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
-- [C# में पोस्टल बारकोड जेनरेट करें – Planet Barcode के साथ पूर्ण गाइड](/barcode/english/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)
+- [भरे और खाली बार के साथ planet barcode कैसे बनाएं](/barcode/hi/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [C# में RM4SCC बारकोड कैसे बनाएं और planet barcode जेनरेट करें](/barcode/hi/python-java/general/how-to-create-rm4scc-barcode-and-generate-planet-barcode-in/)
+- [C# में पोस्टल बारकोड जेनरेट करें – Planet Barcode के साथ पूर्ण गाइड](/barcode/hi/python-java/general/generate-postal-barcode-in-c-complete-guide-with-planet-barc/)

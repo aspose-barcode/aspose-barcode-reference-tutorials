@@ -209,6 +209,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步运用 API 功能并探索替代实现方案。每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [在 C# 中创建 GS1 条形码图像 – 如何快速生成条形码 C#](/barcode/english/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
-- [如何使用 Aspose.BarCode for .NET 为一维 Databar 生成并调整条形码高度](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
-- [在 C# 中生成条形码图像 – MicroPdf417 指南](/barcode/english/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)
+- [在 C# 中创建 GS1 条形码图像 – 如何快速生成条形码 C#](/barcode/zh/net/gs1-barcode-encoding/create-gs1-barcode-images-in-c-how-to-generate-barcode-c-qui/)
+- [如何使用 Aspose.BarCode for .NET 为一维 Databar 生成并调整条形码高度](/barcode/zh/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [在 C# 中生成条形码图像 – MicroPdf417 指南](/barcode/zh/net/compact-pdf417-encoding/how-to-generate-barcode-image-in-c-micropdf417-guide/)

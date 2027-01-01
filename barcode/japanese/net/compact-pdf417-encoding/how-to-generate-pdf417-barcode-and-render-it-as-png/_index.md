@@ -168,6 +168,6 @@ static void Main(string[] args)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [C# で PDF417 バーコードを生成する方法 – 完全ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [C# でマイクロ PDF417 バーコードを生成する方法 – ステップバイステップガイド](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [C# で PDF417 バーコードを生成する方法 – 完全ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [C# でマイクロ PDF417 バーコードを生成する方法 – ステップバイステップガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [PDF417 バーコードのエラーレベル設定方法 – 完全ガイド](/barcode/ja/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

@@ -189,6 +189,6 @@ namespace Pdf417Demo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε PDF417 Barcode – Συμπαγής PDF417 Encoding](/barcode/english/net/compact-pdf417-encoding/)
-- [Πώς να δημιουργήσετε Barcode – Συμπαγής PDF417 με Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [java barcode library – Προσθήκη barcode σε PDF χρησιμοποιώντας Aspose](/barcode/english/java/barcode-basics/adding-barcode-to-pdf-document/)
+- [Πώς να δημιουργήσετε PDF417 Barcode – Συμπαγής PDF417 Encoding](/barcode/el/net/compact-pdf417-encoding/)
+- [Πώς να δημιουργήσετε Barcode – Συμπαγής PDF417 με Aspose.BarCode](/barcode/el/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [java barcode library – Προσθήκη barcode σε PDF χρησιμοποιώντας Aspose](/barcode/el/java/barcode-basics/adding-barcode-to-pdf-document/)

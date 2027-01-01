@@ -197,6 +197,6 @@ namespace MicroPdf417Demo
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何建立條碼 – 緊縮 PDF417（使用 Aspose.BarCode）](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [如何產生 PDF417 條碼 – 緊縮 PDF417 編碼](/barcode/english/net/compact-pdf417-encoding/)
-- [如何使用 Aspose.BarCode for .NET 建立 Aztec 條碼](/barcode/english/net/aztec-barcode-encoding/)
+- [如何建立條碼 – 緊縮 PDF417（使用 Aspose.BarCode）](/barcode/zh-hant/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [如何產生 PDF417 條碼 – 緊縮 PDF417 編碼](/barcode/zh-hant/net/compact-pdf417-encoding/)
+- [如何使用 Aspose.BarCode for .NET 建立 Aztec 條碼](/barcode/zh-hant/net/aztec-barcode-encoding/)

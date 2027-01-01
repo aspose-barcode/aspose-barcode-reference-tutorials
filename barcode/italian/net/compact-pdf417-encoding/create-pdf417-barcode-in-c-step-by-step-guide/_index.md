@@ -149,9 +149,9 @@ Queste variazioni ti permettono di personalizzare il barcode per dispositivi spe
 Ora che puoi generare e salvare un barcode PDF417, potresti esplorare funzionalità correlate come la generazione di QR code, l'incorporamento di barcode in documenti PDF o la personalizzazione dei colori per allineamento al brand. Tutte queste utilizzano la stessa API `BarcodeGenerator`, così puoi estendere il campione con uno sforzo minimo.
 
 ## Guide correlate
-- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Come generare barcode DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/english/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
-- [Come generare barcode Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Come creare barcode – PDF417 compatto con Aspose.BarCode](/barcode/it/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Come generare barcode DataMatrix (ECC 200) con Aspose.BarCode per .NET](/barcode/it/net/datamatrix-barcode-configuration/datamatrix-ecc-200-configuration/)
+- [Come generare barcode Aztec con rapporto d'aspetto personalizzato usando Aspose.BarCode per .NET](/barcode/it/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
 
 ## Domande frequenti
 

@@ -167,6 +167,6 @@ static void Main(string[] args)
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# – πλήρης οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
-- [Πώς να δημιουργήσετε μικρο‑PDF417 γραμμωτό κώδικα σε C# – οδηγός βήμα‑βήμα](/barcode/english/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
-- [Πώς να ορίσετε το επίπεδο σφάλματος σε γραμμωτό κώδικα PDF417 – πλήρης οδηγός](/barcode/english/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)
+- [Πώς να δημιουργήσετε γραμμωτό κώδικα PDF417 σε C# – πλήρης οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-step-by-step-guide/)
+- [Πώς να δημιουργήσετε μικρο‑PDF417 γραμμωτό κώδικα σε C# – οδηγός βήμα‑βήμα](/barcode/el/net/compact-pdf417-encoding/how-to-generate-micro-pdf417-barcode-in-c-step-by-step-guide/)
+- [Πώς να ορίσετε το επίπεδο σφάλματος σε γραμμωτό κώδικα PDF417 – πλήρης οδηγός](/barcode/el/net/compact-pdf417-encoding/how-to-set-error-level-in-pdf417-barcode-complete-guide/)

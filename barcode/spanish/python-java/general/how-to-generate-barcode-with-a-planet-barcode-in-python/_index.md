@@ -233,6 +233,6 @@ Ahora puedes ampliar esta base para:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un código Planet PNG con Python](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [Cómo crear un código de barras con texto usando el formato Planet en Python](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [Cómo crear un código Planet con barras rellenas y vacías](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [Cómo crear un código Planet PNG con Python](/barcode/es/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [Cómo crear un código de barras con texto usando el formato Planet en Python](/barcode/es/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [Cómo crear un código Planet con barras rellenas y vacías](/barcode/es/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

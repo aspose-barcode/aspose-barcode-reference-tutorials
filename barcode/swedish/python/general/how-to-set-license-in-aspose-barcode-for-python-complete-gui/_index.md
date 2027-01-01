@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Hur man snabbt ställer in licens i Aspose.BarCode Python, inklusive att
   sätta Aspose‑licens, ange licensväg och konfigurera streckkodlicens för sömlös streckkodsgenerering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ När vi sätter ihop allt, här är ett enda skript du kan köra direkt. Det ins
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
-- [Generera streckkod Java – Ställ in kodtext med Aspose.BarCode](/barcode/english/java/text-and-styling/setting-code-text/)
-- [Skapa streckkod med Aspose – Ställ in X‑ & Y‑dimensioner i Java](/barcode/english/java/barcode-configuration/managing-x-y-dimension-barcode/)
+- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/sv/java/barcode-rendering-techniques/)
+- [Generera streckkod Java – Ställ in kodtext med Aspose.BarCode](/barcode/sv/java/text-and-styling/setting-code-text/)
+- [Skapa streckkod med Aspose – Ställ in X‑ & Y‑dimensioner i Java](/barcode/sv/java/barcode-configuration/managing-x-y-dimension-barcode/)

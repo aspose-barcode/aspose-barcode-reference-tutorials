@@ -244,5 +244,5 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Barcode のバージョンを表示する方法 (Python)](/barcode/english/python/general/how-to-print-version-of-aspose-barcode-python/)
-- [Python 用 Aspose.Barcode のライセンス設定方法 – 完全ガイド](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Aspose.Barcode のバージョンを表示する方法 (Python)](/barcode/ja/python/general/how-to-print-version-of-aspose-barcode-python/)
+- Python 用 Aspose.Barcode のライセンス設定方法 – 完全ガイド

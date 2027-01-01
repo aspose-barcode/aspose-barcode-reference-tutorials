@@ -194,6 +194,6 @@ QR code saved to output/qr_extended.png
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/english/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
-- [使用 Aspose.Barcode Python 生成 Code128 条码 – 完整指南](/barcode/english/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
-- [使用 Python 条码库显示产品名称 – 步骤指南](/barcode/english/python/general/display-product-name-using-python-barcode-library-step-by-st/)
+- [如何使用 Aspose.Barcode 在 Python 中生成 QR 码图像 – 完整指南](/barcode/zh/python/general/how-to-generate-qr-code-image-in-python-with-aspose-barcode/)
+- [使用 Aspose.Barcode Python 生成 Code128 条码 – 完整指南](/barcode/zh/python/general/generate-code128-barcode-with-aspose-barcode-python-full-gui/)
+- [使用 Python 条码库显示产品名称 – 步骤指南](/barcode/zh/python/general/display-product-name-using-python-barcode-library-step-by-st/)

@@ -194,9 +194,9 @@ Boldog kódolást, és legyenek a vonalkódjaid mindig első próbálkozásra ol
 ## Mit érdemes legközelebb megtanulni?
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode‑dal](/barcode/english/java/barcode-rendering-techniques/)
-- [Vonalkód generálás Java – Képfelbontás beállítása az Aspose.BarCode‑dal](/barcode/english/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
+- [Hogyan hozzunk létre vonalkódot – Kompakt PDF417 az Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk vonalkód képet Java‑ban az Aspose.BarCode‑dal](/barcode/hu/java/barcode-rendering-techniques/)
+- [Vonalkód generálás Java – Képfelbontás beállítása az Aspose.BarCode‑dal](/barcode/hu/java/advanced-settings-and-optimization/setting-image-resolution-barcode/)
 
 ## Gyakran ismételt kérdések
 

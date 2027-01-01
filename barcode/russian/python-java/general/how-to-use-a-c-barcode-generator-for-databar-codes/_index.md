@@ -261,6 +261,6 @@ Saved barcode with aspect ratio 30 to GeneratedBarcodes/DatabarAspectRatio30.png
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как генерировать Aztec‑barcode с пользовательским aspect ratio с помощью Aspose.BarCode для .NET](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
-- [Как настроить размер штрих‑кода – aspect ratio Codablock F с Aspose.BarCode для .NET](/barcode/english/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
-- [Как генерировать и настраивать высоту штрих‑кода One‑Dimensional Databar с помощью Aspose.BarCode для .NET](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)
+- [Как генерировать Aztec‑barcode с пользовательским aspect ratio с помощью Aspose.BarCode для .NET](/barcode/ru/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Как настроить размер штрих‑кода – aspect ratio Codablock F с Aspose.BarCode для .NET](/barcode/ru/net/codablock-f-encoding/codablock-f-aspect-ratio-customization/)
+- [Как генерировать и настраивать высоту штрих‑кода One‑Dimensional Databar с помощью Aspose.BarCode для .NET](/barcode/ru/net/one-dimensional-barcode-types/one-dimensional-databar-barcode-height-adjustment/)

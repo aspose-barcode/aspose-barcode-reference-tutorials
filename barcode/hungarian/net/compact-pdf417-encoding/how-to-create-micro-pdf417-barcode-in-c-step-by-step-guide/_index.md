@@ -201,6 +201,6 @@ Nyugodtan kísérletezz különböző adatkarakterláncokkal, oszlopszámokkal �
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode‑dal](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [Hogyan generáljunk PDF417 vonalkódot – Compact PDF417 kódolás](/barcode/english/net/compact-pdf417-encoding/)
-- [Hogyan hozzunk létre Aztec vonalkódot az Aspose.BarCode for .NET‑tel](/barcode/english/net/aztec-barcode-encoding/)
+- [Hogyan hozzunk létre vonalkódot – Compact PDF417 az Aspose.BarCode‑dal](/barcode/hu/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [Hogyan generáljunk PDF417 vonalkódot – Compact PDF417 kódolás](/barcode/hu/net/compact-pdf417-encoding/)
+- [Hogyan hozzunk létre Aztec vonalkódot az Aspose.BarCode for .NET‑tel](/barcode/hu/net/aztec-barcode-encoding/)

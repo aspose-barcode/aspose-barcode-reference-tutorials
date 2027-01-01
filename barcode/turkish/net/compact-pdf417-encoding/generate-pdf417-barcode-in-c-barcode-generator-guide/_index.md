@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: C# ile bir barkod oluşturucu kullanarak PDF417 barkodu oluşturun C# PDF417
   öğreticisi. PDF417 barkodunu nasıl oluşturacağınızı, ikili modu nasıl ayarlayacağınızı
   ve PNG olarak nasıl kaydedeceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -96,6 +96,6 @@ byte[] binaryData = { 0xFF, 0xFE, 0xFD, 0xFC, 0xFB, 0xFA, 0xF9 };
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaştırmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.BarCode ile Barkod Oluşturma – Kompakt PDF417](/barcode/english/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
-- [PDF417 Barkodları Oluşturma – Kompakt PDF417 Kodlaması](/barcode/english/net/compact-pdf417-encoding/)
-- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec barkod oluşturma](/barcode/english/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)
+- [Aspose.BarCode ile Barkod Oluşturma – Kompakt PDF417](/barcode/tr/net/compact-pdf417-encoding/compact-pdf417-basic-configuration/)
+- [PDF417 Barkodları Oluşturma – Kompakt PDF417 Kodlaması](/barcode/tr/net/compact-pdf417-encoding/)
+- [Aspose.BarCode for .NET ile özel en‑boy oranına sahip Aztec barkod oluşturma](/barcode/tr/net/aztec-barcode-encoding/aztec-aspect-ratio-customization/)

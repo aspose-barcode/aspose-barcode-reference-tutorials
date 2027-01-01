@@ -215,6 +215,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **hoe je de breedte 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe de barcode‑hoogte te wijzigen in C# – Complete gids](/barcode/english/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
-- [Barcode‑generator voorbeeld – maak Planet‑ en RM4SCC‑barcodes met aangepaste hoogte](/barcode/english/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
-- [Hoe rm4scc‑barcode te maken en de hoogte te regelen in C#](/barcode/english/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)
+- [Hoe de barcode‑hoogte te wijzigen in C# – Complete gids](/barcode/nl/python-java/general/how-to-change-barcode-height-in-c-complete-guide/)
+- [Barcode‑generator voorbeeld – maak Planet‑ en RM4SCC‑barcodes met aangepaste hoogte](/barcode/nl/python-java/general/barcode-generator-example-create-planet-and-rm4scc-barcodes/)
+- [Hoe rm4scc‑barcode te maken en de hoogte te regelen in C#](/barcode/nl/python-java/general/how-to-create-rm4scc-barcode-and-control-its-height-in-c/)

@@ -229,6 +229,6 @@ PNG를 저장한 후, 무료 바코드 스캐너 앱(예: ZXing Companion)을 �
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [파이썬으로 Planet 바코드 PNG 만들기](/barcode/english/python-java/general/how-to-create-planet-barcode-png-with-python/)
-- [파이썬에서 Planet 포맷을 사용해 텍스트가 포함된 바코드 만들기](/barcode/english/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
-- [채워진 바와 빈 바가 있는 Planet 바코드 만들기](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [파이썬으로 Planet 바코드 PNG 만들기](/barcode/ko/python-java/general/how-to-create-planet-barcode-png-with-python/)
+- [파이썬에서 Planet 포맷을 사용해 텍스트가 포함된 바코드 만들기](/barcode/ko/python-java/general/how-to-create-barcode-with-text-using-the-planet-format-in-p/)
+- [채워진 바와 빈 바가 있는 Planet 바코드 만들기](/barcode/ko/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)

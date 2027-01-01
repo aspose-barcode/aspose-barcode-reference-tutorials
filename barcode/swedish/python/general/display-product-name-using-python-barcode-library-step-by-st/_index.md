@@ -218,6 +218,6 @@ Lycklig kodning, och känn dig fri att justera exemplet så att det passar ditt 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man genererar streckkod i Java – Komplett konfigurationsguide](/barcode/english/java/barcode-configuration/)
-- [Hur man lägger till bildtext till streckkod i Java med Aspose.BarCode](/barcode/english/java/text-and-styling/adding-caption-barcode/)
-- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/english/java/barcode-rendering-techniques/)
+- [Hur man genererar streckkod i Java – Komplett konfigurationsguide](/barcode/sv/java/barcode-configuration/)
+- [Hur man lägger till bildtext till streckkod i Java med Aspose.BarCode](/barcode/sv/java/text-and-styling/adding-caption-barcode/)
+- [Hur man genererar streckkodsbild i Java med Aspose.BarCode](/barcode/sv/java/barcode-rendering-techniques/)

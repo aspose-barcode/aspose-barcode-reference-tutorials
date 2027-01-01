@@ -188,6 +188,6 @@ public class PlanetBarcodeDemo {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [채워진 바와 빈 바를 사용한 planet 바코드 생성 방법](/barcode/english/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
-- [planet 바코드 이미지 생성 – 단계별 가이드](/barcode/english/python-java/general/create-planet-barcode-image-step-by-step-guide/)
-- [Java에서 바코드 생성: 정확한 바코드 이미지 만들기](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
+- [채워진 바와 빈 바를 사용한 planet 바코드 생성 방법](/barcode/ko/python-java/general/how-to-create-planet-barcode-with-filled-and-empty-bars/)
+- [planet 바코드 이미지 생성 – 단계별 가이드](/barcode/ko/python-java/general/create-planet-barcode-image-step-by-step-guide/)
+- [Java에서 바코드 생성: 정확한 바코드 이미지 만들기](/barcode/ko/java/barcode-basics/creating-image-exact-barcode/)

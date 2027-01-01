@@ -283,6 +283,6 @@ Exécutez le programme avec `dotnet run`. Après l'exécution, vous trouverez tr
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment générer un code-barres java : créer une image de code-barres exacte](/barcode/english/java/barcode-basics/creating-image-exact-barcode/)
-- [Comment générer un code-barres en Java créer et définir la taille pour l'image complète](/barcode/english/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
-- [Comment créer un code-barres code128 en Java et définir la hauteur des barres](/barcode/english/java/barcode-configuration/setting-bars-height/)
+- [Comment générer un code-barres java : créer une image de code-barres exacte](/barcode/fr/java/barcode-basics/creating-image-exact-barcode/)
+- [Comment générer un code-barres en Java créer et définir la taille pour l'image complète](/barcode/fr/java/barcode-basics/creating-setting-size-whole-picture-barcode/)
+- [Comment créer un code-barres code128 en Java et définir la hauteur des barres](/barcode/fr/java/barcode-configuration/setting-bars-height/)

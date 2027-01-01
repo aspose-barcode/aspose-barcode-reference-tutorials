@@ -234,5 +234,5 @@ Aspose.BarCode 是跨平台的。只要存在 .NET 运行时，相同的代码�
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何在 C# 中创建条形码图像并调整其宽高比](/barcode/english/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
-- [如何使用 C# 条形码生成器创建 DataBar 条码](/barcode/english/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)
+- [如何在 C# 中创建条形码图像并调整其宽高比](/barcode/zh/python-java/general/how-to-create-barcode-image-and-adjust-its-aspect-ratio-in-c/)
+- [如何使用 C# 条形码生成器创建 DataBar 条码](/barcode/zh/python-java/general/how-to-use-a-barcode-generator-c-to-create-databar-barcodes/)

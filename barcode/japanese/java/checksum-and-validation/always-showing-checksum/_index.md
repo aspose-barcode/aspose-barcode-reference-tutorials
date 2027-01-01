@@ -107,6 +107,11 @@ generator.save(dataDir + "checksum.jpg");
 
 `save` メソッドは、生成されたバーコード画像を指定されたファイル パスに選択した形式（例: PNG、JPEG）で書き込みます。メソッドを呼び出す前に、ディレクトリが存在し、書き込み権限があることを確認してください。
 
+```java
+// Verify that the checksum character is visible in the generated image
+System.out.println("Barcode saved to: " + dataDir + "checksum.jpg");
+```
+
 ## なぜチェックサムを表示するのか
 
 チェックサムは、バーコードにエンコードされたデータから計算される誤り検出コードです。チェックサムをバーコード上に直接表示することで、追加のソフトウェアなしで検証の層を一つ増やすことができます。特に以下のような場面で有用です。

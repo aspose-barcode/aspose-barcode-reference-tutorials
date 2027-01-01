@@ -238,6 +238,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [c# 바코드 리더 튜토리얼 – GroupDocs.Barcode를 사용하여 Macro PDF417 바코드를 단계별로 읽기](/barcode/english/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
-- [Macro PDF417용 바코드 생성기 C# 사용 방법](/barcode/english/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
-- [이미지에서 바코드 읽기 C# – Macro PDF417 완전 가이드](/barcode/english/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)
+- [c# 바코드 리더 튜토리얼 – GroupDocs.Barcode를 사용하여 Macro PDF417 바코드를 단계별로 읽기](/barcode/ko/net/compact-pdf417-encoding/c-barcode-reader-tutorial-read-macro-pdf417-barcodes-step-by/)
+- [Macro PDF417용 바코드 생성기 C# 사용 방법](/barcode/ko/net/compact-pdf417-encoding/how-to-use-a-barcode-generator-c-for-macro-pdf417/)
+- [이미지에서 바코드 읽기 C# – Macro PDF417 완전 가이드](/barcode/ko/net/compact-pdf417-encoding/read-barcode-from-image-c-complete-guide-with-macro-pdf417/)

@@ -215,6 +215,6 @@ Happy coding, and feel free to experiment with different images and barcode sett
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [วิธีอ่าน PDF417 ใน C# – คู่มือขั้นตอนเต็ม](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
-- [วิธีอ่าน PDF417 ใน C# – ตัวอย่าง Barcode Reader เต็มรูปแบบ](/barcode/english/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
-- [วิธีสร้างบาร์โค้ด PDF417 – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](/barcode/english/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)
+- [วิธีอ่าน PDF417 ใน C# – คู่มือขั้นตอนเต็ม](/barcode/th/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-step-by-step-guide/)
+- [วิธีอ่าน PDF417 ใน C# – ตัวอย่าง Barcode Reader เต็มรูปแบบ](/barcode/th/net/compact-pdf417-encoding/how-to-read-pdf417-in-c-complete-barcode-reader-example/)
+- [วิธีสร้างบาร์โค้ด PDF417 – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](/barcode/th/net/compact-pdf417-encoding/how-to-generate-pdf417-barcode-complete-programming-guide/)

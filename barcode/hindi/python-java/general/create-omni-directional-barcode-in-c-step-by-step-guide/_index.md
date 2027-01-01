@@ -217,6 +217,6 @@ namespace OmniDirectionalDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/english/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
-- [ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
-- [कोड 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं Aspose.BarCode for .NET का उपयोग करके](/barcode/english/net/code-16k-encoding/code-16k-quiet-zone-settings/)
+- [बारकोड कैसे जेनरेट करें – कोड 39 कॉन्फ़िगरेशन Aspose.BarCode के साथ](/barcode/hi/net/one-dimensional-barcode-types/one-dimensional-code-39-configuration/)
+- [ITF-14 के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं Aspose.BarCode for .NET का उपयोग करके](/barcode/hi/net/itf-14-barcode-customization/itf-14-barcode-quiet-zone-configuration/)
+- [कोड 16K के लिए बारकोड क्वाइट ज़ोन कैसे बनाएं Aspose.BarCode for .NET का उपयोग करके](/barcode/hi/net/code-16k-encoding/code-16k-quiet-zone-settings/)

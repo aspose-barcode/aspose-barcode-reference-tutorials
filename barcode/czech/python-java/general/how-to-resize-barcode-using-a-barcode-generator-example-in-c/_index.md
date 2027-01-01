@@ -240,6 +240,6 @@ Tento vzor se dobře škáluje pro dávkové zpracování katalogů produktů.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Příklad generátoru čárových kódů v C# – nastavit šířku a výšku](/barcode/english/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
-- [Jak změnit velikost čárového kódu v C# s Aspose.BarCode – krok za krokem](/barcode/english/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
-- [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/english/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)
+- [Příklad generátoru čárových kódů v C# – nastavit šířku a výšku](/barcode/cs/python-java/general/barcode-generator-example-in-c-set-width-and-height/)
+- [Jak změnit velikost čárového kódu v C# s Aspose.BarCode – krok za krokem](/barcode/cs/python-java/general/how-to-resize-barcode-in-c-with-aspose-barcode-step-by-step/)
+- [Jak uložit obrázky čárových kódů pomocí Barcode Generator C# – krok za krokem](/barcode/cs/python-java/general/how-to-save-barcode-images-with-barcode-generator-c-step-by/)

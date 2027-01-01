@@ -160,5 +160,5 @@ Sonra **Aspose.Barcode ile barkod oluşturma**, **barkod görüntülerini okuma*
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python'da Aspose.Barcode kullanarak kütüphane sürümünü nasıl yazdırılır](/barcode/english/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
-- [Python için Aspose.BarCode'da Lisans Nasıl Ayarlanır – Tam Kılavuz](/barcode/english/python/general/how-to-set-license-in-aspose-barcode-for-python-complete-gui/)
+- [Python'da Aspose.Barcode kullanarak kütüphane sürümünü nasıl yazdırılır](/barcode/tr/python/general/how-to-print-library-version-in-python-using-aspose-barcode/)
+- Python için Aspose.BarCode'da Lisans Nasıl Ayarlanır – Tam Kılavuz

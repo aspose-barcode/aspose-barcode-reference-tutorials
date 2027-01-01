@@ -203,5 +203,5 @@ Siap mengintegrasikan pembuatan barcode ke proyek berikutnya? Cobalah menambahka
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat gambar barcode PDF417 di C# – panduan lengkap](/barcode/english/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
-- [Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417](/barcode/english/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
+- [Cara membuat gambar barcode PDF417 di C# – panduan lengkap](/barcode/id/net/compact-pdf417-encoding/generate-pdf417-barcode-in-c-complete-guide/)
+- [Cara membuat gambar barcode PDF417 di C# dengan opsi Macro PDF417](/barcode/id/net/compact-pdf417-encoding/how-to-create-pdf417-barcode-image-in-c-with-macro-pdf417-op/)
